@@ -7,9 +7,9 @@ export const DEFAULT_PROJECT_CONFIG: ProjectConfig = {
   priceTag: "نسخه کلکسیونی",
   targetPages: 52,
   masterStyle:
-    "Gritty modern epic comic book art, highly detailed illustration, rich cinematic colors, crisp ink outlines, natural textures, ancient Persian historical aesthetic, dramatic lighting.",
+    "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting.",
   negativePrompt:
-    "text, letters, typography, speech bubbles, captions, watermark, signature, white borders, black frames, comic panel borders, split panels, cropped head, deformed hands, extra limbs",
+    "text, letters, typography, speech bubbles, captions, watermark, signature, white borders, black frames, comic panel borders, split panels, cropped head, deformed hands, extra limbs, gore, blood, graphic violence, horror, grotesque monsters, disturbing imagery, nudity, revealing outfits",
   qaRules: {
     forbidText: true,
     forbidBorders: true,

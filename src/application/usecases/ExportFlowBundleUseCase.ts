@@ -1,5 +1,12 @@
 import { buildCharacterPrompts } from "../../domain/comic/characterPrompts";
-import { FlowBundle, MasterPlan } from "../../domain/comic/types";
+import {
+  buildBookTrailerSpec,
+  buildVolumeLocations,
+  enrichPanelPrompt,
+  matchPanelLocation,
+  selectPanelCameraShot,
+} from "../../domain/comic/cinematography";
+import { FlowBundle, FlowBundlePanel, MasterPlan } from "../../domain/comic/types";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
 
 export class ExportFlowBundleUseCase {
@@ -12,6 +19,38 @@ export class ExportFlowBundleUseCase {
     }
 
     const config = this.repo.loadProjectConfig();
+    const locations = buildVolumeLocations(targetPlan);
+    const panels: FlowBundlePanel[] = [];
+    let previousShotId: string | undefined;
+
+    for (const page of targetPlan.pages) {
+      for (const panel of page.panels) {
+        const shot = selectPanelCameraShot(
+          page.pageNumber,
+          panel.panelIndex,
+          panel.aspectRatio,
+          previousShotId,
+        );
+        previousShotId = shot.id;
+        const loc = matchPanelLocation(panel.imagePrompt, panel.continuityNote);
+
+        panels.push({
+          id: `p${page.pageNumber}_${panel.panelIndex}`,
+          pageNumber: page.pageNumber,
+          layoutType: page.layoutType,
+          panelIndex: panel.panelIndex,
+          fileName: panel.fileName,
+          aspectRatio: panel.aspectRatio,
+          cameraAngle: shot.label,
+          locationId: loc?.id,
+          charactersToUse: panel.charactersToTag,
+          continuityNote: panel.continuityNote,
+          chainPreviousPanel: panel.chainPreviousPanel ?? panel.panelIndex > 1,
+          prompt: enrichPanelPrompt(panel.imagePrompt, shot, loc),
+        });
+      }
+    }
+
     const flowBundle: FlowBundle = {
       projectTitle: targetPlan.volumeTitle,
       artDirection: {
@@ -25,20 +64,9 @@ export class ExportFlowBundleUseCase {
         description: c.visualDescription,
         ...buildCharacterPrompts(c),
       })),
-      panels: targetPlan.pages.flatMap((page) =>
-        page.panels.map((panel) => ({
-          id: `p${page.pageNumber}_${panel.panelIndex}`,
-          pageNumber: page.pageNumber,
-          layoutType: page.layoutType,
-          panelIndex: panel.panelIndex,
-          fileName: panel.fileName,
-          aspectRatio: panel.aspectRatio,
-          charactersToUse: panel.charactersToTag,
-          continuityNote: panel.continuityNote,
-          chainPreviousPanel: panel.chainPreviousPanel ?? panel.panelIndex > 1,
-          prompt: `Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. ${panel.imagePrompt}`,
-        })),
-      ),
+      locations,
+      panels,
+      trailer: buildBookTrailerSpec(targetPlan, config, locations),
     };
 
     this.repo.saveFlowBundle(flowBundle);

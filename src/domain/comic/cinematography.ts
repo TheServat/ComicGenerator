@@ -1,0 +1,272 @@
+import {
+  AspectRatio,
+  FlowBundleLocation,
+  FlowBundleTrailer,
+  MasterPlan,
+  ProjectConfig,
+} from "./types";
+
+interface CameraShotSpec {
+  id: string;
+  label: string;
+  directive: string;
+  preferredRatios?: AspectRatio[];
+}
+
+const CAMERA_SHOTS: CameraShotSpec[] = [
+  {
+    id: "low_angle_hero",
+    label: "Extreme Low-Angle Hero Shot",
+    directive:
+      "Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky.",
+    preferredRatios: ["3:4", "9:16"],
+  },
+  {
+    id: "high_angle_aerial",
+    label: "High-Angle Bird's-Eye Vista",
+    directive:
+      "High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze.",
+    preferredRatios: ["16:9", "4:3"],
+  },
+  {
+    id: "dutch_angle_action",
+    label: "Dynamic Dutch-Angle Action",
+    directive:
+      "Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening.",
+    preferredRatios: ["16:9", "4:3", "3:4"],
+  },
+  {
+    id: "macro_eyes_closeup",
+    label: "Intense Macro Close-Up",
+    directive:
+      "Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting.",
+    preferredRatios: ["1:1", "4:3"],
+  },
+  {
+    id: "over_shoulder_tension",
+    label: "Over-the-Shoulder Depth Shot",
+    directive:
+      "Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus.",
+    preferredRatios: ["4:3", "16:9", "3:4"],
+  },
+  {
+    id: "profile_silhouette",
+    label: "Backlit Side-Profile Silhouette",
+    directive:
+      "Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour.",
+    preferredRatios: ["1:1", "3:4", "16:9"],
+  },
+  {
+    id: "worms_eye_towering",
+    label: "Worm's-Eye Monumental Shot",
+    directive:
+      "Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures.",
+    preferredRatios: ["9:16", "3:4"],
+  },
+  {
+    id: "tracking_side_wide",
+    label: "Cinematic Side-Tracking Wide",
+    directive:
+      "Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks.",
+    preferredRatios: ["16:9", "4:3"],
+  },
+  {
+    id: "three_quarter_mid",
+    label: "Three-Quarter Dramatic Medium",
+    directive:
+      "Three-quarter front-side medium shot at chest level, dynamic body language and crisp environmental storytelling.",
+    preferredRatios: ["3:4", "1:1", "4:3"],
+  },
+  {
+    id: "foreground_frame",
+    label: "Foreground-Framed Depth Shot",
+    directive:
+      "Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax.",
+    preferredRatios: ["4:3", "3:4", "16:9"],
+  },
+];
+
+interface LocationTemplate {
+  id: string;
+  name: string;
+  keywords: RegExp;
+  visualAnchor: string;
+  referencePrompt: string;
+}
+
+const LOCATION_CATALOG: LocationTemplate[] = [
+  {
+    id: "loc_alborz",
+    name: "Alborz Sacred Mountain Range",
+    keywords: /alborz|mountain|peak|cliff|valley|snow|ridge|cave|forest|sunrise|dawn/i,
+    visualAnchor:
+      "Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass.",
+    referencePrompt:
+      "Master environment concept art reference sheet (no characters, no text, no borders): Iconic Alborz Mountain range of ancient Persia — twin jagged snow-capped granite peaks with a distinctive curved obsidian ridge on the left, sunlit emerald cedar valleys below, golden mist drifting through the central pass, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
+  },
+  {
+    id: "loc_ahriman_chasm",
+    name: "Shadow Chasm of Ahriman",
+    keywords: /ahriman|demon|div|shadow|volcanic|obsidian|dark|abyss|smoke|ember|infernal/i,
+    visualAnchor:
+      "Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist (mythic fantasy adventure tone, no horror or gore).",
+    referencePrompt:
+      "Master environment concept art reference sheet (no characters, no text, no borders): Mythic shadow volcanic canyon of Ahriman — cracked dark-basalt gorge with dramatic jagged obsidian spires, glowing amber-crimson magma streams, swirling purple-dark mist and embers, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
+  },
+  {
+    id: "loc_persian_court",
+    name: "Ancient Persian Royal Court",
+    keywords: /throne|palace|court|king|crown|hall|city|banner|feast|council|jamshid|fereydun/i,
+    visualAnchor:
+      "Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners.",
+    referencePrompt:
+      "Master environment concept art reference sheet (no characters, no text, no borders): Ancient Persian epic royal stone terrace palace with fluted bull-headed limestone columns, glowing bronze fire braziers, crimson-and-gold banners, sweeping mountain horizon behind, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
+  },
+  {
+    id: "loc_damavand",
+    name: "Mount Damavand & Cavern",
+    keywords: /damavand|chain|zahhak|serpent|storm|anvil|forge|kaveh|battlefield|war/i,
+    visualAnchor:
+      "Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes.",
+    referencePrompt:
+      "Master environment concept art reference sheet (no characters, no text, no borders): Colossal solitary snow-crowned volcanic peak of Mount Damavand piercing storm clouds, craggy dark basalt cliffs and ancient cavern entrance, dramatic lightning glow, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
+  },
+];
+
+/**
+ * Selects a varied, non-repeating cinematic camera shot for a panel,
+ * avoiding repeating the previous panel's camera angle.
+ */
+export function selectPanelCameraShot(
+  pageNumber: number,
+  panelIndex: number,
+  aspectRatio: AspectRatio,
+  previousShotId?: string,
+): CameraShotSpec {
+  const ratioMatched = CAMERA_SHOTS.filter(
+    (s) => !s.preferredRatios || s.preferredRatios.includes(aspectRatio),
+  );
+  const pool = ratioMatched.length > 0 ? ratioMatched : CAMERA_SHOTS;
+  const seed = Math.abs(pageNumber * 7 + panelIndex * 3);
+  let chosen = pool[seed % pool.length];
+  if (previousShotId && chosen.id === previousShotId && pool.length > 1) {
+    chosen = pool[(seed + 1) % pool.length];
+  }
+  return chosen;
+}
+
+/**
+ * Detects the canonical recurring location for a panel so mountains, palaces,
+ * and landmarks stay visually consistent across the entire volume.
+ */
+export function matchPanelLocation(
+  imagePrompt: string,
+  continuityNote: string,
+): LocationTemplate | undefined {
+  const haystack = `${imagePrompt} ${continuityNote}`;
+  return LOCATION_CATALOG.find((loc) => loc.keywords.test(haystack));
+}
+
+/**
+ * Extracts the set of recurring canonical locations used in a volume.
+ */
+export function buildVolumeLocations(plan: MasterPlan): FlowBundleLocation[] {
+  const usedIds = new Set<string>();
+  for (const page of plan.pages) {
+    for (const panel of page.panels) {
+      const loc = matchPanelLocation(panel.imagePrompt, panel.continuityNote);
+      if (loc) usedIds.add(loc.id);
+    }
+  }
+  if (usedIds.size === 0) {
+    usedIds.add("loc_alborz");
+  }
+  return LOCATION_CATALOG.filter((loc) => usedIds.has(loc.id)).map((loc) => ({
+    id: loc.id,
+    name: loc.name,
+    visualAnchor: loc.visualAnchor,
+    referencePrompt: loc.referencePrompt,
+  }));
+}
+
+/**
+ * Strips generic repetitive shot phrasing and injects a fresh camera angle
+ * plus canonical location consistency anchor.
+ */
+export function enrichPanelPrompt(
+  rawPrompt: string,
+  shot: CameraShotSpec,
+  location?: LocationTemplate,
+): string {
+  const cleaned = rawPrompt
+    .replace(
+      /\b(Wide establishing comic shot|Medium dramatic over-the-shoulder shot|Tight emotional close-up|Medium comic shot)\.\s*/gi,
+      "",
+    )
+    .trim();
+
+  const locPart = location ? ` Environment consistency: ${location.visualAnchor}` : "";
+  return `Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Camera: ${shot.label} — ${shot.directive} ${cleaned}${locPart}`;
+}
+
+/**
+ * Builds a 2-part seamless 20-second cinematic Book Trailer (2 x 10s linked Veo clips)
+ * where Part 2 directly continues from Part 1's closing bridge frame.
+ */
+export function buildBookTrailerSpec(
+  plan: MasterPlan,
+  config: ProjectConfig,
+  locations: FlowBundleLocation[],
+): FlowBundleTrailer {
+  const leadChars = plan.characterBible.slice(0, 3).map((c) => c.name);
+  const antagonist = plan.characterBible.find((c) => /ahriman|demon|zahhak|div/i.test(c.name));
+  const primaryLoc = locations[0];
+  const openingPoem = plan.pages[0]?.shahnamehPoem;
+  const closingPoem = plan.pages[plan.pages.length - 1]?.shahnamehPoem || openingPoem;
+
+  const part1Chars = leadChars.slice(0, 2);
+  const part2Chars = antagonist
+    ? Array.from(new Set([leadChars[0], antagonist.name].filter(Boolean)))
+    : leadChars;
+
+  return {
+    title: `${config.seriesTitle} — ${plan.volumeTitle} (Official Book Trailer)`,
+    totalDurationSeconds: 20,
+    aspectRatio: "16:9",
+    clips: [
+      {
+        id: "trailer_part_1",
+        partNumber: 1,
+        durationSeconds: 10,
+        aspectRatio: "16:9",
+        title: "Part 1 (0–10s): World & Rising Shadow",
+        startFramePanelId: "p1_1",
+        locationId: primaryLoc?.id,
+        charactersToUse: part1Chars,
+        narrationVoiceover: openingPoem
+          ? `${openingPoem.hemistich1} — ${openingPoem.hemistich2}`
+          : plan.volumeTitle,
+        endFrameCue:
+          "At second 9–10, camera pushes rapidly through swirling golden embers and dark storm smoke into a dramatic backlit silhouette of the hero gripping their weapon — hold this exact composition as the bridge frame for Part 2.",
+        videoPrompt: `${config.masterStyle} animated into a high-budget 2.5D graphic-novel motion trailer. Seconds 0–4: Sweeping aerial drone shot gliding over ${primaryLoc?.visualAnchor || "ancient snow-capped Persian mountain peaks at golden sunrise"}, mist parting to reveal ${part1Chars.join(" and ")}. Seconds 5–8: Smooth low-angle push-in as crimson storm clouds gather on the horizon and glowing embers drift past the lens. Seconds 9–10: Camera accelerates through swirling embers into a tense backlit silhouette of ${part1Chars[0] || "the hero"} raising their weapon. Deep orchestral Persian ney and war-drum build-up, zero on-screen text.`,
+      },
+      {
+        id: "trailer_part_2",
+        partNumber: 2,
+        durationSeconds: 10,
+        aspectRatio: "16:9",
+        title: "Part 2 (10–20s): Clash & Title Reveal",
+        continuesFrom: "trailer_part_1",
+        locationId: primaryLoc?.id,
+        charactersToUse: part2Chars,
+        narrationVoiceover: closingPoem
+          ? `${closingPoem.hemistich1} — ${closingPoem.hemistich2}`
+          : `${config.seriesTitle} — ${config.issueBadge}`,
+        endTitleCard: `${config.seriesTitle} | ${plan.volumeTitle}`,
+        endFrameCue:
+          "At second 8–10, embers clear into a rich dark obsidian backdrop for the metallic-gold book title card reveal.",
+        videoPrompt: `Seamless direct continuation from the final silhouette frame of Part 1. ${config.masterStyle} animated into a dynamic graphic-novel motion trailer. Seconds 0–3: Explosive Dutch-angle whip-pan from the silhouette into a kinetic clash of light and shadow featuring ${part2Chars.join(" facing ")}, sparks and ink-style energy trails flying across the screen. Seconds 4–7: Intense macro close-up on ${part2Chars[0] || "the hero"}'s determined eyes reflecting golden fire, pulling back into an epic hero pose atop the ridge. Seconds 8–10: Blazing embers sweep across the frame and fade into a sleek dark obsidian finish ready for the book title overlay. Thundering epic Persian percussion crescendo ending on a resonant chime.`,
+      },
+    ],
+  };
+}

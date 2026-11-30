@@ -97,6 +97,36 @@ export interface FlowBundleCharacter {
   fullBodyPrompt: string;
 }
 
+export interface FlowBundleLocation {
+  id: string;
+  name: string;
+  visualAnchor: string;
+  referencePrompt: string;
+}
+
+export interface FlowBundleTrailerClip {
+  id: string;
+  partNumber: 1 | 2;
+  durationSeconds: number;
+  aspectRatio: AspectRatio;
+  title: string;
+  startFramePanelId?: string;
+  continuesFrom?: string;
+  locationId?: string;
+  charactersToUse: string[];
+  narrationVoiceover: string;
+  endFrameCue: string;
+  endTitleCard?: string;
+  videoPrompt: string;
+}
+
+export interface FlowBundleTrailer {
+  title: string;
+  totalDurationSeconds: number;
+  aspectRatio: AspectRatio;
+  clips: FlowBundleTrailerClip[];
+}
+
 export interface FlowBundlePanel {
   id: string;
   pageNumber: number;
@@ -104,6 +134,8 @@ export interface FlowBundlePanel {
   panelIndex: number;
   fileName: string;
   aspectRatio: AspectRatio;
+  cameraAngle: string;
+  locationId?: string;
   charactersToUse: string[];
   continuityNote: string;
   prompt: string;
@@ -118,7 +150,9 @@ export interface FlowBundle {
   };
   qaRules: QARules;
   characters: FlowBundleCharacter[];
+  locations: FlowBundleLocation[];
   panels: FlowBundlePanel[];
+  trailer: FlowBundleTrailer;
 }
 
 export interface ProjectStatus {

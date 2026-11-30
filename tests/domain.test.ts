@@ -2,6 +2,12 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { buildCharacterPrompts } from "../src/domain/comic/characterPrompts";
 import {
+  buildBookTrailerSpec,
+  buildVolumeLocations,
+  matchPanelLocation,
+  selectPanelCameraShot,
+} from "../src/domain/comic/cinematography";
+import {
   ALL_LAYOUT_TYPES,
   LAYOUT_SPECS,
   formatCharacterFileName,
@@ -111,5 +117,92 @@ describe("Comic Domain - PDF Trim Formats", () => {
     assert.equal(custom.heightMm, 245);
 
     assert.throws(() => createCustomTrim(20, 100));
+  });
+});
+
+describe("Comic Domain - Cinematography, Locations & 2x10s Trailer", () => {
+  it("varies camera angles across consecutive panels and matches canonical locations", () => {
+    const s1 = selectPanelCameraShot(2, 1, "3:4");
+    const s2 = selectPanelCameraShot(2, 2, "3:4", s1.id);
+    assert.notEqual(s1.id, s2.id);
+
+    const loc = matchPanelLocation(
+      "King Keyumars atop snow-capped Alborz mountain peaks",
+      "Alborz dawn",
+    );
+    assert.equal(loc?.id, "loc_alborz");
+  });
+
+  it("generates two linked 10-second trailer clips totaling 20 seconds", () => {
+    const plan: MasterPlan = {
+      volumeTitle: "جلد اول: سپیده‌دم پادشاهی",
+      storyGapsFixed: [],
+      characterBible: [
+        {
+          id: "char_1",
+          name: "King Keyumars",
+          visualDescription: "Elder Persian king",
+          flowIngredientPrompt: "Keyumars sheet",
+        },
+        {
+          id: "char_2",
+          name: "Ahriman",
+          visualDescription: "Shadow demon",
+          flowIngredientPrompt: "Ahriman sheet",
+        },
+      ],
+      pages: [
+        {
+          sourceFile: "01-cover.md",
+          pageNumber: 1,
+          layoutType: "splash_cover",
+          shahnamehPoem: {
+            hemistich1: "به نام خداوند جان و خرد",
+            hemistich2: "کزین برتر اندیشه برنگذرد",
+          },
+          panels: [
+            {
+              panelIndex: 1,
+              fileName: "p01_1.png",
+              aspectRatio: "3:4",
+              charactersToTag: ["King Keyumars"],
+              continuityNote: "Alborz cover",
+              imagePrompt: "King Keyumars atop Alborz peaks",
+              speechBubbles: [],
+            },
+          ],
+        },
+      ],
+    };
+
+    const locs = buildVolumeLocations(plan);
+    assert.equal(locs[0].id, "loc_alborz");
+
+    const trailer = buildBookTrailerSpec(
+      plan,
+      {
+        seriesTitle: "شاهنامه",
+        issueBadge: "جلد اول",
+        publisherBadge: "Comic Studio",
+        priceTag: "نسخه کلکسیونی",
+        outputHtmlName: "volume-1.html",
+        targetPages: 52,
+        masterStyle: "Gritty modern epic comic book art",
+        negativePrompt: "text, watermark",
+        qaRules: {
+          forbidText: true,
+          forbidBorders: true,
+          strictCharacterMatch: true,
+          maxAutoRetries: 2,
+        },
+      },
+      locs,
+    );
+
+    assert.equal(trailer.totalDurationSeconds, 20);
+    assert.equal(trailer.clips.length, 2);
+    assert.equal(trailer.clips[0].durationSeconds, 10);
+    assert.equal(trailer.clips[1].durationSeconds, 10);
+    assert.equal(trailer.clips[1].continuesFrom, "trailer_part_1");
   });
 });

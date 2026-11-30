@@ -179,7 +179,8 @@ TASK: Generate "volumeTitle" (in natural Persian), "storyGapsFixed", "characterB
 - Pace the story naturally across ${targetPages} total pages so Pages 1–${firstEnd} cover the opening ~${Math.round((firstEnd / targetPages) * 100)}% of the volume.
 - Use varied layouts across pages:
 ${layoutRules}
-- Write dramatic, punchy Persian speechBubbles, brief narrationBox captions, bold Persian SFX, and ONE authentic Ferdowsi Shahnameh couplet per page.
+- TARGET AUDIENCE (AGES 10–16): Write energetic, vivid, heroic, easy-to-follow modern Persian dialogue in speechBubbles and narrationBox that excites young readers (avoid overly archaic or heavy phrasing in bubbles, zero graphic violence/gore in imagePrompts, while preserving ONE authentic Ferdowsi Shahnameh couplet per page).
+- Vary camera angles across consecutive panels (low-angle hero shot, high-angle aerial, over-the-shoulder, Dutch-angle action, macro close-up, silhouetted profile) — never repeat the same camera angle back-to-back.
 - Strictly NO text or speech bubbles inside "imagePrompt".`;
 
     const firstResult = await this.client.generateJsonWithFallback<MasterPlan>({
