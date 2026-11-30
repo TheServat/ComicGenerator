@@ -25,6 +25,7 @@ function renderPanelHtml(
     <button class="mini-add-btn" type="button" onclick="addToPanel('${panelId}', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('${panelId}', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('${panelId}', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('${panelId}')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('${panelId}')" title="زوم تصویر پنل">🔍</button>
   </div>`;
 

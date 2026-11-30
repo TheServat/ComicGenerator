@@ -49,8 +49,11 @@ export class ComicHtmlRenderer implements IBookRenderer {
       </select>
     </div>
     <div class="studio-group">
+      <button class="btn secondary" onclick="toggleGuides()" title="نمایش حاشیه امن چاپ">📏 راهنما</button>
       <button class="btn secondary" onclick="undo()" title="Ctrl+Z">↩️</button>
       <button class="btn secondary" onclick="redo()" title="Ctrl+Y">↪️</button>
+      <button class="btn secondary" onclick="exportProjectJson()" title="ذخیره نسخه پشتیبان چیدمان">📤 JSON</button>
+      <button class="btn secondary" onclick="importProjectJson()" title="بازیابی چیدمان از JSON">📥</button>
       <button class="btn secondary" onclick="resetLayout()">بازنشانی</button>
       <button class="btn success" onclick="exportStandaloneHtml()">💾 خروجی HTML نهایی</button>
       <button class="btn" onclick="window.print()">🖨️ چاپ / PDF</button>
@@ -83,12 +86,28 @@ export class ComicHtmlRenderer implements IBookRenderer {
       <option value="tail-none">○ بدون فلش</option>
     </select>
     <button class="btn secondary" onclick="editSelectedText()">✏️ ویرایش متن</button>
+    <select id="insp-font" class="select-input" onchange="changeSelectedFont(this.value)" title="فونت">
+      <option value="'Vazirmatn', sans-serif">فونت وزیرمتن</option>
+      <option value="'Lalezar', cursive">فونت لاله‌زار</option>
+      <option value="'Amiri', serif">فونت امیری</option>
+    </select>
+    <select id="insp-theme" class="select-input" onchange="changeSelectedTheme(this.value)" title="تم رنگ">
+      <option value="default">🎨 رنگ پیش‌فرض</option>
+      <option value="white">سفید کلاسیک</option>
+      <option value="parchment">کاغذی / کاهی</option>
+      <option value="gold">زرد فریاد</option>
+      <option value="dark">تیره (متن روشن)</option>
+      <option value="crimson">قرمز افکت</option>
+    </select>
     <button class="btn secondary" onclick="adjustSelected('fontSize', 1)">فونت +</button>
     <button class="btn secondary" onclick="adjustSelected('fontSize', -1)">فونت -</button>
     <button class="btn secondary" onclick="adjustSelected('maxWidth', 20)">عرض +</button>
     <button class="btn secondary" onclick="adjustSelected('maxWidth', -20)">عرض -</button>
     <button class="btn secondary" onclick="adjustSelected('rotate', -3)">↺</button>
     <button class="btn secondary" onclick="adjustSelected('rotate', 3)">↻</button>
+    <button class="btn secondary" onclick="adjustLayer(1)" title="آوردن به جلو">⬆️</button>
+    <button class="btn secondary" onclick="adjustLayer(-1)" title="فرستادن به عقب">⬇️</button>
+    <button class="btn secondary" onclick="duplicateSelected()" title="کپی المان">📋</button>
     <button class="btn danger" onclick="deleteSelected()">🗑️ حذف</button>
   </aside>
 

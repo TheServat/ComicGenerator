@@ -132,10 +132,91 @@ function editSelectedText() {
 }
 
 function getBubbleFill(el) {
+  const st = state.elements[el.dataset.id] || {};
+  if (st.theme === 'white') return '#ffffff';
+  if (st.theme === 'parchment') return '#fef3c7';
+  if (st.theme === 'gold') return '#fef08a';
+  if (st.theme === 'dark') return '#1e293b';
+  if (st.theme === 'crimson') return '#fee2e2';
   if (el.classList.contains('bubble-shout')) return '#fef08a';
   if (el.classList.contains('bubble-thought')) return '#f8fafc';
   if (el.classList.contains('bubble-whisper')) return '#f1f5f9';
   return '#ffffff';
+}
+
+const THEME_PRESETS = {
+  white: { bg: '#ffffff', color: '#111111' },
+  parchment: { bg: '#fef3c7', color: '#111111' },
+  gold: { bg: '#fef08a', color: '#111111' },
+  dark: { bg: '#1e293b', color: '#f8fafc' },
+  crimson: { bg: '#fee2e2', color: '#991b1b' },
+};
+
+function applyThemeToElement(el, theme) {
+  if (!theme || theme === 'default') {
+    el.style.background = '';
+    el.style.color = '';
+    return;
+  }
+  const preset = THEME_PRESETS[theme];
+  if (preset) {
+    el.style.background = preset.bg;
+    el.style.color = preset.color;
+  }
+}
+
+function changeSelectedFont(font) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.style.fontFamily = font;
+  state.elements[id] = { ...(state.elements[id] || {}), fontFamily: font };
+  saveState();
+}
+
+function changeSelectedTheme(theme) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  applyThemeToElement(selectedEl, theme);
+  state.elements[id] = { ...(state.elements[id] || {}), theme };
+  renderBubbleTail(selectedEl);
+  saveState();
+}
+
+function adjustLayer(delta) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = parseInt(getComputedStyle(selectedEl).zIndex || '30', 10) || 30;
+  const next = Math.max(10, Math.min(85, cur + delta * 2));
+  selectedEl.style.zIndex = next;
+  state.elements[id] = { ...(state.elements[id] || {}), zIndex: next };
+  saveState();
+}
+
+function duplicateSelected() {
+  if (!selectedEl) return;
+  const slot = selectedEl.closest('[data-panel-id]');
+  if (!slot) return;
+  const panelId = slot.dataset.panelId;
+  const ed = selectedEl.querySelector('.editable') || selectedEl;
+  const text = ed ? ed.textContent.trim() : 'کپی';
+  let kind = 'bubble';
+  if (selectedEl.classList.contains('narration-box')) kind = 'narration';
+  else if (selectedEl.classList.contains('sfx-text')) kind = 'sfx';
+  pushUndo();
+  const id = panelId + '_custom_' + Date.now();
+  const item = { id, kind, text };
+  if (!state.added[panelId]) state.added[panelId] = [];
+  state.added[panelId].push(item);
+  saveState();
+  const el = createDynamicElement(panelId, item);
+  if (el) selectElement(el);
+}
+
+function toggleGuides() {
+  document.body.classList.toggle('show-guides');
 }
 
 function getDefaultTailCoords(el, tailClass) {
@@ -370,6 +451,9 @@ function bindDraggable(el) {
     applyTransform(el);
     if (st.fontSize) el.style.fontSize = st.fontSize + 'px';
     if (st.maxWidth) el.style.maxWidth = st.maxWidth + 'px';
+    if (st.fontFamily) el.style.fontFamily = st.fontFamily;
+    if (st.zIndex) el.style.zIndex = st.zIndex;
+    if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
       el.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
       el.classList.add('bubble-' + st.bubbleType);
@@ -532,25 +616,95 @@ function addToPanel(panelId, kind) {
   if (el) selectElement(el);
 }
 
+function applyPanelImageTransform(panelId) {
+  const img = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
+  if (!img) return;
+  const cfg = state.images[panelId] || {};
+  const scale = cfg.scale || 1;
+  const px = cfg.px || 0;
+  const py = cfg.py || 0;
+  img.style.transform = 'translate(' + px + 'px, ' + py + 'px) scale(' + scale + ')';
+}
+
+function togglePanelPan(panelId) {
+  const wrap = document.querySelector('[data-panel-id="' + panelId + '"] .panel-media-wrap');
+  if (!wrap) return;
+  const isNowActive = !wrap.classList.contains('pan-active');
+  document.querySelectorAll('.panel-media-wrap.pan-active').forEach(w => w.classList.remove('pan-active'));
+  if (!isNowActive) return;
+  wrap.classList.add('pan-active');
+  if (wrap.dataset.panBound) return;
+  wrap.dataset.panBound = '1';
+
+  let panning = false, sx = 0, sy = 0, ipx = 0, ipy = 0;
+  wrap.addEventListener('pointerdown', (e) => {
+    if (!wrap.classList.contains('pan-active')) return;
+    e.stopPropagation();
+    panning = true;
+    sx = e.clientX; sy = e.clientY;
+    const cfg = state.images[panelId] || {};
+    ipx = cfg.px || 0; ipy = cfg.py || 0;
+    wrap.setPointerCapture(e.pointerId);
+  });
+  wrap.addEventListener('pointermove', (e) => {
+    if (!panning) return;
+    const px = ipx + (e.clientX - sx) / zoomLevel;
+    const py = ipy + (e.clientY - sy) / zoomLevel;
+    state.images[panelId] = { ...(state.images[panelId] || {}), px, py };
+    applyPanelImageTransform(panelId);
+  });
+  wrap.addEventListener('pointerup', () => {
+    if (!panning) return;
+    panning = false;
+    pushUndo();
+    saveState();
+  });
+}
+
 function cyclePanelZoom(panelId) {
-  const slot = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
-  if (!slot) return;
   pushUndo();
   const cur = state.images[panelId]?.scale || 1;
-  const next = cur >= 1.4 ? 1 : +(cur + 0.15).toFixed(2);
-  slot.style.transform = 'scale(' + next + ')';
+  const next = cur >= 1.6 ? 1 : +(cur + 0.15).toFixed(2);
   state.images[panelId] = { ...(state.images[panelId] || {}), scale: next };
+  applyPanelImageTransform(panelId);
   saveState();
+}
+
+function exportProjectJson() {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'comic-layout-backup.json';
+  a.click();
+}
+
+function importProjectJson() {
+  const input = document.createElement('input');
+  input.type = 'file';
+  input.accept = '.json,application/json';
+  input.onchange = (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      try {
+        const parsed = JSON.parse(ev.target.result);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+        location.reload();
+      } catch {
+        alert('فایل JSON معتبر نیست.');
+      }
+    };
+    reader.readAsText(file);
+  };
+  input.click();
 }
 
 // Restore added elements & image transforms
 Object.entries(state.added).forEach(([panelId, items]) => {
   items.forEach((item) => createDynamicElement(panelId, item));
 });
-Object.entries(state.images).forEach(([panelId, cfg]) => {
-  const img = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
-  if (img && cfg.scale) img.style.transform = 'scale(' + cfg.scale + ')';
-});
+Object.keys(state.images).forEach((panelId) => applyPanelImageTransform(panelId));
 document.querySelectorAll('.draggable').forEach(bindDraggable);
 
 // Keyboard shortcuts

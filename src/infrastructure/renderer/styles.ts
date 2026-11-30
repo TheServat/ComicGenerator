@@ -81,6 +81,14 @@ body {
   overflow: hidden;
   page-break-after: always;
 }
+body.show-guides .comic-page::after {
+  content: "";
+  position: absolute; inset: 28px;
+  border: 1px dashed rgba(59, 130, 246, 0.55);
+  pointer-events: none; z-index: 90;
+}
+.panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
+.panel-media-wrap.pan-active .panel-img { pointer-events: none; }
 .cover-page { padding: 0; background: #09090b; }
 .cover-art { width: 100%; height: 100%; position: relative; }
 

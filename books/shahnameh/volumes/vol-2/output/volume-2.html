@@ -87,6 +87,14 @@ body {
   overflow: hidden;
   page-break-after: always;
 }
+body.show-guides .comic-page::after {
+  content: "";
+  position: absolute; inset: 28px;
+  border: 1px dashed rgba(59, 130, 246, 0.55);
+  pointer-events: none; z-index: 90;
+}
+.panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
+.panel-media-wrap.pan-active .panel-img { pointer-events: none; }
 .cover-page { padding: 0; background: #09090b; }
 .cover-art { width: 100%; height: 100%; position: relative; }
 
@@ -369,8 +377,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       </select>
     </div>
     <div class="studio-group">
+      <button class="btn secondary" onclick="toggleGuides()" title="نمایش حاشیه امن چاپ">📏 راهنما</button>
       <button class="btn secondary" onclick="undo()" title="Ctrl+Z">↩️</button>
       <button class="btn secondary" onclick="redo()" title="Ctrl+Y">↪️</button>
+      <button class="btn secondary" onclick="exportProjectJson()" title="ذخیره نسخه پشتیبان چیدمان">📤 JSON</button>
+      <button class="btn secondary" onclick="importProjectJson()" title="بازیابی چیدمان از JSON">📥</button>
       <button class="btn secondary" onclick="resetLayout()">بازنشانی</button>
       <button class="btn success" onclick="exportStandaloneHtml()">💾 خروجی HTML نهایی</button>
       <button class="btn" onclick="window.print()">🖨️ چاپ / PDF</button>
@@ -413,6 +424,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p2_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p2_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p2_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p2_n1">
          <div class="bubble-tools">
@@ -428,6 +440,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p2_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p2_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p2_2')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable sfx-text" data-id="p2_sfx2">
          <div class="bubble-tools">
@@ -443,6 +456,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p2_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p2_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p2_3')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p2_b3_0">
@@ -472,6 +486,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p3_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p3_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p3_1')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-speech pos-top-left tail-left" data-id="p3_b1_0">
@@ -490,6 +505,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p3_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p3_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p3_2')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p3_n2">
          <div class="bubble-tools">
@@ -505,6 +521,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p3_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p3_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p3_3')" title="زوم تصویر پنل">🔍</button>
   </div></div>
         <div class="panel-slot quad-cell" data-panel-id="p3_4"><div class="panel-media-wrap"><div class="panel-placeholder">
@@ -515,6 +532,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p3_4', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_4', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_4', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p3_4')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p3_4')" title="زوم تصویر پنل">🔍</button>
   </div></div>
       </div>
@@ -536,6 +554,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p4_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p4_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p4_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p4_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p4_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p4_n1">
          <div class="bubble-tools">
@@ -551,6 +570,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p4_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p4_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p4_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p4_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p4_2')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-speech pos-top-right tail-right" data-id="p4_b2_0">
@@ -569,6 +589,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p4_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p4_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p4_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p4_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p4_3')" title="زوم تصویر پنل">🔍</button>
   </div></div>
       </div>
@@ -590,6 +611,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p5_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p5_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p5_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p5_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p5_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p5_n1">
          <div class="bubble-tools">
@@ -605,6 +627,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p5_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p5_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p5_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p5_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p5_2')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable sfx-text" data-id="p5_sfx2">
          <div class="bubble-tools">
@@ -620,6 +643,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p5_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p5_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p5_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p5_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p5_3')" title="زوم تصویر پنل">🔍</button>
   </div></div>
         <div class="panel-slot manga-cell" data-panel-id="p5_4"><div class="panel-media-wrap"><div class="panel-placeholder">
@@ -630,6 +654,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p5_4', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p5_4', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p5_4', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p5_4')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p5_4')" title="زوم تصویر پنل">🔍</button>
   </div></div>
         <div class="panel-slot manga-cell" data-panel-id="p5_5"><div class="panel-media-wrap"><div class="panel-placeholder">
@@ -640,6 +665,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p5_5', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p5_5', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p5_5', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p5_5')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p5_5')" title="زوم تصویر پنل">🔍</button>
   </div></div>
       </div>
@@ -661,6 +687,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p6_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p6_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p6_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p6_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p6_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p6_n1">
          <div class="bubble-tools">
@@ -676,6 +703,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p6_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p6_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p6_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p6_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p6_2')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p6_b2_0">
@@ -694,6 +722,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p6_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p6_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p6_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p6_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p6_3')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-whisper pos-top-left tail-left" data-id="p6_b3_0">
@@ -723,6 +752,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p7_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p7_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p7_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p7_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p7_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable sfx-text" data-id="p7_sfx1">
          <div class="bubble-tools">
@@ -738,6 +768,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p7_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p7_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p7_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p7_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p7_2')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p7_n2">
          <div class="bubble-tools">
@@ -764,6 +795,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p8_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p8_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p8_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p8_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p8_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p8_n1">
          <div class="bubble-tools">
@@ -779,6 +811,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p8_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p8_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p8_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p8_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p8_2')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-whisper pos-top-left tail-left" data-id="p8_b2_0">
@@ -797,6 +830,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p8_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p8_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p8_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p8_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p8_3')" title="زوم تصویر پنل">🔍</button>
   </div></div>
         <div class="panel-slot quad-cell" data-panel-id="p8_4"><div class="panel-media-wrap"><div class="panel-placeholder">
@@ -807,6 +841,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p8_4', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p8_4', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p8_4', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p8_4')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p8_4')" title="زوم تصویر پنل">🔍</button>
   </div></div>
       </div>
@@ -828,6 +863,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p9_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p9_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p9_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p9_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p9_1')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-speech pos-top-right tail-right" data-id="p9_b1_0">
@@ -846,6 +882,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p9_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p9_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p9_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p9_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p9_2')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-whisper pos-top-left tail-left" data-id="p9_b2_0">
@@ -864,6 +901,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p9_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p9_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p9_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p9_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p9_3')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable sfx-text" data-id="p9_sfx3">
          <div class="bubble-tools">
@@ -890,6 +928,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p10_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p10_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p10_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p10_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p10_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable sfx-text" data-id="p10_sfx1">
          <div class="bubble-tools">
@@ -905,6 +944,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p10_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p10_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p10_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p10_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p10_2')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p10_b2_0">
@@ -923,6 +963,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p10_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p10_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p10_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p10_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p10_3')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-speech pos-top-left tail-left" data-id="p10_b3_0">
@@ -952,6 +993,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p11_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p11_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p11_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p11_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p11_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p11_n1">
          <div class="bubble-tools">
@@ -967,6 +1009,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p11_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p11_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p11_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p11_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p11_2')" title="زوم تصویر پنل">🔍</button>
   </div></div>
       </div>
@@ -988,6 +1031,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p12_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p12_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p12_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p12_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p12_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p12_n1">
          <div class="bubble-tools">
@@ -1003,6 +1047,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p12_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p12_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p12_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p12_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p12_2')" title="زوم تصویر پنل">🔍</button>
   </div></div>
         <div class="panel-slot asym-bottom" data-panel-id="p12_3"><div class="panel-media-wrap"><div class="panel-placeholder">
@@ -1013,6 +1058,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p12_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p12_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p12_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p12_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p12_3')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p12_b3_0">
@@ -1042,6 +1088,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p13_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p13_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p13_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p13_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p13_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable sfx-text" data-id="p13_sfx1">
          <div class="bubble-tools">
@@ -1057,6 +1104,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p13_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p13_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p13_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p13_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p13_2')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-speech pos-top-left tail-left" data-id="p13_b2_0">
@@ -1075,6 +1123,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p13_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p13_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p13_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p13_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p13_3')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p13_n3">
          <div class="bubble-tools">
@@ -1101,6 +1150,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p14_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p14_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p14_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p14_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p14_1')" title="زوم تصویر پنل">🔍</button>
   </div></div>
         <div class="panel-slot quad-cell" data-panel-id="p14_2"><div class="panel-media-wrap"><div class="panel-placeholder">
@@ -1111,6 +1161,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p14_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p14_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p14_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p14_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p14_2')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p14_n2">
          <div class="bubble-tools">
@@ -1126,6 +1177,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p14_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p14_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p14_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p14_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p14_3')" title="زوم تصویر پنل">🔍</button>
   </div></div>
         <div class="panel-slot quad-cell" data-panel-id="p14_4"><div class="panel-media-wrap"><div class="panel-placeholder">
@@ -1136,6 +1188,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p14_4', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p14_4', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p14_4', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p14_4')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p14_4')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p14_n4">
          <div class="bubble-tools">
@@ -1162,6 +1215,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p15_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p15_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p15_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p15_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p15_1')" title="زوم تصویر پنل">🔍</button>
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p15_b1_0">
@@ -1180,6 +1234,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p15_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p15_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p15_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p15_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p15_2')" title="زوم تصویر پنل">🔍</button>
   </div></div>
         <div class="panel-slot inset-bottom" data-panel-id="p15_3"><div class="panel-media-wrap"><div class="panel-placeholder">
@@ -1190,6 +1245,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p15_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p15_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p15_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p15_3')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p15_3')" title="زوم تصویر پنل">🔍</button>
   </div></div>
       </div>
@@ -1211,6 +1267,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p16_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p16_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p16_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p16_1')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p16_1')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p16_n1">
          <div class="bubble-tools">
@@ -1226,6 +1283,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn" type="button" onclick="addToPanel('p16_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p16_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p16_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('p16_2')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p16_2')" title="زوم تصویر پنل">🔍</button>
   </div><div class="draggable narration-box" data-id="p16_n2">
          <div class="bubble-tools">
@@ -1264,12 +1322,28 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <option value="tail-none">○ بدون فلش</option>
     </select>
     <button class="btn secondary" onclick="editSelectedText()">✏️ ویرایش متن</button>
+    <select id="insp-font" class="select-input" onchange="changeSelectedFont(this.value)" title="فونت">
+      <option value="'Vazirmatn', sans-serif">فونت وزیرمتن</option>
+      <option value="'Lalezar', cursive">فونت لاله‌زار</option>
+      <option value="'Amiri', serif">فونت امیری</option>
+    </select>
+    <select id="insp-theme" class="select-input" onchange="changeSelectedTheme(this.value)" title="تم رنگ">
+      <option value="default">🎨 رنگ پیش‌فرض</option>
+      <option value="white">سفید کلاسیک</option>
+      <option value="parchment">کاغذی / کاهی</option>
+      <option value="gold">زرد فریاد</option>
+      <option value="dark">تیره (متن روشن)</option>
+      <option value="crimson">قرمز افکت</option>
+    </select>
     <button class="btn secondary" onclick="adjustSelected('fontSize', 1)">فونت +</button>
     <button class="btn secondary" onclick="adjustSelected('fontSize', -1)">فونت -</button>
     <button class="btn secondary" onclick="adjustSelected('maxWidth', 20)">عرض +</button>
     <button class="btn secondary" onclick="adjustSelected('maxWidth', -20)">عرض -</button>
     <button class="btn secondary" onclick="adjustSelected('rotate', -3)">↺</button>
     <button class="btn secondary" onclick="adjustSelected('rotate', 3)">↻</button>
+    <button class="btn secondary" onclick="adjustLayer(1)" title="آوردن به جلو">⬆️</button>
+    <button class="btn secondary" onclick="adjustLayer(-1)" title="فرستادن به عقب">⬇️</button>
+    <button class="btn secondary" onclick="duplicateSelected()" title="کپی المان">📋</button>
     <button class="btn danger" onclick="deleteSelected()">🗑️ حذف</button>
   </aside>
 
@@ -1406,10 +1480,91 @@ function editSelectedText() {
 }
 
 function getBubbleFill(el) {
+  const st = state.elements[el.dataset.id] || {};
+  if (st.theme === 'white') return '#ffffff';
+  if (st.theme === 'parchment') return '#fef3c7';
+  if (st.theme === 'gold') return '#fef08a';
+  if (st.theme === 'dark') return '#1e293b';
+  if (st.theme === 'crimson') return '#fee2e2';
   if (el.classList.contains('bubble-shout')) return '#fef08a';
   if (el.classList.contains('bubble-thought')) return '#f8fafc';
   if (el.classList.contains('bubble-whisper')) return '#f1f5f9';
   return '#ffffff';
+}
+
+const THEME_PRESETS = {
+  white: { bg: '#ffffff', color: '#111111' },
+  parchment: { bg: '#fef3c7', color: '#111111' },
+  gold: { bg: '#fef08a', color: '#111111' },
+  dark: { bg: '#1e293b', color: '#f8fafc' },
+  crimson: { bg: '#fee2e2', color: '#991b1b' },
+};
+
+function applyThemeToElement(el, theme) {
+  if (!theme || theme === 'default') {
+    el.style.background = '';
+    el.style.color = '';
+    return;
+  }
+  const preset = THEME_PRESETS[theme];
+  if (preset) {
+    el.style.background = preset.bg;
+    el.style.color = preset.color;
+  }
+}
+
+function changeSelectedFont(font) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.style.fontFamily = font;
+  state.elements[id] = { ...(state.elements[id] || {}), fontFamily: font };
+  saveState();
+}
+
+function changeSelectedTheme(theme) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  applyThemeToElement(selectedEl, theme);
+  state.elements[id] = { ...(state.elements[id] || {}), theme };
+  renderBubbleTail(selectedEl);
+  saveState();
+}
+
+function adjustLayer(delta) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = parseInt(getComputedStyle(selectedEl).zIndex || '30', 10) || 30;
+  const next = Math.max(10, Math.min(85, cur + delta * 2));
+  selectedEl.style.zIndex = next;
+  state.elements[id] = { ...(state.elements[id] || {}), zIndex: next };
+  saveState();
+}
+
+function duplicateSelected() {
+  if (!selectedEl) return;
+  const slot = selectedEl.closest('[data-panel-id]');
+  if (!slot) return;
+  const panelId = slot.dataset.panelId;
+  const ed = selectedEl.querySelector('.editable') || selectedEl;
+  const text = ed ? ed.textContent.trim() : 'کپی';
+  let kind = 'bubble';
+  if (selectedEl.classList.contains('narration-box')) kind = 'narration';
+  else if (selectedEl.classList.contains('sfx-text')) kind = 'sfx';
+  pushUndo();
+  const id = panelId + '_custom_' + Date.now();
+  const item = { id, kind, text };
+  if (!state.added[panelId]) state.added[panelId] = [];
+  state.added[panelId].push(item);
+  saveState();
+  const el = createDynamicElement(panelId, item);
+  if (el) selectElement(el);
+}
+
+function toggleGuides() {
+  document.body.classList.toggle('show-guides');
 }
 
 function getDefaultTailCoords(el, tailClass) {
@@ -1644,6 +1799,9 @@ function bindDraggable(el) {
     applyTransform(el);
     if (st.fontSize) el.style.fontSize = st.fontSize + 'px';
     if (st.maxWidth) el.style.maxWidth = st.maxWidth + 'px';
+    if (st.fontFamily) el.style.fontFamily = st.fontFamily;
+    if (st.zIndex) el.style.zIndex = st.zIndex;
+    if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
       el.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
       el.classList.add('bubble-' + st.bubbleType);
@@ -1806,25 +1964,95 @@ function addToPanel(panelId, kind) {
   if (el) selectElement(el);
 }
 
+function applyPanelImageTransform(panelId) {
+  const img = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
+  if (!img) return;
+  const cfg = state.images[panelId] || {};
+  const scale = cfg.scale || 1;
+  const px = cfg.px || 0;
+  const py = cfg.py || 0;
+  img.style.transform = 'translate(' + px + 'px, ' + py + 'px) scale(' + scale + ')';
+}
+
+function togglePanelPan(panelId) {
+  const wrap = document.querySelector('[data-panel-id="' + panelId + '"] .panel-media-wrap');
+  if (!wrap) return;
+  const isNowActive = !wrap.classList.contains('pan-active');
+  document.querySelectorAll('.panel-media-wrap.pan-active').forEach(w => w.classList.remove('pan-active'));
+  if (!isNowActive) return;
+  wrap.classList.add('pan-active');
+  if (wrap.dataset.panBound) return;
+  wrap.dataset.panBound = '1';
+
+  let panning = false, sx = 0, sy = 0, ipx = 0, ipy = 0;
+  wrap.addEventListener('pointerdown', (e) => {
+    if (!wrap.classList.contains('pan-active')) return;
+    e.stopPropagation();
+    panning = true;
+    sx = e.clientX; sy = e.clientY;
+    const cfg = state.images[panelId] || {};
+    ipx = cfg.px || 0; ipy = cfg.py || 0;
+    wrap.setPointerCapture(e.pointerId);
+  });
+  wrap.addEventListener('pointermove', (e) => {
+    if (!panning) return;
+    const px = ipx + (e.clientX - sx) / zoomLevel;
+    const py = ipy + (e.clientY - sy) / zoomLevel;
+    state.images[panelId] = { ...(state.images[panelId] || {}), px, py };
+    applyPanelImageTransform(panelId);
+  });
+  wrap.addEventListener('pointerup', () => {
+    if (!panning) return;
+    panning = false;
+    pushUndo();
+    saveState();
+  });
+}
+
 function cyclePanelZoom(panelId) {
-  const slot = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
-  if (!slot) return;
   pushUndo();
   const cur = state.images[panelId]?.scale || 1;
-  const next = cur >= 1.4 ? 1 : +(cur + 0.15).toFixed(2);
-  slot.style.transform = 'scale(' + next + ')';
+  const next = cur >= 1.6 ? 1 : +(cur + 0.15).toFixed(2);
   state.images[panelId] = { ...(state.images[panelId] || {}), scale: next };
+  applyPanelImageTransform(panelId);
   saveState();
+}
+
+function exportProjectJson() {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'comic-layout-backup.json';
+  a.click();
+}
+
+function importProjectJson() {
+  const input = document.createElement('input');
+  input.type = 'file';
+  input.accept = '.json,application/json';
+  input.onchange = (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      try {
+        const parsed = JSON.parse(ev.target.result);
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+        location.reload();
+      } catch {
+        alert('فایل JSON معتبر نیست.');
+      }
+    };
+    reader.readAsText(file);
+  };
+  input.click();
 }
 
 // Restore added elements & image transforms
 Object.entries(state.added).forEach(([panelId, items]) => {
   items.forEach((item) => createDynamicElement(panelId, item));
 });
-Object.entries(state.images).forEach(([panelId, cfg]) => {
-  const img = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
-  if (img && cfg.scale) img.style.transform = 'scale(' + cfg.scale + ')';
-});
+Object.keys(state.images).forEach((panelId) => applyPanelImageTransform(panelId));
 document.querySelectorAll('.draggable').forEach(bindDraggable);
 
 // Keyboard shortcuts
