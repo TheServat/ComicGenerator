@@ -1,4 +1,4 @@
-import { MasterPlan, ProjectConfig } from "../../domain/comic/types";
+import { MasterPlan, ProjectConfig, VolumeMetadata } from "../../domain/comic/types";
 import { IBookRenderer } from "../../domain/ports/IBookRenderer";
 import { buildEditorScript } from "./editorScript";
 import { COMIC_BOOK_CSS } from "./styles";
@@ -9,6 +9,7 @@ export class ComicHtmlRenderer implements IBookRenderer {
     plan: MasterPlan,
     config: ProjectConfig,
     panelExistsFn: (fileName: string) => boolean,
+    bookVolumes?: { volumes: VolumeMetadata[]; activeVolumeSlug: string },
   ): string {
     const pagesHtml = plan.pages
       .map((page) => renderPageHtml(page, plan.volumeTitle, config, panelExistsFn))
@@ -19,6 +20,26 @@ export class ComicHtmlRenderer implements IBookRenderer {
         (p, idx) => `<option value="${idx}">صفحه ${p.pageNumber.toLocaleString("fa-IR")}</option>`,
       )
       .join("");
+
+    const pageGridPills = plan.pages
+      .map(
+        (p, idx) =>
+          `<button class="chip-btn" onclick="jumpToPage(${idx})">${p.pageNumber.toLocaleString("fa-IR")}</button>`,
+      )
+      .join("");
+
+    const volumeNavHtml =
+      bookVolumes && bookVolumes.volumes.length > 1
+        ? `<select class="select-input" onchange="if(this.value) location.href=this.value" title="جابه‌جایی بین جلدهای کتاب">
+            ${bookVolumes.volumes
+              .map((v) => {
+                const href = `../../${v.slug}/output/${v.outputHtmlName}`;
+                const sel = v.slug === bookVolumes.activeVolumeSlug ? " selected" : "";
+                return `<option value="${href}"${sel}>${v.issueBadge} — ${v.volumeTitle}</option>`;
+              })
+              .join("")}
+          </select>`
+        : `<span class="brand-badge">${config.issueBadge}</span>`;
 
     const storageKey = `comic_studio_v2_${config.seriesTitle}_${plan.volumeTitle}`;
 
@@ -35,7 +56,7 @@ export class ComicHtmlRenderer implements IBookRenderer {
     <div class="studio-group">
       <div class="brand-pill">
         <span>${config.seriesTitle}</span>
-        <span class="brand-badge">${config.issueBadge}</span>
+        ${volumeNavHtml}
       </div>
       <div class="segmented">
         <button id="btn-mode-editor" class="seg-btn active" onclick="setMode('editor')">ویرایشگر</button>
@@ -77,14 +98,23 @@ export class ComicHtmlRenderer implements IBookRenderer {
   </header>
 
   <aside class="inspector-rail" id="inspector-rail">
-    <div id="rail-empty" class="rail-section">
-      <div class="rail-title"><span>راهنمای استودیو</span><span>✦</span></div>
-      <p style="font-size:11.5px;line-height:1.7;color:var(--text-muted)">
-        • برای ویرایش هر متن، روی آن <strong>دابل‌کلیک</strong> کنید.<br/>
-        • برای جابه‌جایی، حباب یا شعر را بکشید.<br/>
-        • با دو نقطه آبی و طلایی روی حباب، محل خروج و نوک فلش را تنظیم کنید.<br/>
-        • برای زوم/کادر تصویر، از دکمه‌های بالای هر پنل استفاده کنید.
-      </p>
+    <div id="rail-empty" style="display:flex;flex-direction:column;gap:12px;">
+      <div class="rail-section">
+        <div class="rail-title"><span>ناوبری صفحات (${plan.pages.length.toLocaleString("fa-IR")})</span><span>📖</span></div>
+        <div class="chip-grid" style="grid-template-columns:repeat(4,1fr)">
+          ${pageGridPills}
+        </div>
+      </div>
+      <div class="rail-section">
+        <div class="rail-title"><span>میانبرهای حرفه‌ای</span><span>⌨️</span></div>
+        <p style="font-size:11px;line-height:1.8;color:var(--text-muted)">
+          • <strong>دابل‌کلیک</strong>: ویرایش مستقیم متن<br/>
+          • <strong>فلش‌های کیبورد</strong>: جابه‌جایی دقیق (با Shift سریع‌تر)<br/>
+          • <strong>Ctrl+Z / Ctrl+Y</strong>: بازگشت و تکرار<br/>
+          • <strong>Delete</strong>: حذف المان انتخاب‌شده<br/>
+          • <strong>Esc</strong>: خروج از انتخاب
+        </p>
+      </div>
     </div>
 
     <div id="rail-selected" style="display:none;flex-direction:column;gap:12px;">
@@ -98,11 +128,17 @@ export class ComicHtmlRenderer implements IBookRenderer {
         <div class="rail-row">
           <button class="btn" style="flex:1" onclick="adjustSelected('fontSize', 1)">فونت +</button>
           <button class="btn" style="flex:1" onclick="adjustSelected('fontSize', -1)">فونت -</button>
+          <button class="btn" onclick="toggleTextStyle('bold')" title="ضخیم"><strong>B</strong></button>
+          <button class="btn" onclick="toggleTextStyle('italic')" title="کج"><em>I</em></button>
         </div>
         <div class="rail-row">
           <button class="btn" style="flex:1" onclick="setTextAlign('right')">راست</button>
           <button class="btn" style="flex:1" onclick="setTextAlign('center')">وسط</button>
           <button class="btn" style="flex:1" onclick="setTextAlign('left')">چپ</button>
+        </div>
+        <div class="rail-row">
+          <button class="btn" style="flex:1" onclick="adjustLineHeight(0.1)">فاصله خط +</button>
+          <button class="btn" style="flex:1" onclick="adjustLineHeight(-0.1)">فاصله خط -</button>
         </div>
       </div>
 
@@ -124,14 +160,29 @@ export class ComicHtmlRenderer implements IBookRenderer {
       </div>
 
       <div class="rail-section">
-        <div class="rail-title"><span>رنگ، ابعاد و لایه</span></div>
+        <div class="rail-title"><span>ظاهر، کادر و شفافیت</span></div>
         <div class="swatch-row">
-          <span class="swatch" style="background:#ffffff" title="پیش‌فرض / سفید" onclick="changeSelectedTheme('white')"></span>
+          <span class="swatch" style="background:#ffffff" title="سفید" onclick="changeSelectedTheme('white')"></span>
           <span class="swatch" style="background:#fef3c7" title="کاغذی" onclick="changeSelectedTheme('parchment')"></span>
           <span class="swatch" style="background:#fef08a" title="زرد فریاد" onclick="changeSelectedTheme('gold')"></span>
           <span class="swatch" style="background:#1e293b" title="تیره" onclick="changeSelectedTheme('dark')"></span>
           <span class="swatch" style="background:#fee2e2" title="قرمز افکت" onclick="changeSelectedTheme('crimson')"></span>
           <button class="btn" style="margin-right:auto;padding:2px 7px;font-size:10px" onclick="changeSelectedTheme('default')">ریست</button>
+        </div>
+        <div class="rail-row">
+          <select class="select-input" style="flex:1" onchange="setBorderWidth(this.value)" title="ضخامت حاشیه">
+            <option value="">حاشیه: پیش‌فرض</option>
+            <option value="0px">بدون حاشیه</option>
+            <option value="1.5px">حاشیه نازک</option>
+            <option value="3px">حاشیه استاندارد</option>
+            <option value="5px">حاشیه ضخیم</option>
+          </select>
+          <select class="select-input" style="flex:1" onchange="setOpacity(this.value)" title="شفافیت">
+            <option value="1">شفافیت ۱۰۰٪</option>
+            <option value="0.9">شفافیت ۹۰٪</option>
+            <option value="0.75">شفافیت ۷۵٪</option>
+            <option value="0.55">شفافیت ۵۵٪</option>
+          </select>
         </div>
         <div class="rail-row">
           <button class="btn" style="flex:1" onclick="adjustSelected('maxWidth', 20)">عرض +</button>

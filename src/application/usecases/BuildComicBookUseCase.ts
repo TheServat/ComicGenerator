@@ -15,8 +15,15 @@ export class BuildComicBookUseCase {
     }
 
     const config = this.repo.loadProjectConfig();
-    const html = this.renderer.render(targetPlan, config, (fileName) =>
-      this.repo.panelExists(fileName),
+    const { bookSlug, volumeSlug } = this.repo.getActiveSelection();
+    const books = this.repo.listBooks();
+    const activeBook = books.find((b) => b.book.slug === bookSlug);
+
+    const html = this.renderer.render(
+      targetPlan,
+      config,
+      (fileName) => this.repo.panelExists(fileName),
+      activeBook ? { volumes: activeBook.volumes, activeVolumeSlug: volumeSlug } : undefined,
     );
     return this.repo.saveHtmlBook(config.outputHtmlName, html);
   }

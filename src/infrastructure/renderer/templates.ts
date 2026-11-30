@@ -27,6 +27,8 @@ function renderPanelHtml(
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('${panelId}', 'sfx')">+ افکت</button>
     <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('${panelId}')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('${panelId}')" title="زوم تصویر پنل">🔍</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('${panelId}')" title="فیلتر رنگ پنل">🎞️</button>
+    <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('${panelId}')" title="ریست تصویر پنل">↺</button>
   </div>`;
 
   const narrationHtml = panel.narrationBox?.trim()

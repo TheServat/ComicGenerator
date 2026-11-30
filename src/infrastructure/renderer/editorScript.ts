@@ -153,6 +153,55 @@ function setTextAlign(align) {
   saveState();
 }
 
+function toggleTextStyle(kind) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = state.elements[id] || {};
+  if (kind === 'bold') {
+    const next = cur.fontWeight === '900' ? '500' : '900';
+    selectedEl.style.fontWeight = next;
+    cur.fontWeight = next;
+  } else if (kind === 'italic') {
+    const next = cur.fontStyle === 'italic' ? 'normal' : 'italic';
+    selectedEl.style.fontStyle = next;
+    cur.fontStyle = next;
+  }
+  state.elements[id] = cur;
+  saveState();
+}
+
+function adjustLineHeight(delta) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = state.elements[id] || {};
+  const base = cur.lineHeight || 1.55;
+  const next = Math.max(1.0, Math.min(2.6, +(base + delta).toFixed(2)));
+  selectedEl.style.lineHeight = String(next);
+  cur.lineHeight = next;
+  state.elements[id] = cur;
+  saveState();
+}
+
+function setBorderWidth(width) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.style.borderWidth = width;
+  state.elements[id] = { ...(state.elements[id] || {}), borderWidth: width };
+  saveState();
+}
+
+function setOpacity(val) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.style.opacity = val;
+  state.elements[id] = { ...(state.elements[id] || {}), opacity: val };
+  saveState();
+}
+
 function startEditingNode(ed) {
   if (!ed || currentMode !== 'editor') return;
   ed.setAttribute('contenteditable', 'true');
@@ -563,6 +612,11 @@ function bindDraggable(el) {
     if (st.maxWidth) el.style.maxWidth = st.maxWidth + 'px';
     if (st.fontFamily) el.style.fontFamily = st.fontFamily;
     if (st.textAlign) el.style.textAlign = st.textAlign;
+    if (st.fontWeight) el.style.fontWeight = st.fontWeight;
+    if (st.fontStyle) el.style.fontStyle = st.fontStyle;
+    if (st.lineHeight) el.style.lineHeight = String(st.lineHeight);
+    if (st.borderWidth) el.style.borderWidth = st.borderWidth;
+    if (st.opacity) el.style.opacity = st.opacity;
     if (st.zIndex) el.style.zIndex = st.zIndex;
     if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
@@ -727,6 +781,13 @@ function addToPanel(panelId, kind) {
   if (el) selectElement(el);
 }
 
+const PANEL_FILTERS = [
+  { name: 'طبیعی', css: 'none' },
+  { name: 'کنتراست بالا', css: 'contrast(1.22) saturate(1.15)' },
+  { name: 'قدیمی (سپیا)', css: 'sepia(0.45) contrast(1.1)' },
+  { name: 'سیاه‌وسفید (نوآر)', css: 'grayscale(1) contrast(1.25)' },
+];
+
 function applyPanelImageTransform(panelId) {
   const img = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
   if (!img) return;
@@ -735,6 +796,26 @@ function applyPanelImageTransform(panelId) {
   const px = cfg.px || 0;
   const py = cfg.py || 0;
   img.style.transform = 'translate(' + px + 'px, ' + py + 'px) scale(' + scale + ')';
+  const fIdx = cfg.filterIdx || 0;
+  img.style.filter = PANEL_FILTERS[fIdx]?.css || 'none';
+}
+
+function cyclePanelFilter(panelId) {
+  pushUndo();
+  const cur = state.images[panelId]?.filterIdx || 0;
+  const next = (cur + 1) % PANEL_FILTERS.length;
+  state.images[panelId] = { ...(state.images[panelId] || {}), filterIdx: next };
+  applyPanelImageTransform(panelId);
+  saveState();
+  showToast('فیلتر پنل: ' + PANEL_FILTERS[next].name);
+}
+
+function resetPanelImage(panelId) {
+  pushUndo();
+  delete state.images[panelId];
+  applyPanelImageTransform(panelId);
+  saveState();
+  showToast('تصویر پنل بازنشانی شد');
 }
 
 function togglePanelPan(panelId) {
@@ -830,6 +911,31 @@ document.addEventListener('keydown', (e) => {
 
   if (e.ctrlKey && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); }
   if (e.ctrlKey && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); }
+  if (e.key === 'Escape') { selectElement(null); return; }
+
+  if (currentMode === 'editor' && selectedEl) {
+    if (e.key === 'Delete') { e.preventDefault(); deleteSelected(); return; }
+    const step = e.shiftKey ? 10 : 2;
+    let ndx = 0, ndy = 0;
+    if (e.key === 'ArrowRight') ndx = step;
+    else if (e.key === 'ArrowLeft') ndx = -step;
+    else if (e.key === 'ArrowDown') ndy = step;
+    else if (e.key === 'ArrowUp') ndy = -step;
+    if (ndx !== 0 || ndy !== 0) {
+      e.preventDefault();
+      pushUndo();
+      const dx = parseFloat(selectedEl.dataset.dx || '0') + ndx;
+      const dy = parseFloat(selectedEl.dataset.dy || '0') + ndy;
+      selectedEl.dataset.dx = dx;
+      selectedEl.dataset.dy = dy;
+      applyTransform(selectedEl);
+      const id = selectedEl.dataset.id;
+      state.elements[id] = { ...(state.elements[id] || {}), dx, dy };
+      saveState();
+      return;
+    }
+  }
+
   if (viewLayout === 'single') {
     if (e.key === 'ArrowLeft') nextPage();
     if (e.key === 'ArrowRight') prevPage();
