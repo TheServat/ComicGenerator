@@ -1,4 +1,5 @@
 import { ComicPage, ComicPanel, ProjectConfig } from "../../domain/comic/types";
+import { ICONS } from "./icons";
 
 function renderPanelHtml(
   pageNumber: number,
@@ -25,10 +26,10 @@ function renderPanelHtml(
     <button class="mini-add-btn" type="button" onclick="addToPanel('${panelId}', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('${panelId}', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('${panelId}', 'sfx')">+ افکت</button>
-    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('${panelId}')" title="جابه‌جایی کادر تصویر">🖼️ کادر</button>
-    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('${panelId}')" title="زوم تصویر پنل">🔍</button>
-    <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('${panelId}')" title="فیلتر رنگ پنل">🎞️</button>
-    <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('${panelId}')" title="ریست تصویر پنل">↺</button>
+    <button class="mini-add-btn cam" type="button" onclick="togglePanelPan('${panelId}')" title="جابه‌جایی کادر تصویر">${ICONS.crop}</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('${panelId}')" title="زوم تصویر پنل">${ICONS.zoomIn}</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('${panelId}')" title="فیلتر رنگ پنل">${ICONS.sparkles}</button>
+    <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('${panelId}')" title="ریست تصویر پنل">${ICONS.rotateCcw}</button>
   </div>`;
 
   const narrationHtml = panel.narrationBox?.trim()

@@ -188,8 +188,11 @@ function setBorderWidth(width) {
   if (!selectedEl) return;
   pushUndo();
   const id = selectedEl.dataset.id;
-  selectedEl.style.borderWidth = width;
+  if (!selectedEl.classList.contains('bubble')) {
+    selectedEl.style.borderWidth = width;
+  }
   state.elements[id] = { ...(state.elements[id] || {}), borderWidth: width };
+  renderBubbleTail(selectedEl);
   saveState();
 }
 
@@ -243,6 +246,16 @@ const THEME_PRESETS = {
 };
 
 function applyThemeToElement(el, theme) {
+  if (el.classList.contains('bubble')) {
+    el.style.background = '';
+    if (!theme || theme === 'default') {
+      el.style.color = '';
+    } else {
+      const preset = THEME_PRESETS[theme];
+      if (preset) el.style.color = preset.color;
+    }
+    return;
+  }
   if (!theme || theme === 'default') {
     el.style.background = '';
     el.style.color = '';
@@ -373,6 +386,11 @@ function renderBubbleTail(el) {
   const tipHandle = el.querySelector('.tail-handle-tip');
   if (!svg || !baseHandle || !tipHandle) return;
 
+  const w = el.offsetWidth || 160;
+  const h = el.offsetHeight || 60;
+  const cx = w / 2;
+  const cy = h / 2;
+
   const id = el.dataset.id;
   const st = state.elements[id] || {};
   const bx = st.tailBaseX !== undefined ? st.tailBaseX : parseFloat(el.dataset.tailBaseX);
@@ -380,65 +398,74 @@ function renderBubbleTail(el) {
   const tx = st.tailTipX !== undefined ? st.tailTipX : parseFloat(el.dataset.tailTipX);
   const ty = st.tailTipY !== undefined ? st.tailTipY : parseFloat(el.dataset.tailTipY);
 
-  if ([bx, by, tx, ty].some(v => Number.isNaN(v))) return;
-
-  baseHandle.style.left = bx + 'px';
-  baseHandle.style.top = by + 'px';
-  tipHandle.style.left = tx + 'px';
-  tipHandle.style.top = ty + 'px';
-
   const fill = getBubbleFill(el);
-  if (el.classList.contains('bubble-thought')) {
-    const c1x = bx + (tx - bx) * 0.35;
-    const c1y = by + (ty - by) * 0.35;
-    const c2x = bx + (tx - bx) * 0.72;
-    const c2y = by + (ty - by) * 0.72;
-    svg.innerHTML =
-      '<circle cx="' + c1x.toFixed(1) + '" cy="' + c1y.toFixed(1) + '" r="6" fill="' + fill + '" stroke="#111" stroke-width="2.5" />' +
-      '<circle cx="' + c2x.toFixed(1) + '" cy="' + c2y.toFixed(1) + '" r="4" fill="' + fill + '" stroke="#111" stroke-width="2" />';
-    return;
+  const isThought = el.classList.contains('bubble-thought');
+  const isShout = el.classList.contains('bubble-shout');
+  const isWhisper = el.classList.contains('bubble-whisper');
+  const hasTail = !el.classList.contains('tail-none') && ![bx, by, tx, ty].some(v => Number.isNaN(v));
+
+  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : (isShout ? 3.5 : isWhisper ? 2 : 3);
+  const strokeColor = isWhisper ? '#475569' : '#111111';
+  const shadowColor = isShout ? '#dc2626' : 'rgba(0,0,0,0.85)';
+  const dashAttr = isWhisper ? ' stroke-dasharray="5 4"' : '';
+
+  // Shape helper for unified 2-pass SVG bubble body
+  const shapeTag = (mode) => {
+    const sw = mode === 'stroke' ? borderW * 2 : 0;
+    const sc = mode === 'stroke' ? strokeColor : 'none';
+    const fl = mode === 'fill' ? fill : (mode === 'shadow' ? shadowColor : strokeColor);
+    const ox = mode === 'shadow' ? 4 : 0;
+    const oy = mode === 'shadow' ? 5 : 0;
+    if (isShout) {
+      return '<rect x="' + ox + '" y="' + oy + '" width="' + w + '" height="' + h + '" rx="10" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" />';
+    }
+    return '<ellipse cx="' + (cx + ox) + '" cy="' + (cy + oy) + '" rx="' + cx + '" ry="' + cy + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '"' + (mode === 'stroke' ? dashAttr : '') + ' />';
+  };
+
+  let tailShadow = '';
+  let tailStroke = '';
+  let tailFill = '';
+
+  if (hasTail) {
+    baseHandle.style.left = bx + 'px';
+    baseHandle.style.top = by + 'px';
+    tipHandle.style.left = tx + 'px';
+    tipHandle.style.top = ty + 'px';
+
+    if (isThought) {
+      const c1x = bx + (tx - bx) * 0.35;
+      const c1y = by + (ty - by) * 0.35;
+      const c2x = bx + (tx - bx) * 0.72;
+      const c2y = by + (ty - by) * 0.72;
+      tailFill =
+        '<circle cx="' + c1x.toFixed(1) + '" cy="' + c1y.toFixed(1) + '" r="6" fill="' + fill + '" stroke="#111" stroke-width="2.5" />' +
+        '<circle cx="' + c2x.toFixed(1) + '" cy="' + c2y.toFixed(1) + '" r="4" fill="' + fill + '" stroke="#111" stroke-width="2" />';
+    } else {
+      const dx = tx - cx;
+      const dy = ty - cy;
+      const len = Math.hypot(dx, dy) || 1;
+      const halfWidth = 12;
+      const px = (-dy / len) * halfWidth;
+      const py = (dx / len) * halfWidth;
+
+      // Anchor base inside the bubble center-to-base line so it merges seamlessly at ANY angle
+      const abx = cx + (bx - cx) * 0.65;
+      const aby = cy + (by - cy) * 0.65;
+      const pts = (abx + px).toFixed(1) + ',' + (aby + py).toFixed(1) + ' ' + tx.toFixed(1) + ',' + ty.toFixed(1) + ' ' + (abx - px).toFixed(1) + ',' + (aby - py).toFixed(1);
+      const sPts = (abx + px + 4).toFixed(1) + ',' + (aby + py + 5).toFixed(1) + ' ' + (tx + 4).toFixed(1) + ',' + (ty + 5).toFixed(1) + ' ' + (abx - px + 4).toFixed(1) + ',' + (aby - py + 5).toFixed(1);
+
+      tailShadow = '<polygon points="' + sPts + '" fill="' + shadowColor + '" />';
+      tailStroke = '<polygon points="' + pts + '" fill="' + strokeColor + '" stroke="' + strokeColor + '" stroke-width="' + (borderW * 2) + '"' + dashAttr + ' stroke-linejoin="round" />';
+      tailFill = '<polygon points="' + pts + '" fill="' + fill + '" stroke="none" />';
+    }
   }
 
-  const w = el.offsetWidth || 160;
-  const h = el.offsetHeight || 60;
-  const cx = w / 2;
-  const cy = h / 2;
-
-  // Direction from perimeter base point toward center (to bridge ONLY the 3px border)
-  const radDx = cx - bx;
-  const radDy = cy - by;
-  const radLen = Math.hypot(radDx, radDy) || 1;
-  const inX = (radDx / radLen) * 8;
-  const inY = (radDy / radLen) * 8;
-
-  // Tangent vector perpendicular to (tip - base)
-  const dx = tx - bx;
-  const dy = ty - by;
-  const len = Math.hypot(dx, dy) || 1;
-  const halfWidth = 10;
-  const px = (-dy / len) * halfWidth;
-  const py = (dx / len) * halfWidth;
-
-  const p1x = (bx + px).toFixed(1);
-  const p1y = (by + py).toFixed(1);
-  const p2x = (bx - px).toFixed(1);
-  const p2y = (by - py).toFixed(1);
-  const inCx = (bx + inX).toFixed(1);
-  const inCy = (by + inY).toFixed(1);
-  const tip = tx.toFixed(1) + ',' + ty.toFixed(1);
-  const linePts = p1x + ',' + p1y + ' ' + tip + ' ' + p2x + ',' + p2y;
-  const fillPts = p1x + ',' + p1y + ' ' + tip + ' ' + p2x + ',' + p2y + ' ' + inCx + ',' + inCy;
-
-  const isWhisper = el.classList.contains('bubble-whisper');
-  const strokeColor = isWhisper ? '#475569' : '#111';
-  const strokeWidth = isWhisper ? '4' : '6';
-  const dashAttr = isWhisper ? ' stroke-dasharray="4 3"' : '';
-
-  // Pass 1: outer ink border starting exactly at perimeter (no round caps inside bubble)
-  // Pass 2: inner fill + inward apex covering ONLY the 3px bubble border seam
+  // Unified 3-pass render: 1) drop shadow, 2) unified black outline, 3) unified seamless fill!
   svg.innerHTML =
-    '<polyline points="' + linePts + '" fill="none" stroke="' + strokeColor + '" stroke-width="' + strokeWidth + '"' + dashAttr + ' stroke-linejoin="round" stroke-linecap="butt" />' +
-    '<polygon points="' + fillPts + '" fill="' + fill + '" stroke="none" />';
+    shapeTag('shadow') + tailShadow +
+    shapeTag('stroke') + tailStroke +
+    shapeTag('fill') + (isThought ? '' : tailFill) +
+    (isThought ? tailFill : '');
 }
 
 function initBubbleTail(el) {

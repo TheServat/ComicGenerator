@@ -1,6 +1,7 @@
 import { MasterPlan, ProjectConfig, VolumeMetadata } from "../../domain/comic/types";
 import { IBookRenderer } from "../../domain/ports/IBookRenderer";
 import { buildEditorScript } from "./editorScript";
+import { ICONS } from "./icons";
 import { COMIC_BOOK_CSS } from "./styles";
 import { renderPageHtml } from "./templates";
 
@@ -61,12 +62,13 @@ export class ComicHtmlRenderer implements IBookRenderer {
   <header class="studio-bar">
     <div class="studio-group">
       <div class="brand-pill">
+        <span class="brand-logo">${ICONS.bookOpen}</span>
         <span>${config.seriesTitle}</span>
         ${volumeNavHtml}
       </div>
       <div class="segmented">
-        <button id="btn-mode-editor" class="seg-btn active" onclick="setMode('editor')">ویرایشگر</button>
-        <button id="btn-mode-reader" class="seg-btn" onclick="setMode('reader')">مطالعه</button>
+        <button id="btn-mode-editor" class="seg-btn active" onclick="setMode('editor')">${ICONS.edit} ویرایشگر</button>
+        <button id="btn-mode-reader" class="seg-btn" onclick="setMode('reader')">${ICONS.eye} مطالعه</button>
       </div>
     </div>
 
@@ -87,17 +89,17 @@ export class ComicHtmlRenderer implements IBookRenderer {
     </div>
 
     <div class="studio-group">
-      <button class="btn btn-icon" onclick="undo()" title="بازگشت (Ctrl+Z)">↩</button>
-      <button class="btn btn-icon" onclick="redo()" title="تکرار (Ctrl+Y)">↪</button>
-      <button class="btn btn-icon" onclick="toggleGuides()" title="خطوط راهنمای چاپ">⊞</button>
+      <button class="btn btn-icon" onclick="undo()" title="بازگشت (Ctrl+Z)">${ICONS.undo}</button>
+      <button class="btn btn-icon" onclick="redo()" title="تکرار (Ctrl+Y)">${ICONS.redo}</button>
+      <button class="btn btn-icon" onclick="toggleGuides()" title="خطوط راهنمای چاپ">${ICONS.grid}</button>
       <div class="dropdown" id="export-dropdown">
-        <button class="btn primary" onclick="toggleExportMenu(event)">خروجی و ذخیره ▾</button>
+        <button class="btn primary" onclick="toggleExportMenu(event)">${ICONS.download} خروجی و ذخیره ▾</button>
         <div class="dropdown-menu">
-          <button class="dropdown-item" onclick="exportProjectJson()"><span>ذخیره فایل چیدمان (برای PDF)</span><span>📤</span></button>
-          <button class="dropdown-item" onclick="importProjectJson()"><span>بازیابی چیدمان از JSON</span><span>📥</span></button>
-          <button class="dropdown-item" onclick="exportStandaloneHtml()"><span>خروجی HTML نهایی</span><span>💾</span></button>
-          <button class="dropdown-item" onclick="window.print()"><span>چاپ / PDF مرورگر</span><span>🖨️</span></button>
-          <button class="dropdown-item" style="color:#f87171" onclick="resetLayout()"><span>بازنشانی کامل چیدمان</span><span>↺</span></button>
+          <button class="dropdown-item" onclick="exportProjectJson()"><span>ذخیره فایل چیدمان (PDF)</span>${ICONS.save}</button>
+          <button class="dropdown-item" onclick="importProjectJson()"><span>بازیابی چیدمان از JSON</span>${ICONS.upload}</button>
+          <button class="dropdown-item" onclick="exportStandaloneHtml()"><span>خروجی HTML نهایی</span>${ICONS.download}</button>
+          <button class="dropdown-item" onclick="window.print()"><span>چاپ / PDF مرورگر</span>${ICONS.printer}</button>
+          <button class="dropdown-item" style="color:#f87171" onclick="resetLayout()"><span>بازنشانی کامل چیدمان</span>${ICONS.rotateCcw}</button>
         </div>
       </div>
     </div>
@@ -106,14 +108,14 @@ export class ComicHtmlRenderer implements IBookRenderer {
   <aside class="inspector-rail" id="inspector-rail">
     <div id="rail-empty" style="display:flex;flex-direction:column;gap:12px;">
       <div class="rail-section">
-        <div class="rail-title"><span>ناوبری صفحات (${plan.pages.length.toLocaleString("fa-IR")})</span><span>📖</span></div>
+        <div class="rail-title"><span class="rail-title-label">${ICONS.layers} ناوبری صفحات (${plan.pages.length.toLocaleString("fa-IR")})</span></div>
         <div class="chip-grid" style="grid-template-columns:repeat(4,1fr)">
           ${pageGridPills}
         </div>
       </div>
       <div class="rail-section">
-        <div class="rail-title"><span>میانبرهای حرفه‌ای</span><span>⌨️</span></div>
-        <p style="font-size:11px;line-height:1.8;color:var(--text-muted)">
+        <div class="rail-title"><span class="rail-title-label">${ICONS.keyboard} میانبرهای استودیو</span></div>
+        <p style="font-size:11px;line-height:1.85;color:var(--text-muted)">
           • <strong>دابل‌کلیک</strong>: ویرایش مستقیم متن<br/>
           • <strong>فلش‌های کیبورد</strong>: جابه‌جایی دقیق (با Shift سریع‌تر)<br/>
           • <strong>Ctrl+Z / Ctrl+Y</strong>: بازگشت و تکرار<br/>
@@ -125,7 +127,7 @@ export class ComicHtmlRenderer implements IBookRenderer {
 
     <div id="rail-selected" style="display:none;flex-direction:column;gap:12px;">
       <div class="rail-section">
-        <div class="rail-title"><span>متن و تایپوگرافی</span><button class="btn" style="padding:2px 7px;font-size:10.5px" onclick="editSelectedText()">✏️ ویرایش</button></div>
+        <div class="rail-title"><span class="rail-title-label">${ICONS.type} متن و تایپوگرافی</span><button class="btn" style="padding:3px 8px;font-size:10.5px" onclick="editSelectedText()">${ICONS.edit} ویرایش</button></div>
         <select id="insp-font" class="select-input" onchange="changeSelectedFont(this.value)">
           <option value="'Vazirmatn', sans-serif">فونت وزیرمتن</option>
           <option value="'Lalezar', cursive">فونت لاله‌زار</option>
@@ -134,13 +136,13 @@ export class ComicHtmlRenderer implements IBookRenderer {
         <div class="rail-row">
           <button class="btn" style="flex:1" onclick="adjustSelected('fontSize', 1)">فونت +</button>
           <button class="btn" style="flex:1" onclick="adjustSelected('fontSize', -1)">فونت -</button>
-          <button class="btn" onclick="toggleTextStyle('bold')" title="ضخیم"><strong>B</strong></button>
-          <button class="btn" onclick="toggleTextStyle('italic')" title="کج"><em>I</em></button>
+          <button class="btn btn-icon" onclick="toggleTextStyle('bold')" title="ضخیم"><strong>B</strong></button>
+          <button class="btn btn-icon" onclick="toggleTextStyle('italic')" title="کج"><em>I</em></button>
         </div>
         <div class="rail-row">
-          <button class="btn" style="flex:1" onclick="setTextAlign('right')">راست</button>
-          <button class="btn" style="flex:1" onclick="setTextAlign('center')">وسط</button>
-          <button class="btn" style="flex:1" onclick="setTextAlign('left')">چپ</button>
+          <button class="btn" style="flex:1" onclick="setTextAlign('right')" title="راست‌چین">${ICONS.alignRight}</button>
+          <button class="btn" style="flex:1" onclick="setTextAlign('center')" title="وسط‌چین">${ICONS.alignCenter}</button>
+          <button class="btn" style="flex:1" onclick="setTextAlign('left')" title="چپ‌چین">${ICONS.alignLeft}</button>
         </div>
         <div class="rail-row">
           <button class="btn" style="flex:1" onclick="adjustLineHeight(0.1)">فاصله خط +</button>
@@ -149,31 +151,31 @@ export class ComicHtmlRenderer implements IBookRenderer {
       </div>
 
       <div class="rail-section" id="rail-bubble-section">
-        <div class="rail-title"><span>نوع حباب و فلش</span></div>
+        <div class="rail-title"><span class="rail-title-label">${ICONS.message} نوع حباب و فلش</span></div>
         <div class="chip-grid" id="insp-bubble-chips">
-          <button class="chip-btn" data-type="speech" onclick="changeSelectedType('speech')">💬 گفتار</button>
-          <button class="chip-btn" data-type="shout" onclick="changeSelectedType('shout')">💥 فریاد</button>
-          <button class="chip-btn" data-type="thought" onclick="changeSelectedType('thought')">💭 فکر</button>
-          <button class="chip-btn" data-type="whisper" onclick="changeSelectedType('whisper')">🤫 نجوا</button>
+          <button class="chip-btn" data-type="speech" onclick="changeSelectedType('speech')">گفتار</button>
+          <button class="chip-btn" data-type="shout" onclick="changeSelectedType('shout')">فریاد</button>
+          <button class="chip-btn" data-type="thought" onclick="changeSelectedType('thought')">فکر</button>
+          <button class="chip-btn" data-type="whisper" onclick="changeSelectedType('whisper')">نجوا</button>
         </div>
         <select id="insp-tail-dir" class="select-input" onchange="changeSelectedTail(this.value)">
-          <option value="tail-bottom-right">↘ فلش پایین-راست</option>
-          <option value="tail-bottom-left">↙ فلش پایین-چپ</option>
-          <option value="tail-top-right">↗ فلش بالا-راست</option>
-          <option value="tail-top-left">↖ فلش بالا-چپ</option>
-          <option value="tail-none">○ بدون فلش</option>
+          <option value="tail-bottom-right">فلش پایین-راست</option>
+          <option value="tail-bottom-left">فلش پایین-چپ</option>
+          <option value="tail-top-right">فلش بالا-راست</option>
+          <option value="tail-top-left">فلش بالا-چپ</option>
+          <option value="tail-none">بدون فلش</option>
         </select>
       </div>
 
       <div class="rail-section">
-        <div class="rail-title"><span>ظاهر، کادر و شفافیت</span></div>
+        <div class="rail-title"><span class="rail-title-label">${ICONS.palette} ظاهر، کادر و لایه</span></div>
         <div class="swatch-row">
           <span class="swatch" style="background:#ffffff" title="سفید" onclick="changeSelectedTheme('white')"></span>
           <span class="swatch" style="background:#fef3c7" title="کاغذی" onclick="changeSelectedTheme('parchment')"></span>
           <span class="swatch" style="background:#fef08a" title="زرد فریاد" onclick="changeSelectedTheme('gold')"></span>
           <span class="swatch" style="background:#1e293b" title="تیره" onclick="changeSelectedTheme('dark')"></span>
           <span class="swatch" style="background:#fee2e2" title="قرمز افکت" onclick="changeSelectedTheme('crimson')"></span>
-          <button class="btn" style="margin-right:auto;padding:2px 7px;font-size:10px" onclick="changeSelectedTheme('default')">ریست</button>
+          <button class="btn" style="margin-right:auto;padding:3px 8px;font-size:10px" onclick="changeSelectedTheme('default')">ریست</button>
         </div>
         <div class="rail-row">
           <select class="select-input" style="flex:1" onchange="setBorderWidth(this.value)" title="ضخامت حاشیه">
@@ -193,14 +195,14 @@ export class ComicHtmlRenderer implements IBookRenderer {
         <div class="rail-row">
           <button class="btn" style="flex:1" onclick="adjustSelected('maxWidth', 20)">عرض +</button>
           <button class="btn" style="flex:1" onclick="adjustSelected('maxWidth', -20)">عرض -</button>
-          <button class="btn" onclick="adjustSelected('rotate', -3)">↺</button>
-          <button class="btn" onclick="adjustSelected('rotate', 3)">↻</button>
+          <button class="btn btn-icon" onclick="adjustSelected('rotate', -3)" title="چرخش چپ">${ICONS.rotateCcw}</button>
+          <button class="btn btn-icon" onclick="adjustSelected('rotate', 3)" title="چرخش راست">${ICONS.rotateCw}</button>
         </div>
         <div class="rail-row">
-          <button class="btn" style="flex:1" onclick="adjustLayer(1)">⬆️ جلو</button>
-          <button class="btn" style="flex:1" onclick="adjustLayer(-1)">⬇️ عقب</button>
-          <button class="btn" onclick="duplicateSelected()">📋 کپی</button>
-          <button class="btn danger" onclick="deleteSelected()">🗑️</button>
+          <button class="btn" style="flex:1" onclick="adjustLayer(1)" title="آوردن به جلو">${ICONS.chevronUp} جلو</button>
+          <button class="btn" style="flex:1" onclick="adjustLayer(-1)" title="فرستادن به عقب">${ICONS.chevronDown} عقب</button>
+          <button class="btn btn-icon" onclick="duplicateSelected()" title="کپی المان">${ICONS.copy}</button>
+          <button class="btn btn-icon danger" onclick="deleteSelected()" title="حذف المان">${ICONS.trash}</button>
         </div>
       </div>
     </div>
