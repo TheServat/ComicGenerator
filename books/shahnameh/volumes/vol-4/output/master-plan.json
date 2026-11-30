@@ -3438,6 +3438,102 @@
           "sfx": ""
         }
       ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "بدین‌سان بشد کینِ ایرج تمام",
+        "hemistich2": "نشست از برِ تختِ شاهی به نام"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p51_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 51, Panel 1: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کینِ ایرج ستانده شد و فصلِ پهلوانی سام و زال آغاز گردید.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p51_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 51, Panel 2: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p51_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 51, Panel 3: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "شَرَق!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "99-back-cover.md",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "پی افکندم از نظم کاخی بلند",
+        "hemistich2": "که از باد و باران نیابد گزند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p52_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "End page / Back cover teaser for سه پسر فریدون و کین ایرج",
+          "imagePrompt": "Atmospheric comic book back-cover illustration fading into twilight: Epic tragic comic cover: aging King Fereydun holding a golden crown above the three divided realms, while gentle Prince Iraj stands in radiant blue light flanked by the dark envious silhouettes of his brothers Salm and Tur.",
+          "chainPreviousPanel": false,
+          "narrationBox": "پایان جلد چهارم — سه پسر فریدون و کین ایرج",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p52_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [],
+          "continuityNote": "Series emblem and next-volume teaser.",
+          "imagePrompt": "Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text.",
+          "chainPreviousPanel": false,
+          "narrationBox": "ادامه در جلد بعدی...",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
     }
   ]
 }

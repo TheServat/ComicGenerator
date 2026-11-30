@@ -236,6 +236,44 @@ export class WebApiServer {
       return;
     }
 
+    if (method === "GET" && pathname === "/api/editor/state") {
+      const { outputDir } = this.deps.repo.getPaths();
+      const layoutPath = path.join(outputDir, "comic-layout.json");
+      let editorState: unknown = null;
+      if (fs.existsSync(layoutPath)) {
+        try {
+          editorState = JSON.parse(fs.readFileSync(layoutPath, "utf-8"));
+        } catch {
+          editorState = null;
+        }
+      }
+      sendJson(res, 200, { editorState });
+      return;
+    }
+
+    if (method === "POST" && pathname === "/api/editor/save") {
+      const body = await readBody(req);
+      const { outputDir } = this.deps.repo.getPaths();
+      fs.mkdirSync(outputDir, { recursive: true });
+      const layoutPath = path.join(outputDir, "comic-layout.json");
+      fs.writeFileSync(layoutPath, JSON.stringify(body, null, 2), "utf-8");
+
+      // Also persist page layout overrides if provided and rebuild HTML
+      if (body.pageLayouts && typeof body.pageLayouts === "object") {
+        const plan = this.deps.repo.loadMasterPlan();
+        if (plan) {
+          for (const page of plan.pages) {
+            const nextLayout = body.pageLayouts[page.pageNumber];
+            if (nextLayout) page.layoutType = nextLayout;
+          }
+          this.deps.repo.saveMasterPlan(plan);
+        }
+      }
+      const htmlPath = this.deps.buildBook.execute();
+      sendJson(res, 200, { ok: true, layoutPath, htmlPath });
+      return;
+    }
+
     if (method === "POST" && pathname === "/api/plan") {
       const body = await readBody(req);
       const resPlan = await this.deps.generatePlan.execute(Boolean(body.force));

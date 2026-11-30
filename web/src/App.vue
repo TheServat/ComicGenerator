@@ -16,9 +16,10 @@ import {
   Wand2,
 } from "lucide-vue-next";
 import { api } from "./api";
+import ComicEditor from "./components/ComicEditor.vue";
 import type { BookSummary, StatusResponse } from "./types";
 
-type TabId = "overview" | "prompts" | "pages" | "characters" | "settings";
+type TabId = "overview" | "editor" | "prompts" | "pages" | "characters" | "settings";
 
 const activeTab = ref<TabId>("overview");
 const loading = ref(false);
@@ -266,6 +267,9 @@ onMounted(refreshAll);
         <button class="nav-btn" :class="{ active: activeTab === 'overview' }" @click="activeTab = 'overview'">
           <LayoutGrid :size="16" /> Pipeline & Export
         </button>
+        <button class="nav-btn" :class="{ active: activeTab === 'editor' }" @click="activeTab = 'editor'">
+          <BookOpen :size="16" /> Comic Studio Editor
+        </button>
         <button class="nav-btn" :class="{ active: activeTab === 'prompts' }" @click="activeTab = 'prompts'">
           <FileText :size="16" /> Prompts Editor
         </button>
@@ -398,6 +402,17 @@ onMounted(refreshAll);
             </div>
           </div>
         </div>
+      </template>
+
+      <!-- TAB: VUE COMIC STUDIO EDITOR -->
+      <template v-if="activeTab === 'editor'">
+        <ComicEditor
+          v-if="data.plan"
+          :status-data="data"
+          @notify="notify"
+          @saved="refreshAll"
+        />
+        <div v-else class="card">No master-plan.json yet. Generate a plan first.</div>
       </template>
 
       <!-- TAB 2: PROMPTS EDITOR -->

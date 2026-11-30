@@ -65,6 +65,7 @@ export interface StatusResponse {
     volumeTitle: string;
     storyGapsFixed: string[];
     pages: {
+      sourceFile?: string;
       pageNumber: number;
       layoutType: string;
       shahnamehPoem: { hemistich1: string; hemistich2: string };
@@ -74,7 +75,15 @@ export interface StatusResponse {
         aspectRatio: string;
         charactersToTag: string[];
         continuityNote: string;
-        speechBubbles: { speaker: string; text: string; type: string }[];
+        narrationBox?: string;
+        sfx?: string;
+        speechBubbles: {
+          speaker: string;
+          text: string;
+          type: string;
+          position: string;
+          tailDirection: string;
+        }[];
       }[];
     }[];
   } | null;

@@ -3541,6 +3541,106 @@
           "sfx": ""
         }
       ]
+    },
+    {
+      "sourceFile": "06-hushang-and-fire.md",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "شب آمد برافروخت آتش چو کوه",
+        "hemistich2": "همان شاه در گرد او با گروه"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p51_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "King Hushang",
+            "King Tahmuras"
+          ],
+          "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 51, Panel 1: Forging iron and passing crown to Tahmuras",
+          "imagePrompt": "Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "از برخورد سنگ بر سنگ، نخستین فروغِ آتش زاده شد و شب شکست خورد.",
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p51_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Hushang"
+          ],
+          "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 51, Panel 2: Flint sparks ignite the first flame",
+          "imagePrompt": "Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p51_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Hushang",
+            "King Tahmuras"
+          ],
+          "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 51, Panel 3: Forging iron and passing crown to Tahmuras",
+          "imagePrompt": "Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "دَنگ!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "99-back-cover.md",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "پی افکندم از نظم کاخی بلند",
+        "hemistich2": "که از باد و باران نیابد گزند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p52_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Keyumars"
+          ],
+          "continuityNote": "End page / Back cover teaser for سپیده‌دم پادشاهی و پیدایش آتش",
+          "imagePrompt": "Atmospheric comic book back-cover illustration fading into twilight: Epic comic book cover illustration: King Keyumars standing heroically atop snow-capped Alborz peaks at sunset, golden sun and Simurgh silhouette behind him, loyal lion, leopard, and early humans below.",
+          "chainPreviousPanel": false,
+          "narrationBox": "پایان جلد اول — سپیده‌دم پادشاهی و پیدایش آتش",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p52_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [],
+          "continuityNote": "Series emblem and next-volume teaser.",
+          "imagePrompt": "Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text.",
+          "chainPreviousPanel": false,
+          "narrationBox": "ادامه در جلد بعدی...",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
     }
   ]
 }

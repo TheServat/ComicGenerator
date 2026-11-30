@@ -2540,6 +2540,81 @@
       "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 50, Panel 3: Zal burns the feather to summon Simurgh",
       "chainPreviousPanel": true,
       "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_1",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p51_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Zal",
+        "Rudabeh",
+        "Young Rostam"
+      ],
+      "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 1: Birth and rapid growth of mighty Rostam",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_2",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p51_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zal",
+        "Simurgh"
+      ],
+      "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 2: Zal burns the feather to summon Simurgh",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_3",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p51_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zal",
+        "Rudabeh",
+        "Young Rostam"
+      ],
+      "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 3: Birth and rapid growth of mighty Rostam",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p52_1",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p52_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zal",
+        "Simurgh",
+        "Rudabeh"
+      ],
+      "continuityNote": "End page / Back cover teaser for زال و سیمرغ و تولد رستم",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Atmospheric comic book back-cover illustration fading into twilight: Epic mythic comic cover: white-haired hero Zal standing upon Mount Alborz beneath the colossal iridescent wings of the Simurgh, with Princess Rudabeh in crimson silk below and a golden aura heralding the birth of Rostam."
+    },
+    {
+      "id": "p52_2",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p52_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [],
+      "continuityNote": "Series emblem and next-volume teaser.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text."
     }
   ]
 }

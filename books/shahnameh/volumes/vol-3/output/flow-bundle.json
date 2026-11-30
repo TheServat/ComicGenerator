@@ -2412,6 +2412,79 @@
       "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 50, Panel 3: Fereydun strikes down Zahhak in the palace",
       "chainPreviousPanel": true,
       "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_1",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p51_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Fereydun",
+        "Zahhak"
+      ],
+      "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 51, Panel 1: Zahhak chained inside Mount Damavand",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_2",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p51_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Zahhak"
+      ],
+      "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 51, Panel 2: Fereydun strikes down Zahhak in the palace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_3",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p51_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Zahhak"
+      ],
+      "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 51, Panel 3: Zahhak chained inside Mount Damavand",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p52_1",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p52_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Kaveh the Blacksmith",
+        "Zahhak"
+      ],
+      "continuityNote": "End page / Back cover teaser for درفش کاویانی و قیام فریدون",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Atmospheric comic book back-cover illustration fading into twilight: Epic comic cover: Kaveh the Blacksmith raising his scarred leather apron as the radiant Derafsh Kaviani banner beside armored Fereydun wielding the ox-headed mace, storming toward Zahhak's dark citadel."
+    },
+    {
+      "id": "p52_2",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p52_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [],
+      "continuityNote": "Series emblem and next-volume teaser.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text."
     }
   ]
 }

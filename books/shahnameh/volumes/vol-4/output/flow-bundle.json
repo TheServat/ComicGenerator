@@ -2534,6 +2534,80 @@
       "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 50, Panel 3: Night ambush and clash with Tur",
       "chainPreviousPanel": true,
       "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_1",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p51_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 51, Panel 1: Final victory over Salm and coronation",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_2",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p51_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 51, Panel 2: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p51_3",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p51_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 51, Panel 3: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p52_1",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p52_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "End page / Back cover teaser for سه پسر فریدون و کین ایرج",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Atmospheric comic book back-cover illustration fading into twilight: Epic tragic comic cover: aging King Fereydun holding a golden crown above the three divided realms, while gentle Prince Iraj stands in radiant blue light flanked by the dark envious silhouettes of his brothers Salm and Tur."
+    },
+    {
+      "id": "p52_2",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p52_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [],
+      "continuityNote": "Series emblem and next-volume teaser.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text."
     }
   ]
 }

@@ -3316,6 +3316,101 @@
           "sfx": ""
         }
       ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد ضحاک را چون نوند",
+        "hemistich2": "به کوه دماوند کردش ببند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p51_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 51, Panel 1: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ضحاک در کوه دماوند به بند کشیده شد و روشنایی به ایران بازگشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p51_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 51, Panel 2: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p51_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 51, Panel 3: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "کَرَک!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "99-back-cover.md",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "پی افکندم از نظم کاخی بلند",
+        "hemistich2": "که از باد و باران نیابد گزند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p52_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "End page / Back cover teaser for درفش کاویانی و قیام فریدون",
+          "imagePrompt": "Atmospheric comic book back-cover illustration fading into twilight: Epic comic cover: Kaveh the Blacksmith raising his scarred leather apron as the radiant Derafsh Kaviani banner beside armored Fereydun wielding the ox-headed mace, storming toward Zahhak's dark citadel.",
+          "chainPreviousPanel": false,
+          "narrationBox": "پایان جلد سوم — درفش کاویانی و قیام فریدون",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p52_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [],
+          "continuityNote": "Series emblem and next-volume teaser.",
+          "imagePrompt": "Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text.",
+          "chainPreviousPanel": false,
+          "narrationBox": "ادامه در جلد بعدی...",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
     }
   ]
 }

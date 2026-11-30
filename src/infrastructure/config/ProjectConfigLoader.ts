@@ -5,7 +5,7 @@ export const DEFAULT_PROJECT_CONFIG: ProjectConfig = {
   issueBadge: "جلد اول",
   publisherBadge: "نشر اسطوره",
   priceTag: "نسخه کلکسیونی",
-  targetPages: 50,
+  targetPages: 52,
   masterStyle:
     "Gritty modern epic comic book art, highly detailed illustration, rich cinematic colors, crisp ink outlines, natural textures, ancient Persian historical aesthetic, dramatic lighting.",
   negativePrompt:

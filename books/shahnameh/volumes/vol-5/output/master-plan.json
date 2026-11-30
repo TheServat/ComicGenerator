@@ -3364,6 +3364,103 @@
           "sfx": ""
         }
       ]
+    },
+    {
+      "sourceFile": "05-birth-of-rostam.md",
+      "pageNumber": 51,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "چو رستم بزاید از آن ماه‌روی",
+        "hemistich2": "جهان پر شود زو به نام و به خوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p51_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Zal",
+            "Rudabeh",
+            "Young Rostam"
+          ],
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 1: Birth and rapid growth of mighty Rostam",
+          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "رستم زاده شد؛ تهمتنِ جاودانه‌ی شاهنامه!",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p51_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zal",
+            "Simurgh"
+          ],
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 2: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p51_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zal",
+            "Rudabeh",
+            "Young Rostam"
+          ],
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 3: Birth and rapid growth of mighty Rostam",
+          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "هورا!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "99-back-cover.md",
+      "pageNumber": 52,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "پی افکندم از نظم کاخی بلند",
+        "hemistich2": "که از باد و باران نیابد گزند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p52_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zal",
+            "Simurgh",
+            "Rudabeh"
+          ],
+          "continuityNote": "End page / Back cover teaser for زال و سیمرغ و تولد رستم",
+          "imagePrompt": "Atmospheric comic book back-cover illustration fading into twilight: Epic mythic comic cover: white-haired hero Zal standing upon Mount Alborz beneath the colossal iridescent wings of the Simurgh, with Princess Rudabeh in crimson silk below and a golden aura heralding the birth of Rostam.",
+          "chainPreviousPanel": false,
+          "narrationBox": "پایان جلد پنجم — زال و سیمرغ و تولد رستم",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p52_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [],
+          "continuityNote": "Series emblem and next-volume teaser.",
+          "imagePrompt": "Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text.",
+          "chainPreviousPanel": false,
+          "narrationBox": "ادامه در جلد بعدی...",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
     }
   ]
 }

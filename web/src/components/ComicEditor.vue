@@ -1,0 +1,1233 @@
+<script setup lang="ts">
+import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from "vue";
+import {
+  AlignCenter,
+  AlignLeft,
+  AlignRight,
+  Bold,
+  BookOpen,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  ChevronUp,
+  Copy,
+  Crop,
+  Eye,
+  Grid,
+  Italic,
+  Layers,
+  MessageSquare,
+  Move,
+  Palette,
+  PenLine,
+  Plus,
+  Printer,
+  Redo2,
+  RotateCcw,
+  RotateCw,
+  Save,
+  Sparkles,
+  Trash2,
+  Type,
+  Undo2,
+  ZoomIn,
+} from "lucide-vue-next";
+import { api } from "../api";
+import type { StatusResponse } from "../types";
+
+const props = defineProps<{
+  statusData: StatusResponse;
+}>();
+
+const emit = defineEmits<{
+  (e: "notify", msg: string): void;
+  (e: "saved"): void;
+}>();
+
+interface ElementStyle {
+  dx?: number;
+  dy?: number;
+  rot?: number;
+  fontSize?: number;
+  maxWidth?: number;
+  fontFamily?: string;
+  textAlign?: "right" | "center" | "left";
+  fontWeight?: string;
+  fontStyle?: string;
+  lineHeight?: number;
+  borderWidth?: string;
+  opacity?: string;
+  zIndex?: number;
+  theme?: string;
+  bubbleType?: "speech" | "shout" | "thought" | "whisper";
+  tail?: string;
+  tailBaseX?: number;
+  tailBaseY?: number;
+  tailTipX?: number;
+  tailTipY?: number;
+  html?: string;
+  hidden?: boolean;
+}
+
+interface CustomItem {
+  id: string;
+  kind: "bubble" | "narration" | "sfx";
+  text: string;
+}
+
+interface ImageTransform {
+  scale?: number;
+  px?: number;
+  py?: number;
+  filterIdx?: number;
+}
+
+const editorState = reactive<{
+  elements: Record<string, ElementStyle>;
+  added: Record<string, CustomItem[]>;
+  images: Record<string, ImageTransform>;
+  pageStartNumber?: number;
+}>({
+  elements: {},
+  added: {},
+  images: {},
+});
+
+const pageLayouts = reactive<Record<number, string>>({});
+const undoStack = ref<string[]>([]);
+const redoStack = ref<string[]>([]);
+const dirty = ref(false);
+const saving = ref(false);
+
+const mode = ref<"editor" | "reader">("editor");
+const viewMode = ref<"single" | "spread" | "scroll">("single");
+const activePageIdx = ref(0);
+const zoom = ref(0.85);
+const showGuides = ref(false);
+const selectedId = ref<string | null>(null);
+const selectedKind = ref<"bubble" | "narration" | "sfx" | "poem" | "badge" | "cover" | null>(null);
+const selectedPanelId = ref<string | null>(null);
+const editingId = ref<string | null>(null);
+const panPanelId = ref<string | null>(null);
+
+const PANEL_FILTERS = [
+  { name: "طبیعی", css: "none" },
+  { name: "کنتراست بالا", css: "contrast(1.22) saturate(1.15)" },
+  { name: "قدیمی", css: "sepia(0.45) contrast(1.1)" },
+  { name: "نوآر", css: "grayscale(1) contrast(1.25)" },
+];
+
+const THEME_PRESETS: Record<string, { bg: string; color: string }> = {
+  white: { bg: "#ffffff", color: "#111111" },
+  parchment: { bg: "#fef3c7", color: "#111111" },
+  gold: { bg: "#fef08a", color: "#111111" },
+  dark: { bg: "#1e293b", color: "#f8fafc" },
+  crimson: { bg: "#fee2e2", color: "#991b1b" },
+};
+
+const storageKey = computed(
+  () =>
+    `comic_studio_v2_${props.statusData.config.seriesTitle}_${props.statusData.plan?.volumeTitle || ""}`,
+);
+
+const pages = computed(() => props.statusData.plan?.pages || []);
+
+const visiblePages = computed(() => {
+  if (viewMode.value === "scroll") return pages.value;
+  if (viewMode.value === "spread") {
+    const start = Math.floor(activePageIdx.value / 2) * 2;
+    return pages.value.slice(start, start + 2);
+  }
+  const p = pages.value[activePageIdx.value];
+  return p ? [p] : [];
+});
+
+function snapshot(): string {
+  return JSON.stringify({
+    elements: editorState.elements,
+    added: editorState.added,
+    images: editorState.images,
+    pageStartNumber: editorState.pageStartNumber,
+    pageLayouts,
+  });
+}
+
+function pushUndo(customSnap?: string) {
+  undoStack.value.push(customSnap || snapshot());
+  if (undoStack.value.length > 50) undoStack.value.shift();
+  redoStack.value = [];
+  dirty.value = true;
+}
+
+function restoreSnapshot(raw: string) {
+  const parsed = JSON.parse(raw);
+  editorState.elements = parsed.elements || {};
+  editorState.added = parsed.added || {};
+  editorState.images = parsed.images || {};
+  editorState.pageStartNumber = parsed.pageStartNumber;
+  Object.keys(pageLayouts).forEach((k) => delete pageLayouts[Number(k)]);
+  if (parsed.pageLayouts) Object.assign(pageLayouts, parsed.pageLayouts);
+  dirty.value = true;
+}
+
+function undo() {
+  if (!undoStack.value.length) return;
+  redoStack.value.push(snapshot());
+  restoreSnapshot(undoStack.value.pop()!);
+  emit("notify", "بازگشت انجام شد");
+}
+
+function redo() {
+  if (!redoStack.value.length) return;
+  undoStack.value.push(snapshot());
+  restoreSnapshot(redoStack.value.pop()!);
+  emit("notify", "تکرار انجام شد");
+}
+
+async function loadFromServer() {
+  try {
+    const res = await api.getEditorState();
+    if (res.editorState?.state) {
+      const s = res.editorState.state;
+      editorState.elements = s.elements || {};
+      editorState.added = s.added || {};
+      editorState.images = s.images || {};
+      editorState.pageStartNumber = s.pageStartNumber;
+    } else {
+      editorState.elements = {};
+      editorState.added = {};
+      editorState.images = {};
+      editorState.pageStartNumber = undefined;
+    }
+    Object.keys(pageLayouts).forEach((k) => delete pageLayouts[Number(k)]);
+    if (res.editorState?.pageLayouts) {
+      Object.assign(pageLayouts, res.editorState.pageLayouts);
+    }
+    undoStack.value = [];
+    redoStack.value = [];
+    dirty.value = false;
+  } catch {
+    // ignore
+  }
+}
+
+async function saveToVolume() {
+  saving.value = true;
+  try {
+    await api.saveEditorState({
+      storageKey: storageKey.value,
+      state: {
+        elements: editorState.elements,
+        added: editorState.added,
+        images: editorState.images,
+        pageStartNumber: editorState.pageStartNumber,
+      },
+      pageLayouts: { ...pageLayouts },
+    });
+    dirty.value = false;
+    emit("notify", "تغییرات با موفقیت در فایل جلد ذخیره شد ✓");
+    emit("saved");
+  } catch (err: any) {
+    emit("notify", `خطا در ذخیره: ${err.message}`);
+  } finally {
+    saving.value = false;
+  }
+}
+
+async function exportPdfNow() {
+  if (dirty.value) await saveToVolume();
+  saving.value = true;
+  try {
+    const res = await api.exportPdf({ key: "us_comic" });
+    emit("notify", `PDF نهایی ساخته شد: ${res.pdfFile}`);
+    emit("saved");
+  } catch (err: any) {
+    emit("notify", `خطا در PDF: ${err.message}`);
+  } finally {
+    saving.value = false;
+  }
+}
+
+function getElStyle(id: string): ElementStyle {
+  return editorState.elements[id] || {};
+}
+
+function updateElStyle(id: string, patch: Partial<ElementStyle>, recordUndo = true) {
+  if (recordUndo) pushUndo();
+  editorState.elements[id] = { ...(editorState.elements[id] || {}), ...patch };
+}
+
+function getStoryPageNumber(pageNumber: number): number {
+  const storyIdx = pages.value
+    .filter((p) => p.layoutType !== "splash_cover" && p.sourceFile !== "99-back-cover.md")
+    .findIndex((p) => p.pageNumber === pageNumber);
+  if (storyIdx === -1) return 1;
+  const base = editorState.pageStartNumber ?? 1;
+  return Math.max(1, base + storyIdx);
+}
+
+function toLatinDigits(str: string): string {
+  return str
+    .replace(/[۰-۹]/g, (d) => String("۰۱۲۳۴۵۶۷۸۹".indexOf(d)))
+    .replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d)));
+}
+
+function onBadgeEditBlur(pageNumber: number, ev: Event) {
+  editingId.value = null;
+  const text = (ev.target as HTMLElement).textContent || "";
+  const parsed = parseInt(toLatinDigits(text).replace(/[^0-9]/g, ""), 10);
+  if (Number.isNaN(parsed) || parsed < 1) return;
+  const storyIdx = pages.value
+    .filter((p) => p.layoutType !== "splash_cover")
+    .findIndex((p) => p.pageNumber === pageNumber);
+  if (storyIdx === -1) return;
+  pushUndo();
+  editorState.pageStartNumber = Math.max(1, parsed - storyIdx);
+  emit("notify", "شماره‌گذاری تمام صفحات به‌روزرسانی شد");
+}
+
+function selectElement(
+  id: string,
+  kind: "bubble" | "narration" | "sfx" | "poem" | "badge" | "cover",
+  panelId?: string,
+) {
+  if (mode.value !== "editor") return;
+  selectedId.value = id;
+  selectedKind.value = kind;
+  selectedPanelId.value = panelId || null;
+}
+
+function startDragElement(
+  id: string,
+  kind: "bubble" | "narration" | "sfx" | "poem" | "badge" | "cover",
+  panelId: string | undefined,
+  e: PointerEvent,
+) {
+  if (mode.value !== "editor" || editingId.value === id) return;
+  if ((e.target as HTMLElement).closest(".tail-handle, .tool-btn")) return;
+  selectElement(id, kind, panelId);
+
+  const startX = e.clientX;
+  const startY = e.clientY;
+  const initDx = getElStyle(id).dx || 0;
+  const initDy = getElStyle(id).dy || 0;
+  const preSnap = snapshot();
+  let moved = false;
+
+  const onMove = (ev: PointerEvent) => {
+    const rdx = ev.clientX - startX;
+    const rdy = ev.clientY - startY;
+    if (!moved && Math.hypot(rdx, rdy) < 4) return;
+    moved = true;
+    editorState.elements[id] = {
+      ...(editorState.elements[id] || {}),
+      dx: Math.round(initDx + rdx / zoom.value),
+      dy: Math.round(initDy + rdy / zoom.value),
+    };
+  };
+
+  const onUp = () => {
+    window.removeEventListener("pointermove", onMove);
+    window.removeEventListener("pointerup", onUp);
+    if (moved) pushUndo(preSnap);
+  };
+
+  window.addEventListener("pointermove", onMove);
+  window.addEventListener("pointerup", onUp);
+}
+
+function startDragTailHandle(
+  id: string,
+  which: "base" | "tip",
+  e: PointerEvent,
+) {
+  const bubbleEl = (e.currentTarget as HTMLElement)?.parentElement;
+  if (mode.value !== "editor" || !bubbleEl) return;
+  e.stopPropagation();
+  e.preventDefault();
+  const st = getElStyle(id);
+  const w = bubbleEl.offsetWidth || 160;
+  const h = bubbleEl.offsetHeight || 60;
+  const cx = w / 2;
+  const cy = h / 2;
+
+  const initX = which === "base" ? (st.tailBaseX ?? Math.round(w * 0.72)) : (st.tailTipX ?? Math.round(w * 0.84));
+  const initY = which === "base" ? (st.tailBaseY ?? h - 2) : (st.tailTipY ?? h + 26);
+  const sx = e.clientX;
+  const sy = e.clientY;
+  const preSnap = snapshot();
+  let moved = false;
+
+  const onMove = (ev: PointerEvent) => {
+    moved = true;
+    let nx = initX + (ev.clientX - sx) / zoom.value;
+    let ny = initY + (ev.clientY - sy) / zoom.value;
+    if (which === "base") {
+      const ang = Math.atan2(ny - cy, nx - cx);
+      nx = Math.round(cx + (cx - 1) * Math.cos(ang));
+      ny = Math.round(cy + (cy - 1) * Math.sin(ang));
+      editorState.elements[id] = {
+        ...(editorState.elements[id] || {}),
+        tailBaseX: nx,
+        tailBaseY: ny,
+      };
+    } else {
+      editorState.elements[id] = {
+        ...(editorState.elements[id] || {}),
+        tailTipX: Math.round(nx),
+        tailTipY: Math.round(ny),
+      };
+    }
+  };
+
+  const onUp = () => {
+    window.removeEventListener("pointermove", onMove);
+    window.removeEventListener("pointerup", onUp);
+    if (moved) pushUndo(preSnap);
+  };
+
+  window.addEventListener("pointermove", onMove);
+  window.addEventListener("pointerup", onUp);
+}
+
+function getBubbleSvgParts(id: string, defaultType: string, defaultTailDir: string) {
+  const st = getElStyle(id);
+  const bType = st.bubbleType || defaultType;
+  const tailClass = st.tail || (defaultTailDir === "left" ? "tail-bottom-left" : "tail-bottom-right");
+  const w = st.maxWidth || 200;
+  const h = 68;
+  const cx = w / 2;
+  const cy = h / 2;
+
+  const fill =
+    (st.theme && THEME_PRESETS[st.theme]?.bg) ||
+    (bType === "shout" ? "#fef08a" : bType === "thought" ? "#f8fafc" : bType === "whisper" ? "#f1f5f9" : "#ffffff");
+  const isThought = bType === "thought";
+  const isShout = bType === "shout";
+  const isWhisper = bType === "whisper";
+  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : isShout ? 3.5 : isWhisper ? 2 : 3;
+  const strokeColor = isWhisper ? "#475569" : "#111111";
+  const shadowColor = isShout ? "#dc2626" : "rgba(0,0,0,0.85)";
+
+  let bx = st.tailBaseX;
+  let by = st.tailBaseY;
+  let tx = st.tailTipX;
+  let ty = st.tailTipY;
+
+  if (bx === undefined || by === undefined || tx === undefined || ty === undefined) {
+    if (tailClass.includes("left")) {
+      bx = Math.round(w * 0.28);
+      tx = Math.round(w * 0.16);
+    } else {
+      bx = Math.round(w * 0.72);
+      tx = Math.round(w * 0.84);
+    }
+    if (tailClass.includes("top")) {
+      by = 2;
+      ty = -24;
+    } else {
+      by = h - 2;
+      ty = h + 24;
+    }
+  }
+
+  const dx = tx - cx;
+  const dy = ty - cy;
+  const len = Math.hypot(dx, dy) || 1;
+  const px = (-dy / len) * 11;
+  const py = (dx / len) * 11;
+  const abx = cx + (bx - cx) * 0.65;
+  const aby = cy + (by - cy) * 0.65;
+  const tailPts = `${(abx + px).toFixed(1)},${(aby + py).toFixed(1)} ${tx.toFixed(1)},${ty.toFixed(1)} ${(abx - px).toFixed(1)},${(aby - py).toFixed(1)}`;
+  const shadowPts = `${(abx + px + 4).toFixed(1)},${(aby + py + 5).toFixed(1)} ${(tx + 4).toFixed(1)},${(ty + 5).toFixed(1)} ${(abx - px + 4).toFixed(1)},${(aby - py + 5).toFixed(1)}`;
+
+  return {
+    bType,
+    tailClass,
+    hasTail: tailClass !== "tail-none",
+    fill,
+    isThought,
+    isShout,
+    isWhisper,
+    borderW,
+    strokeColor,
+    shadowColor,
+    bx,
+    by,
+    tx,
+    ty,
+    tailPts,
+    shadowPts,
+    c1x: bx + (tx - bx) * 0.35,
+    c1y: by + (ty - by) * 0.35,
+    c2x: bx + (tx - bx) * 0.72,
+    c2y: by + (ty - by) * 0.72,
+  };
+}
+
+function getBoxInlineStyle(id: string) {
+  const st = getElStyle(id);
+  const theme = st.theme ? THEME_PRESETS[st.theme] : undefined;
+  return {
+    display: st.hidden ? "none" : undefined,
+    translate: `${st.dx || 0}px ${st.dy || 0}px`,
+    rotate: st.rot ? `${st.rot}deg` : undefined,
+    fontSize: st.fontSize ? `${st.fontSize}px` : undefined,
+    maxWidth: st.maxWidth ? `${st.maxWidth}px` : undefined,
+    fontFamily: st.fontFamily || undefined,
+    textAlign: st.textAlign || undefined,
+    fontWeight: st.fontWeight || undefined,
+    fontStyle: st.fontStyle || undefined,
+    lineHeight: st.lineHeight ? String(st.lineHeight) : undefined,
+    opacity: st.opacity || undefined,
+    zIndex: st.zIndex || undefined,
+    color: theme?.color || undefined,
+  };
+}
+
+function addElementToPanel(panelId: string, kind: "bubble" | "narration" | "sfx") {
+  pushUndo();
+  const id = `${panelId}_custom_${Date.now()}`;
+  const defaults = { bubble: "متن دیالوگ جدید...", narration: "توضیح راوی...", sfx: "غُرّش!" };
+  if (!editorState.added[panelId]) editorState.added[panelId] = [];
+  editorState.added[panelId].push({ id, kind, text: defaults[kind] });
+  selectElement(id, kind, panelId);
+}
+
+function duplicateSelected() {
+  if (!selectedId.value || !selectedPanelId.value || !selectedKind.value) return;
+  if (!["bubble", "narration", "sfx"].includes(selectedKind.value)) return;
+  addElementToPanel(selectedPanelId.value, selectedKind.value as "bubble" | "narration" | "sfx");
+}
+
+function deleteSelected() {
+  if (!selectedId.value) return;
+  updateElStyle(selectedId.value, { hidden: true });
+  selectedId.value = null;
+}
+
+function cyclePanelZoom(panelId: string) {
+  pushUndo();
+  const cur = editorState.images[panelId]?.scale || 1;
+  const next = cur >= 1.6 ? 1 : +(cur + 0.15).toFixed(2);
+  editorState.images[panelId] = { ...(editorState.images[panelId] || {}), scale: next };
+}
+
+function cyclePanelFilter(panelId: string) {
+  pushUndo();
+  const cur = editorState.images[panelId]?.filterIdx || 0;
+  const next = (cur + 1) % PANEL_FILTERS.length;
+  editorState.images[panelId] = { ...(editorState.images[panelId] || {}), filterIdx: next };
+  emit("notify", `فیلتر پنل: ${PANEL_FILTERS[next].name}`);
+}
+
+function resetPanelImage(panelId: string) {
+  pushUndo();
+  delete editorState.images[panelId];
+}
+
+function startPanPanel(panelId: string, e: PointerEvent) {
+  if (panPanelId.value !== panelId) return;
+  e.stopPropagation();
+  const sx = e.clientX;
+  const sy = e.clientY;
+  const ipx = editorState.images[panelId]?.px || 0;
+  const ipy = editorState.images[panelId]?.py || 0;
+  const preSnap = snapshot();
+  let moved = false;
+
+  const onMove = (ev: PointerEvent) => {
+    moved = true;
+    editorState.images[panelId] = {
+      ...(editorState.images[panelId] || {}),
+      px: Math.round(ipx + (ev.clientX - sx) / zoom.value),
+      py: Math.round(ipy + (ev.clientY - sy) / zoom.value),
+    };
+  };
+  const onUp = () => {
+    window.removeEventListener("pointermove", onMove);
+    window.removeEventListener("pointerup", onUp);
+    if (moved) pushUndo(preSnap);
+  };
+  window.addEventListener("pointermove", onMove);
+  window.addEventListener("pointerup", onUp);
+}
+
+function getPanelImgStyle(panelId: string) {
+  const cfg = editorState.images[panelId] || {};
+  return {
+    transform: `translate(${cfg.px || 0}px, ${cfg.py || 0}px) scale(${cfg.scale || 1})`,
+    filter: PANEL_FILTERS[cfg.filterIdx || 0]?.css || "none",
+  };
+}
+
+function getPageLayout(page: any): string {
+  return pageLayouts[page.pageNumber] || page.layoutType;
+}
+
+function setPageLayout(pageNumber: number, nextLayout: string) {
+  pushUndo();
+  pageLayouts[pageNumber] = nextLayout;
+  emit("notify", "چیدمان صفحه تغییر کرد (با ذخیره اعمال می‌شود)");
+}
+
+function onKeyDown(e: KeyboardEvent) {
+  if (editingId.value) return;
+  if (e.ctrlKey && e.key.toLowerCase() === "z") {
+    e.preventDefault();
+    undo();
+  } else if (e.ctrlKey && e.key.toLowerCase() === "y") {
+    e.preventDefault();
+    redo();
+  } else if (e.ctrlKey && e.key.toLowerCase() === "s") {
+    e.preventDefault();
+    saveToVolume();
+  } else if (e.key === "Escape") {
+    selectedId.value = null;
+    panPanelId.value = null;
+  } else if (mode.value === "editor" && selectedId.value) {
+    if (e.key === "Delete") {
+      e.preventDefault();
+      deleteSelected();
+      return;
+    }
+    const step = e.shiftKey ? 10 : 2;
+    let dx = 0;
+    let dy = 0;
+    if (e.key === "ArrowRight") dx = step;
+    else if (e.key === "ArrowLeft") dx = -step;
+    else if (e.key === "ArrowDown") dy = step;
+    else if (e.key === "ArrowUp") dy = -step;
+    if (dx !== 0 || dy !== 0) {
+      e.preventDefault();
+      const st = getElStyle(selectedId.value);
+      updateElStyle(selectedId.value, { dx: (st.dx || 0) + dx, dy: (st.dy || 0) + dy });
+    }
+  }
+}
+
+watch(
+  () => `${props.statusData.status.bookSlug}/${props.statusData.status.volumeSlug}`,
+  () => {
+    activePageIdx.value = 0;
+    selectedId.value = null;
+    loadFromServer();
+  },
+);
+
+onMounted(() => {
+  loadFromServer();
+  window.addEventListener("keydown", onKeyDown);
+});
+
+onBeforeUnmount(() => {
+  window.removeEventListener("keydown", onKeyDown);
+});
+</script>
+
+<template>
+  <div class="vue-editor-shell">
+    <!-- Top Studio Toolbar -->
+    <header class="ve-topbar">
+      <div class="ve-group">
+        <div class="ve-seg">
+          <button class="ve-seg-btn" :class="{ active: mode === 'editor' }" @click="mode = 'editor'">
+            <PenLine :size="14" /> ویرایشگر
+          </button>
+          <button class="ve-seg-btn" :class="{ active: mode === 'reader' }" @click="mode = 'reader'; selectedId = null">
+            <Eye :size="14" /> مطالعه
+          </button>
+        </div>
+
+        <div class="ve-seg">
+          <button class="ve-seg-btn" :class="{ active: viewMode === 'single' }" @click="viewMode = 'single'">تک‌صفحه</button>
+          <button class="ve-seg-btn" :class="{ active: viewMode === 'spread' }" @click="viewMode = 'spread'">دوصفحه</button>
+          <button class="ve-seg-btn" :class="{ active: viewMode === 'scroll' }" @click="viewMode = 'scroll'">اسکرول</button>
+        </div>
+
+        <select v-model.number="activePageIdx" class="ve-select">
+          <option v-for="(p, idx) in pages" :key="p.pageNumber" :value="idx">
+            {{
+              p.layoutType === "splash_cover"
+                ? "جلد"
+                : p.sourceFile === "99-back-cover.md"
+                  ? "انتها"
+                  : `صفحه ${getStoryPageNumber(p.pageNumber).toLocaleString("fa-IR")}`
+            }}
+          </option>
+        </select>
+
+        <select v-model.number="zoom" class="ve-select">
+          <option :value="0.6">60%</option>
+          <option :value="0.75">75%</option>
+          <option :value="0.85">85%</option>
+          <option :value="1">100%</option>
+          <option :value="1.2">120%</option>
+        </select>
+      </div>
+
+      <div class="ve-group">
+        <button class="ve-btn" :disabled="!undoStack.length" title="Ctrl+Z" @click="undo"><Undo2 :size="14" /></button>
+        <button class="ve-btn" :disabled="!redoStack.length" title="Ctrl+Y" @click="redo"><Redo2 :size="14" /></button>
+        <button class="ve-btn" :class="{ active: showGuides }" title="خطوط راهنمای چاپ" @click="showGuides = !showGuides">
+          <Grid :size="14" />
+        </button>
+        <button class="ve-btn" :disabled="saving" @click="exportPdfNow">
+          <Printer :size="14" /> خروجی PDF
+        </button>
+        <button class="ve-btn primary" :disabled="saving" @click="saveToVolume">
+          <Save :size="14" />
+          {{ saving ? "در حال ذخیره..." : dirty ? "ذخیره در جلد ●" : "ذخیره در جلد" }}
+        </button>
+      </div>
+    </header>
+
+    <div class="ve-workspace">
+      <!-- Left Docked Inspector Rail -->
+      <aside v-if="mode === 'editor'" class="ve-rail rtl">
+        <div v-if="!selectedId" class="ve-rail-stack">
+          <div class="ve-card">
+            <div class="ve-card-title"><Layers :size="14" /> ناوبری صفحات ({{ pages.length.toLocaleString("fa-IR") }})</div>
+            <div class="ve-page-grid">
+              <button
+                v-for="(p, idx) in pages"
+                :key="p.pageNumber"
+                class="ve-chip"
+                :class="{ active: activePageIdx === idx }"
+                @click="activePageIdx = idx"
+              >
+                {{
+                  p.layoutType === "splash_cover"
+                    ? "جلد"
+                    : p.sourceFile === "99-back-cover.md"
+                      ? "انتها"
+                      : getStoryPageNumber(p.pageNumber).toLocaleString("fa-IR")
+                }}
+              </button>
+            </div>
+          </div>
+
+          <div v-if="pages[activePageIdx] && pages[activePageIdx].layoutType !== 'splash_cover'" class="ve-card">
+            <div class="ve-card-title"><BookOpen :size="14" /> چیدمان صفحه فعال</div>
+            <select
+              class="ve-select"
+              :value="getPageLayout(pages[activePageIdx])"
+              @change="setPageLayout(pages[activePageIdx].pageNumber, ($event.target as HTMLSelectElement).value)"
+            >
+              <option value="cinematic_inset">cinematic_inset (۳ پنل)</option>
+              <option value="asymmetric_story">asymmetric_story (۳ پنل)</option>
+              <option value="grid_quad">grid_quad (۴ پنل)</option>
+              <option value="diagonal_action">diagonal_action (۳ پنل)</option>
+              <option value="bleed_merge">bleed_merge (۲ پنل)</option>
+              <option value="manga_five">manga_five (۵ پنل)</option>
+            </select>
+          </div>
+
+          <div class="ve-card">
+            <div class="ve-card-title"><Move :size="14" /> راهنمای سریع</div>
+            <p class="ve-help">
+              • روی هر المان کلیک یا دابل‌کلیک کنید تا متن و استایل آن باز شود.<br />
+              • با دایره آبی (اتصال) و طلایی (نوک) فلش حباب را به کاراکتر وصل کنید.<br />
+              • کلید <strong>Ctrl+S</strong> تغییرات را مستقیم در فایل جلد ذخیره می‌کند.
+            </p>
+          </div>
+        </div>
+
+        <div v-else class="ve-rail-stack">
+          <div class="ve-card">
+            <div class="ve-card-title"><Type :size="14" /> متن و تایپوگرافی</div>
+            <textarea
+              v-if="selectedKind !== 'badge'"
+              class="ve-textarea"
+              :value="getElStyle(selectedId).html ?? ''"
+              placeholder="متن جدید..."
+              @input="updateElStyle(selectedId, { html: ($event.target as HTMLTextAreaElement).value })"
+            />
+            <select
+              class="ve-select"
+              :value="getElStyle(selectedId).fontFamily || `'Vazirmatn', sans-serif`"
+              @change="updateElStyle(selectedId, { fontFamily: ($event.target as HTMLSelectElement).value })"
+            >
+              <option value="'Vazirmatn', sans-serif">وزیرمتن</option>
+              <option value="'Lalezar', cursive">لاله‌زار</option>
+              <option value="'Amiri', serif">امیری</option>
+            </select>
+            <div class="ve-row">
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { fontSize: (getElStyle(selectedId).fontSize || 13) + 1 })">فونت +</button>
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { fontSize: Math.max(9, (getElStyle(selectedId).fontSize || 13) - 1) })">فونت -</button>
+              <button class="ve-btn" @click="updateElStyle(selectedId, { fontWeight: getElStyle(selectedId).fontWeight === '900' ? '500' : '900' })"><Bold :size="13" /></button>
+              <button class="ve-btn" @click="updateElStyle(selectedId, { fontStyle: getElStyle(selectedId).fontStyle === 'italic' ? 'normal' : 'italic' })"><Italic :size="13" /></button>
+            </div>
+            <div class="ve-row">
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { textAlign: 'right' })"><AlignRight :size="13" /></button>
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { textAlign: 'center' })"><AlignCenter :size="13" /></button>
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { textAlign: 'left' })"><AlignLeft :size="13" /></button>
+            </div>
+          </div>
+
+          <div v-if="selectedKind === 'bubble'" class="ve-card">
+            <div class="ve-card-title"><MessageSquare :size="14" /> نوع حباب و فلش</div>
+            <div class="ve-page-grid" style="grid-template-columns: repeat(2, 1fr)">
+              <button
+                v-for="bt in ([
+                  { k: 'speech', l: 'گفتار' },
+                  { k: 'shout', l: 'فریاد' },
+                  { k: 'thought', l: 'فکر' },
+                  { k: 'whisper', l: 'نجوا' },
+                ] as const)"
+                :key="bt.k"
+                class="ve-chip"
+                :class="{ active: (getElStyle(selectedId).bubbleType || 'speech') === bt.k }"
+                @click="updateElStyle(selectedId, { bubbleType: bt.k })"
+              >
+                {{ bt.l }}
+              </button>
+            </div>
+            <select
+              class="ve-select"
+              :value="getElStyle(selectedId).tail || 'tail-bottom-right'"
+              @change="updateElStyle(selectedId, { tail: ($event.target as HTMLSelectElement).value, tailBaseX: undefined, tailBaseY: undefined, tailTipX: undefined, tailTipY: undefined })"
+            >
+              <option value="tail-bottom-right">فلش پایین-راست</option>
+              <option value="tail-bottom-left">فلش پایین-چپ</option>
+              <option value="tail-top-right">فلش بالا-راست</option>
+              <option value="tail-top-left">فلش بالا-چپ</option>
+              <option value="tail-none">بدون فلش</option>
+            </select>
+          </div>
+
+          <div class="ve-card">
+            <div class="ve-card-title"><Palette :size="14" /> رنگ، ابعاد و لایه</div>
+            <div class="ve-swatches">
+              <span
+                v-for="(val, key) in THEME_PRESETS"
+                :key="key"
+                class="ve-swatch"
+                :style="{ background: val.bg }"
+                @click="updateElStyle(selectedId, { theme: key })"
+              />
+              <button class="ve-btn" style="margin-right: auto; font-size: 10px" @click="updateElStyle(selectedId, { theme: undefined })">ریست</button>
+            </div>
+            <div class="ve-row">
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { maxWidth: (getElStyle(selectedId).maxWidth || 210) + 20 })">عرض +</button>
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { maxWidth: Math.max(90, (getElStyle(selectedId).maxWidth || 210) - 20) })">عرض -</button>
+              <button class="ve-btn" @click="updateElStyle(selectedId, { rot: (getElStyle(selectedId).rot || 0) - 3 })"><RotateCcw :size="13" /></button>
+              <button class="ve-btn" @click="updateElStyle(selectedId, { rot: (getElStyle(selectedId).rot || 0) + 3 })"><RotateCw :size="13" /></button>
+            </div>
+            <div class="ve-row">
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { zIndex: (getElStyle(selectedId).zIndex || 30) + 2 })"><ChevronUp :size="13" /> جلو</button>
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { zIndex: Math.max(10, (getElStyle(selectedId).zIndex || 30) - 2) })"><ChevronDown :size="13" /> عقب</button>
+              <button class="ve-btn" @click="duplicateSelected"><Copy :size="13" /></button>
+              <button class="ve-btn danger" @click="deleteSelected"><Trash2 :size="13" /></button>
+            </div>
+          </div>
+
+          <button class="ve-btn" @click="selectedId = null">بازگشت به لیست صفحات</button>
+        </div>
+      </aside>
+
+      <!-- Comic Canvas Area -->
+      <main class="ve-canvas-wrap" :class="{ guides: showGuides, 'edit-on': mode === 'editor' }">
+        <div
+          class="ve-stage rtl"
+          :class="`view-${viewMode}`"
+          :style="{ transform: `scale(${zoom})`, transformOrigin: 'top center' }"
+        >
+          <section
+            v-for="page in visiblePages"
+            :key="page.pageNumber"
+            class="comic-page"
+            :class="{ 'cover-page': page.layoutType === 'splash_cover' }"
+          >
+            <!-- COVER PAGE -->
+            <template v-if="page.layoutType === 'splash_cover' && page.panels[0]">
+              <div class="cover-art">
+                <img
+                  v-if="statusData.status.generatedPanels.includes(page.panels[0].fileName)"
+                  :src="`/media/panels/${page.panels[0].fileName}`"
+                  class="panel-img"
+                  draggable="false"
+                />
+                <div v-else class="panel-placeholder">
+                  <span>{{ page.panels[0].fileName }}</span>
+                </div>
+              </div>
+              <div
+                class="draggable cover-corner-box"
+                :class="{ selected: selectedId === 'cover_corner' }"
+                :style="getBoxInlineStyle('cover_corner')"
+                @pointerdown="startDragElement('cover_corner', 'cover', undefined, $event)"
+              >
+                <div class="pub">{{ statusData.config.publisherBadge }}</div>
+                <div class="issue">{{ statusData.config.issueBadge }}</div>
+                <div class="price">{{ statusData.config.priceTag }}</div>
+              </div>
+              <div
+                class="draggable cover-masthead"
+                :class="{ selected: selectedId === 'cover_masthead' }"
+                :style="getBoxInlineStyle('cover_masthead')"
+                @pointerdown="startDragElement('cover_masthead', 'cover', undefined, $event)"
+              >
+                <span class="issue-badge">{{ statusData.config.issueBadge }}</span>
+                <h1 class="series-title">{{ statusData.config.seriesTitle }}</h1>
+                <div class="volume-subtitle">{{ statusData.plan?.volumeTitle }}</div>
+              </div>
+              <div
+                class="draggable cover-poem-ribbon"
+                :class="{ selected: selectedId === `p${page.pageNumber}_poem` }"
+                :style="getBoxInlineStyle(`p${page.pageNumber}_poem`)"
+                @pointerdown="startDragElement(`p${page.pageNumber}_poem`, 'poem', undefined, $event)"
+              >
+                <span>{{ getElStyle(`p${page.pageNumber}_poem`).html ?? `${page.shahnamehPoem.hemistich1} ❖ ${page.shahnamehPoem.hemistich2}` }}</span>
+              </div>
+            </template>
+
+            <!-- STORY PAGES -->
+            <template v-else>
+              <main class="comic-canvas">
+                <div :class="`layout-${getPageLayout(page).replace(/_/g, '-')}`">
+                  <div
+                    v-for="(panel, pIdx) in page.panels"
+                    :key="panel.fileName"
+                    class="panel-slot"
+                    :class="
+                      getPageLayout(page) === 'bleed_merge'
+                        ? pIdx === 0 ? 'bleed-top' : 'bleed-bottom'
+                        : getPageLayout(page) === 'cinematic_inset'
+                          ? pIdx === 0 ? 'inset-bg' : pIdx === 1 ? 'inset-overlay' : 'inset-bottom'
+                          : getPageLayout(page) === 'diagonal_action'
+                            ? `diag-${pIdx + 1}`
+                            : getPageLayout(page) === 'grid_quad'
+                              ? 'quad-cell'
+                              : getPageLayout(page) === 'manga_five'
+                                ? pIdx === 0 ? 'manga-banner' : 'manga-cell'
+                                : pIdx === 0 ? 'asym-tall' : pIdx === 1 ? 'asym-top' : 'asym-bottom'
+                    "
+                  >
+                    <div
+                      class="panel-media-wrap"
+                      :class="{ 'pan-active': panPanelId === `p${page.pageNumber}_${panel.panelIndex}` }"
+                      @pointerdown="startPanPanel(`p${page.pageNumber}_${panel.panelIndex}`, $event)"
+                    >
+                      <img
+                        v-if="statusData.status.generatedPanels.includes(panel.fileName)"
+                        :src="`/media/panels/${panel.fileName}`"
+                        class="panel-img"
+                        :style="getPanelImgStyle(`p${page.pageNumber}_${panel.panelIndex}`)"
+                        draggable="false"
+                      />
+                      <div v-else class="panel-placeholder">
+                        <span>{{ panel.fileName }}</span>
+                        <small>{{ panel.aspectRatio }}</small>
+                      </div>
+                    </div>
+
+                    <!-- Panel Quick Add Bar -->
+                    <div v-if="mode === 'editor'" class="panel-add-bar">
+                      <button class="mini-btn" @click="addElementToPanel(`p${page.pageNumber}_${panel.panelIndex}`, 'bubble')"><Plus :size="11" /> حباب</button>
+                      <button class="mini-btn" @click="addElementToPanel(`p${page.pageNumber}_${panel.panelIndex}`, 'narration')"><Plus :size="11" /> راوی</button>
+                      <button class="mini-btn" @click="addElementToPanel(`p${page.pageNumber}_${panel.panelIndex}`, 'sfx')"><Plus :size="11" /> افکت</button>
+                      <button class="mini-btn" :class="{ active: panPanelId === `p${page.pageNumber}_${panel.panelIndex}` }" @click="panPanelId = panPanelId === `p${page.pageNumber}_${panel.panelIndex}` ? null : `p${page.pageNumber}_${panel.panelIndex}`"><Crop :size="11" /></button>
+                      <button class="mini-btn" @click="cyclePanelZoom(`p${page.pageNumber}_${panel.panelIndex}`)"><ZoomIn :size="11" /></button>
+                      <button class="mini-btn" @click="cyclePanelFilter(`p${page.pageNumber}_${panel.panelIndex}`)"><Sparkles :size="11" /></button>
+                      <button class="mini-btn" @click="resetPanelImage(`p${page.pageNumber}_${panel.panelIndex}`)"><RotateCcw :size="11" /></button>
+                    </div>
+
+                    <!-- Narration Box -->
+                    <div
+                      v-if="panel.narrationBox"
+                      class="draggable narration-box"
+                      :class="{ selected: selectedId === `p${page.pageNumber}_n${panel.panelIndex}` }"
+                      :style="getBoxInlineStyle(`p${page.pageNumber}_n${panel.panelIndex}`)"
+                      @pointerdown="startDragElement(`p${page.pageNumber}_n${panel.panelIndex}`, 'narration', `p${page.pageNumber}_${panel.panelIndex}`, $event)"
+                      @dblclick.stop="editingId = `p${page.pageNumber}_n${panel.panelIndex}`"
+                    >
+                      <div
+                        class="editable"
+                        :contenteditable="editingId === `p${page.pageNumber}_n${panel.panelIndex}`"
+                        @blur="editingId = null; updateElStyle(`p${page.pageNumber}_n${panel.panelIndex}`, { html: ($event.target as HTMLElement).textContent || '' })"
+                      >
+                        {{ getElStyle(`p${page.pageNumber}_n${panel.panelIndex}`).html ?? panel.narrationBox }}
+                      </div>
+                    </div>
+
+                    <!-- Speech Bubbles -->
+                    <div
+                      v-for="(b, bIdx) in panel.speechBubbles"
+                      :key="bIdx"
+                      class="draggable bubble"
+                      :class="[
+                        `bubble-${getElStyle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`).bubbleType || b.type}`,
+                        `pos-${b.position}`,
+                        { selected: selectedId === `p${page.pageNumber}_b${panel.panelIndex}_${bIdx}` },
+                      ]"
+                      :style="getBoxInlineStyle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`)"
+                      @pointerdown="startDragElement(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, 'bubble', `p${page.pageNumber}_${panel.panelIndex}`, $event)"
+                      @dblclick.stop="editingId = `p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`"
+                    >
+                      <svg class="bubble-tail-svg" aria-hidden="true">
+                        <template v-for="svgInfo in [getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection)]" :key="1">
+                          <rect v-if="svgInfo.isShout" x="4" y="5" width="100%" height="100%" rx="10" :fill="svgInfo.shadowColor" />
+                          <ellipse v-else cx="50%" cy="50%" rx="50%" ry="50%" transform="translate(4, 5)" :fill="svgInfo.shadowColor" />
+                          <polygon v-if="svgInfo.hasTail && !svgInfo.isThought" :points="svgInfo.shadowPts" :fill="svgInfo.shadowColor" />
+
+                          <rect v-if="svgInfo.isShout" x="0" y="0" width="100%" height="100%" rx="10" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" />
+                          <ellipse v-else cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" :stroke-dasharray="svgInfo.isWhisper ? '5 4' : undefined" />
+                          <polygon v-if="svgInfo.hasTail && !svgInfo.isThought" :points="svgInfo.tailPts" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" stroke-linejoin="round" />
+
+                          <rect v-if="svgInfo.isShout" x="0" y="0" width="100%" height="100%" rx="10" :fill="svgInfo.fill" />
+                          <ellipse v-else cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.fill" />
+                          <polygon v-if="svgInfo.hasTail && !svgInfo.isThought" :points="svgInfo.tailPts" :fill="svgInfo.fill" />
+
+                          <template v-if="svgInfo.hasTail && svgInfo.isThought">
+                            <circle :cx="svgInfo.c1x" :cy="svgInfo.c1y" r="6" :fill="svgInfo.fill" stroke="#111" stroke-width="2.5" />
+                            <circle :cx="svgInfo.c2x" :cy="svgInfo.c2y" r="4" :fill="svgInfo.fill" stroke="#111" stroke-width="2" />
+                          </template>
+                        </template>
+                      </svg>
+                      <template v-if="getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection).hasTail">
+                        <div
+                          class="tail-handle tail-handle-base"
+                          :style="{
+                            left: `${getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection).bx}px`,
+                            top: `${getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection).by}px`,
+                          }"
+                          @pointerdown="startDragTailHandle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, 'base', $event)"
+                        />
+                        <div
+                          class="tail-handle tail-handle-tip"
+                          :style="{
+                            left: `${getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection).tx}px`,
+                            top: `${getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection).ty}px`,
+                          }"
+                          @pointerdown="startDragTailHandle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, 'tip', $event)"
+                        />
+                      </template>
+                      <div
+                        class="editable"
+                        :contenteditable="editingId === `p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`"
+                        @blur="editingId = null; updateElStyle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, { html: ($event.target as HTMLElement).textContent || '' })"
+                      >
+                        {{ getElStyle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`).html ?? b.text }}
+                      </div>
+                    </div>
+
+                    <!-- Custom Added Elements -->
+                    <div
+                      v-for="item in editorState.added[`p${page.pageNumber}_${panel.panelIndex}`] || []"
+                      :key="item.id"
+                      class="draggable"
+                      :class="[
+                        item.kind === 'bubble' ? `bubble bubble-${getElStyle(item.id).bubbleType || 'speech'} pos-top-right` : item.kind === 'narration' ? 'narration-box' : 'sfx-text',
+                        { selected: selectedId === item.id },
+                      ]"
+                      :style="getBoxInlineStyle(item.id)"
+                      @pointerdown="startDragElement(item.id, item.kind, `p${page.pageNumber}_${panel.panelIndex}`, $event)"
+                      @dblclick.stop="editingId = item.id"
+                    >
+                      <svg v-if="item.kind === 'bubble'" class="bubble-tail-svg" aria-hidden="true">
+                        <template v-for="svgInfo in [getBubbleSvgParts(item.id, 'speech', 'right')]" :key="1">
+                          <ellipse cx="50%" cy="50%" rx="50%" ry="50%" transform="translate(4,5)" :fill="svgInfo.shadowColor" />
+                          <polygon v-if="svgInfo.hasTail" :points="svgInfo.shadowPts" :fill="svgInfo.shadowColor" />
+                          <ellipse cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" />
+                          <polygon v-if="svgInfo.hasTail" :points="svgInfo.tailPts" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" stroke-linejoin="round" />
+                          <ellipse cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.fill" />
+                          <polygon v-if="svgInfo.hasTail" :points="svgInfo.tailPts" :fill="svgInfo.fill" />
+                        </template>
+                      </svg>
+                      <template v-if="item.kind === 'bubble' && getBubbleSvgParts(item.id, 'speech', 'right').hasTail">
+                        <div
+                          class="tail-handle tail-handle-base"
+                          :style="{ left: `${getBubbleSvgParts(item.id, 'speech', 'right').bx}px`, top: `${getBubbleSvgParts(item.id, 'speech', 'right').by}px` }"
+                          @pointerdown="startDragTailHandle(item.id, 'base', $event)"
+                        />
+                        <div
+                          class="tail-handle tail-handle-tip"
+                          :style="{ left: `${getBubbleSvgParts(item.id, 'speech', 'right').tx}px`, top: `${getBubbleSvgParts(item.id, 'speech', 'right').ty}px` }"
+                          @pointerdown="startDragTailHandle(item.id, 'tip', $event)"
+                        />
+                      </template>
+                      <div
+                        class="editable"
+                        :contenteditable="editingId === item.id"
+                        @blur="editingId = null; updateElStyle(item.id, { html: ($event.target as HTMLElement).textContent || '' })"
+                      >
+                        {{ getElStyle(item.id).html ?? item.text }}
+                      </div>
+                    </div>
+
+                    <!-- SFX -->
+                    <div
+                      v-if="panel.sfx"
+                      class="draggable sfx-text"
+                      :class="{ selected: selectedId === `p${page.pageNumber}_sfx${panel.panelIndex}` }"
+                      :style="getBoxInlineStyle(`p${page.pageNumber}_sfx${panel.panelIndex}`)"
+                      @pointerdown="startDragElement(`p${page.pageNumber}_sfx${panel.panelIndex}`, 'sfx', `p${page.pageNumber}_${panel.panelIndex}`, $event)"
+                      @dblclick.stop="editingId = `p${page.pageNumber}_sfx${panel.panelIndex}`"
+                    >
+                      <div
+                        class="editable"
+                        :contenteditable="editingId === `p${page.pageNumber}_sfx${panel.panelIndex}`"
+                        @blur="editingId = null; updateElStyle(`p${page.pageNumber}_sfx${panel.panelIndex}`, { html: ($event.target as HTMLElement).textContent || '' })"
+                      >
+                        {{ getElStyle(`p${page.pageNumber}_sfx${panel.panelIndex}`).html ?? panel.sfx }}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Floating Poem Scroll -->
+                <div
+                  class="draggable poem-scroll"
+                  :class="{ selected: selectedId === `p${page.pageNumber}_poem` }"
+                  :style="getBoxInlineStyle(`p${page.pageNumber}_poem`)"
+                  @pointerdown="startDragElement(`p${page.pageNumber}_poem`, 'poem', undefined, $event)"
+                  @dblclick.stop="editingId = `p${page.pageNumber}_poem`"
+                >
+                  <div
+                    class="editable"
+                    :contenteditable="editingId === `p${page.pageNumber}_poem`"
+                    @blur="editingId = null; updateElStyle(`p${page.pageNumber}_poem`, { html: ($event.target as HTMLElement).textContent || '' })"
+                  >
+                    {{ getElStyle(`p${page.pageNumber}_poem`).html ?? `${page.shahnamehPoem.hemistich1} ❖ ${page.shahnamehPoem.hemistich2}` }}
+                  </div>
+                </div>
+
+                <!-- Alternating RTL Page Badge (excluded on cover and back-cover) -->
+                <span
+                  v-if="page.sourceFile !== '99-back-cover.md'"
+                  class="page-badge draggable editable"
+                  :class="[
+                    getStoryPageNumber(page.pageNumber) % 2 === 0 ? 'page-even' : 'page-odd',
+                    { selected: selectedId === `p${page.pageNumber}_badge` },
+                  ]"
+                  :style="getBoxInlineStyle(`p${page.pageNumber}_badge`)"
+                  :contenteditable="editingId === `p${page.pageNumber}_badge`"
+                  @pointerdown="startDragElement(`p${page.pageNumber}_badge`, 'badge', undefined, $event)"
+                  @dblclick.stop="editingId = `p${page.pageNumber}_badge`"
+                  @blur="onBadgeEditBlur(page.pageNumber, $event)"
+                >
+                  {{ getStoryPageNumber(page.pageNumber).toLocaleString("fa-IR") }}
+                </span>
+              </main>
+            </template>
+          </section>
+        </div>
+
+        <div v-if="viewMode === 'single' && pages.length" class="ve-pager">
+          <button class="ve-btn" :disabled="activePageIdx <= 0" @click="activePageIdx--">
+            <ChevronRight :size="15" /> قبلی
+          </button>
+          <span>{{ activePageIdx + 1 }} / {{ pages.length }}</span>
+          <button class="ve-btn" :disabled="activePageIdx >= pages.length - 1" @click="activePageIdx++">
+            بعدی <ChevronLeft :size="15" />
+          </button>
+        </div>
+      </main>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.vue-editor-shell { display: flex; flex-direction: column; height: calc(100vh - 80px); background: #07080d; border-radius: 14px; border: 1px solid rgba(255,255,255,0.08); overflow: hidden; }
+.ve-topbar { height: 50px; background: rgba(13, 15, 22, 0.95); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 0 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ve-group { display: flex; align-items: center; gap: 8px; }
+.ve-seg { display: inline-flex; background: #121520; border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 2px; gap: 2px; }
+.ve-seg-btn { background: transparent; color: #94a3b8; border: none; padding: 4px 10px; border-radius: 6px; font-size: 11.5px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; font-family: inherit; }
+.ve-seg-btn.active { background: #6366f1; color: #fff; }
+.ve-btn { background: #181b28; color: #f8fafc; border: 1px solid rgba(255,255,255,0.1); padding: 5px 10px; border-radius: 7px; font-size: 11.5px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px; font-family: inherit; }
+.ve-btn:hover:not(:disabled) { border-color: rgba(255,255,255,0.25); }
+.ve-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.ve-btn.primary { background: linear-gradient(135deg, #6366f1, #4f46e5); border-color: transparent; }
+.ve-btn.danger { color: #f87171; border-color: rgba(248,113,113,0.3); }
+.ve-btn.active { border-color: #6366f1; color: #a5b4fc; }
+.ve-select { background: #181b28; color: #f8fafc; border: 1px solid rgba(255,255,255,0.1); padding: 5px 8px; border-radius: 7px; font-size: 11.5px; font-family: inherit; }
+.ve-textarea { width: 100%; min-height: 68px; background: #11131c; color: #f8fafc; border: 1px solid rgba(255,255,255,0.1); border-radius: 7px; padding: 7px; font-family: inherit; font-size: 12px; resize: vertical; }
+.ve-workspace { display: flex; flex: 1; overflow: hidden; }
+.ve-rail { width: 272px; background: rgba(13, 15, 22, 0.96); border-right: 1px solid rgba(255,255,255,0.08); padding: 12px; overflow-y: auto; }
+.ve-rail-stack { display: flex; flex-direction: column; gap: 10px; }
+.ve-card { background: rgba(255,255,255,0.025); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.ve-card-title { font-size: 11px; font-weight: 700; color: #cbd5e1; display: flex; align-items: center; gap: 6px; }
+.ve-page-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+.ve-chip { background: #181b28; color: #94a3b8; border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 4px; font-size: 11px; cursor: pointer; font-family: inherit; }
+.ve-chip.active { background: rgba(99,102,241,0.22); color: #a5b4fc; border-color: #6366f1; }
+.ve-row { display: flex; gap: 5px; align-items: center; }
+.flex1 { flex: 1; }
+.ve-swatches { display: flex; gap: 7px; align-items: center; }
+.ve-swatch { width: 20px; height: 20px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.25); cursor: pointer; }
+.ve-help { font-size: 11px; line-height: 1.75; color: #94a3b8; }
+
+.ve-canvas-wrap { flex: 1; overflow: auto; padding: 24px; display: flex; flex-direction: column; align-items: center; position: relative; }
+.ve-stage { display: flex; flex-direction: column; align-items: center; gap: 32px; }
+.ve-stage.view-spread { display: grid; grid-template-columns: repeat(2, 794px); gap: 20px; }
+.ve-pager { position: sticky; bottom: 10px; margin-top: 16px; background: rgba(13,15,22,0.92); border: 1px solid rgba(255,255,255,0.12); padding: 6px 14px; border-radius: 999px; display: flex; align-items: center; gap: 12px; font-size: 12px; z-index: 80; }
+
+/* Comic Page Styles */
+.comic-page { position: relative; width: 794px; height: 1123px; background: #f8f5ec; padding: 16px; box-shadow: 0 24px 64px rgba(0,0,0,0.85); overflow: hidden; flex-shrink: 0; }
+.ve-canvas-wrap.guides .comic-page::after { content: ""; position: absolute; inset: 28px; border: 1px dashed rgba(99,102,241,0.6); pointer-events: none; z-index: 90; }
+.cover-page { padding: 0; background: #09090b; }
+.cover-art, .comic-canvas { width: 100%; height: 100%; position: relative; }
+.panel-slot { position: relative; overflow: visible; background: #18181b; }
+.panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; }
+.panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
+.panel-img { width: 100%; height: 100%; object-fit: cover; display: block; user-select: none; }
+.panel-placeholder { width: 100%; height: 100%; background: #1e222b; color: #9ca3af; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: monospace; font-size: 12px; }
+
+.panel-add-bar { display: none; position: absolute; top: 8px; left: 8px; z-index: 45; background: rgba(12,14,20,0.9); border: 1px solid rgba(255,255,255,0.15); border-radius: 7px; padding: 3px; gap: 3px; }
+.ve-canvas-wrap.edit-on .panel-slot:hover .panel-add-bar { display: flex; }
+.mini-btn { background: transparent; color: #e2e8f0; border: none; border-radius: 4px; padding: 3px 6px; font-size: 10.5px; cursor: pointer; display: inline-flex; align-items: center; gap: 3px; font-family: inherit; }
+.mini-btn:hover, .mini-btn.active { background: rgba(99,102,241,0.35); color: #fff; }
+
+.layout-bleed-merge { position: relative; width: 100%; height: 100%; border: 4px solid #111; overflow: hidden; }
+.bleed-top { position: absolute; top: 0; left: 0; right: 0; height: 57%; z-index: 2; }
+.bleed-bottom { position: absolute; bottom: 0; left: 0; right: 0; height: 57%; z-index: 1; }
+.layout-cinematic-inset { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 67% 31%; gap: 2%; }
+.inset-bg, .inset-bottom { border: 4px solid #111; }
+.inset-overlay { position: absolute; top: 43%; left: 26px; width: 240px; height: 240px; border: 5px solid #111; outline: 4px solid #f8f5ec; box-shadow: 0 12px 28px rgba(0,0,0,0.8); z-index: 15; transform: rotate(-2deg); }
+.layout-diagonal-action { position: relative; width: 100%; height: 100%; background: #111; border: 4px solid #111; }
+.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 39%; z-index: 3; }
+.diag-2 { position: absolute; top: 31%; left: 0; right: 0; height: 40%; z-index: 2; }
+.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 39%; z-index: 1; }
+.layout-asymmetric-story { width: 100%; height: 100%; display: grid; grid-template-columns: 44% 54%; grid-template-rows: 49% 49%; gap: 2%; }
+.asym-tall { grid-row: 1 / 3; border: 4px solid #111; }
+.asym-top, .asym-bottom { border: 4px solid #111; }
+.layout-grid-quad { width: 100%; height: 100%; display: grid; grid-template-columns: 49% 49%; grid-template-rows: 49% 49%; gap: 2%; }
+.quad-cell { border: 4px solid #111; }
+.layout-manga-five { width: 100%; height: 100%; display: grid; grid-template-columns: 49% 49%; grid-template-rows: 30% 34% 32%; gap: 2%; }
+.manga-banner { grid-column: 1 / 3; border: 4px solid #111; }
+.manga-cell { border: 4px solid #111; }
+
+.cover-corner-box { position: absolute; top: 20px; right: 20px; z-index: 25; width: 82px; background: #fef08a; border: 3px solid #111; box-shadow: 4px 4px 0 #111; text-align: center; color: #111; padding: 6px 4px; }
+.cover-corner-box .pub { font-size: 10px; font-weight: 900; border-bottom: 2px solid #111; padding-bottom: 3px; }
+.cover-corner-box .issue { font-size: 15px; font-weight: 900; color: #b91c1c; padding: 4px 0; }
+.cover-corner-box .price { font-size: 9.5px; font-weight: 700; border-top: 2px solid #111; padding-top: 3px; }
+.cover-masthead { position: absolute; top: 24px; left: 50%; transform: translateX(-50%); text-align: center; z-index: 20; width: 78%; }
+.issue-badge { display: inline-block; background: #b91c1c; color: #fef08a; border: 3px solid #111; padding: 3px 16px; font-weight: 900; font-size: 14px; box-shadow: 3px 3px 0 #111; margin-bottom: 4px; }
+.series-title { font-family: 'Lalezar', cursive; font-size: 96px; line-height: 0.92; color: #fbbf24; -webkit-text-stroke: 3px #1a0f08; text-shadow: 0 6px 0 #1a0f08; }
+.volume-subtitle { display: inline-block; margin-top: 6px; background: rgba(20,12,8,0.9); color: #f8e4a8; border: 2px solid #d4af37; padding: 6px 22px; font-weight: 700; font-size: 18px; }
+.cover-poem-ribbon { position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, rgba(28,16,8,0.95), rgba(54,30,14,0.95)); border: 2px solid #d4af37; color: #fde68a; padding: 10px 26px; font-family: 'Amiri', serif; font-size: 21px; white-space: nowrap; z-index: 20; }
+
+.draggable { user-select: none; z-index: 30; }
+.ve-canvas-wrap.edit-on .draggable { cursor: grab; }
+.ve-canvas-wrap.edit-on .draggable.selected { outline: 2px solid #6366f1; outline-offset: 3px; }
+.editable[contenteditable="true"] { outline: 2px solid #6366f1 !important; cursor: text !important; user-select: text !important; }
+
+.narration-box { position: absolute; top: 12px; right: 12px; max-width: 260px; background: linear-gradient(180deg, #fef9c3, #fde68a); border: 3px solid #111; box-shadow: 4px 4px 0 #111; padding: 7px 12px; font-size: 13px; line-height: 1.65; font-weight: 700; color: #111; }
+.bubble { position: absolute; max-width: 230px; min-width: 105px; padding: 13px 18px; text-align: center; font-size: 13px; line-height: 1.55; font-weight: 700; color: #111; }
+.bubble .editable { position: relative; z-index: 4; }
+.bubble-tail-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; }
+.tail-handle { display: none; position: absolute; width: 13px; height: 13px; border-radius: 50%; border: 2px solid #fff; z-index: 70; transform: translate(-50%, -50%); cursor: crosshair; box-shadow: 0 2px 6px rgba(0,0,0,0.7); }
+.tail-handle-base { background: #6366f1; }
+.tail-handle-tip { background: #f59e0b; }
+.ve-canvas-wrap.edit-on .bubble:hover .tail-handle, .ve-canvas-wrap.edit-on .bubble.selected .tail-handle { display: block; }
+.pos-top-right { top: 14px; right: 16px; }
+.pos-top-left { top: 14px; left: 16px; }
+.pos-bottom-right { bottom: 24px; right: 16px; }
+.pos-bottom-left { bottom: 24px; left: 16px; }
+
+.sfx-text { position: absolute; bottom: 28px; left: 26px; font-family: 'Lalezar', cursive; font-size: 46px; color: #ef4444; -webkit-text-stroke: 2px #111; text-shadow: 4px 4px 0 #fbbf24, 6px 6px 0 #111; transform: rotate(-10deg); }
+.poem-scroll { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, rgba(28,17,9,0.95), rgba(52,31,16,0.95)); border: 2px solid #d4af37; padding: 6px 20px; color: #fde68a; font-family: 'Amiri', serif; font-size: 18px; white-space: nowrap; z-index: 40; }
+.page-badge { position: absolute; bottom: 12px; z-index: 40; background: linear-gradient(135deg, #1c1209, #2f1e0e); color: #fde68a; border: 2px solid #d4af37; border-radius: 999px; min-width: 30px; height: 26px; padding: 0 9px; display: inline-flex; align-items: center; justify-content: center; font-family: 'Amiri', serif; font-size: 14px; font-weight: 700; }
+.page-badge.page-even { right: 16px; left: auto; }
+.page-badge.page-odd { left: 16px; right: auto; }
+</style>

@@ -89,7 +89,7 @@ export function renderPageHtml(
 ): string {
   const p = page.panels;
 
-  if (page.layoutType === "splash_cover" && p[0]) {
+  if ((page.layoutType === "splash_cover" || page.sourceFile === "99-back-cover.md") && p[0]) {
     return `
     <section class="comic-page cover-page">
       <div class="cover-art">

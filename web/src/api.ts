@@ -48,4 +48,10 @@ export const api = {
       method: "POST",
       body: JSON.stringify(payload),
     }),
+  getEditorState: () => request<{ editorState: any }>("/api/editor/state"),
+  saveEditorState: (payload: any) =>
+    request<{ ok: boolean; layoutPath: string }>("/api/editor/save", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
 };

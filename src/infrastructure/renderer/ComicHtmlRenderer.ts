@@ -13,24 +13,38 @@ export class ComicHtmlRenderer implements IBookRenderer {
     bookVolumes?: { volumes: VolumeMetadata[]; activeVolumeSlug: string },
   ): string {
     let storyCounter = 0;
+    const isSpecialCover = (p: { layoutType: string; sourceFile?: string }) =>
+      p.layoutType === "splash_cover" || p.sourceFile === "99-back-cover.md";
+
     const pagesHtml = plan.pages
       .map((page) => {
-        if (page.layoutType !== "splash_cover") storyCounter++;
+        if (!isSpecialCover(page)) storyCounter++;
         return renderPageHtml(page, plan.volumeTitle, config, panelExistsFn, storyCounter);
       })
       .join("\n");
 
+    let navCounter = 0;
     const pageOptions = plan.pages
       .map((p, idx) => {
         const label =
-          p.layoutType === "splash_cover" ? "جلد" : `صفحه ${idx.toLocaleString("fa-IR")}`;
+          p.layoutType === "splash_cover"
+            ? "جلد"
+            : p.sourceFile === "99-back-cover.md"
+              ? "انتها"
+              : `صفحه ${(++navCounter).toLocaleString("fa-IR")}`;
         return `<option value="${idx}">${label}</option>`;
       })
       .join("");
 
+    let pillCounter = 0;
     const pageGridPills = plan.pages
       .map((p, idx) => {
-        const label = p.layoutType === "splash_cover" ? "جلد" : idx.toLocaleString("fa-IR");
+        const label =
+          p.layoutType === "splash_cover"
+            ? "جلد"
+            : p.sourceFile === "99-back-cover.md"
+              ? "انتها"
+              : (++pillCounter).toLocaleString("fa-IR");
         return `<button class="chip-btn" onclick="jumpToPage(${idx})">${label}</button>`;
       })
       .join("");
