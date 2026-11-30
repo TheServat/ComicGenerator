@@ -1,3 +1,4 @@
+import * as fs from "fs";
 import * as path from "path";
 import { PdfTrimSize } from "../../domain/comic/pdfFormats";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
@@ -17,11 +18,13 @@ export class ExportPdfUseCase {
     const { outputDir } = this.repo.getPaths();
     const baseName = path.basename(config.outputHtmlName, path.extname(config.outputHtmlName));
     const pdfPath = path.join(outputDir, `${baseName}-${trimSize.key}.pdf`);
+    const layoutJsonPath = path.join(outputDir, "comic-layout.json");
 
     return this.pdfExporter.exportToPdf({
       htmlPath,
       pdfPath,
       trimSize,
+      layoutStatePath: fs.existsSync(layoutJsonPath) ? layoutJsonPath : undefined,
     });
   }
 }

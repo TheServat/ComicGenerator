@@ -1,23 +1,31 @@
 export function buildEditorScript(storageKey: string): string {
   return `
 const STORAGE_KEY = ${JSON.stringify(storageKey)};
+const UNDO_KEY = STORAGE_KEY + '_undo';
+const REDO_KEY = STORAGE_KEY + '_redo';
 let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"elements":{},"added":{},"images":{}}');
 if (!state.elements) state = { elements: state, added: {}, images: {} };
 if (!state.added) state.added = {};
 if (!state.images) state.images = {};
 
-const undoStack = [];
-const redoStack = [];
+const undoStack = JSON.parse(sessionStorage.getItem(UNDO_KEY) || '[]');
+const redoStack = JSON.parse(sessionStorage.getItem(REDO_KEY) || '[]');
 let selectedEl = null;
 let currentMode = 'editor';
 let viewLayout = 'scroll';
 let currentPageIdx = 0;
 let zoomLevel = 1;
 
-function pushUndo() {
-  undoStack.push(JSON.stringify(state));
+function syncHistoryStorage() {
+  sessionStorage.setItem(UNDO_KEY, JSON.stringify(undoStack));
+  sessionStorage.setItem(REDO_KEY, JSON.stringify(redoStack));
+}
+
+function pushUndo(snapshot) {
+  undoStack.push(snapshot || JSON.stringify(state));
   if (undoStack.length > 40) undoStack.shift();
   redoStack.length = 0;
+  syncHistoryStorage();
 }
 
 function saveState() {
@@ -28,6 +36,7 @@ function undo() {
   if (!undoStack.length) return;
   redoStack.push(JSON.stringify(state));
   state = JSON.parse(undoStack.pop());
+  syncHistoryStorage();
   saveState();
   location.reload();
 }
@@ -36,6 +45,7 @@ function redo() {
   if (!redoStack.length) return;
   undoStack.push(JSON.stringify(state));
   state = JSON.parse(redoStack.pop());
+  syncHistoryStorage();
   saveState();
   location.reload();
 }
@@ -306,13 +316,14 @@ function initBubbleTail(el) {
     el.appendChild(tipHandle);
 
     const bindHandle = (handle, keyX, keyY, dataX, dataY) => {
-      let active = false, sx = 0, sy = 0, ix = 0, iy = 0;
+      let active = false, sx = 0, sy = 0, ix = 0, iy = 0, preSnap = '';
       handle.addEventListener('pointerdown', (e) => {
         if (currentMode !== 'editor') return;
         e.stopPropagation();
         e.preventDefault();
         selectElement(el);
         active = true;
+        preSnap = JSON.stringify(state);
         sx = e.clientX; sy = e.clientY;
         ix = parseFloat(el.dataset[dataX] || '0');
         iy = parseFloat(el.dataset[dataY] || '0');
@@ -331,7 +342,7 @@ function initBubbleTail(el) {
       handle.addEventListener('pointerup', () => {
         if (!active) return;
         active = false;
-        pushUndo();
+        pushUndo(preSnap);
         saveState();
       });
     };
@@ -636,11 +647,12 @@ function togglePanelPan(panelId) {
   if (wrap.dataset.panBound) return;
   wrap.dataset.panBound = '1';
 
-  let panning = false, sx = 0, sy = 0, ipx = 0, ipy = 0;
+  let panning = false, sx = 0, sy = 0, ipx = 0, ipy = 0, prePanSnap = '';
   wrap.addEventListener('pointerdown', (e) => {
     if (!wrap.classList.contains('pan-active')) return;
     e.stopPropagation();
     panning = true;
+    prePanSnap = JSON.stringify(state);
     sx = e.clientX; sy = e.clientY;
     const cfg = state.images[panelId] || {};
     ipx = cfg.px || 0; ipy = cfg.py || 0;
@@ -656,7 +668,7 @@ function togglePanelPan(panelId) {
   wrap.addEventListener('pointerup', () => {
     if (!panning) return;
     panning = false;
-    pushUndo();
+    pushUndo(prePanSnap);
     saveState();
   });
 }
@@ -671,10 +683,11 @@ function cyclePanelZoom(panelId) {
 }
 
 function exportProjectJson() {
-  const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+  const payload = { storageKey: STORAGE_KEY, state };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'comic-layout-backup.json';
+  a.download = 'comic-layout.json';
   a.click();
 }
 
@@ -689,7 +702,9 @@ function importProjectJson() {
     reader.onload = (ev) => {
       try {
         const parsed = JSON.parse(ev.target.result);
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(parsed));
+        const targetState = parsed.state || parsed;
+        pushUndo();
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(targetState));
         location.reload();
       } catch {
         alert('فایل JSON معتبر نیست.');

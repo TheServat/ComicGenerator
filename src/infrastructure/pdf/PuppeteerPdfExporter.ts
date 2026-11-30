@@ -24,6 +24,7 @@ export class PuppeteerPdfExporter implements IPdfExporter {
     htmlPath: string;
     pdfPath: string;
     trimSize: PdfTrimSize;
+    layoutStatePath?: string;
   }): Promise<string> {
     const executablePath = findExecutablePath();
     const browser = await puppeteer.launch({
@@ -34,6 +35,18 @@ export class PuppeteerPdfExporter implements IPdfExporter {
 
     try {
       const page = await browser.newPage();
+
+      if (params.layoutStatePath && fs.existsSync(params.layoutStatePath)) {
+        const raw = JSON.parse(fs.readFileSync(params.layoutStatePath, "utf-8"));
+        const storageKey = raw.storageKey as string | undefined;
+        const statePayload = JSON.stringify(raw.state || raw);
+        if (storageKey) {
+          await page.evaluateOnNewDocument(
+            `(function(){ localStorage.setItem(${JSON.stringify(storageKey)}, ${JSON.stringify(statePayload)}); })();`,
+          );
+        }
+      }
+
       const fileUrl = pathToFileURL(path.resolve(params.htmlPath)).href;
       await page.goto(fileUrl, { waitUntil: "networkidle0", timeout: 60000 });
       await page.evaluate("document.fonts.ready");
