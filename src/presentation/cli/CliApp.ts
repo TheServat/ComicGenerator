@@ -3,9 +3,16 @@ import * as readline from "readline/promises";
 import { stdin as input, stdout as output } from "process";
 import { BuildComicBookUseCase } from "../../application/usecases/BuildComicBookUseCase";
 import { ExportFlowBundleUseCase } from "../../application/usecases/ExportFlowBundleUseCase";
+import { ExportPdfUseCase } from "../../application/usecases/ExportPdfUseCase";
 import { GenerateComicPlanUseCase } from "../../application/usecases/GenerateComicPlanUseCase";
 import { GeneratePanelsUseCase } from "../../application/usecases/GeneratePanelsUseCase";
 import { GetProjectStatusUseCase } from "../../application/usecases/GetProjectStatusUseCase";
+import {
+  createCustomTrim,
+  PdfTrimSize,
+  STANDARD_PDF_TRIMS,
+  StandardTrimKey,
+} from "../../domain/comic/pdfFormats";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
 import { ANSI, badge, color, drawBox } from "./ansi";
 
@@ -16,6 +23,7 @@ export interface CliDependencies {
   exportFlow: ExportFlowBundleUseCase;
   buildBook: BuildComicBookUseCase;
   generatePanels: GeneratePanelsUseCase;
+  exportPdf: ExportPdfUseCase;
 }
 
 export class CliApp {
@@ -69,9 +77,17 @@ export class CliApp {
         console.log(`Built comic book: ${htmlPath}`);
         break;
       }
+      case "--pdf": {
+        const sizeArg = (args[1] || "a4").toLowerCase();
+        const trim = this.resolveTrimFromArg(sizeArg);
+        console.log(`Exporting headless PDF (${trim.label})...`);
+        const pdfPath = await this.deps.exportPdf.execute(trim);
+        console.log(`Exported PDF: ${pdfPath}`);
+        break;
+      }
       default:
         console.log(
-          "Usage: tsx src/main.ts [--status | --plan | --force-plan | --export-flow | --generate-images | --build]",
+          "Usage: tsx src/main.ts [--status | --plan | --force-plan | --export-flow | --generate-images | --build | --pdf [a4|a5|b5|us_comic|roghi|vaziri|rahli|WxH]]",
         );
     }
   }
@@ -111,9 +127,10 @@ export class CliApp {
         console.log("  8. Open Comic Book in Browser");
         console.log("  9. Switch Active Book / Volume");
         console.log("  10. Create New Book or Add Volume");
+        console.log("  11. Export Headless PDF (Standard / Custom Size)");
         console.log("  0. Exit\n");
 
-        const choice = (await rl.question(color("  > Choice [0-10]: ", ANSI.cyan))).trim();
+        const choice = (await rl.question(color("  > Choice [0-11]: ", ANSI.cyan))).trim();
         console.log("");
 
         try {
@@ -163,6 +180,8 @@ export class CliApp {
             await this.switchBookOrVolume(rl);
           } else if (choice === "10") {
             await this.createBookOrVolume(rl);
+          } else if (choice === "11") {
+            await this.exportPdfInteractive(rl);
           } else {
             console.log(color("Invalid option.", ANSI.red));
           }
@@ -295,5 +314,44 @@ export class CliApp {
       });
       console.log(color(`✅ Created volume "${slug}" in "${bookSlug}" and switched to it!`, ANSI.green));
     }
+  }
+
+  private resolveTrimFromArg(arg: string): PdfTrimSize {
+    if (arg in STANDARD_PDF_TRIMS) {
+      return STANDARD_PDF_TRIMS[arg as StandardTrimKey];
+    }
+    const match = arg.match(/^(\d+(?:\.\d+)?)x(\d+(?:\.\d+)?)$/);
+    if (match) {
+      return createCustomTrim(parseFloat(match[1]), parseFloat(match[2]));
+    }
+    return STANDARD_PDF_TRIMS.a4;
+  }
+
+  private async exportPdfInteractive(rl: readline.Interface): Promise<void> {
+    const trims = Object.values(STANDARD_PDF_TRIMS);
+    console.log(color("Select PDF Trim Size (vector-scaled, zero quality loss):", ANSI.cyan));
+    trims.forEach((t, i) => {
+      console.log(`  ${i + 1}. ${t.label}`);
+    });
+    console.log(`  ${trims.length + 1}. Custom Size (mm)`);
+
+    const raw = (await rl.question(color(`  Choice [1-${trims.length + 1}]: `, ANSI.cyan))).trim();
+    const idx = Number(raw);
+    let selectedTrim: PdfTrimSize;
+
+    if (idx >= 1 && idx <= trims.length) {
+      selectedTrim = trims[idx - 1];
+    } else if (idx === trims.length + 1) {
+      const w = parseFloat((await rl.question("  Width in mm (e.g. 170): ")).trim());
+      const h = parseFloat((await rl.question("  Height in mm (e.g. 240): ")).trim());
+      selectedTrim = createCustomTrim(w, h);
+    } else {
+      console.log(color("Invalid selection.", ANSI.red));
+      return;
+    }
+
+    console.log(color(`\nRendering headless PDF (${selectedTrim.label})...`, ANSI.yellow));
+    const pdfPath = await this.deps.exportPdf.execute(selectedTrim);
+    console.log(color(`✅ Exported PDF: ${pdfPath}`, ANSI.green));
   }
 }
