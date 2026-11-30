@@ -2,7 +2,53 @@
 
 A Domain-Driven Design (DDD) platform for creating authentic, multi-panel comic books and graphic novels. Features a **Vue 3 + TypeScript Web Control Center & Interactive Comic Editor**, a **windowed `blessed` TUI**, Gemini storyboarding, direct image generation with automated Visual QA, **Google Flow** integration, and vector-scaled headless PDF export.
 
-> **Google Flow Tool:** [Universal Comic Studio on Google Flow](https://flow.google.com/shared/tool/1f18eb7a-8f8d-4481-8ea2-fd298b912085) (Icon: `flow/tool-icon.jpg`)
+---
+
+## Google Flow Tool
+
+> **[Universal Comic Studio on Google Flow](https://flow.google.com/shared/tool/1f18eb7a-8f8d-4481-8ea2-fd298b912085)**
+
+![Flow Tool Preview](flow/tool-preview.png)
+
+The Flow tool is a **React + TypeScript** app that connects directly to the Google Flow AI image-generation pipeline. Use it to:
+
+- Import `flow-bundle.json` exported from this project (run `npm run build` first).
+- Lock reference images for each character (Face 1:1 & Full-Body 3:4) so they appear consistently in every panel.
+- Configure Dynamic Art Direction, negative prompts, and global style anchors.
+- Batch-generate all comic panels with Automated Visual QA retries.
+- Export final panel images back into the project or download them as a ZIP.
+
+### Git Setup — Add the Tool to Your Flow Project
+
+The tool source lives in `flow/tool/` (React + TypeScript + Vite). After cloning this repo, the tool is ready to build and deploy:
+
+```bash
+# 1 — Clone the repo (first time only)
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+cd YOUR_REPO
+
+# 2 — Install root dependencies
+npm install
+
+# 3 — Build & install the Flow tool
+cd flow/tool
+npm install
+npm run build
+cd ../..
+
+# 4 — Generate a volume bundle for Flow
+npm run build          # builds flow-bundle.json + standalone HTML for active volume
+```
+
+> **Tip:** `flow/tool-icon.jpg` and `flow/tool-preview.png` are committed to the repo and used as the tool icon and preview image respectively in Google Flow's tool catalog.
+
+After making changes to the Flow tool source, commit and push:
+
+```bash
+git add flow/
+git commit -m "feat(flow): <describe your change>"
+git push
+```
 
 ---
 
@@ -27,6 +73,11 @@ A Domain-Driven Design (DDD) platform for creating authentic, multi-panel comic 
 ## Setup
 
 ```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+cd YOUR_REPO
+
+# Install dependencies
 npm install
 cd web && npm install && npm run build && cd ..
 ```
@@ -74,7 +125,55 @@ VS Code auto-formatting and ESLint fix-on-save are configured in `.vscode/settin
 
 پلتفرم تولید کتاب کمیک (Graphic Novel / Comic Book) مبتنی بر معماری **Domain-Driven Design (DDD)** شامل **پنل کنترل و ویرایشگر پیشرفته با Vue 3 + TypeScript**، رابط ترمینال پنجره‌ای (`blessed`)، سناریونویسی با Gemini، تولید مستقیم تصویر + Visual QA، خروجی سازگار با **Google Flow** و خروجی PDF بدون مرورگر (Headless).
 
-> **لینک ابزار در Google Flow:** [Universal Comic Studio](https://flow.google.com/shared/tool/1f18eb7a-8f8d-4481-8ea2-fd298b912085) (فایل آیکن: `flow/tool-icon.jpg`)
+---
+
+## ابزار Google Flow
+
+> **[Universal Comic Studio در Google Flow](https://flow.google.com/shared/tool/1f18eb7a-8f8d-4481-8ea2-fd298b912085)**
+
+![پیش‌نمایش ابزار Flow](flow/tool-preview.png)
+
+ابزار Flow یک اپلیکیشن **React + TypeScript** است که مستقیماً به پایپ‌لاین تولید تصویر Google Flow متصل می‌شود:
+
+- فایل `flow-bundle.json` را که از این پروژه خروجی گرفته‌اید (با `npm run build`) ایمپورت کنید.
+- تصاویر مرجع هر کاراکتر (چهره ۱:۱ و تمام‌قد ۳:۴) را قفل کنید تا در تمام پنل‌ها یکدست بمانند.
+- آرت دایرکشن پویا، پرامپت‌های منفی و رفرنس استایل سراسری تنظیم کنید.
+- همه پنل‌های کمیک را به صورت دسته‌ای با بازبینی خودکار Visual QA تولید کنید.
+- تصاویر نهایی را در پروژه ذخیره کنید یا به صورت ZIP دانلود کنید.
+
+### راهنمای Git — افزودن ابزار به پروژه Flow
+
+کد ابزار در پوشه `flow/tool/` قرار دارد (React + TypeScript + Vite). بعد از کلون کردن مخزن، ابزار آماده ساخت و استقرار است:
+
+```bash
+# ۱ — کلون مخزن (فقط دفعه اول)
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+cd YOUR_REPO
+
+# ۲ — نصب وابستگی‌های اصلی
+npm install
+
+# ۳ — ساخت و نصب ابزار Flow
+cd flow/tool
+npm install
+npm run build
+cd ../..
+
+# ۴ — تولید بسته جلد برای Flow
+npm run build   # می‌سازد flow-bundle.json و HTML مستقل برای جلد فعال
+```
+
+> **نکته:** فایل‌های `flow/tool-icon.jpg` و `flow/tool-preview.png` در مخزن git کامیت شده‌اند و به عنوان آیکن و تصویر پیش‌نمایش ابزار در کاتالوگ Flow استفاده می‌شوند.
+
+پس از ایجاد تغییر در کد ابزار Flow:
+
+```bash
+git add flow/
+git commit -m "feat(flow): <توضیح تغییر>"
+git push
+```
+
+---
 
 ## ویژگی‌های کلیدی
 
