@@ -93,6 +93,8 @@ export interface FlowBundleCharacter {
   name: string;
   description: string;
   referencePrompt: string;
+  portraitPrompt: string;
+  fullBodyPrompt: string;
 }
 
 export interface FlowBundlePanel {
