@@ -94,6 +94,8 @@ export interface StatusResponse {
     flowIngredientPrompt: string;
     fileName: string;
     exists: boolean;
+    portraitFileName: string;
+    portraitExists: boolean;
   }[];
   pdfFiles: string[];
   trims: PdfTrimSize[];

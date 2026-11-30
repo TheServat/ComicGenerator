@@ -1,4 +1,8 @@
-import { formatCharacterFileName } from "../../domain/comic/layouts";
+import { buildCharacterPrompts } from "../../domain/comic/characterPrompts";
+import {
+  formatCharacterFileName,
+  formatCharacterPortraitFileName,
+} from "../../domain/comic/layouts";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
 import { IImageGeneratorPort, ReferenceImage } from "../../domain/ports/IImageGeneratorPort";
 
@@ -18,26 +22,44 @@ export class GeneratePanelsUseCase {
     let failed = 0;
 
     for (const ch of plan.characterBible) {
-      const file = formatCharacterFileName(ch.name);
-      if (this.repo.characterImageExists(file)) {
-        this.onLog?.(`Character "${ch.name}" already exists (${file}), skipping.`);
-        continue;
-      }
+      const prompts = buildCharacterPrompts(ch);
+      const specs = [
+        {
+          kind: "portrait",
+          file: formatCharacterPortraitFileName(ch.name),
+          aspectRatio: "1:1" as const,
+          prompt: prompts.portraitPrompt,
+        },
+        {
+          kind: "full-body",
+          file: formatCharacterFileName(ch.name),
+          aspectRatio: "3:4" as const,
+          prompt: prompts.fullBodyPrompt,
+        },
+      ];
 
-      try {
-        this.onLog?.(`Generating character sheet: ${ch.name}...`);
-        const prompt = `${config.masterStyle}. ${ch.flowIngredientPrompt}`;
-        const res = await this.imageGen.generateImage({
-          prompt,
-          negativePrompt: config.negativePrompt,
-          aspectRatio: "3:4",
-        });
-        this.repo.saveCharacterImage(file, res.base64);
-        this.onLog?.(`Saved character sheet: output/characters/${file}`);
-        generated++;
-      } catch (err: any) {
-        this.onLog?.(`Failed character "${ch.name}": ${err.message}`);
-        failed++;
+      for (const spec of specs) {
+        if (this.repo.characterImageExists(spec.file)) {
+          this.onLog?.(
+            `Character "${ch.name}" (${spec.kind}) already exists (${spec.file}), skipping.`,
+          );
+          continue;
+        }
+
+        try {
+          this.onLog?.(`Generating character ${spec.kind}: ${ch.name}...`);
+          const res = await this.imageGen.generateImage({
+            prompt: `${config.masterStyle}. ${spec.prompt}`,
+            negativePrompt: config.negativePrompt,
+            aspectRatio: spec.aspectRatio,
+          });
+          this.repo.saveCharacterImage(spec.file, res.base64);
+          this.onLog?.(`Saved character ${spec.kind}: output/characters/${spec.file}`);
+          generated++;
+        } catch (err: any) {
+          this.onLog?.(`Failed character "${ch.name}" (${spec.kind}): ${err.message}`);
+          failed++;
+        }
       }
     }
 
@@ -70,9 +92,15 @@ export class GeneratePanelsUseCase {
 
         const references: ReferenceImage[] = [];
         for (const charName of panel.charactersToTag) {
-          const charImg = this.repo.loadCharacterImage(formatCharacterFileName(charName));
-          if (charImg) {
-            references.push({ ...charImg, label: charName });
+          const portraitImg = this.repo.loadCharacterImage(
+            formatCharacterPortraitFileName(charName),
+          );
+          if (portraitImg) {
+            references.push({ ...portraitImg, label: `${charName}_portrait` });
+          }
+          const fullBodyImg = this.repo.loadCharacterImage(formatCharacterFileName(charName));
+          if (fullBodyImg) {
+            references.push({ ...fullBodyImg, label: `${charName}_full_body` });
           }
         }
         if (panel.chainPreviousPanel && prevPanelFile) {

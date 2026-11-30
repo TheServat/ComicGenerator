@@ -71,3 +71,7 @@ export function formatCharacterFileName(name: string): string {
       .replace(/^_+|_+$/g, "") + ".png"
   );
 }
+
+export function formatCharacterPortraitFileName(name: string): string {
+  return formatCharacterFileName(name).replace(/\.png$/, "_portrait.png");
+}

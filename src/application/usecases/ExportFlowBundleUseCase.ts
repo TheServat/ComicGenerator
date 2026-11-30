@@ -1,3 +1,4 @@
+import { buildCharacterPrompts } from "../../domain/comic/characterPrompts";
 import { FlowBundle, MasterPlan } from "../../domain/comic/types";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
 
@@ -22,9 +23,7 @@ export class ExportFlowBundleUseCase {
         id: c.id || `char_${idx + 1}`,
         name: c.name,
         description: c.visualDescription,
-        referencePrompt: `Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. ${c.flowIngredientPrompt}`,
-        portraitPrompt: `Close-up front-facing head-and-shoulders character portrait on a clean neutral light-gray studio background, centered face, clear facial features, crisp comic ink linework, no text, no labels, no split screen. ${c.name}: ${c.visualDescription}`,
-        fullBodyPrompt: `Full-body standing character reference on a clean neutral light-gray studio background, entire figure visible from head to toe, front-facing heroic stance, full outfit and silhouette clearly visible, crisp comic ink linework, no text, no labels, no split screen. ${c.name}: ${c.visualDescription}`,
+        ...buildCharacterPrompts(c),
       })),
       panels: targetPlan.pages.flatMap((page) =>
         page.panels.map((panel) => ({

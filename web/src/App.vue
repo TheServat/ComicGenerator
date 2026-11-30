@@ -477,18 +477,32 @@ onMounted(refreshAll);
       <template v-if="activeTab === 'characters'">
         <div class="grid-2">
           <div v-for="ch in data.characterAssets" :key="ch.name" class="card" style="display: flex; gap: 12px">
-            <img
-              v-if="ch.exists"
-              :src="`/media/characters/${ch.fileName}`"
-              style="width: 90px; height: 120px; object-fit: cover; border-radius: 8px"
-            />
-            <div v-else style="width: 90px; height: 120px; border-radius: 8px; background: #111; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #64748b">
-              No Image
+            <div style="display: flex; flex-direction: column; gap: 6px; flex-shrink: 0">
+              <img
+                v-if="ch.portraitExists"
+                :src="`/media/characters/${ch.portraitFileName}`"
+                title="Face Portrait (1:1)"
+                style="width: 84px; height: 84px; object-fit: cover; border-radius: 8px; border: 1px solid #334155"
+              />
+              <div v-else style="width: 84px; height: 84px; border-radius: 8px; background: #111; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #64748b">
+                Portrait 1:1
+              </div>
+              <img
+                v-if="ch.exists"
+                :src="`/media/characters/${ch.fileName}`"
+                title="Full Body (3:4)"
+                style="width: 84px; height: 112px; object-fit: cover; border-radius: 8px; border: 1px solid #334155"
+              />
+              <div v-else style="width: 84px; height: 112px; border-radius: 8px; background: #111; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #64748b">
+                Full-Body 3:4
+              </div>
             </div>
             <div style="flex: 1">
-              <div style="font-weight: 700; display: flex; justify-content: space-between">
+              <div style="font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 6px">
                 <span>{{ ch.name }}</span>
-                <span class="badge" :class="ch.exists ? 'ok' : 'warn'">{{ ch.exists ? "LOCKED" : "PENDING" }}</span>
+                <span class="badge" :class="ch.exists && ch.portraitExists ? 'ok' : 'warn'">
+                  {{ ch.exists && ch.portraitExists ? "LOCKED (2/2)" : ch.exists || ch.portraitExists ? "PARTIAL (1/2)" : "PENDING" }}
+                </span>
               </div>
               <p class="subtitle" style="margin-top: 6px; line-height: 1.5">{{ ch.visualDescription }}</p>
             </div>

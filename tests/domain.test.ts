@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
+import { buildCharacterPrompts } from "../src/domain/comic/characterPrompts";
 import {
   ALL_LAYOUT_TYPES,
   LAYOUT_SPECS,
   formatCharacterFileName,
+  formatCharacterPortraitFileName,
   formatPanelFileName,
 } from "../src/domain/comic/layouts";
 import { STANDARD_PDF_TRIMS, createCustomTrim } from "../src/domain/comic/pdfFormats";
@@ -23,7 +25,25 @@ describe("Comic Domain - Layouts & Filenames", () => {
     assert.equal(formatPanelFileName(1, 1), "p01_1.png");
     assert.equal(formatPanelFileName(12, 3), "p12_3.png");
     assert.equal(formatCharacterFileName("King Keyumars"), "king_keyumars.png");
+    assert.equal(formatCharacterPortraitFileName("King Keyumars"), "king_keyumars_portrait.png");
     assert.equal(formatCharacterFileName("Black Demon (Div)"), "black_demon_div.png");
+    assert.equal(
+      formatCharacterPortraitFileName("Black Demon (Div)"),
+      "black_demon_div_portrait.png",
+    );
+  });
+
+  it("builds separate portrait and full-body character prompts alongside referencePrompt", () => {
+    const prompts = buildCharacterPrompts({
+      name: "King Keyumars",
+      visualDescription: "Elder Persian king with white beard and leopard-skin robes.",
+      flowIngredientPrompt: "Epic reference sheet of King Keyumars.",
+    });
+    assert.ok(prompts.portraitPrompt.includes("Close-up front-facing"));
+    assert.ok(prompts.portraitPrompt.includes("King Keyumars"));
+    assert.ok(prompts.fullBodyPrompt.includes("Full-body standing"));
+    assert.ok(prompts.fullBodyPrompt.includes("King Keyumars"));
+    assert.ok(prompts.referencePrompt.includes("Epic reference sheet"));
   });
 });
 

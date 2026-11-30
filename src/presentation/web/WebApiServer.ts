@@ -7,7 +7,10 @@ import { ExportPdfUseCase } from "../../application/usecases/ExportPdfUseCase";
 import { GenerateComicPlanUseCase } from "../../application/usecases/GenerateComicPlanUseCase";
 import { GeneratePanelsUseCase } from "../../application/usecases/GeneratePanelsUseCase";
 import { GetProjectStatusUseCase } from "../../application/usecases/GetProjectStatusUseCase";
-import { formatCharacterFileName } from "../../domain/comic/layouts";
+import {
+  formatCharacterFileName,
+  formatCharacterPortraitFileName,
+} from "../../domain/comic/layouts";
 import {
   createCustomTrim,
   PdfTrimSize,
@@ -195,10 +198,13 @@ export class WebApiServer {
 
       const characterAssets = (plan?.characterBible || bookBible).map((ch) => {
         const file = formatCharacterFileName(ch.name);
+        const portraitFile = formatCharacterPortraitFileName(ch.name);
         return {
           ...ch,
           fileName: file,
           exists: this.deps.repo.characterImageExists(file),
+          portraitFileName: portraitFile,
+          portraitExists: this.deps.repo.characterImageExists(portraitFile),
         };
       });
 

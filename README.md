@@ -18,37 +18,24 @@ The Flow tool is a **React + TypeScript** app that connects directly to the Goog
 - Batch-generate all comic panels with Automated Visual QA retries.
 - Export final panel images back into the project or download them as a ZIP.
 
-### Git Setup — Add the Tool to Your Flow Project
+### Git Setup & Flow Workflow
 
-The tool source lives in `flow/tool/` (React + TypeScript + Vite). After cloning this repo, the tool is ready to build and deploy:
+Clone this repository, build a volume bundle (`output/flow-bundle.json`), and upload it to the **Universal Comic Studio** tool on Google Flow:
 
 ```bash
-# 1 — Clone the repo (first time only)
+# 1 — Clone the repository
 git clone https://github.com/TheServat/ComicGenerator.git
-cd YOUR_REPO
+cd ComicGenerator
 
-# 2 — Install root dependencies
+# 2 — Install root & web dependencies
 npm install
+cd web && npm install && npm run build && cd ..
 
-# 3 — Build & install the Flow tool
-cd flow/tool
-npm install
+# 3 — Generate flow-bundle.json (includes portraitPrompt & fullBodyPrompt per character) + HTML
 npm run build
-cd ../..
-
-# 4 — Generate a volume bundle for Flow
-npm run build          # builds flow-bundle.json + standalone HTML for active volume
 ```
 
-> **Tip:** `flow/tool-icon.jpg` and `flow/tool-preview.png` are committed to the repo and used as the tool icon and preview image respectively in Google Flow's tool catalog.
-
-After making changes to the Flow tool source, commit and push:
-
-```bash
-git add flow/
-git commit -m "feat(flow): <describe your change>"
-git push
-```
+> **Tip:** `flow/tool-icon.jpg` and `flow/tool-preview.png` are committed in the repository for Google Flow's tool catalog. Once you download generated panels from Flow, place them into `books/<bookSlug>/volumes/<volumeSlug>/output/panels/` (and character sheets into `books/<bookSlug>/characters/`), then run `npm run web` to edit and export PDF.
 
 ---
 
@@ -74,8 +61,8 @@ git push
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/TheServat/ComicGenerator.git
+cd ComicGenerator
 
 # Install dependencies
 npm install
@@ -142,37 +129,24 @@ VS Code auto-formatting and ESLint fix-on-save are configured in `.vscode/settin
 - همه پنل‌های کمیک را به صورت دسته‌ای با بازبینی خودکار Visual QA تولید کنید.
 - تصاویر نهایی را در پروژه ذخیره کنید یا به صورت ZIP دانلود کنید.
 
-### راهنمای Git — افزودن ابزار به پروژه Flow
+### راهنمای Git و اتصال به Google Flow
 
-کد ابزار در پوشه `flow/tool/` قرار دارد (React + TypeScript + Vite). بعد از کلون کردن مخزن، ابزار آماده ساخت و استقرار است:
+مخزن را کلون کنید، فایل `output/flow-bundle.json` را بسازید و داخل ابزار **Universal Comic Studio** در Google Flow آپلود کنید:
 
 ```bash
-# ۱ — کلون مخزن (فقط دفعه اول)
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+# ۱ — کلون مخزن
+git clone https://github.com/TheServat/ComicGenerator.git
+cd ComicGenerator
 
-# ۲ — نصب وابستگی‌های اصلی
+# ۲ — نصب وابستگی‌های اصلی و پنل وب
 npm install
+cd web && npm install && npm run build && cd ..
 
-# ۳ — ساخت و نصب ابزار Flow
-cd flow/tool
-npm install
+# ۳ — تولید flow-bundle.json (شامل portraitPrompt و fullBodyPrompt مجزا برای هر کاراکتر) و HTML
 npm run build
-cd ../..
-
-# ۴ — تولید بسته جلد برای Flow
-npm run build   # می‌سازد flow-bundle.json و HTML مستقل برای جلد فعال
 ```
 
-> **نکته:** فایل‌های `flow/tool-icon.jpg` و `flow/tool-preview.png` در مخزن git کامیت شده‌اند و به عنوان آیکن و تصویر پیش‌نمایش ابزار در کاتالوگ Flow استفاده می‌شوند.
-
-پس از ایجاد تغییر در کد ابزار Flow:
-
-```bash
-git add flow/
-git commit -m "feat(flow): <توضیح تغییر>"
-git push
-```
+> **نکته:** فایل‌های `flow/tool-icon.jpg` و `flow/tool-preview.png` برای کاتالوگ Google Flow در مخزن ذخیره شده‌اند. پس از دانلود تصاویر تولیدشده از Flow، پنل‌ها را در `books/<bookSlug>/volumes/<volumeSlug>/output/panels/` و کاراکترها را در `books/<bookSlug>/characters/` قرار دهید و با `npm run web` ویرایش و خروجی PDF بگیرید.
 
 ---
 
