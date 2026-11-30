@@ -263,16 +263,58 @@ function toggleGuides() {
 function getDefaultTailCoords(el, tailClass) {
   const w = el.offsetWidth || 160;
   const h = el.offsetHeight || 60;
+  const cx = w / 2;
+  const cy = h / 2;
+  let angle = Math.PI * 0.35; // bottom-right
+  let tipX = Math.round(w * 0.84);
+  let tipY = h + 26;
+
   if (tailClass === 'tail-bottom-left' || tailClass === 'tail-left') {
-    return { baseX: Math.round(w * 0.28), baseY: h - 3, tipX: Math.round(w * 0.16), tipY: h + 24 };
+    angle = Math.PI * 0.65;
+    tipX = Math.round(w * 0.16);
+    tipY = h + 26;
+  } else if (tailClass === 'tail-top-right') {
+    angle = -Math.PI * 0.35;
+    tipX = Math.round(w * 0.84);
+    tipY = -26;
+  } else if (tailClass === 'tail-top-left') {
+    angle = -Math.PI * 0.65;
+    tipX = Math.round(w * 0.16);
+    tipY = -26;
   }
-  if (tailClass === 'tail-top-right') {
-    return { baseX: Math.round(w * 0.72), baseY: 3, tipX: Math.round(w * 0.84), tipY: -24 };
+  const base = snapToBubblePerimeter(el, cx + Math.cos(angle) * cx, cy + Math.sin(angle) * cy);
+  return { baseX: base.x, baseY: base.y, tipX, tipY };
+}
+
+function snapToBubblePerimeter(el, rawX, rawY) {
+  const w = el.offsetWidth || 160;
+  const h = el.offsetHeight || 60;
+  const cx = w / 2;
+  const cy = h / 2;
+  const dx = rawX - cx;
+  const dy = rawY - cy;
+  const angle = Math.atan2(dy, dx);
+
+  if (el.classList.contains('bubble-shout')) {
+    // Rounded-rect perimeter snap
+    const rx = Math.max(10, cx - 2);
+    const ry = Math.max(10, cy - 2);
+    const scaleX = Math.abs(Math.cos(angle)) > 0.001 ? rx / Math.abs(Math.cos(angle)) : 1e6;
+    const scaleY = Math.abs(Math.sin(angle)) > 0.001 ? ry / Math.abs(Math.sin(angle)) : 1e6;
+    const t = Math.min(scaleX, scaleY);
+    return {
+      x: Math.round(cx + Math.cos(angle) * t),
+      y: Math.round(cy + Math.sin(angle) * t),
+    };
   }
-  if (tailClass === 'tail-top-left') {
-    return { baseX: Math.round(w * 0.28), baseY: 3, tipX: Math.round(w * 0.16), tipY: -24 };
-  }
-  return { baseX: Math.round(w * 0.72), baseY: h - 3, tipX: Math.round(w * 0.84), tipY: h + 24 };
+
+  // Ellipse perimeter snap for speech / thought / whisper
+  const rx = Math.max(10, cx - 1);
+  const ry = Math.max(10, cy - 1);
+  return {
+    x: Math.round(cx + rx * Math.cos(angle)),
+    y: Math.round(cy + ry * Math.sin(angle)),
+  };
 }
 
 function renderBubbleTail(el) {
@@ -303,30 +345,47 @@ function renderBubbleTail(el) {
     const c2x = bx + (tx - bx) * 0.72;
     const c2y = by + (ty - by) * 0.72;
     svg.innerHTML =
-      '<circle cx="' + c1x + '" cy="' + c1y + '" r="6" fill="' + fill + '" stroke="#111" stroke-width="2.5" />' +
-      '<circle cx="' + c2x + '" cy="' + c2y + '" r="4" fill="' + fill + '" stroke="#111" stroke-width="2" />';
+      '<circle cx="' + c1x.toFixed(1) + '" cy="' + c1y.toFixed(1) + '" r="6" fill="' + fill + '" stroke="#111" stroke-width="2.5" />' +
+      '<circle cx="' + c2x.toFixed(1) + '" cy="' + c2y.toFixed(1) + '" r="4" fill="' + fill + '" stroke="#111" stroke-width="2" />';
     return;
   }
 
+  const w = el.offsetWidth || 160;
+  const h = el.offsetHeight || 60;
+  const cx = w / 2;
+  const cy = h / 2;
+
+  // Direction from center to perimeter base point (inward vector moves inside the bubble)
+  const radDx = cx - bx;
+  const radDy = cy - by;
+  const radLen = Math.hypot(radDx, radDy) || 1;
+  const inX = (radDx / radLen) * 5;
+  const inY = (radDy / radLen) * 5;
+
+  // Tangent vector perpendicular to (tip - base)
   const dx = tx - bx;
   const dy = ty - by;
   const len = Math.hypot(dx, dy) || 1;
-  const halfWidth = 9;
+  const halfWidth = 10;
   const px = (-dy / len) * halfWidth;
   const py = (dx / len) * halfWidth;
 
-  const p1 = (bx + px).toFixed(1) + ',' + (by + py).toFixed(1);
-  const p2 = (bx - px).toFixed(1) + ',' + (by - py).toFixed(1);
+  const p1x = (bx + inX + px).toFixed(1);
+  const p1y = (by + inY + py).toFixed(1);
+  const p2x = (bx + inX - px).toFixed(1);
+  const p2y = (by + inY - py).toFixed(1);
   const tip = tx.toFixed(1) + ',' + ty.toFixed(1);
+  const pts = p1x + ',' + p1y + ' ' + tip + ' ' + p2x + ',' + p2y;
 
   const isWhisper = el.classList.contains('bubble-whisper');
   const strokeColor = isWhisper ? '#475569' : '#111';
-  const strokeWidth = isWhisper ? '2' : '3';
+  const strokeWidth = isWhisper ? '4' : '6';
   const dashAttr = isWhisper ? ' stroke-dasharray="4 3"' : '';
 
+  // Pass 1: outer ink border (6px stroke -> 3px visible outside fill); Pass 2: inner fill covering bubble border seam
   svg.innerHTML =
-    '<polygon points="' + p1 + ' ' + tip + ' ' + p2 + '" fill="' + fill + '" stroke="' + strokeColor + '" stroke-width="' + strokeWidth + '"' + dashAttr + ' stroke-linejoin="round" />' +
-    '<line x1="' + (bx + px * 0.85).toFixed(1) + '" y1="' + (by + py * 0.85).toFixed(1) + '" x2="' + (bx - px * 0.85).toFixed(1) + '" y2="' + (by - py * 0.85).toFixed(1) + '" stroke="' + fill + '" stroke-width="5" />';
+    '<polyline points="' + pts + '" fill="none" stroke="' + strokeColor + '" stroke-width="' + strokeWidth + '"' + dashAttr + ' stroke-linejoin="round" stroke-linecap="round" />' +
+    '<polygon points="' + pts + '" fill="' + fill + '" stroke="none" />';
 }
 
 function initBubbleTail(el) {
@@ -346,7 +405,7 @@ function initBubbleTail(el) {
     tipHandle.title = 'جابه‌جایی نوک فلش به سمت کاراکتر';
     el.appendChild(tipHandle);
 
-    const bindHandle = (handle, keyX, keyY, dataX, dataY) => {
+    const bindHandle = (handle, keyX, keyY, dataX, dataY, snapPerimeter) => {
       let active = false, sx = 0, sy = 0, ix = 0, iy = 0, preSnap = '';
       handle.addEventListener('pointerdown', (e) => {
         if (currentMode !== 'editor') return;
@@ -362,8 +421,13 @@ function initBubbleTail(el) {
       });
       handle.addEventListener('pointermove', (e) => {
         if (!active) return;
-        const nx = ix + (e.clientX - sx) / zoomLevel;
-        const ny = iy + (e.clientY - sy) / zoomLevel;
+        let nx = ix + (e.clientX - sx) / zoomLevel;
+        let ny = iy + (e.clientY - sy) / zoomLevel;
+        if (snapPerimeter) {
+          const snapped = snapToBubblePerimeter(el, nx, ny);
+          nx = snapped.x;
+          ny = snapped.y;
+        }
         el.dataset[dataX] = nx;
         el.dataset[dataY] = ny;
         const id = el.dataset.id;
@@ -378,8 +442,8 @@ function initBubbleTail(el) {
       });
     };
 
-    bindHandle(baseHandle, 'tailBaseX', 'tailBaseY', 'tailBaseX', 'tailBaseY');
-    bindHandle(tipHandle, 'tailTipX', 'tailTipY', 'tailTipX', 'tailTipY');
+    bindHandle(baseHandle, 'tailBaseX', 'tailBaseY', 'tailBaseX', 'tailBaseY', true);
+    bindHandle(tipHandle, 'tailTipX', 'tailTipY', 'tailTipX', 'tailTipY', false);
   }
 
   const id = el.dataset.id;

@@ -313,7 +313,7 @@ body.editor-mode .draggable.selected { outline: 2px solid #3b82f6; outline-offse
 .bubble .editable { position: relative; z-index: 3; }
 .bubble-tail-svg {
   position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-  overflow: visible; pointer-events: none; z-index: 1;
+  overflow: visible; pointer-events: none; z-index: 2;
 }
 .bubble.tail-none .bubble-tail-svg,
 .bubble.tail-none .tail-handle { display: none !important; }
