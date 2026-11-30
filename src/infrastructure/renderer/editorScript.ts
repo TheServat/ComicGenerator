@@ -599,6 +599,42 @@ function applyTransform(el) {
   }
 }
 
+function toLatinDigits(str) {
+  return String(str)
+    .replace(/[۰-۹]/g, (d) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)))
+    .replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
+}
+
+function applyPageRenumbering(editedBadge, newValue) {
+  const badges = Array.from(document.querySelectorAll('.page-badge'));
+  const startIdx = badges.indexOf(editedBadge);
+  if (startIdx === -1) return;
+  const parsed = parseInt(toLatinDigits(newValue).replace(/[^0-9]/g, ''), 10);
+  if (Number.isNaN(parsed) || parsed < 1) return;
+
+  const baseNumber = parsed - startIdx;
+  state.pageStartNumber = baseNumber;
+  badges.forEach((badge, idx) => {
+    const num = Math.max(1, baseNumber + idx);
+    badge.textContent = num.toLocaleString('fa-IR');
+    badge.classList.remove('page-even', 'page-odd');
+    badge.classList.add(num % 2 === 0 ? 'page-even' : 'page-odd');
+  });
+}
+
+function restorePageNumbering() {
+  if (state.pageStartNumber === undefined) return;
+  const baseNumber = parseInt(state.pageStartNumber, 10);
+  if (Number.isNaN(baseNumber)) return;
+  const badges = Array.from(document.querySelectorAll('.page-badge'));
+  badges.forEach((badge, idx) => {
+    const num = Math.max(1, baseNumber + idx);
+    badge.textContent = num.toLocaleString('fa-IR');
+    badge.classList.remove('page-even', 'page-odd');
+    badge.classList.add(num % 2 === 0 ? 'page-even' : 'page-odd');
+  });
+}
+
 function bindDraggable(el) {
   const id = el.dataset.id;
   const st = state.elements[id];
@@ -688,7 +724,10 @@ function bindDraggable(el) {
     ed.addEventListener('blur', () => {
       ed.setAttribute('contenteditable', 'false');
       pushUndo();
-      if (eds.length === 1) {
+      if (el.classList.contains('page-badge')) {
+        applyPageRenumbering(el, ed.textContent || '');
+        showToast('شماره صفحات به‌روزرسانی شد ✓');
+      } else if (eds.length === 1) {
         state.elements[id] = { ...(state.elements[id] || {}), html: ed.innerHTML };
       } else {
         const texts = eds.map(node => node.innerHTML);
@@ -902,6 +941,7 @@ Object.entries(state.added).forEach(([panelId, items]) => {
 });
 Object.keys(state.images).forEach((panelId) => applyPanelImageTransform(panelId));
 document.querySelectorAll('.draggable').forEach(bindDraggable);
+restorePageNumbering();
 
 // Keyboard shortcuts
 document.addEventListener('keydown', (e) => {

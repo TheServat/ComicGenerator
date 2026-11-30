@@ -436,7 +436,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <button class="seg-btn" data-view="spread" onclick="setViewLayout('spread', this)">دوصفحه</button>
       </div>
       <select class="select-input" onchange="jumpToPage(this.value)" title="پرش به صفحه">
-        <option value="0">صفحه ۱</option><option value="1">صفحه ۲</option><option value="2">صفحه ۳</option><option value="3">صفحه ۴</option><option value="4">صفحه ۵</option><option value="5">صفحه ۶</option><option value="6">صفحه ۷</option><option value="7">صفحه ۸</option><option value="8">صفحه ۹</option><option value="9">صفحه ۱۰</option><option value="10">صفحه ۱۱</option><option value="11">صفحه ۱۲</option><option value="12">صفحه ۱۳</option><option value="13">صفحه ۱۴</option><option value="14">صفحه ۱۵</option><option value="15">صفحه ۱۶</option>
+        <option value="0">جلد</option><option value="1">صفحه ۱</option><option value="2">صفحه ۲</option><option value="3">صفحه ۳</option><option value="4">صفحه ۴</option><option value="5">صفحه ۵</option><option value="6">صفحه ۶</option><option value="7">صفحه ۷</option><option value="8">صفحه ۸</option><option value="9">صفحه ۹</option><option value="10">صفحه ۱۰</option><option value="11">صفحه ۱۱</option><option value="12">صفحه ۱۲</option><option value="13">صفحه ۱۳</option><option value="14">صفحه ۱۴</option><option value="15">صفحه ۱۵</option>
       </select>
       <select class="select-input" onchange="setZoom(this.value)" title="بزرگنمایی">
         <option value="0.75">75%</option>
@@ -467,7 +467,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="rail-section">
         <div class="rail-title"><span>ناوبری صفحات (۱۶)</span><span>📖</span></div>
         <div class="chip-grid" style="grid-template-columns:repeat(4,1fr)">
-          <button class="chip-btn" onclick="jumpToPage(0)">۱</button><button class="chip-btn" onclick="jumpToPage(1)">۲</button><button class="chip-btn" onclick="jumpToPage(2)">۳</button><button class="chip-btn" onclick="jumpToPage(3)">۴</button><button class="chip-btn" onclick="jumpToPage(4)">۵</button><button class="chip-btn" onclick="jumpToPage(5)">۶</button><button class="chip-btn" onclick="jumpToPage(6)">۷</button><button class="chip-btn" onclick="jumpToPage(7)">۸</button><button class="chip-btn" onclick="jumpToPage(8)">۹</button><button class="chip-btn" onclick="jumpToPage(9)">۱۰</button><button class="chip-btn" onclick="jumpToPage(10)">۱۱</button><button class="chip-btn" onclick="jumpToPage(11)">۱۲</button><button class="chip-btn" onclick="jumpToPage(12)">۱۳</button><button class="chip-btn" onclick="jumpToPage(13)">۱۴</button><button class="chip-btn" onclick="jumpToPage(14)">۱۵</button><button class="chip-btn" onclick="jumpToPage(15)">۱۶</button>
+          <button class="chip-btn" onclick="jumpToPage(0)">جلد</button><button class="chip-btn" onclick="jumpToPage(1)">۱</button><button class="chip-btn" onclick="jumpToPage(2)">۲</button><button class="chip-btn" onclick="jumpToPage(3)">۳</button><button class="chip-btn" onclick="jumpToPage(4)">۴</button><button class="chip-btn" onclick="jumpToPage(5)">۵</button><button class="chip-btn" onclick="jumpToPage(6)">۶</button><button class="chip-btn" onclick="jumpToPage(7)">۷</button><button class="chip-btn" onclick="jumpToPage(8)">۸</button><button class="chip-btn" onclick="jumpToPage(9)">۹</button><button class="chip-btn" onclick="jumpToPage(10)">۱۰</button><button class="chip-btn" onclick="jumpToPage(11)">۱۱</button><button class="chip-btn" onclick="jumpToPage(12)">۱۲</button><button class="chip-btn" onclick="jumpToPage(13)">۱۳</button><button class="chip-btn" onclick="jumpToPage(14)">۱۴</button><button class="chip-btn" onclick="jumpToPage(15)">۱۵</button>
         </div>
       </div>
       <div class="rail-section">
@@ -633,7 +633,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p2_poem">
         <div class="editable" contenteditable="false">بتابید ازو فر شاهنشهی <span class="sep">❖</span> چو ماه دوهفته ز سرو سهی</div>
       </div>
-      <span class="page-badge page-even draggable editable" data-id="p2_badge" contenteditable="false">۲</span>
+      <span class="page-badge page-odd draggable editable" data-id="p2_badge" data-story-index="1" contenteditable="false">۱</span>
     </main>
   </section>
 
@@ -688,7 +688,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p3_poem">
         <div class="editable" contenteditable="false">به گیتی نبودش کسی دشمنا <span class="sep">❖</span> مگر بدکنش ریمن آهرمنا</div>
       </div>
-      <span class="page-badge page-odd draggable editable" data-id="p3_badge" contenteditable="false">۳</span>
+      <span class="page-badge page-even draggable editable" data-id="p3_badge" data-story-index="2" contenteditable="false">۲</span>
     </main>
   </section>
 
@@ -749,7 +749,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p4_poem">
         <div class="editable" contenteditable="false">بیامد سیه دیو با انجمن <span class="sep">❖</span> سپه کرد و شد با سیامک به فن</div>
       </div>
-      <span class="page-badge page-even draggable editable" data-id="p4_badge" contenteditable="false">۴</span>
+      <span class="page-badge page-odd draggable editable" data-id="p4_badge" data-story-index="3" contenteditable="false">۳</span>
     </main>
   </section>
 
@@ -817,7 +817,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p5_poem">
         <div class="editable" contenteditable="false">چو آگاه شد شاه با سوگ و درد <span class="sep">❖</span> ز تیمار بنشست با روی زرد</div>
       </div>
-      <span class="page-badge page-odd draggable editable" data-id="p5_badge" contenteditable="false">۵</span>
+      <span class="page-badge page-even draggable editable" data-id="p5_badge" data-story-index="4" contenteditable="false">۴</span>
     </main>
   </section>
 
@@ -906,7 +906,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p6_poem">
         <div class="editable" contenteditable="false">سپه ساخت هوشنگ بیدار دل <span class="sep">❖</span> هم از شیر و هم از پلنگ و ز گِل</div>
       </div>
-      <span class="page-badge page-even draggable editable" data-id="p6_badge" contenteditable="false">۶</span>
+      <span class="page-badge page-odd draggable editable" data-id="p6_badge" data-story-index="5" contenteditable="false">۵</span>
     </main>
   </section>
 
@@ -974,7 +974,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p7_poem">
         <div class="editable" contenteditable="false">بزد دست و بگرفتش از جایگاه <span class="sep">❖</span> سر دیو بَرید آن زمان کینه‌خواه</div>
       </div>
-      <span class="page-badge page-odd draggable editable" data-id="p7_badge" contenteditable="false">۷</span>
+      <span class="page-badge page-even draggable editable" data-id="p7_badge" data-story-index="6" contenteditable="false">۶</span>
     </main>
   </section>
 
@@ -1024,7 +1024,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p8_poem">
         <div class="editable" contenteditable="false">جهاندار هوشنگ با رای و داد <span class="sep">❖</span> به جای نیا تاج بر سر نهاد</div>
       </div>
-      <span class="page-badge page-even draggable editable" data-id="p8_badge" contenteditable="false">۸</span>
+      <span class="page-badge page-odd draggable editable" data-id="p8_badge" data-story-index="7" contenteditable="false">۷</span>
     </main>
   </section>
 
@@ -1092,7 +1092,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p9_poem">
         <div class="editable" contenteditable="false">یکی روز شاه جهان سوی کوه <span class="sep">❖</span> گذر کرد با چند کس هم‌گروه</div>
       </div>
-      <span class="page-badge page-odd draggable editable" data-id="p9_badge" contenteditable="false">۹</span>
+      <span class="page-badge page-even draggable editable" data-id="p9_badge" data-story-index="8" contenteditable="false">۸</span>
     </main>
   </section>
 
@@ -1160,7 +1160,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p10_poem">
         <div class="editable" contenteditable="false">برآمد به سنگ گران سنگ خرد <span class="sep">❖</span> همان‌گاه سوراخِ آتش ببرد</div>
       </div>
-      <span class="page-badge page-even draggable editable" data-id="p10_badge" contenteditable="false">۱۰</span>
+      <span class="page-badge page-odd draggable editable" data-id="p10_badge" data-story-index="9" contenteditable="false">۹</span>
     </main>
   </section>
 
@@ -1236,7 +1236,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p11_poem">
         <div class="editable" contenteditable="false">شب آمد برافروخت آتش چو کوه <span class="sep">❖</span> همان شاه در گرد او با گروه</div>
       </div>
-      <span class="page-badge page-odd draggable editable" data-id="p11_badge" contenteditable="false">۱۱</span>
+      <span class="page-badge page-even draggable editable" data-id="p11_badge" data-story-index="10" contenteditable="false">۱۰</span>
     </main>
   </section>
 
@@ -1322,7 +1322,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p12_poem">
         <div class="editable" contenteditable="false">جدا کرد گاو و خر و گوسفند <span class="sep">❖</span> به ورز آورید آنچ بد سودمند</div>
       </div>
-      <span class="page-badge page-even draggable editable" data-id="p12_badge" contenteditable="false">۱۲</span>
+      <span class="page-badge page-odd draggable editable" data-id="p12_badge" data-story-index="11" contenteditable="false">۱۱</span>
     </main>
   </section>
 
@@ -1393,7 +1393,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p13_poem">
         <div class="editable" contenteditable="false">بشد تیز هوشنگ با فر و داد <span class="sep">❖</span> به فرزند خود تاج شاهی بداد</div>
       </div>
-      <span class="page-badge page-odd draggable editable" data-id="p13_badge" contenteditable="false">۱۳</span>
+      <span class="page-badge page-even draggable editable" data-id="p13_badge" data-story-index="12" contenteditable="false">۱۲</span>
     </main>
   </section>
 
@@ -1443,7 +1443,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p14_poem">
         <div class="editable" contenteditable="false">چنان شد که از بیم آن اهرمن <span class="sep">❖</span> بترسید و شد گم ز چشم انجمن</div>
       </div>
-      <span class="page-badge page-even draggable editable" data-id="p14_badge" contenteditable="false">۱۴</span>
+      <span class="page-badge page-odd draggable editable" data-id="p14_badge" data-story-index="13" contenteditable="false">۱۳</span>
     </main>
   </section>
 
@@ -1498,7 +1498,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p15_poem">
         <div class="editable" contenteditable="false">برفت و جهان را به نیکی سپرد <span class="sep">❖</span> جز از نام نیکی ز گیتی نبرد</div>
       </div>
-      <span class="page-badge page-odd draggable editable" data-id="p15_badge" contenteditable="false">۱۵</span>
+      <span class="page-badge page-even draggable editable" data-id="p15_badge" data-story-index="14" contenteditable="false">۱۴</span>
     </main>
   </section>
 
@@ -1545,7 +1545,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p16_poem">
         <div class="editable" contenteditable="false">سرآمد کنون قصهٔ باستان <span class="sep">❖</span> به جلد دوم آید نوین داستان</div>
       </div>
-      <span class="page-badge page-even draggable editable" data-id="p16_badge" contenteditable="false">۱۶</span>
+      <span class="page-badge page-odd draggable editable" data-id="p16_badge" data-story-index="15" contenteditable="false">۱۵</span>
     </main>
   </section>
   </main>
@@ -2158,6 +2158,42 @@ function applyTransform(el) {
   }
 }
 
+function toLatinDigits(str) {
+  return String(str)
+    .replace(/[۰-۹]/g, (d) => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(d)))
+    .replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)));
+}
+
+function applyPageRenumbering(editedBadge, newValue) {
+  const badges = Array.from(document.querySelectorAll('.page-badge'));
+  const startIdx = badges.indexOf(editedBadge);
+  if (startIdx === -1) return;
+  const parsed = parseInt(toLatinDigits(newValue).replace(/[^0-9]/g, ''), 10);
+  if (Number.isNaN(parsed) || parsed < 1) return;
+
+  const baseNumber = parsed - startIdx;
+  state.pageStartNumber = baseNumber;
+  badges.forEach((badge, idx) => {
+    const num = Math.max(1, baseNumber + idx);
+    badge.textContent = num.toLocaleString('fa-IR');
+    badge.classList.remove('page-even', 'page-odd');
+    badge.classList.add(num % 2 === 0 ? 'page-even' : 'page-odd');
+  });
+}
+
+function restorePageNumbering() {
+  if (state.pageStartNumber === undefined) return;
+  const baseNumber = parseInt(state.pageStartNumber, 10);
+  if (Number.isNaN(baseNumber)) return;
+  const badges = Array.from(document.querySelectorAll('.page-badge'));
+  badges.forEach((badge, idx) => {
+    const num = Math.max(1, baseNumber + idx);
+    badge.textContent = num.toLocaleString('fa-IR');
+    badge.classList.remove('page-even', 'page-odd');
+    badge.classList.add(num % 2 === 0 ? 'page-even' : 'page-odd');
+  });
+}
+
 function bindDraggable(el) {
   const id = el.dataset.id;
   const st = state.elements[id];
@@ -2247,7 +2283,10 @@ function bindDraggable(el) {
     ed.addEventListener('blur', () => {
       ed.setAttribute('contenteditable', 'false');
       pushUndo();
-      if (eds.length === 1) {
+      if (el.classList.contains('page-badge')) {
+        applyPageRenumbering(el, ed.textContent || '');
+        showToast('شماره صفحات به‌روزرسانی شد ✓');
+      } else if (eds.length === 1) {
         state.elements[id] = { ...(state.elements[id] || {}), html: ed.innerHTML };
       } else {
         const texts = eds.map(node => node.innerHTML);
@@ -2461,6 +2500,7 @@ Object.entries(state.added).forEach(([panelId, items]) => {
 });
 Object.keys(state.images).forEach((panelId) => applyPanelImageTransform(panelId));
 document.querySelectorAll('.draggable').forEach(bindDraggable);
+restorePageNumbering();
 
 // Keyboard shortcuts
 document.addEventListener('keydown', (e) => {

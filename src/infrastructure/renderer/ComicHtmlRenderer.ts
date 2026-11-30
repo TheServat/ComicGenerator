@@ -11,21 +11,27 @@ export class ComicHtmlRenderer implements IBookRenderer {
     panelExistsFn: (fileName: string) => boolean,
     bookVolumes?: { volumes: VolumeMetadata[]; activeVolumeSlug: string },
   ): string {
+    let storyCounter = 0;
     const pagesHtml = plan.pages
-      .map((page) => renderPageHtml(page, plan.volumeTitle, config, panelExistsFn))
+      .map((page) => {
+        if (page.layoutType !== "splash_cover") storyCounter++;
+        return renderPageHtml(page, plan.volumeTitle, config, panelExistsFn, storyCounter);
+      })
       .join("\n");
 
     const pageOptions = plan.pages
-      .map(
-        (p, idx) => `<option value="${idx}">صفحه ${p.pageNumber.toLocaleString("fa-IR")}</option>`,
-      )
+      .map((p, idx) => {
+        const label =
+          p.layoutType === "splash_cover" ? "جلد" : `صفحه ${idx.toLocaleString("fa-IR")}`;
+        return `<option value="${idx}">${label}</option>`;
+      })
       .join("");
 
     const pageGridPills = plan.pages
-      .map(
-        (p, idx) =>
-          `<button class="chip-btn" onclick="jumpToPage(${idx})">${p.pageNumber.toLocaleString("fa-IR")}</button>`,
-      )
+      .map((p, idx) => {
+        const label = p.layoutType === "splash_cover" ? "جلد" : idx.toLocaleString("fa-IR");
+        return `<button class="chip-btn" onclick="jumpToPage(${idx})">${label}</button>`;
+      })
       .join("");
 
     const volumeNavHtml =

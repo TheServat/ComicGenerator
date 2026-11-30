@@ -84,6 +84,7 @@ export function renderPageHtml(
   volumeTitle: string,
   config: ProjectConfig,
   panelExistsFn: (fileName: string) => boolean,
+  storyPageNumber = 1,
 ): string {
   const p = page.panels;
 
@@ -157,7 +158,7 @@ export function renderPageHtml(
       break;
   }
 
-  const pageSideClass = page.pageNumber % 2 === 0 ? "page-even" : "page-odd";
+  const pageSideClass = storyPageNumber % 2 === 0 ? "page-even" : "page-odd";
 
   return `
   <section class="comic-page">
@@ -166,7 +167,7 @@ export function renderPageHtml(
       <div class="draggable poem-scroll" data-id="p${page.pageNumber}_poem">
         <div class="editable" contenteditable="false">${page.shahnamehPoem.hemistich1} <span class="sep">❖</span> ${page.shahnamehPoem.hemistich2}</div>
       </div>
-      <span class="page-badge ${pageSideClass} draggable editable" data-id="p${page.pageNumber}_badge" contenteditable="false">${page.pageNumber.toLocaleString("fa-IR")}</span>
+      <span class="page-badge ${pageSideClass} draggable editable" data-id="p${page.pageNumber}_badge" data-story-index="${storyPageNumber}" contenteditable="false">${storyPageNumber.toLocaleString("fa-IR")}</span>
     </main>
   </section>`;
 }
