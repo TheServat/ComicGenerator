@@ -82,6 +82,7 @@ export class ComicHtmlRenderer implements IBookRenderer {
       <option value="tail-top-left">↖ فلش بالا-چپ</option>
       <option value="tail-none">○ بدون فلش</option>
     </select>
+    <button class="btn secondary" onclick="editSelectedText()">✏️ ویرایش متن</button>
     <button class="btn secondary" onclick="adjustSelected('fontSize', 1)">فونت +</button>
     <button class="btn secondary" onclick="adjustSelected('fontSize', -1)">فونت -</button>
     <button class="btn secondary" onclick="adjustSelected('maxWidth', 20)">عرض +</button>

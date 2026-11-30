@@ -201,7 +201,13 @@ body.editor-mode .draggable { cursor: grab; }
 body.editor-mode .draggable:active { cursor: grabbing; }
 body.editor-mode .draggable:hover { outline: 2px dashed rgba(59, 130, 246, 0.85); outline-offset: 2px; }
 body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offset: 3px; }
-.editable:focus { outline: none; cursor: text; user-select: text; }
+.editable[contenteditable="true"] {
+  outline: 2px solid #3b82f6 !important;
+  cursor: text !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  border-radius: 4px;
+}
 
 /* Narration Box */
 .narration-box {
@@ -212,7 +218,7 @@ body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offse
   font-size: 13px; line-height: 1.65; font-weight: 700; color: #111;
 }
 
-/* Authentic Comic Speech Bubbles with Dual-Layer Tails */
+/* Authentic Comic Speech Bubbles with Interactive SVG Tails */
 .bubble {
   position: absolute; max-width: 230px; min-width: 105px;
   background: #ffffff; color: #111; border: 3px solid #111;
@@ -221,42 +227,25 @@ body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offse
   font-size: 13px; line-height: 1.55; font-weight: 700;
   box-shadow: 3px 4px 0 rgba(0,0,0,0.85);
 }
-/* Outer black tail */
-.bubble::before {
-  content: ""; position: absolute; width: 0; height: 0;
-  border-style: solid; z-index: 1;
-}
-/* Inner white tail */
-.bubble::after {
-  content: ""; position: absolute; width: 0; height: 0;
-  border-style: solid; z-index: 2;
-}
-.bubble.tail-none::before, .bubble.tail-none::after { display: none; }
+.bubble .editable { position: relative; z-index: 3; }
 
-.bubble.tail-right::before, .bubble.tail-bottom-right::before {
-  bottom: -16px; right: 26px; border-width: 16px 0 0 17px; border-color: #111 transparent transparent transparent;
+.bubble-tail-svg {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  overflow: visible; pointer-events: none; z-index: 1;
 }
-.bubble.tail-right::after, .bubble.tail-bottom-right::after {
-  bottom: -11px; right: 28px; border-width: 13px 0 0 14px; border-color: #ffffff transparent transparent transparent;
+.bubble.tail-none .bubble-tail-svg,
+.bubble.tail-none .tail-handle { display: none !important; }
+
+.tail-handle {
+  display: none; position: absolute; width: 14px; height: 14px;
+  border-radius: 50%; border: 2px solid #111; z-index: 70;
+  transform: translate(-50%, -50%); cursor: crosshair;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.6);
 }
-.bubble.tail-left::before, .bubble.tail-bottom-left::before {
-  bottom: -16px; left: 26px; border-width: 16px 17px 0 0; border-color: #111 transparent transparent transparent;
-}
-.bubble.tail-left::after, .bubble.tail-bottom-left::after {
-  bottom: -11px; left: 28px; border-width: 13px 14px 0 0; border-color: #ffffff transparent transparent transparent;
-}
-.bubble.tail-top-right::before {
-  top: -16px; right: 26px; border-width: 0 0 16px 17px; border-color: transparent transparent #111 transparent;
-}
-.bubble.tail-top-right::after {
-  top: -11px; right: 28px; border-width: 0 0 13px 14px; border-color: transparent transparent #ffffff transparent;
-}
-.bubble.tail-top-left::before {
-  top: -16px; left: 26px; border-width: 0 17px 16px 0; border-color: transparent transparent #111 transparent;
-}
-.bubble.tail-top-left::after {
-  top: -11px; left: 28px; border-width: 0 14px 13px 0; border-color: transparent transparent #ffffff transparent;
-}
+.tail-handle-base { background: #3b82f6; }
+.tail-handle-tip { background: #fbbf24; }
+body.editor-mode .bubble:hover .tail-handle,
+body.editor-mode .bubble.selected .tail-handle { display: block; }
 
 /* Shout Bubble */
 .bubble-shout {
@@ -264,47 +253,17 @@ body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offse
   transform: rotate(-2.5deg); font-weight: 900; font-size: 14px;
   box-shadow: 4px 4px 0 #b91c1c, 6px 6px 0 #111;
 }
-.bubble-shout.tail-right::after, .bubble-shout.tail-bottom-right::after,
-.bubble-shout.tail-left::after, .bubble-shout.tail-bottom-left::after {
-  border-color: #fef08a transparent transparent transparent;
-}
-.bubble-shout.tail-top-right::after, .bubble-shout.tail-top-left::after {
-  border-color: transparent transparent #fef08a transparent;
-}
 
-/* Thought Bubble (Cloud + Trailing Circles) */
+/* Thought Bubble */
 .bubble-thought {
   border-style: dashed; border-radius: 26px; background: #f8fafc; font-style: italic;
 }
-.bubble-thought::before {
-  width: 10px; height: 10px; border-radius: 50%;
-  background: #f8fafc; border: 2px solid #111;
-}
-.bubble-thought::after {
-  width: 6px; height: 6px; border-radius: 50%;
-  background: #f8fafc; border: 2px solid #111;
-}
-.bubble-thought.tail-right::before, .bubble-thought.tail-bottom-right::before { bottom: -13px; right: 26px; left: auto; top: auto; }
-.bubble-thought.tail-right::after, .bubble-thought.tail-bottom-right::after { bottom: -23px; right: 20px; left: auto; top: auto; }
-.bubble-thought.tail-left::before, .bubble-thought.tail-bottom-left::before { bottom: -13px; left: 26px; right: auto; top: auto; }
-.bubble-thought.tail-left::after, .bubble-thought.tail-bottom-left::after { bottom: -23px; left: 20px; right: auto; top: auto; }
-.bubble-thought.tail-top-right::before { top: -13px; right: 26px; left: auto; bottom: auto; }
-.bubble-thought.tail-top-right::after { top: -23px; right: 20px; left: auto; bottom: auto; }
-.bubble-thought.tail-top-left::before { top: -13px; left: 26px; right: auto; bottom: auto; }
-.bubble-thought.tail-top-left::after { top: -23px; left: 20px; right: auto; bottom: auto; }
 
 /* Whisper Bubble */
 .bubble-whisper {
   border: 2px dashed #475569; background: #f1f5f9; color: #334155;
   font-size: 12px; font-weight: 600;
   box-shadow: 2px 2px 0 rgba(0,0,0,0.4);
-}
-.bubble-whisper.tail-right::after, .bubble-whisper.tail-bottom-right::after,
-.bubble-whisper.tail-left::after, .bubble-whisper.tail-bottom-left::after {
-  border-color: #f1f5f9 transparent transparent transparent;
-}
-.bubble-whisper.tail-top-right::after, .bubble-whisper.tail-top-left::after {
-  border-color: transparent transparent #f1f5f9 transparent;
 }
 
 /* Default Bubble Positions */
@@ -478,7 +437,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p2_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">از این پس، شما را «دیوبند» فرمان می‌راند!</div>
@@ -506,7 +466,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-speech pos-top-left tail-left" data-id="p3_b1_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">ما را مکش! هنری به تو می‌آموزیم که از آن بی‌خبری!</div>
@@ -584,7 +545,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-speech pos-top-right tail-right" data-id="p4_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">با فرّهٔ ایزدی، درد و مرگ را از این سرزمین می‌زدايم!</div>
@@ -708,7 +670,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p6_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">جهان را من آراستم! جز من آفریدگاری نیست!</div>
@@ -725,7 +688,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-whisper pos-top-left tail-left" data-id="p6_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">وای بر ما... شاه از یزدان برید!</div>
@@ -809,7 +773,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-whisper pos-top-left tail-left" data-id="p8_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">پدرت پیر است و تاج، زیبندهٔ توست، امیر!</div>
@@ -857,7 +822,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-speech pos-top-right tail-right" data-id="p9_b1_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">هر چه می‌خواهی از من بخواه!</div>
@@ -874,7 +840,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-whisper pos-top-left tail-left" data-id="p9_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">تنها بوسه‌ای بر شانه‌های شاه...</div>
@@ -932,7 +899,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p10_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">این لعنت را از من دور کنید!</div>
@@ -949,7 +917,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-speech pos-top-left tail-left" data-id="p10_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">خوراکِ این ماران، تنها مغزِ جوانان است!</div>
@@ -1038,7 +1007,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p12_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">تا جمشید زنده است، تخت من لرزان است!</div>
@@ -1081,7 +1051,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-speech pos-top-left tail-left" data-id="p13_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">شکوه من گذشت... اما بیداد تو نیز پایدار نخواهد ماند!</div>
@@ -1185,7 +1156,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   </div>
       <div class="draggable bubble bubble-shout pos-top-right tail-right" data-id="p15_b1_0">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">کیست که در خواب، گرز بر سرم کوبید؟!</div>
@@ -1281,6 +1253,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <option value="tail-top-left">↖ فلش بالا-چپ</option>
       <option value="tail-none">○ بدون فلش</option>
     </select>
+    <button class="btn secondary" onclick="editSelectedText()">✏️ ویرایش متن</button>
     <button class="btn secondary" onclick="adjustSelected('fontSize', 1)">فونت +</button>
     <button class="btn secondary" onclick="adjustSelected('fontSize', -1)">فونت -</button>
     <button class="btn secondary" onclick="adjustSelected('maxWidth', 20)">عرض +</button>
@@ -1403,6 +1376,167 @@ function selectElement(el) {
   }
 }
 
+function startEditingNode(ed) {
+  if (!ed || currentMode !== 'editor') return;
+  ed.setAttribute('contenteditable', 'true');
+  ed.focus();
+  const range = document.createRange();
+  range.selectNodeContents(ed);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+}
+
+function editSelectedText() {
+  if (!selectedEl) return;
+  const ed = selectedEl.classList.contains('editable')
+    ? selectedEl
+    : selectedEl.querySelector('.editable');
+  startEditingNode(ed);
+}
+
+function getBubbleFill(el) {
+  if (el.classList.contains('bubble-shout')) return '#fef08a';
+  if (el.classList.contains('bubble-thought')) return '#f8fafc';
+  if (el.classList.contains('bubble-whisper')) return '#f1f5f9';
+  return '#ffffff';
+}
+
+function getDefaultTailCoords(el, tailClass) {
+  const w = el.offsetWidth || 160;
+  const h = el.offsetHeight || 60;
+  if (tailClass === 'tail-bottom-left' || tailClass === 'tail-left') {
+    return { baseX: Math.round(w * 0.28), baseY: h - 3, tipX: Math.round(w * 0.16), tipY: h + 24 };
+  }
+  if (tailClass === 'tail-top-right') {
+    return { baseX: Math.round(w * 0.72), baseY: 3, tipX: Math.round(w * 0.84), tipY: -24 };
+  }
+  if (tailClass === 'tail-top-left') {
+    return { baseX: Math.round(w * 0.28), baseY: 3, tipX: Math.round(w * 0.16), tipY: -24 };
+  }
+  return { baseX: Math.round(w * 0.72), baseY: h - 3, tipX: Math.round(w * 0.84), tipY: h + 24 };
+}
+
+function renderBubbleTail(el) {
+  if (!el.classList.contains('bubble')) return;
+  const svg = el.querySelector('.bubble-tail-svg');
+  const baseHandle = el.querySelector('.tail-handle-base');
+  const tipHandle = el.querySelector('.tail-handle-tip');
+  if (!svg || !baseHandle || !tipHandle) return;
+
+  const id = el.dataset.id;
+  const st = state.elements[id] || {};
+  const bx = st.tailBaseX !== undefined ? st.tailBaseX : parseFloat(el.dataset.tailBaseX);
+  const by = st.tailBaseY !== undefined ? st.tailBaseY : parseFloat(el.dataset.tailBaseY);
+  const tx = st.tailTipX !== undefined ? st.tailTipX : parseFloat(el.dataset.tailTipX);
+  const ty = st.tailTipY !== undefined ? st.tailTipY : parseFloat(el.dataset.tailTipY);
+
+  if ([bx, by, tx, ty].some(v => Number.isNaN(v))) return;
+
+  baseHandle.style.left = bx + 'px';
+  baseHandle.style.top = by + 'px';
+  tipHandle.style.left = tx + 'px';
+  tipHandle.style.top = ty + 'px';
+
+  const fill = getBubbleFill(el);
+  if (el.classList.contains('bubble-thought')) {
+    const c1x = bx + (tx - bx) * 0.35;
+    const c1y = by + (ty - by) * 0.35;
+    const c2x = bx + (tx - bx) * 0.72;
+    const c2y = by + (ty - by) * 0.72;
+    svg.innerHTML =
+      '<circle cx="' + c1x + '" cy="' + c1y + '" r="6" fill="' + fill + '" stroke="#111" stroke-width="2.5" />' +
+      '<circle cx="' + c2x + '" cy="' + c2y + '" r="4" fill="' + fill + '" stroke="#111" stroke-width="2" />';
+    return;
+  }
+
+  const dx = tx - bx;
+  const dy = ty - by;
+  const len = Math.hypot(dx, dy) || 1;
+  const halfWidth = 9;
+  const px = (-dy / len) * halfWidth;
+  const py = (dx / len) * halfWidth;
+
+  const p1 = (bx + px).toFixed(1) + ',' + (by + py).toFixed(1);
+  const p2 = (bx - px).toFixed(1) + ',' + (by - py).toFixed(1);
+  const tip = tx.toFixed(1) + ',' + ty.toFixed(1);
+
+  svg.innerHTML =
+    '<polygon points="' + p1 + ' ' + tip + ' ' + p2 + '" fill="' + fill + '" stroke="#111" stroke-width="3" stroke-linejoin="round" />' +
+    '<line x1="' + (bx + px * 0.85).toFixed(1) + '" y1="' + (by + py * 0.85).toFixed(1) + '" x2="' + (bx - px * 0.85).toFixed(1) + '" y2="' + (by - py * 0.85).toFixed(1) + '" stroke="' + fill + '" stroke-width="5" />';
+}
+
+function initBubbleTail(el) {
+  if (!el.classList.contains('bubble')) return;
+  if (!el.querySelector('.bubble-tail-svg')) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'bubble-tail-svg');
+    el.appendChild(svg);
+
+    const baseHandle = document.createElement('div');
+    baseHandle.className = 'tail-handle tail-handle-base';
+    baseHandle.title = 'جابه‌جایی محل اتصال فلش به حباب';
+    el.appendChild(baseHandle);
+
+    const tipHandle = document.createElement('div');
+    tipHandle.className = 'tail-handle tail-handle-tip';
+    tipHandle.title = 'جابه‌جایی نوک فلش به سمت کاراکتر';
+    el.appendChild(tipHandle);
+
+    const bindHandle = (handle, keyX, keyY, dataX, dataY) => {
+      let active = false, sx = 0, sy = 0, ix = 0, iy = 0;
+      handle.addEventListener('pointerdown', (e) => {
+        if (currentMode !== 'editor') return;
+        e.stopPropagation();
+        e.preventDefault();
+        selectElement(el);
+        active = true;
+        sx = e.clientX; sy = e.clientY;
+        ix = parseFloat(el.dataset[dataX] || '0');
+        iy = parseFloat(el.dataset[dataY] || '0');
+        handle.setPointerCapture(e.pointerId);
+      });
+      handle.addEventListener('pointermove', (e) => {
+        if (!active) return;
+        const nx = ix + (e.clientX - sx) / zoomLevel;
+        const ny = iy + (e.clientY - sy) / zoomLevel;
+        el.dataset[dataX] = nx;
+        el.dataset[dataY] = ny;
+        const id = el.dataset.id;
+        state.elements[id] = { ...(state.elements[id] || {}), [keyX]: nx, [keyY]: ny };
+        renderBubbleTail(el);
+      });
+      handle.addEventListener('pointerup', () => {
+        if (!active) return;
+        active = false;
+        pushUndo();
+        saveState();
+      });
+    };
+
+    bindHandle(baseHandle, 'tailBaseX', 'tailBaseY', 'tailBaseX', 'tailBaseY');
+    bindHandle(tipHandle, 'tailTipX', 'tailTipY', 'tailTipX', 'tailTipY');
+  }
+
+  const id = el.dataset.id;
+  const st = state.elements[id] || {};
+  if (st.tailBaseX === undefined) {
+    const tailClass = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-left', 'tail-right']
+      .find(c => el.classList.contains(c)) || 'tail-bottom-right';
+    const def = getDefaultTailCoords(el, tailClass);
+    el.dataset.tailBaseX = def.baseX;
+    el.dataset.tailBaseY = def.baseY;
+    el.dataset.tailTipX = def.tipX;
+    el.dataset.tailTipY = def.tipY;
+  } else {
+    el.dataset.tailBaseX = st.tailBaseX;
+    el.dataset.tailBaseY = st.tailBaseY;
+    el.dataset.tailTipX = st.tailTipX;
+    el.dataset.tailTipY = st.tailTipY;
+  }
+  renderBubbleTail(el);
+}
+
 function changeSelectedType(newType) {
   if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
   pushUndo();
@@ -1410,6 +1544,7 @@ function changeSelectedType(newType) {
   selectedEl.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
   selectedEl.classList.add('bubble-' + newType);
   state.elements[id] = { ...(state.elements[id] || {}), bubbleType: newType };
+  renderBubbleTail(selectedEl);
   saveState();
 }
 
@@ -1419,7 +1554,20 @@ function changeSelectedTail(newTail) {
   const id = selectedEl.dataset.id;
   selectedEl.classList.remove('tail-left', 'tail-right', 'tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none');
   selectedEl.classList.add(newTail);
-  state.elements[id] = { ...(state.elements[id] || {}), tail: newTail };
+  const def = getDefaultTailCoords(selectedEl, newTail);
+  selectedEl.dataset.tailBaseX = def.baseX;
+  selectedEl.dataset.tailBaseY = def.baseY;
+  selectedEl.dataset.tailTipX = def.tipX;
+  selectedEl.dataset.tailTipY = def.tipY;
+  state.elements[id] = {
+    ...(state.elements[id] || {}),
+    tail: newTail,
+    tailBaseX: def.baseX,
+    tailBaseY: def.baseY,
+    tailTipX: def.tipX,
+    tailTipY: def.tipY,
+  };
+  renderBubbleTail(selectedEl);
   saveState();
 }
 
@@ -1446,6 +1594,7 @@ function adjustSelected(prop, delta) {
     cur.rotate = next;
   }
   state.elements[id] = cur;
+  renderBubbleTail(selectedEl);
   saveState();
 }
 
@@ -1488,7 +1637,9 @@ function bindDraggable(el) {
       el.classList.remove('tail-left', 'tail-right', 'tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none');
       el.classList.add(st.tail);
     }
-    const eds = el.querySelectorAll('.editable');
+    const eds = el.classList.contains('editable')
+      ? [el]
+      : Array.from(el.querySelectorAll('.editable'));
     if (eds.length === 1 && st.html !== undefined) {
       eds[0].innerHTML = st.html;
     } else if (st.texts) {
@@ -1498,10 +1649,12 @@ function bindDraggable(el) {
     }
   }
 
+  initBubbleTail(el);
+
   let startX, startY, initDx, initDy, dragging = false, moved = false;
   el.addEventListener('pointerdown', (e) => {
     if (currentMode !== 'editor') return;
-    if (e.target.closest('.tool-btn')) return;
+    if (e.target.closest('.tool-btn') || e.target.closest('.tail-handle')) return;
     const activeEd = e.target.closest('.editable');
     if (activeEd && activeEd.getAttribute('contenteditable') === 'true') return;
     selectElement(el);
@@ -1509,19 +1662,21 @@ function bindDraggable(el) {
     startX = e.clientX; startY = e.clientY;
     initDx = parseFloat(el.dataset.dx || '0');
     initDy = parseFloat(el.dataset.dy || '0');
-    el.setPointerCapture(e.pointerId);
   });
 
-  el.addEventListener('pointermove', (e) => {
+  window.addEventListener('pointermove', (e) => {
     if (!dragging) return;
-    const dx = initDx + (e.clientX - startX) / zoomLevel;
-    const dy = initDy + (e.clientY - startY) / zoomLevel;
-    if (Math.abs(dx - initDx) > 2 || Math.abs(dy - initDy) > 2) moved = true;
+    const rawDx = e.clientX - startX;
+    const rawDy = e.clientY - startY;
+    if (!moved && Math.hypot(rawDx, rawDy) < 4) return;
+    moved = true;
+    const dx = initDx + rawDx / zoomLevel;
+    const dy = initDy + rawDy / zoomLevel;
     el.dataset.dx = dx; el.dataset.dy = dy;
     applyTransform(el);
   });
 
-  el.addEventListener('pointerup', () => {
+  window.addEventListener('pointerup', () => {
     if (!dragging) return;
     dragging = false;
     if (moved) {
@@ -1531,14 +1686,14 @@ function bindDraggable(el) {
     }
   });
 
-  const eds = Array.from(el.querySelectorAll('.editable'));
-  if (eds.length === 0 && el.classList.contains('editable')) eds.push(el);
-  eds.forEach((ed, edIdx) => {
+  const eds = el.classList.contains('editable')
+    ? [el]
+    : Array.from(el.querySelectorAll('.editable'));
+  eds.forEach((ed) => {
     ed.addEventListener('dblclick', (e) => {
       if (currentMode !== 'editor') return;
       e.stopPropagation();
-      ed.setAttribute('contenteditable', 'true');
-      ed.focus();
+      startEditingNode(ed);
     });
     ed.addEventListener('blur', () => {
       ed.setAttribute('contenteditable', 'false');
@@ -1549,9 +1704,18 @@ function bindDraggable(el) {
         const texts = eds.map(node => node.innerHTML);
         state.elements[id] = { ...(state.elements[id] || {}), texts };
       }
+      renderBubbleTail(el);
       saveState();
     });
   });
+
+  const editBtn = el.querySelector('.edit-btn');
+  if (editBtn) {
+    editBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      startEditingNode(eds[0]);
+    });
+  }
 
   const flipBtn = el.querySelector('.flip-btn');
   if (flipBtn) {
@@ -1563,7 +1727,20 @@ function bindDraggable(el) {
       const next = cycle[(curIdx + 1) % cycle.length];
       el.classList.remove('tail-left', 'tail-right', ...cycle);
       el.classList.add(next);
-      state.elements[id] = { ...(state.elements[id] || {}), tail: next };
+      const def = getDefaultTailCoords(el, next);
+      el.dataset.tailBaseX = def.baseX;
+      el.dataset.tailBaseY = def.baseY;
+      el.dataset.tailTipX = def.tipX;
+      el.dataset.tailTipY = def.tipY;
+      state.elements[id] = {
+        ...(state.elements[id] || {}),
+        tail: next,
+        tailBaseX: def.baseX,
+        tailBaseY: def.baseY,
+        tailTipX: def.tipX,
+        tailTipY: def.tipY,
+      };
+      renderBubbleTail(el);
       const tailSelect = document.getElementById('insp-tail-dir');
       if (selectedEl === el && tailSelect) tailSelect.value = next;
       saveState();
@@ -1588,14 +1765,14 @@ function createDynamicElement(panelId, item) {
   const div = document.createElement('div');
   div.dataset.id = item.id;
   if (item.kind === 'bubble') {
-    div.className = 'draggable bubble bubble-speech pos-top-right tail-right';
-    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn flip-btn" type="button">⇄</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+    div.className = 'draggable bubble bubble-speech pos-top-right tail-bottom-right';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn edit-btn" type="button">✏️</button><button class="tool-btn flip-btn" type="button">⇄</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
   } else if (item.kind === 'narration') {
     div.className = 'draggable narration-box';
-    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn edit-btn" type="button">✏️</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
   } else if (item.kind === 'sfx') {
     div.className = 'draggable sfx-text';
-    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn edit-btn" type="button">✏️</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
   }
   slot.appendChild(div);
   bindDraggable(div);
@@ -1654,7 +1831,7 @@ function exportStandaloneHtml() {
   clone.querySelector('.studio-bar')?.remove();
   clone.querySelector('.reader-nav')?.remove();
   clone.querySelector('.inspector-bar')?.remove();
-  clone.querySelectorAll('.bubble-tools, .panel-add-bar').forEach(el => el.remove());
+  clone.querySelectorAll('.bubble-tools, .panel-add-bar, .tail-handle').forEach(el => el.remove());
   clone.querySelector('body')?.classList.remove('editor-mode');
   const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
   const a = document.createElement('a');

@@ -195,7 +195,13 @@ body.editor-mode .draggable { cursor: grab; }
 body.editor-mode .draggable:active { cursor: grabbing; }
 body.editor-mode .draggable:hover { outline: 2px dashed rgba(59, 130, 246, 0.85); outline-offset: 2px; }
 body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offset: 3px; }
-.editable:focus { outline: none; cursor: text; user-select: text; }
+.editable[contenteditable="true"] {
+  outline: 2px solid #3b82f6 !important;
+  cursor: text !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  border-radius: 4px;
+}
 
 /* Narration Box */
 .narration-box {
@@ -206,7 +212,7 @@ body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offse
   font-size: 13px; line-height: 1.65; font-weight: 700; color: #111;
 }
 
-/* Authentic Comic Speech Bubbles with Dual-Layer Tails */
+/* Authentic Comic Speech Bubbles with Interactive SVG Tails */
 .bubble {
   position: absolute; max-width: 230px; min-width: 105px;
   background: #ffffff; color: #111; border: 3px solid #111;
@@ -215,42 +221,25 @@ body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offse
   font-size: 13px; line-height: 1.55; font-weight: 700;
   box-shadow: 3px 4px 0 rgba(0,0,0,0.85);
 }
-/* Outer black tail */
-.bubble::before {
-  content: ""; position: absolute; width: 0; height: 0;
-  border-style: solid; z-index: 1;
-}
-/* Inner white tail */
-.bubble::after {
-  content: ""; position: absolute; width: 0; height: 0;
-  border-style: solid; z-index: 2;
-}
-.bubble.tail-none::before, .bubble.tail-none::after { display: none; }
+.bubble .editable { position: relative; z-index: 3; }
 
-.bubble.tail-right::before, .bubble.tail-bottom-right::before {
-  bottom: -16px; right: 26px; border-width: 16px 0 0 17px; border-color: #111 transparent transparent transparent;
+.bubble-tail-svg {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  overflow: visible; pointer-events: none; z-index: 1;
 }
-.bubble.tail-right::after, .bubble.tail-bottom-right::after {
-  bottom: -11px; right: 28px; border-width: 13px 0 0 14px; border-color: #ffffff transparent transparent transparent;
+.bubble.tail-none .bubble-tail-svg,
+.bubble.tail-none .tail-handle { display: none !important; }
+
+.tail-handle {
+  display: none; position: absolute; width: 14px; height: 14px;
+  border-radius: 50%; border: 2px solid #111; z-index: 70;
+  transform: translate(-50%, -50%); cursor: crosshair;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.6);
 }
-.bubble.tail-left::before, .bubble.tail-bottom-left::before {
-  bottom: -16px; left: 26px; border-width: 16px 17px 0 0; border-color: #111 transparent transparent transparent;
-}
-.bubble.tail-left::after, .bubble.tail-bottom-left::after {
-  bottom: -11px; left: 28px; border-width: 13px 14px 0 0; border-color: #ffffff transparent transparent transparent;
-}
-.bubble.tail-top-right::before {
-  top: -16px; right: 26px; border-width: 0 0 16px 17px; border-color: transparent transparent #111 transparent;
-}
-.bubble.tail-top-right::after {
-  top: -11px; right: 28px; border-width: 0 0 13px 14px; border-color: transparent transparent #ffffff transparent;
-}
-.bubble.tail-top-left::before {
-  top: -16px; left: 26px; border-width: 0 17px 16px 0; border-color: transparent transparent #111 transparent;
-}
-.bubble.tail-top-left::after {
-  top: -11px; left: 28px; border-width: 0 14px 13px 0; border-color: transparent transparent #ffffff transparent;
-}
+.tail-handle-base { background: #3b82f6; }
+.tail-handle-tip { background: #fbbf24; }
+body.editor-mode .bubble:hover .tail-handle,
+body.editor-mode .bubble.selected .tail-handle { display: block; }
 
 /* Shout Bubble */
 .bubble-shout {
@@ -258,47 +247,17 @@ body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offse
   transform: rotate(-2.5deg); font-weight: 900; font-size: 14px;
   box-shadow: 4px 4px 0 #b91c1c, 6px 6px 0 #111;
 }
-.bubble-shout.tail-right::after, .bubble-shout.tail-bottom-right::after,
-.bubble-shout.tail-left::after, .bubble-shout.tail-bottom-left::after {
-  border-color: #fef08a transparent transparent transparent;
-}
-.bubble-shout.tail-top-right::after, .bubble-shout.tail-top-left::after {
-  border-color: transparent transparent #fef08a transparent;
-}
 
-/* Thought Bubble (Cloud + Trailing Circles) */
+/* Thought Bubble */
 .bubble-thought {
   border-style: dashed; border-radius: 26px; background: #f8fafc; font-style: italic;
 }
-.bubble-thought::before {
-  width: 10px; height: 10px; border-radius: 50%;
-  background: #f8fafc; border: 2px solid #111;
-}
-.bubble-thought::after {
-  width: 6px; height: 6px; border-radius: 50%;
-  background: #f8fafc; border: 2px solid #111;
-}
-.bubble-thought.tail-right::before, .bubble-thought.tail-bottom-right::before { bottom: -13px; right: 26px; left: auto; top: auto; }
-.bubble-thought.tail-right::after, .bubble-thought.tail-bottom-right::after { bottom: -23px; right: 20px; left: auto; top: auto; }
-.bubble-thought.tail-left::before, .bubble-thought.tail-bottom-left::before { bottom: -13px; left: 26px; right: auto; top: auto; }
-.bubble-thought.tail-left::after, .bubble-thought.tail-bottom-left::after { bottom: -23px; left: 20px; right: auto; top: auto; }
-.bubble-thought.tail-top-right::before { top: -13px; right: 26px; left: auto; bottom: auto; }
-.bubble-thought.tail-top-right::after { top: -23px; right: 20px; left: auto; bottom: auto; }
-.bubble-thought.tail-top-left::before { top: -13px; left: 26px; right: auto; bottom: auto; }
-.bubble-thought.tail-top-left::after { top: -23px; left: 20px; right: auto; bottom: auto; }
 
 /* Whisper Bubble */
 .bubble-whisper {
   border: 2px dashed #475569; background: #f1f5f9; color: #334155;
   font-size: 12px; font-weight: 600;
   box-shadow: 2px 2px 0 rgba(0,0,0,0.4);
-}
-.bubble-whisper.tail-right::after, .bubble-whisper.tail-bottom-right::after,
-.bubble-whisper.tail-left::after, .bubble-whisper.tail-bottom-left::after {
-  border-color: #f1f5f9 transparent transparent transparent;
-}
-.bubble-whisper.tail-top-right::after, .bubble-whisper.tail-top-left::after {
-  border-color: transparent transparent #f1f5f9 transparent;
 }
 
 /* Default Bubble Positions */

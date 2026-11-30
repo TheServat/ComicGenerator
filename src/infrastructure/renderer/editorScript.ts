@@ -112,6 +112,167 @@ function selectElement(el) {
   }
 }
 
+function startEditingNode(ed) {
+  if (!ed || currentMode !== 'editor') return;
+  ed.setAttribute('contenteditable', 'true');
+  ed.focus();
+  const range = document.createRange();
+  range.selectNodeContents(ed);
+  const sel = window.getSelection();
+  sel.removeAllRanges();
+  sel.addRange(range);
+}
+
+function editSelectedText() {
+  if (!selectedEl) return;
+  const ed = selectedEl.classList.contains('editable')
+    ? selectedEl
+    : selectedEl.querySelector('.editable');
+  startEditingNode(ed);
+}
+
+function getBubbleFill(el) {
+  if (el.classList.contains('bubble-shout')) return '#fef08a';
+  if (el.classList.contains('bubble-thought')) return '#f8fafc';
+  if (el.classList.contains('bubble-whisper')) return '#f1f5f9';
+  return '#ffffff';
+}
+
+function getDefaultTailCoords(el, tailClass) {
+  const w = el.offsetWidth || 160;
+  const h = el.offsetHeight || 60;
+  if (tailClass === 'tail-bottom-left' || tailClass === 'tail-left') {
+    return { baseX: Math.round(w * 0.28), baseY: h - 3, tipX: Math.round(w * 0.16), tipY: h + 24 };
+  }
+  if (tailClass === 'tail-top-right') {
+    return { baseX: Math.round(w * 0.72), baseY: 3, tipX: Math.round(w * 0.84), tipY: -24 };
+  }
+  if (tailClass === 'tail-top-left') {
+    return { baseX: Math.round(w * 0.28), baseY: 3, tipX: Math.round(w * 0.16), tipY: -24 };
+  }
+  return { baseX: Math.round(w * 0.72), baseY: h - 3, tipX: Math.round(w * 0.84), tipY: h + 24 };
+}
+
+function renderBubbleTail(el) {
+  if (!el.classList.contains('bubble')) return;
+  const svg = el.querySelector('.bubble-tail-svg');
+  const baseHandle = el.querySelector('.tail-handle-base');
+  const tipHandle = el.querySelector('.tail-handle-tip');
+  if (!svg || !baseHandle || !tipHandle) return;
+
+  const id = el.dataset.id;
+  const st = state.elements[id] || {};
+  const bx = st.tailBaseX !== undefined ? st.tailBaseX : parseFloat(el.dataset.tailBaseX);
+  const by = st.tailBaseY !== undefined ? st.tailBaseY : parseFloat(el.dataset.tailBaseY);
+  const tx = st.tailTipX !== undefined ? st.tailTipX : parseFloat(el.dataset.tailTipX);
+  const ty = st.tailTipY !== undefined ? st.tailTipY : parseFloat(el.dataset.tailTipY);
+
+  if ([bx, by, tx, ty].some(v => Number.isNaN(v))) return;
+
+  baseHandle.style.left = bx + 'px';
+  baseHandle.style.top = by + 'px';
+  tipHandle.style.left = tx + 'px';
+  tipHandle.style.top = ty + 'px';
+
+  const fill = getBubbleFill(el);
+  if (el.classList.contains('bubble-thought')) {
+    const c1x = bx + (tx - bx) * 0.35;
+    const c1y = by + (ty - by) * 0.35;
+    const c2x = bx + (tx - bx) * 0.72;
+    const c2y = by + (ty - by) * 0.72;
+    svg.innerHTML =
+      '<circle cx="' + c1x + '" cy="' + c1y + '" r="6" fill="' + fill + '" stroke="#111" stroke-width="2.5" />' +
+      '<circle cx="' + c2x + '" cy="' + c2y + '" r="4" fill="' + fill + '" stroke="#111" stroke-width="2" />';
+    return;
+  }
+
+  const dx = tx - bx;
+  const dy = ty - by;
+  const len = Math.hypot(dx, dy) || 1;
+  const halfWidth = 9;
+  const px = (-dy / len) * halfWidth;
+  const py = (dx / len) * halfWidth;
+
+  const p1 = (bx + px).toFixed(1) + ',' + (by + py).toFixed(1);
+  const p2 = (bx - px).toFixed(1) + ',' + (by - py).toFixed(1);
+  const tip = tx.toFixed(1) + ',' + ty.toFixed(1);
+
+  svg.innerHTML =
+    '<polygon points="' + p1 + ' ' + tip + ' ' + p2 + '" fill="' + fill + '" stroke="#111" stroke-width="3" stroke-linejoin="round" />' +
+    '<line x1="' + (bx + px * 0.85).toFixed(1) + '" y1="' + (by + py * 0.85).toFixed(1) + '" x2="' + (bx - px * 0.85).toFixed(1) + '" y2="' + (by - py * 0.85).toFixed(1) + '" stroke="' + fill + '" stroke-width="5" />';
+}
+
+function initBubbleTail(el) {
+  if (!el.classList.contains('bubble')) return;
+  if (!el.querySelector('.bubble-tail-svg')) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('class', 'bubble-tail-svg');
+    el.appendChild(svg);
+
+    const baseHandle = document.createElement('div');
+    baseHandle.className = 'tail-handle tail-handle-base';
+    baseHandle.title = 'جابه‌جایی محل اتصال فلش به حباب';
+    el.appendChild(baseHandle);
+
+    const tipHandle = document.createElement('div');
+    tipHandle.className = 'tail-handle tail-handle-tip';
+    tipHandle.title = 'جابه‌جایی نوک فلش به سمت کاراکتر';
+    el.appendChild(tipHandle);
+
+    const bindHandle = (handle, keyX, keyY, dataX, dataY) => {
+      let active = false, sx = 0, sy = 0, ix = 0, iy = 0;
+      handle.addEventListener('pointerdown', (e) => {
+        if (currentMode !== 'editor') return;
+        e.stopPropagation();
+        e.preventDefault();
+        selectElement(el);
+        active = true;
+        sx = e.clientX; sy = e.clientY;
+        ix = parseFloat(el.dataset[dataX] || '0');
+        iy = parseFloat(el.dataset[dataY] || '0');
+        handle.setPointerCapture(e.pointerId);
+      });
+      handle.addEventListener('pointermove', (e) => {
+        if (!active) return;
+        const nx = ix + (e.clientX - sx) / zoomLevel;
+        const ny = iy + (e.clientY - sy) / zoomLevel;
+        el.dataset[dataX] = nx;
+        el.dataset[dataY] = ny;
+        const id = el.dataset.id;
+        state.elements[id] = { ...(state.elements[id] || {}), [keyX]: nx, [keyY]: ny };
+        renderBubbleTail(el);
+      });
+      handle.addEventListener('pointerup', () => {
+        if (!active) return;
+        active = false;
+        pushUndo();
+        saveState();
+      });
+    };
+
+    bindHandle(baseHandle, 'tailBaseX', 'tailBaseY', 'tailBaseX', 'tailBaseY');
+    bindHandle(tipHandle, 'tailTipX', 'tailTipY', 'tailTipX', 'tailTipY');
+  }
+
+  const id = el.dataset.id;
+  const st = state.elements[id] || {};
+  if (st.tailBaseX === undefined) {
+    const tailClass = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-left', 'tail-right']
+      .find(c => el.classList.contains(c)) || 'tail-bottom-right';
+    const def = getDefaultTailCoords(el, tailClass);
+    el.dataset.tailBaseX = def.baseX;
+    el.dataset.tailBaseY = def.baseY;
+    el.dataset.tailTipX = def.tipX;
+    el.dataset.tailTipY = def.tipY;
+  } else {
+    el.dataset.tailBaseX = st.tailBaseX;
+    el.dataset.tailBaseY = st.tailBaseY;
+    el.dataset.tailTipX = st.tailTipX;
+    el.dataset.tailTipY = st.tailTipY;
+  }
+  renderBubbleTail(el);
+}
+
 function changeSelectedType(newType) {
   if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
   pushUndo();
@@ -119,6 +280,7 @@ function changeSelectedType(newType) {
   selectedEl.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
   selectedEl.classList.add('bubble-' + newType);
   state.elements[id] = { ...(state.elements[id] || {}), bubbleType: newType };
+  renderBubbleTail(selectedEl);
   saveState();
 }
 
@@ -128,7 +290,20 @@ function changeSelectedTail(newTail) {
   const id = selectedEl.dataset.id;
   selectedEl.classList.remove('tail-left', 'tail-right', 'tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none');
   selectedEl.classList.add(newTail);
-  state.elements[id] = { ...(state.elements[id] || {}), tail: newTail };
+  const def = getDefaultTailCoords(selectedEl, newTail);
+  selectedEl.dataset.tailBaseX = def.baseX;
+  selectedEl.dataset.tailBaseY = def.baseY;
+  selectedEl.dataset.tailTipX = def.tipX;
+  selectedEl.dataset.tailTipY = def.tipY;
+  state.elements[id] = {
+    ...(state.elements[id] || {}),
+    tail: newTail,
+    tailBaseX: def.baseX,
+    tailBaseY: def.baseY,
+    tailTipX: def.tipX,
+    tailTipY: def.tipY,
+  };
+  renderBubbleTail(selectedEl);
   saveState();
 }
 
@@ -155,6 +330,7 @@ function adjustSelected(prop, delta) {
     cur.rotate = next;
   }
   state.elements[id] = cur;
+  renderBubbleTail(selectedEl);
   saveState();
 }
 
@@ -197,7 +373,9 @@ function bindDraggable(el) {
       el.classList.remove('tail-left', 'tail-right', 'tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none');
       el.classList.add(st.tail);
     }
-    const eds = el.querySelectorAll('.editable');
+    const eds = el.classList.contains('editable')
+      ? [el]
+      : Array.from(el.querySelectorAll('.editable'));
     if (eds.length === 1 && st.html !== undefined) {
       eds[0].innerHTML = st.html;
     } else if (st.texts) {
@@ -207,10 +385,12 @@ function bindDraggable(el) {
     }
   }
 
+  initBubbleTail(el);
+
   let startX, startY, initDx, initDy, dragging = false, moved = false;
   el.addEventListener('pointerdown', (e) => {
     if (currentMode !== 'editor') return;
-    if (e.target.closest('.tool-btn')) return;
+    if (e.target.closest('.tool-btn') || e.target.closest('.tail-handle')) return;
     const activeEd = e.target.closest('.editable');
     if (activeEd && activeEd.getAttribute('contenteditable') === 'true') return;
     selectElement(el);
@@ -218,19 +398,21 @@ function bindDraggable(el) {
     startX = e.clientX; startY = e.clientY;
     initDx = parseFloat(el.dataset.dx || '0');
     initDy = parseFloat(el.dataset.dy || '0');
-    el.setPointerCapture(e.pointerId);
   });
 
-  el.addEventListener('pointermove', (e) => {
+  window.addEventListener('pointermove', (e) => {
     if (!dragging) return;
-    const dx = initDx + (e.clientX - startX) / zoomLevel;
-    const dy = initDy + (e.clientY - startY) / zoomLevel;
-    if (Math.abs(dx - initDx) > 2 || Math.abs(dy - initDy) > 2) moved = true;
+    const rawDx = e.clientX - startX;
+    const rawDy = e.clientY - startY;
+    if (!moved && Math.hypot(rawDx, rawDy) < 4) return;
+    moved = true;
+    const dx = initDx + rawDx / zoomLevel;
+    const dy = initDy + rawDy / zoomLevel;
     el.dataset.dx = dx; el.dataset.dy = dy;
     applyTransform(el);
   });
 
-  el.addEventListener('pointerup', () => {
+  window.addEventListener('pointerup', () => {
     if (!dragging) return;
     dragging = false;
     if (moved) {
@@ -240,14 +422,14 @@ function bindDraggable(el) {
     }
   });
 
-  const eds = Array.from(el.querySelectorAll('.editable'));
-  if (eds.length === 0 && el.classList.contains('editable')) eds.push(el);
-  eds.forEach((ed, edIdx) => {
+  const eds = el.classList.contains('editable')
+    ? [el]
+    : Array.from(el.querySelectorAll('.editable'));
+  eds.forEach((ed) => {
     ed.addEventListener('dblclick', (e) => {
       if (currentMode !== 'editor') return;
       e.stopPropagation();
-      ed.setAttribute('contenteditable', 'true');
-      ed.focus();
+      startEditingNode(ed);
     });
     ed.addEventListener('blur', () => {
       ed.setAttribute('contenteditable', 'false');
@@ -258,9 +440,18 @@ function bindDraggable(el) {
         const texts = eds.map(node => node.innerHTML);
         state.elements[id] = { ...(state.elements[id] || {}), texts };
       }
+      renderBubbleTail(el);
       saveState();
     });
   });
+
+  const editBtn = el.querySelector('.edit-btn');
+  if (editBtn) {
+    editBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      startEditingNode(eds[0]);
+    });
+  }
 
   const flipBtn = el.querySelector('.flip-btn');
   if (flipBtn) {
@@ -272,7 +463,20 @@ function bindDraggable(el) {
       const next = cycle[(curIdx + 1) % cycle.length];
       el.classList.remove('tail-left', 'tail-right', ...cycle);
       el.classList.add(next);
-      state.elements[id] = { ...(state.elements[id] || {}), tail: next };
+      const def = getDefaultTailCoords(el, next);
+      el.dataset.tailBaseX = def.baseX;
+      el.dataset.tailBaseY = def.baseY;
+      el.dataset.tailTipX = def.tipX;
+      el.dataset.tailTipY = def.tipY;
+      state.elements[id] = {
+        ...(state.elements[id] || {}),
+        tail: next,
+        tailBaseX: def.baseX,
+        tailBaseY: def.baseY,
+        tailTipX: def.tipX,
+        tailTipY: def.tipY,
+      };
+      renderBubbleTail(el);
       const tailSelect = document.getElementById('insp-tail-dir');
       if (selectedEl === el && tailSelect) tailSelect.value = next;
       saveState();
@@ -297,14 +501,14 @@ function createDynamicElement(panelId, item) {
   const div = document.createElement('div');
   div.dataset.id = item.id;
   if (item.kind === 'bubble') {
-    div.className = 'draggable bubble bubble-speech pos-top-right tail-right';
-    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn flip-btn" type="button">⇄</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+    div.className = 'draggable bubble bubble-speech pos-top-right tail-bottom-right';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn edit-btn" type="button">✏️</button><button class="tool-btn flip-btn" type="button">⇄</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
   } else if (item.kind === 'narration') {
     div.className = 'draggable narration-box';
-    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn edit-btn" type="button">✏️</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
   } else if (item.kind === 'sfx') {
     div.className = 'draggable sfx-text';
-    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn edit-btn" type="button">✏️</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
   }
   slot.appendChild(div);
   bindDraggable(div);
@@ -363,7 +567,7 @@ function exportStandaloneHtml() {
   clone.querySelector('.studio-bar')?.remove();
   clone.querySelector('.reader-nav')?.remove();
   clone.querySelector('.inspector-bar')?.remove();
-  clone.querySelectorAll('.bubble-tools, .panel-add-bar').forEach(el => el.remove());
+  clone.querySelectorAll('.bubble-tools, .panel-add-bar, .tail-handle').forEach(el => el.remove());
   clone.querySelector('body')?.classList.remove('editor-mode');
   const blob = new Blob(['<!DOCTYPE html>\\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
   const a = document.createElement('a');

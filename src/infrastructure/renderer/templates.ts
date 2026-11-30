@@ -44,7 +44,8 @@ function renderPanelHtml(
       return `
       <div class="draggable bubble bubble-${b.type} pos-${b.position} ${tailClass}" data-id="${id}">
         <div class="bubble-tools" title="ابزار حباب">
-          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
+          <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">${b.text}</div>
