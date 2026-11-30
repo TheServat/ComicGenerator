@@ -24,7 +24,7 @@ The tool source lives in `flow/tool/` (React + TypeScript + Vite). After cloning
 
 ```bash
 # 1 — Clone the repo (first time only)
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+git clone https://github.com/TheServat/ComicGenerator.git
 cd YOUR_REPO
 
 # 2 — Install root dependencies
@@ -92,16 +92,16 @@ GEMINI_API_KEY=your_api_key_here
 
 ## Commands
 
-| Command | Description |
-| --- | --- |
-| `npm run web` | Launch the Vue 3 + TypeScript Web Control Center & Editor (`http://localhost:4170`) |
-| `npm run web:dev` | Run Vite dev server with hot reload (`http://localhost:5173`) |
-| `npm run web:build` | Typecheck (`vue-tsc`) and build `web/dist/` |
-| `npm start` | Launch the windowed interactive `blessed` TUI |
-| `npm run status` | Print active book/volume status |
-| `npm run plan` | Generate or load `master-plan.json` from `prompts/*.md` |
-| `npm run build` | Export `flow-bundle.json` and build standalone interactive HTML |
-| `npm run generate` | Generate missing character sheets & panels via Gemini + Visual QA |
+| Command                   | Description                                                                               |
+| ------------------------- | ----------------------------------------------------------------------------------------- |
+| `npm run web`             | Launch the Vue 3 + TypeScript Web Control Center & Editor (`http://localhost:4170`)       |
+| `npm run web:dev`         | Run Vite dev server with hot reload (`http://localhost:5173`)                             |
+| `npm run web:build`       | Typecheck (`vue-tsc`) and build `web/dist/`                                               |
+| `npm start`               | Launch the windowed interactive `blessed` TUI                                             |
+| `npm run status`          | Print active book/volume status                                                           |
+| `npm run plan`            | Generate or load `master-plan.json` from `prompts/*.md`                                   |
+| `npm run build`           | Export `flow-bundle.json` and build standalone interactive HTML                           |
+| `npm run generate`        | Generate missing character sheets & panels via Gemini + Visual QA                         |
 | `npm run pdf -- us_comic` | Export headless PDF (`a4`, `a5`, `b5`, `us_comic`, `roghi`, `vaziri`, `rahli`, `170x240`) |
 
 ---
@@ -119,6 +119,7 @@ npm run format    # Format codebase with Prettier
 VS Code auto-formatting and ESLint fix-on-save are configured in `.vscode/settings.json`.
 
 ---
+
 ---
 
 # نسخه فارسی — Comic Studio
