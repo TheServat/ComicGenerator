@@ -27,6 +27,7 @@ export interface ProjectConfig {
   issueBadge: string;
   publisherBadge: string;
   priceTag: string;
+  targetPages: number;
   masterStyle: string;
   negativePrompt: string;
   qaRules: QARules;
@@ -148,6 +149,7 @@ export interface VolumeMetadata {
   slug: string;
   issueBadge: string;
   volumeTitle: string;
+  targetPages?: number;
   outputHtmlName: string;
 }
 

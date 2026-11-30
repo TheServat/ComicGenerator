@@ -90,12 +90,12 @@ export function renderPageHtml(
         ${renderPanelHtml(page.pageNumber, p[0], panelExistsFn, true)}
       </div>
       <div class="draggable cover-corner-box" data-id="cover_corner">
-        <div class="pub">${config.publisherBadge}</div>
-        <div class="issue">${config.issueBadge}</div>
-        <div class="price">${config.priceTag}</div>
+        <div class="pub editable" contenteditable="false">${config.publisherBadge}</div>
+        <div class="issue editable" contenteditable="false">${config.issueBadge}</div>
+        <div class="price editable" contenteditable="false">${config.priceTag}</div>
       </div>
       <div class="draggable cover-masthead" data-id="cover_masthead">
-        <span class="issue-badge">${config.issueBadge}</span>
+        <span class="issue-badge editable" contenteditable="false">${config.issueBadge}</span>
         <h1 class="series-title editable" contenteditable="false">${config.seriesTitle}</h1>
         <div class="volume-subtitle editable" contenteditable="false">${volumeTitle}</div>
       </div>
@@ -160,7 +160,7 @@ export function renderPageHtml(
       <div class="draggable poem-scroll" data-id="p${page.pageNumber}_poem">
         <div class="editable" contenteditable="false">${page.shahnamehPoem.hemistich1} <span class="sep">❖</span> ${page.shahnamehPoem.hemistich2}</div>
       </div>
-      <span class="page-badge">${page.pageNumber}</span>
+      <span class="page-badge draggable editable" data-id="p${page.pageNumber}_badge" contenteditable="false">${page.pageNumber.toLocaleString("fa-IR")}</span>
     </main>
   </section>`;
 }

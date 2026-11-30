@@ -1,6 +1,7 @@
 import {
   BookMetadata,
   BookSummary,
+  CharacterProfile,
   FlowBundle,
   MasterPlan,
   ProjectConfig,
@@ -33,6 +34,8 @@ export interface IComicRepository {
   hasMasterPlan(): boolean;
   loadMasterPlan(): MasterPlan | null;
   saveMasterPlan(plan: MasterPlan): void;
+  loadBookCharacterBible(): CharacterProfile[];
+  saveBookCharacterBible(characters: CharacterProfile[]): void;
   hasFlowBundle(): boolean;
   saveFlowBundle(bundle: FlowBundle): void;
   hasHtmlBook(outputHtmlName: string): boolean;

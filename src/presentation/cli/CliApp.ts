@@ -38,7 +38,26 @@ export class CliApp {
   }
 
   private async runCommandMode(args: string[]): Promise<void> {
-    const cmd = args[0];
+    let bookSlug: string | undefined;
+    let volumeSlug: string | undefined;
+    const filtered: string[] = [];
+
+    for (let i = 0; i < args.length; i++) {
+      if (args[i] === "--book" && args[i + 1]) {
+        bookSlug = args[++i];
+      } else if (args[i] === "--volume" && args[i + 1]) {
+        volumeSlug = args[++i];
+      } else {
+        filtered.push(args[i]);
+      }
+    }
+
+    if (bookSlug || volumeSlug) {
+      const cur = this.deps.repo.getActiveSelection();
+      this.deps.repo.selectBookVolume(bookSlug || cur.bookSlug, volumeSlug || cur.volumeSlug);
+    }
+
+    const cmd = filtered[0] || "--status";
     switch (cmd) {
       case "--status":
         this.printDashboard();
@@ -78,7 +97,7 @@ export class CliApp {
         break;
       }
       case "--pdf": {
-        const sizeArg = (args[1] || "a4").toLowerCase();
+        const sizeArg = (filtered[1] || "a4").toLowerCase();
         const trim = this.resolveTrimFromArg(sizeArg);
         console.log(`Exporting headless PDF (${trim.label})...`);
         const pdfPath = await this.deps.exportPdf.execute(trim);

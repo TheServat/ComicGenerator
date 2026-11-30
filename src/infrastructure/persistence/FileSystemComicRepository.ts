@@ -3,6 +3,7 @@ import * as path from "path";
 import {
   BookMetadata,
   BookSummary,
+  CharacterProfile,
   FlowBundle,
   MasterPlan,
   ProjectConfig,
@@ -334,6 +335,7 @@ export class FileSystemComicRepository implements IComicRepository {
         ...(book.qaRules || {}),
       },
       issueBadge: vol.issueBadge || DEFAULT_PROJECT_CONFIG.issueBadge,
+      targetPages: vol.targetPages || DEFAULT_PROJECT_CONFIG.targetPages,
       outputHtmlName: vol.outputHtmlName || `${this.activeVolumeSlug}.html`,
     };
   }
@@ -367,6 +369,7 @@ export class FileSystemComicRepository implements IComicRepository {
       slug: this.activeVolumeSlug,
       issueBadge: config.issueBadge,
       volumeTitle: existingVol.volumeTitle || config.issueBadge,
+      targetPages: config.targetPages,
       outputHtmlName: config.outputHtmlName,
     };
     fs.writeFileSync(volPath, JSON.stringify(volMeta, null, 2), "utf-8");
@@ -412,6 +415,26 @@ export class FileSystemComicRepository implements IComicRepository {
     fs.writeFileSync(
       path.join(this.getPaths().outputDir, "master-plan.json"),
       JSON.stringify(plan, null, 2),
+      "utf-8",
+    );
+  }
+
+  loadBookCharacterBible(): CharacterProfile[] {
+    const biblePath = path.join(this.booksDir, this.activeBookSlug, "character-bible.json");
+    if (!fs.existsSync(biblePath)) return [];
+    try {
+      return JSON.parse(fs.readFileSync(biblePath, "utf-8")) as CharacterProfile[];
+    } catch {
+      return [];
+    }
+  }
+
+  saveBookCharacterBible(characters: CharacterProfile[]): void {
+    const bookDir = path.join(this.booksDir, this.activeBookSlug);
+    fs.mkdirSync(bookDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(bookDir, "character-bible.json"),
+      JSON.stringify(characters, null, 2),
       "utf-8",
     );
   }

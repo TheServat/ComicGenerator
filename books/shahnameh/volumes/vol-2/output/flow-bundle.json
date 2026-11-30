@@ -1,0 +1,738 @@
+{
+  "projectTitle": "جلد دوم: دیوبند و شکوه ازدست‌رفته",
+  "artDirection": {
+    "masterStyle": "Gritty modern epic comic book art, highly detailed illustration, rich cinematic colors, crisp ink outlines, natural textures, ancient Persian historical aesthetic, dramatic lighting.",
+    "negativePrompt": "text, letters, typography, speech bubbles, captions, watermark, signature, white borders, black frames, comic panel borders, split panels, cropped head, deformed hands, extra limbs"
+  },
+  "qaRules": {
+    "forbidText": true,
+    "forbidBorders": true,
+    "strictCharacterMatch": true,
+    "maxAutoRetries": 2
+  },
+  "characters": [
+    {
+      "id": "char_3",
+      "name": "Ahriman",
+      "description": "The ancient spirit of evil and envy: a towering, shadowy, semi-ethereal monstrous silhouette formed of jagged black smoke, charred obsidian plates, and volcanic embers, distinguished by two fierce glowing crimson-red eyes and a crown-like aura of dark flame.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Ahriman, a terrifying ancient Persian demon-lord made of towering jagged black shadow, cracked obsidian flesh, swirling dark smoke, and glowing crimson-red eyes radiating malice. Left side: menacing front portrait. Right side: full-body looming pose. Neutral plain light-gray studio background, high-contrast dark fantasy comic ink art with fiery rim lighting, no text, no labels, no borders."
+    },
+    {
+      "id": "char_4",
+      "name": "Black Demon (Div)",
+      "description": "Ahriman's monstrous son and warlord: a hulking, heavily muscled, charcoal-black skinned giant demon with twisted ram-like obsidian horns, jagged fangs, glowing amber-red eyes, scarred hides, and massive clawed hands.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of the Black Demon (Div), a towering hulking muscular charcoal-black monster from Persian mythology with curved obsidian horns, jagged fangs, glowing red-amber eyes, and massive razor-sharp dark claws. Left side: roaring front portrait. Right side: full-body aggressive standing pose. Neutral plain light-gray studio background, gritty modern dark-fantasy comic book ink and painterly shading, no text, no labels, no borders."
+    },
+    {
+      "id": "char_6",
+      "name": "King Tahmuras",
+      "description": "Hushang's resolute son, known as Divband (the Demon-Binder): a broad-shouldered Persian king with braided dark beard, bronze scale-mail armor, crimson royal cloak, and a glowing golden lasso coiled at his belt.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Tahmuras, a resolute Persian warrior-king with a neat dark braided beard, bronze scale armor, crimson cloak, and a golden lasso. Left side: front portrait. Right side: full-body commanding pose. Neutral plain light-gray studio background, epic comic book ink art, no text, no labels, no borders."
+    },
+    {
+      "id": "char_7",
+      "name": "King Jamshid",
+      "description": "The radiant ruler of the Golden Age: tall, regal, strikingly handsome with a golden-winged sun crown, flowing white-and-gold silk royal robes, turquoise sash, and ornate jeweled belt.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Jamshid, a radiant Persian emperor wearing a tall golden-winged sun crown, white and gold silk royal robes with turquoise accents. Left side: regal front portrait. Right side: full-body royal standing pose. Neutral plain light-gray studio background, crisp modern comic art, no text, no labels, no borders."
+    },
+    {
+      "id": "char_8",
+      "name": "Zahhak",
+      "description": "The cursed tyrant of Iran: sharp, gaunt, menacing features, piercing dark eyes, black iron-and-crimson royal armor, and two terrifying living black venomous serpents growing directly out of his shoulders.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Zahhak, a terrifying dark Persian tyrant with sharp gaunt face, dark crown, black and crimson armor, and two large living black serpents growing out of his shoulders. Left side: menacing front portrait. Right side: full-body pose. Neutral plain light-gray studio background, dark fantasy comic ink art, no text, no labels, no borders."
+    },
+    {
+      "id": "char_9",
+      "name": "Iblis",
+      "description": "Ahriman's cunning mortal-disguised avatar: a tall, silver-tongued, pale-skinned shadowy counselor in hooded black-and-charcoal robes with subtle glowing ember eyes.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Iblis, a sinister hooded dark counselor in charcoal and black robes with subtle glowing red eyes and cunning smirk. Left side: front portrait. Right side: full-body pose. Neutral plain light-gray studio background, comic book ink art, no text, no labels, no borders."
+    }
+  ],
+  "panels": [
+    {
+      "id": "p1_1",
+      "pageNumber": 1,
+      "layoutType": "splash_cover",
+      "panelIndex": 1,
+      "fileName": "p01_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Jamshid",
+        "Zahhak"
+      ],
+      "continuityNote": "Volume 2 splash cover contrasting Jamshid's floating throne with Zahhak's serpents.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic modern comic book cover illustration. Upper half: radiant King Jamshid in gold-and-turquoise robes and winged sun-crown seated on a jeweled throne carried aloft by chained shadowy demons. Lower half in dark crimson shadow: Zahhak's menacing silhouette with two hissing black serpents rising from his shoulders."
+    },
+    {
+      "id": "p2_1",
+      "pageNumber": 2,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p02_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "King Tahmuras",
+        "Ahriman"
+      ],
+      "continuityNote": "Tahmuras confronts Ahriman in the mountain fortress.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tall vertical shot at dusk: King Tahmuras in bronze scale armor charges through dark smoke, whirling a glowing golden lasso toward towering shadowy Ahriman."
+    },
+    {
+      "id": "p2_2",
+      "pageNumber": 2,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p02_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Tahmuras",
+        "Ahriman"
+      ],
+      "continuityNote": "Golden lasso snares Ahriman.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up action shot as the glowing golden lasso wraps tightly around Ahriman's shadowy obsidian neck, forcing him down."
+    },
+    {
+      "id": "p2_3",
+      "pageNumber": 2,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p02_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Tahmuras"
+      ],
+      "continuityNote": "Tahmuras subdues the demon horde.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tahmuras standing victorious over chained horned demons kneeling in the courtyard."
+    },
+    {
+      "id": "p3_1",
+      "pageNumber": 3,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p03_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Tahmuras",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "Captive demons beg for their lives.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Kneeling in golden chains, the Black Demon and lesser fiends plead with King Tahmuras."
+    },
+    {
+      "id": "p3_2",
+      "pageNumber": 3,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p03_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Tahmuras"
+      ],
+      "continuityNote": "Demons teach thirty scripts of writing.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up of ancient parchment scrolls being inscribed with thirty diverse scripts by trembling clawed hands under torchlight."
+    },
+    {
+      "id": "p3_3",
+      "pageNumber": 3,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p03_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Tahmuras"
+      ],
+      "continuityNote": "Tahmuras records laws and wisdom.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Tahmuras reading inscribed clay tablets and scrolls in his stone library."
+    },
+    {
+      "id": "p3_4",
+      "pageNumber": 3,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p03_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Tahmuras",
+        "King Jamshid"
+      ],
+      "continuityNote": "Tahmuras passes the crown to his son Jamshid.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. An aging Tahmuras places the winged golden sun-crown upon tall, radiant young Prince Jamshid."
+    },
+    {
+      "id": "p4_1",
+      "pageNumber": 4,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p04_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Jamshid builds a radiant stone metropolis.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched wide shot of a monumental white marble Persian palace terrace with towering winged bull columns and cypress gardens."
+    },
+    {
+      "id": "p4_2",
+      "pageNumber": 4,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p04_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Close-up of Jamshid's radiant crown.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up portrait of King Jamshid in white-and-gold silk robes with glowing turquoise sash."
+    },
+    {
+      "id": "p4_3",
+      "pageNumber": 4,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p04_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Artisans forging armor and weaving silk.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide strip showing royal workshops where smiths forge gleaming steel swords and weavers spin shimmering silk."
+    },
+    {
+      "id": "p5_1",
+      "pageNumber": 5,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p05_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "The flying jeweled throne of Nowruz.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide 16:9 shot: King Jamshid seated upon a magnificent jeweled golden throne soaring across a bright spring sky, carried aloft by chained demons while crowds cheer below."
+    },
+    {
+      "id": "p5_2",
+      "pageNumber": 5,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p05_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Citizens tossing flowers in celebration.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Vertical shot of joyous Persian citizens throwing blossoms skyward in sunlit streets."
+    },
+    {
+      "id": "p5_3",
+      "pageNumber": 5,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p05_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Chained demons straining beneath the throne.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Vertical shot of muscular chained demons gripping the golden beams of the flying throne."
+    },
+    {
+      "id": "p5_4",
+      "pageNumber": 5,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p05_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Three hundred years without sickness or death.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Lush spring gardens overflowing with fruit, musicians playing harps, and children laughing."
+    },
+    {
+      "id": "p5_5",
+      "pageNumber": 5,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p05_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Jamshid atop the world in absolute glory.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle shot of Jamshid gleaming like the midday sun atop his throne."
+    },
+    {
+      "id": "p6_1",
+      "pageNumber": 6,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p06_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Jamshid's fatal pride in the throne hall.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tall vertical shot inside Jamshid's vast columned hall: dark storm clouds gather outside tall windows as Jamshid stands arrogantly atop his golden dais, pointing at himself."
+    },
+    {
+      "id": "p6_2",
+      "pageNumber": 6,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p06_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Jamshid demands worship as creator.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up of Jamshid's prideful, hardened face shouting to his shocked court."
+    },
+    {
+      "id": "p6_3",
+      "pageNumber": 6,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p06_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Elders bow their heads in dread.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wise bearded elders in the court bowing their heads in horrified silence as shadows creep across the marble floor."
+    },
+    {
+      "id": "p7_1",
+      "pageNumber": 7,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p07_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "The Divine Glory departs from Jamshid.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A luminous golden-winged aura (Farr-e Izadi) rises from Jamshid's crown and flies upward through the roof into the darkened sky while Jamshid reaches out in shock."
+    },
+    {
+      "id": "p7_2",
+      "pageNumber": 7,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p07_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Chaos and rebellion sweep the kingdom.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkness falls over the marble city; banners tear in the wind and nobles turn away from Jamshid's lonely throne."
+    },
+    {
+      "id": "p8_1",
+      "pageNumber": 8,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p08_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Distant desert palace of Mirdas.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit Arabian-Persian desert palace under a crescent moon; restless young Prince Zahhak paces the balcony."
+    },
+    {
+      "id": "p8_2",
+      "pageNumber": 8,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p08_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak",
+        "Iblis"
+      ],
+      "continuityNote": "Iblis approaches Zahhak in disguise.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Hooded Iblis with subtle glowing red eyes whispers beside Zahhak in a shadowy colonnade."
+    },
+    {
+      "id": "p8_3",
+      "pageNumber": 8,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p08_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak",
+        "Iblis"
+      ],
+      "continuityNote": "The deadly pit trap for King Mirdas.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dark garden path at night where Iblis digs a concealed pit covered with dry leaves."
+    },
+    {
+      "id": "p8_4",
+      "pageNumber": 8,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p08_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Zahhak seizes his father's crown.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak sits coldly upon the desert throne at dawn, wearing black-and-crimson robes."
+    },
+    {
+      "id": "p9_1",
+      "pageNumber": 9,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p09_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Zahhak",
+        "Iblis"
+      ],
+      "continuityNote": "Iblis returns disguised as a master chef.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Lavish torchlit banquet hall: Iblis in dark chef's garb serves spiced delicacies to delighted Zahhak on his throne."
+    },
+    {
+      "id": "p9_2",
+      "pageNumber": 9,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p09_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Zahhak",
+        "Iblis"
+      ],
+      "continuityNote": "Iblis kisses Zahhak's bare shoulders.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight eerie close-up of hooded Iblis leaning down to kiss Zahhak's bare shoulders while dark smoke curls around them."
+    },
+    {
+      "id": "p9_3",
+      "pageNumber": 9,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p09_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Iblis vanishes into the ground.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Iblis dissolves into a vortex of black smoke and crimson embers as guards recoil in terror."
+    },
+    {
+      "id": "p10_1",
+      "pageNumber": 10,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p10_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Two black serpents erupt from Zahhak's shoulders.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Horror comic panel: Zahhak screams in agony as two thick, glistening black venomous serpents burst from his shoulders."
+    },
+    {
+      "id": "p10_2",
+      "pageNumber": 10,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p10_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Cutting the serpents only makes them grow back.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Physicians slash at the black serpents with blades, only for the serpents to regenerate instantly like dark roots."
+    },
+    {
+      "id": "p10_3",
+      "pageNumber": 10,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p10_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Zahhak",
+        "Iblis"
+      ],
+      "continuityNote": "Iblis returns as a physician with a horrific prescription.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Iblis disguised as a dark-robed physician leans over terrified Zahhak with a sinister grin."
+    },
+    {
+      "id": "p11_1",
+      "pageNumber": 11,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p11_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Rebellious Iranian nobles march to Zahhak.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Discontented armored nobles ride through dust storms toward Zahhak's black banners."
+    },
+    {
+      "id": "p11_2",
+      "pageNumber": 11,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p11_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Zahhak marches on Iran's capital.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak rides a black steed at the head of a vast dark army, two serpents hissing from his iron-clad shoulders."
+    },
+    {
+      "id": "p12_1",
+      "pageNumber": 12,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p12_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Broken, crownless Jamshid flees into exile.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tall vertical panel: a weary, bearded, crownless King Jamshid in tattered robes walks alone along a stormy windswept cliff above crashing waves."
+    },
+    {
+      "id": "p12_2",
+      "pageNumber": 12,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p12_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Jamshid"
+      ],
+      "continuityNote": "Jamshid boards a lone ship across the sea.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A small wooden ship sailing through dark storm waves toward the distant misty coast of China."
+    },
+    {
+      "id": "p12_3",
+      "pageNumber": 12,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p12_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Zahhak's spies hunt Jamshid relentlessly.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak glaring over a dark map table lit by red candles, crushing a golden chess piece in his gauntleted hand."
+    },
+    {
+      "id": "p13_1",
+      "pageNumber": 13,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p13_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Jamshid",
+        "Zahhak"
+      ],
+      "continuityNote": "Zahhak's vanguard corners Jamshid on the shore.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Midnight on the rocky sea coast of China under jagged lightning: Zahhak's dark armored soldiers surround lone Jamshid."
+    },
+    {
+      "id": "p13_2",
+      "pageNumber": 13,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p13_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Jamshid",
+        "Zahhak"
+      ],
+      "continuityNote": "Final confrontation between Zahhak and Jamshid.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak towers over kneeling, bound Jamshid; the two black serpents hiss over Zahhak's shoulders in the lightning glare."
+    },
+    {
+      "id": "p13_3",
+      "pageNumber": 13,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p13_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Tragic execution of Jamshid.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dramatic silhouette shot against crimson lightning as Zahhak raises his dark blade and ends Jamshid's seven-hundred-year life."
+    },
+    {
+      "id": "p14_1",
+      "pageNumber": 14,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p14_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Zahhak sits on the stolen Persian throne.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall of Jamshid, black banners hanging from the columns."
+    },
+    {
+      "id": "p14_2",
+      "pageNumber": 14,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p14_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Tyranny spreads across the land.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Armored guards dragging innocent youths through shadowed streets while mothers weep."
+    },
+    {
+      "id": "p14_3",
+      "pageNumber": 14,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p14_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Smoke rises over devastated villages.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A once-green Persian valley now shrouded in gray ash and torchlight."
+    },
+    {
+      "id": "p14_4",
+      "pageNumber": 14,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p14_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Blacksmith's forge glowing in the darkness.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside a humble dimly lit smithy, a muscular blacksmith's hammer strikes a glowing iron anvil with fierce sparks."
+    },
+    {
+      "id": "p15_1",
+      "pageNumber": 15,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p15_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Zahhak's nightmare vision of the future.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide shot of Zahhak waking in terror upon his dark bed, clutching his chest as crimson shadows dance on the walls."
+    },
+    {
+      "id": "p15_2",
+      "pageNumber": 15,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p15_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Close-up of hissing serpents.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up of Zahhak's terrified face framed by the glowing eyes of his two black serpents."
+    },
+    {
+      "id": "p15_3",
+      "pageNumber": 15,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p15_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Vision of a leather apron turned into a banner.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A prophetic golden flash showing a leather blacksmith's apron raised like a radiant battle banner against storm clouds."
+    },
+    {
+      "id": "p16_1",
+      "pageNumber": 16,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p16_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Jamshid",
+        "King Tahmuras"
+      ],
+      "continuityNote": "Memory of the fallen golden era.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A fading golden mirage of Jamshid's marble palace beneath dark storm clouds."
+    },
+    {
+      "id": "p16_2",
+      "pageNumber": 16,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p16_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Zahhak"
+      ],
+      "continuityNote": "Teaser for Volume 3: Kaveh & Fereydun.",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dramatic teaser shot of a massive cow-headed mace (Gorz-e Gavsar) gleaming against a stormy sky."
+    }
+  ]
+}

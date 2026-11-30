@@ -31,13 +31,28 @@ export class GenerateComicPlanUseCase {
 
     const config = this.repo.loadProjectConfig();
     const rawFiles = this.repo.loadPromptFiles();
+    const existingBible = this.repo.loadBookCharacterBible();
     this.onLog?.(`Loaded ${rawFiles.length} markdown prompt file(s). Designing comic plan...`);
 
-    const draft = await this.planner.buildComicPlan(rawFiles, config);
+    const draft = await this.planner.buildComicPlan(rawFiles, config, existingBible);
     this.onLog?.("Running Persian comic lettering, poetry & layout verification pass...");
     const verified = await this.planner.proofreadPlan(draft);
 
     const { plan, warnings } = normalizeAndValidatePlan(verified);
+
+    // Merge into book-level Character Bible for cross-volume consistency
+    const mergedMap = new Map(existingBible.map((c) => [c.name, c]));
+    let nextId = existingBible.length + 1;
+    const syncedVolumeBible = plan.characterBible.map((c) => {
+      const existing = mergedMap.get(c.name);
+      if (existing) return existing;
+      const created = { ...c, id: `char_${nextId++}` };
+      mergedMap.set(created.name, created);
+      return created;
+    });
+    plan.characterBible = syncedVolumeBible;
+    this.repo.saveBookCharacterBible(Array.from(mergedMap.values()));
+
     this.repo.saveMasterPlan(plan);
     this.onLog?.("Saved verified comic plan to output/master-plan.json.");
 

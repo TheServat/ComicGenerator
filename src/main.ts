@@ -11,12 +11,19 @@ import { GeminiImageGenerator } from "./infrastructure/gemini/GeminiImageGenerat
 import { PuppeteerPdfExporter } from "./infrastructure/pdf/PuppeteerPdfExporter";
 import { FileSystemComicRepository } from "./infrastructure/persistence/FileSystemComicRepository";
 import { ComicHtmlRenderer } from "./infrastructure/renderer/ComicHtmlRenderer";
+import { BlessedTuiApp } from "./presentation/cli/BlessedTuiApp";
 import { CliApp } from "./presentation/cli/CliApp";
 
 dotenv.config();
 
 async function bootstrap() {
-  const log = (msg: string) => console.log(`  ${msg}`);
+  const args = process.argv.slice(2);
+  let tui: BlessedTuiApp | null = null;
+  const log = (msg: string) => {
+    if (tui) tui.log(msg);
+    else console.log(`  ${msg}`);
+  };
+
   const repo = new FileSystemComicRepository(process.cwd());
   repo.ensureInitialized();
   const geminiClient = new GeminiClient();
@@ -26,7 +33,7 @@ async function bootstrap() {
   const buildBook = new BuildComicBookUseCase(repo, renderer);
   const pdfExporter = new PuppeteerPdfExporter();
 
-  const app = new CliApp({
+  const deps = {
     repo,
     getStatus: new GetProjectStatusUseCase(repo),
     generatePlan: new GenerateComicPlanUseCase(repo, planner, log),
@@ -34,9 +41,16 @@ async function bootstrap() {
     buildBook,
     generatePanels: new GeneratePanelsUseCase(repo, imageGen, log),
     exportPdf: new ExportPdfUseCase(repo, buildBook, pdfExporter),
-  });
+  };
 
-  await app.run(process.argv.slice(2));
+  if (args.length === 0 && process.stdout.isTTY) {
+    tui = new BlessedTuiApp(deps);
+    await tui.start();
+    return;
+  }
+
+  const app = new CliApp(deps);
+  await app.run(args);
 }
 
 bootstrap().catch((err) => {

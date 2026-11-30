@@ -92,13 +92,20 @@ function selectElement(el) {
     el.classList.add('selected');
     bar.classList.add('visible');
     const typeSelect = document.getElementById('insp-bubble-type');
+    const tailSelect = document.getElementById('insp-tail-dir');
     if (el.classList.contains('bubble')) {
       typeSelect.style.display = 'inline-block';
+      tailSelect.style.display = 'inline-block';
       const types = ['speech', 'shout', 'thought', 'whisper'];
       const found = types.find(t => el.classList.contains('bubble-' + t)) || 'speech';
       typeSelect.value = found;
+      const tails = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none'];
+      const foundTail = tails.find(t => el.classList.contains(t))
+        || (el.classList.contains('tail-left') ? 'tail-bottom-left' : 'tail-bottom-right');
+      tailSelect.value = foundTail;
     } else {
       typeSelect.style.display = 'none';
+      tailSelect.style.display = 'none';
     }
   } else {
     bar.classList.remove('visible');
@@ -112,6 +119,16 @@ function changeSelectedType(newType) {
   selectedEl.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
   selectedEl.classList.add('bubble-' + newType);
   state.elements[id] = { ...(state.elements[id] || {}), bubbleType: newType };
+  saveState();
+}
+
+function changeSelectedTail(newTail) {
+  if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.classList.remove('tail-left', 'tail-right', 'tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none');
+  selectedEl.classList.add(newTail);
+  state.elements[id] = { ...(state.elements[id] || {}), tail: newTail };
   saveState();
 }
 
@@ -177,19 +194,25 @@ function bindDraggable(el) {
       el.classList.add('bubble-' + st.bubbleType);
     }
     if (st.tail) {
-      el.classList.remove('tail-left', 'tail-right');
+      el.classList.remove('tail-left', 'tail-right', 'tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none');
       el.classList.add(st.tail);
     }
-    const ed = el.querySelector('.editable');
-    if (ed && st.html !== undefined) ed.innerHTML = st.html;
+    const eds = el.querySelectorAll('.editable');
+    if (eds.length === 1 && st.html !== undefined) {
+      eds[0].innerHTML = st.html;
+    } else if (st.texts) {
+      eds.forEach((ed, idx) => {
+        if (st.texts[idx] !== undefined) ed.innerHTML = st.texts[idx];
+      });
+    }
   }
 
   let startX, startY, initDx, initDy, dragging = false, moved = false;
   el.addEventListener('pointerdown', (e) => {
     if (currentMode !== 'editor') return;
     if (e.target.closest('.tool-btn')) return;
-    const ed = el.querySelector('.editable');
-    if (ed && ed.getAttribute('contenteditable') === 'true') return;
+    const activeEd = e.target.closest('.editable');
+    if (activeEd && activeEd.getAttribute('contenteditable') === 'true') return;
     selectElement(el);
     dragging = true; moved = false;
     startX = e.clientX; startY = e.clientY;
@@ -217,30 +240,41 @@ function bindDraggable(el) {
     }
   });
 
-  const ed = el.querySelector('.editable');
-  if (ed) {
-    el.addEventListener('dblclick', () => {
+  const eds = Array.from(el.querySelectorAll('.editable'));
+  if (eds.length === 0 && el.classList.contains('editable')) eds.push(el);
+  eds.forEach((ed, edIdx) => {
+    ed.addEventListener('dblclick', (e) => {
       if (currentMode !== 'editor') return;
+      e.stopPropagation();
       ed.setAttribute('contenteditable', 'true');
       ed.focus();
     });
     ed.addEventListener('blur', () => {
       ed.setAttribute('contenteditable', 'false');
       pushUndo();
-      state.elements[id] = { ...(state.elements[id] || {}), html: ed.innerHTML };
+      if (eds.length === 1) {
+        state.elements[id] = { ...(state.elements[id] || {}), html: ed.innerHTML };
+      } else {
+        const texts = eds.map(node => node.innerHTML);
+        state.elements[id] = { ...(state.elements[id] || {}), texts };
+      }
       saveState();
     });
-  }
+  });
 
   const flipBtn = el.querySelector('.flip-btn');
   if (flipBtn) {
     flipBtn.addEventListener('click', (e) => {
       e.stopPropagation();
       pushUndo();
-      const next = el.classList.contains('tail-right') ? 'tail-left' : 'tail-right';
-      el.classList.remove('tail-left', 'tail-right');
+      const cycle = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none'];
+      const curIdx = cycle.findIndex(c => el.classList.contains(c));
+      const next = cycle[(curIdx + 1) % cycle.length];
+      el.classList.remove('tail-left', 'tail-right', ...cycle);
       el.classList.add(next);
       state.elements[id] = { ...(state.elements[id] || {}), tail: next };
+      const tailSelect = document.getElementById('insp-tail-dir');
+      if (selectedEl === el && tailSelect) tailSelect.value = next;
       saveState();
     });
   }

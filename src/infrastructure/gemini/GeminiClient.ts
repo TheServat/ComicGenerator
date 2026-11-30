@@ -1,11 +1,11 @@
 import { GoogleGenAI, Schema } from "@google/genai";
 
 export const TEXT_MODELS = [
+  "gemini-3.6-flash",
+  "gemini-2.5-flash",
   "gemini-4-hydrogen",
   "gemini-3.8-flash",
-  "gemini-3.6-flash",
   "gemini-3.5-flash-lite",
-  "gemini-2.5-flash",
 ];
 
 export const IMAGE_MODELS = ["gemini-2.5-flash-image", "gemini-2.0-flash-preview-image-generation"];
@@ -20,7 +20,7 @@ export class GeminiClient {
     if (!key) {
       throw new Error("GEMINI_API_KEY is missing. Please set it in your .env file.");
     }
-    this.ai = new GoogleGenAI({ apiKey: key });
+    this.ai = new GoogleGenAI({ apiKey: key, httpOptions: { timeout: 180000 } });
   }
 
   get raw(): GoogleGenAI {
@@ -38,12 +38,19 @@ export class GeminiClient {
         return await fn();
       } catch (error: any) {
         const status = error?.status ?? error?.error?.code;
-        const isTransient = status === 503 || status === 429;
+        const causeCode = error?.cause?.code;
+        const isNetworkTransient =
+          error?.name === "AbortError" ||
+          error?.message?.includes("fetch failed") ||
+          causeCode === "UND_ERR_CONNECT_TIMEOUT" ||
+          causeCode === "ETIMEDOUT" ||
+          causeCode === "ECONNRESET";
+        const isTransient = status === 503 || status === 429 || isNetworkTransient;
         if (!isTransient || attempt === maxRetries) throw error;
 
         const delay = baseDelayMs * Math.pow(2, attempt - 1);
         onRetry?.(
-          `API busy (${status}). Retrying in ${delay / 1000}s (attempt ${attempt}/${maxRetries})...`,
+          `Network/API busy (${status || causeCode || "fetch failed"}). Retrying in ${delay / 1000}s (attempt ${attempt}/${maxRetries})...`,
         );
         await new Promise((resolve) => setTimeout(resolve, delay));
       }

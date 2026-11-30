@@ -75,6 +75,13 @@ export class ComicHtmlRenderer implements IBookRenderer {
       <option value="thought">💭 فکر</option>
       <option value="whisper">🤫 نجوا</option>
     </select>
+    <select id="insp-tail-dir" class="select-input" onchange="changeSelectedTail(this.value)">
+      <option value="tail-bottom-right">↘ فلش پایین-راست</option>
+      <option value="tail-bottom-left">↙ فلش پایین-چپ</option>
+      <option value="tail-top-right">↗ فلش بالا-راست</option>
+      <option value="tail-top-left">↖ فلش بالا-چپ</option>
+      <option value="tail-none">○ بدون فلش</option>
+    </select>
     <button class="btn secondary" onclick="adjustSelected('fontSize', 1)">فونت +</button>
     <button class="btn secondary" onclick="adjustSelected('fontSize', -1)">فونت -</button>
     <button class="btn secondary" onclick="adjustSelected('maxWidth', 20)">عرض +</button>

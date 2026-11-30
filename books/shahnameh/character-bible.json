@@ -1,0 +1,56 @@
+[
+  {
+    "id": "char_1",
+    "name": "King Keyumars",
+    "visualDescription": "The primordial first king of Persia: a majestic, tall, wise elder with weathered noble features, piercing calm eyes, and a flowing long white beard. He wears layered royal leopard-skin robes draped over broad shoulders, a crown woven from hammered gold and fresh green leaves, and carries a gnarled ancient wooden staff.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of King Keyumars, a majestic primordial Persian elder king with a long flowing white beard, calm noble face, wearing royal spotted leopard-skin robes and a crown of hammered gold intertwined with green leaves, holding a gnarled wooden staff. Left side: front-facing medium portrait. Right side: full-body standing pose. Neutral plain light-gray studio background, crisp comic ink linework with rich painterly cel-shading, no text, no labels, no borders."
+  },
+  {
+    "id": "char_2",
+    "name": "Prince Siamak",
+    "visualDescription": "Keyumars's noble, athletic young son: handsome, muscular, with long dark wavy hair, a neat short dark beard, and fierce determined eyes. He wears fitted warrior-style leopard-skin garments with leather wraps around his forearms and calves, zero metal armor, and wields a long wooden spear with a gleaming bronze tip.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of Prince Siamak, an athletic handsome young Persian warrior prince with long dark wavy hair, short dark beard, fierce noble expression, wearing fitted spotted leopard-skin warrior pelts and leather shin wraps with no metal armor, holding a long wooden spear with a bronze tip. Left side: front-facing portrait. Right side: full-body heroic standing pose. Neutral plain light-gray studio background, crisp comic ink linework with rich painterly shading, no text, no labels, no borders."
+  },
+  {
+    "id": "char_3",
+    "name": "Ahriman",
+    "visualDescription": "The ancient spirit of evil and envy: a towering, shadowy, semi-ethereal monstrous silhouette formed of jagged black smoke, charred obsidian plates, and volcanic embers, distinguished by two fierce glowing crimson-red eyes and a crown-like aura of dark flame.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of Ahriman, a terrifying ancient Persian demon-lord made of towering jagged black shadow, cracked obsidian flesh, swirling dark smoke, and glowing crimson-red eyes radiating malice. Left side: menacing front portrait. Right side: full-body looming pose. Neutral plain light-gray studio background, high-contrast dark fantasy comic ink art with fiery rim lighting, no text, no labels, no borders."
+  },
+  {
+    "id": "char_4",
+    "name": "Black Demon (Div)",
+    "visualDescription": "Ahriman's monstrous son and warlord: a hulking, heavily muscled, charcoal-black skinned giant demon with twisted ram-like obsidian horns, jagged fangs, glowing amber-red eyes, scarred hides, and massive clawed hands.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of the Black Demon (Div), a towering hulking muscular charcoal-black monster from Persian mythology with curved obsidian horns, jagged fangs, glowing red-amber eyes, and massive razor-sharp dark claws. Left side: roaring front portrait. Right side: full-body aggressive standing pose. Neutral plain light-gray studio background, gritty modern dark-fantasy comic book ink and painterly shading, no text, no labels, no borders."
+  },
+  {
+    "id": "char_5",
+    "name": "King Hushang",
+    "visualDescription": "Siamak's brilliant, heroic son and Keyumars's grandson: a noble young Persian king with sharp eyes, dark shoulder-length hair, royal golden circlet crown, spotted leopard-skin mantle over bronze-trimmed leather tunic, wielding a heavy bronze battle-axe.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of King Hushang, a heroic young Persian warrior-king with dark shoulder-length hair, golden circlet crown, spotted leopard-skin cape over leather armor, holding a bronze battle-axe. Left side: front portrait. Right side: full-body heroic standing pose. Neutral plain light-gray studio background, crisp comic ink linework, no text, no labels, no borders."
+  },
+  {
+    "id": "char_6",
+    "name": "King Tahmuras",
+    "visualDescription": "Hushang's resolute son, known as Divband (the Demon-Binder): a broad-shouldered Persian king with braided dark beard, bronze scale-mail armor, crimson royal cloak, and a glowing golden lasso coiled at his belt.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of King Tahmuras, a resolute Persian warrior-king with a neat dark braided beard, bronze scale armor, crimson cloak, and a golden lasso. Left side: front portrait. Right side: full-body commanding pose. Neutral plain light-gray studio background, epic comic book ink art, no text, no labels, no borders."
+  },
+  {
+    "id": "char_7",
+    "name": "King Jamshid",
+    "visualDescription": "The radiant ruler of the Golden Age: tall, regal, strikingly handsome with a golden-winged sun crown, flowing white-and-gold silk royal robes, turquoise sash, and ornate jeweled belt.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of King Jamshid, a radiant Persian emperor wearing a tall golden-winged sun crown, white and gold silk royal robes with turquoise accents. Left side: regal front portrait. Right side: full-body royal standing pose. Neutral plain light-gray studio background, crisp modern comic art, no text, no labels, no borders."
+  },
+  {
+    "id": "char_8",
+    "name": "Zahhak",
+    "visualDescription": "The cursed tyrant of Iran: sharp, gaunt, menacing features, piercing dark eyes, black iron-and-crimson royal armor, and two terrifying living black venomous serpents growing directly out of his shoulders.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of Zahhak, a terrifying dark Persian tyrant with sharp gaunt face, dark crown, black and crimson armor, and two large living black serpents growing out of his shoulders. Left side: menacing front portrait. Right side: full-body pose. Neutral plain light-gray studio background, dark fantasy comic ink art, no text, no labels, no borders."
+  },
+  {
+    "id": "char_9",
+    "name": "Iblis",
+    "visualDescription": "Ahriman's cunning mortal-disguised avatar: a tall, silver-tongued, pale-skinned shadowy counselor in hooded black-and-charcoal robes with subtle glowing ember eyes.",
+    "flowIngredientPrompt": "Modern epic comic book character reference sheet of Iblis, a sinister hooded dark counselor in charcoal and black robes with subtle glowing red eyes and cunning smirk. Left side: front portrait. Right side: full-body pose. Neutral plain light-gray studio background, comic book ink art, no text, no labels, no borders."
+  }
+]

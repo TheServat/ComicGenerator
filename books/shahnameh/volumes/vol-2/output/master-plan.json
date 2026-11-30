@@ -1,0 +1,1013 @@
+{
+  "volumeTitle": "جلد دوم: دیوبند و شکوه ازدست‌رفته",
+  "storyGapsFixed": [
+    "Adapted Ganjoor Shahnameh sections 37 (Tahmuras) and 38 (Jamshid & Rise of Zahhak) into a full 16-page comic book.",
+    "Reused exact Ahriman and Black Demon (Div) profiles from books/shahnameh/character-bible.json for 100% cross-volume visual consistency.",
+    "Foreshadowed Kaveh's banner and Fereydun's cow-headed mace on Pages 14–16 to lead seamlessly into Volume 3."
+  ],
+  "characterBible": [
+    {
+      "id": "char_3",
+      "name": "Ahriman",
+      "visualDescription": "The ancient spirit of evil and envy: a towering, shadowy, semi-ethereal monstrous silhouette formed of jagged black smoke, charred obsidian plates, and volcanic embers, distinguished by two fierce glowing crimson-red eyes and a crown-like aura of dark flame.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Ahriman, a terrifying ancient Persian demon-lord made of towering jagged black shadow, cracked obsidian flesh, swirling dark smoke, and glowing crimson-red eyes radiating malice. Left side: menacing front portrait. Right side: full-body looming pose. Neutral plain light-gray studio background, high-contrast dark fantasy comic ink art with fiery rim lighting, no text, no labels, no borders."
+    },
+    {
+      "id": "char_4",
+      "name": "Black Demon (Div)",
+      "visualDescription": "Ahriman's monstrous son and warlord: a hulking, heavily muscled, charcoal-black skinned giant demon with twisted ram-like obsidian horns, jagged fangs, glowing amber-red eyes, scarred hides, and massive clawed hands.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of the Black Demon (Div), a towering hulking muscular charcoal-black monster from Persian mythology with curved obsidian horns, jagged fangs, glowing red-amber eyes, and massive razor-sharp dark claws. Left side: roaring front portrait. Right side: full-body aggressive standing pose. Neutral plain light-gray studio background, gritty modern dark-fantasy comic book ink and painterly shading, no text, no labels, no borders."
+    },
+    {
+      "id": "char_6",
+      "name": "King Tahmuras",
+      "visualDescription": "Hushang's resolute son, known as Divband (the Demon-Binder): a broad-shouldered Persian king with braided dark beard, bronze scale-mail armor, crimson royal cloak, and a glowing golden lasso coiled at his belt.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of King Tahmuras, a resolute Persian warrior-king with a neat dark braided beard, bronze scale armor, crimson cloak, and a golden lasso. Left side: front portrait. Right side: full-body commanding pose. Neutral plain light-gray studio background, epic comic book ink art, no text, no labels, no borders."
+    },
+    {
+      "id": "char_7",
+      "name": "King Jamshid",
+      "visualDescription": "The radiant ruler of the Golden Age: tall, regal, strikingly handsome with a golden-winged sun crown, flowing white-and-gold silk royal robes, turquoise sash, and ornate jeweled belt.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of King Jamshid, a radiant Persian emperor wearing a tall golden-winged sun crown, white and gold silk royal robes with turquoise accents. Left side: regal front portrait. Right side: full-body royal standing pose. Neutral plain light-gray studio background, crisp modern comic art, no text, no labels, no borders."
+    },
+    {
+      "id": "char_8",
+      "name": "Zahhak",
+      "visualDescription": "The cursed tyrant of Iran: sharp, gaunt, menacing features, piercing dark eyes, black iron-and-crimson royal armor, and two terrifying living black venomous serpents growing directly out of his shoulders.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Zahhak, a terrifying dark Persian tyrant with sharp gaunt face, dark crown, black and crimson armor, and two large living black serpents growing out of his shoulders. Left side: menacing front portrait. Right side: full-body pose. Neutral plain light-gray studio background, dark fantasy comic ink art, no text, no labels, no borders."
+    },
+    {
+      "id": "char_9",
+      "name": "Iblis",
+      "visualDescription": "Ahriman's cunning mortal-disguised avatar: a tall, silver-tongued, pale-skinned shadowy counselor in hooded black-and-charcoal robes with subtle glowing ember eyes.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Iblis, a sinister hooded dark counselor in charcoal and black robes with subtle glowing red eyes and cunning smirk. Left side: front portrait. Right side: full-body pose. Neutral plain light-gray studio background, comic book ink art, no text, no labels, no borders."
+    }
+  ],
+  "pages": [
+    {
+      "sourceFile": "01-cover.md",
+      "pageNumber": 1,
+      "layoutType": "splash_cover",
+      "shahnamehPoem": {
+        "hemistich1": "جهاندار طهمورث بافر و داد",
+        "hemistich2": "پس از مرگ هوشنگ تاج برنهاد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p01_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "King Jamshid",
+            "Zahhak"
+          ],
+          "continuityNote": "Volume 2 splash cover contrasting Jamshid's floating throne with Zahhak's serpents.",
+          "imagePrompt": "Epic modern comic book cover illustration. Upper half: radiant King Jamshid in gold-and-turquoise robes and winged sun-crown seated on a jeweled throne carried aloft by chained shadowy demons. Lower half in dark crimson shadow: Zahhak's menacing silhouette with two hissing black serpents rising from his shoulders.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-tahmuras-binds-demons.md",
+      "pageNumber": 2,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "برفت اهریمن را به افسون ببست",
+        "hemistich2": "چو بر تیزرو بارگی برنشست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p02_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "King Tahmuras",
+            "Ahriman"
+          ],
+          "continuityNote": "Tahmuras confronts Ahriman in the mountain fortress.",
+          "imagePrompt": "Tall vertical shot at dusk: King Tahmuras in bronze scale armor charges through dark smoke, whirling a glowing golden lasso toward towering shadowy Ahriman.",
+          "chainPreviousPanel": false,
+          "narrationBox": "طهمورث کمر به نابودیِ جادوی دیوان بست.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p02_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Tahmuras",
+            "Ahriman"
+          ],
+          "continuityNote": "Golden lasso snares Ahriman.",
+          "imagePrompt": "Close-up action shot as the glowing golden lasso wraps tightly around Ahriman's shadowy obsidian neck, forcing him down.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "شَلَق!"
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p02_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Tahmuras"
+          ],
+          "continuityNote": "Tahmuras subdues the demon horde.",
+          "imagePrompt": "Tahmuras standing victorious over chained horned demons kneeling in the courtyard.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "King Tahmuras",
+              "text": "از این پس، شما را «دیوبند» فرمان می‌راند!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-tahmuras-binds-demons.md",
+      "pageNumber": 3,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "نبشتن به خسرو بیاموختند",
+        "hemistich2": "دلش را به دانش برافروختند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p03_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Tahmuras",
+            "Black Demon (Div)"
+          ],
+          "continuityNote": "Captive demons beg for their lives.",
+          "imagePrompt": "Kneeling in golden chains, the Black Demon and lesser fiends plead with King Tahmuras.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "ما را مکش! هنری به تو می‌آموزیم که از آن بی‌خبری!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p03_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Tahmuras"
+          ],
+          "continuityNote": "Demons teach thirty scripts of writing.",
+          "imagePrompt": "Close-up of ancient parchment scrolls being inscribed with thirty diverse scripts by trembling clawed hands under torchlight.",
+          "chainPreviousPanel": true,
+          "narrationBox": "دیوان، رازِ «نوشتن» و سی خطِ جهان را به شاه آموختند.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p03_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Tahmuras"
+          ],
+          "continuityNote": "Tahmuras records laws and wisdom.",
+          "imagePrompt": "King Tahmuras reading inscribed clay tablets and scrolls in his stone library.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p03_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Tahmuras",
+            "King Jamshid"
+          ],
+          "continuityNote": "Tahmuras passes the crown to his son Jamshid.",
+          "imagePrompt": "An aging Tahmuras places the winged golden sun-crown upon tall, radiant young Prince Jamshid.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-jamshid-golden-age.md",
+      "pageNumber": 4,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "منم گفت با فرّهٔ ایزدی",
+        "hemistich2": "همم شهریاری همم موبدی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p04_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Jamshid builds a radiant stone metropolis.",
+          "imagePrompt": "Sun-drenched wide shot of a monumental white marble Persian palace terrace with towering winged bull columns and cypress gardens.",
+          "chainPreviousPanel": false,
+          "narrationBox": "با برآمدنِ جمشید، عصرِ زرینِ ایران آغاز شد.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p04_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Close-up of Jamshid's radiant crown.",
+          "imagePrompt": "Close-up portrait of King Jamshid in white-and-gold silk robes with glowing turquoise sash.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "King Jamshid",
+              "text": "با فرّهٔ ایزدی، درد و مرگ را از این سرزمین می‌زدايم!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p04_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Artisans forging armor and weaving silk.",
+          "imagePrompt": "Wide strip showing royal workshops where smiths forge gleaming steel swords and weavers spin shimmering silk.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-jamshid-golden-age.md",
+      "pageNumber": 5,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "به فرّ کیانی یکی تخت ساخت",
+        "hemistich2": "چه مایه بدو گوهر اندر نشاخت"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p05_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "The flying jeweled throne of Nowruz.",
+          "imagePrompt": "Wide 16:9 shot: King Jamshid seated upon a magnificent jeweled golden throne soaring across a bright spring sky, carried aloft by chained demons while crowds cheer below.",
+          "chainPreviousPanel": false,
+          "narrationBox": "در روزِ هرمز از فروردین، جمشید بر آسمان پرواز کرد: جشن نوروز!",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p05_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Citizens tossing flowers in celebration.",
+          "imagePrompt": "Vertical shot of joyous Persian citizens throwing blossoms skyward in sunlit streets.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "هورا!"
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p05_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Chained demons straining beneath the throne.",
+          "imagePrompt": "Vertical shot of muscular chained demons gripping the golden beams of the flying throne.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p05_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Three hundred years without sickness or death.",
+          "imagePrompt": "Lush spring gardens overflowing with fruit, musicians playing harps, and children laughing.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p05_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Jamshid atop the world in absolute glory.",
+          "imagePrompt": "Low-angle shot of Jamshid gleaming like the midday sun atop his throne.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-jamshid-hubris.md",
+      "pageNumber": 6,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "منی کرد آن شاه یزدان‌شناس",
+        "hemistich2": "ز یزدان بپیچید و شد ناسپاس"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p06_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Jamshid's fatal pride in the throne hall.",
+          "imagePrompt": "Tall vertical shot inside Jamshid's vast columned hall: dark storm clouds gather outside tall windows as Jamshid stands arrogantly atop his golden dais, pointing at himself.",
+          "chainPreviousPanel": false,
+          "narrationBox": "اما غرورِ هفتصدساله، خردِ شاه را تیره کرد...",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p06_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Jamshid demands worship as creator.",
+          "imagePrompt": "Close-up of Jamshid's prideful, hardened face shouting to his shocked court.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "King Jamshid",
+              "text": "جهان را من آراستم! جز من آفریدگاری نیست!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p06_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Elders bow their heads in dread.",
+          "imagePrompt": "Wise bearded elders in the court bowing their heads in horrified silence as shadows creep across the marble floor.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Elder",
+              "text": "وای بر ما... شاه از یزدان برید!",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-jamshid-hubris.md",
+      "pageNumber": 7,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "چو این گفته شد فرّ یزدان ازوی",
+        "hemistich2": "بگشت و جهان شد پر از گفت‌وگوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p07_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "The Divine Glory departs from Jamshid.",
+          "imagePrompt": "A luminous golden-winged aura (Farr-e Izadi) rises from Jamshid's crown and flies upward through the roof into the darkened sky while Jamshid reaches out in shock.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "پَر!"
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p07_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Chaos and rebellion sweep the kingdom.",
+          "imagePrompt": "Darkness falls over the marble city; banners tear in the wind and nobles turn away from Jamshid's lonely throne.",
+          "chainPreviousPanel": true,
+          "narrationBox": "فرّهٔ ایزدی پر کشید و بختِ جمشید تیره گشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-zahhak-and-iblis.md",
+      "pageNumber": 8,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "پسر بد مر او را یکی بی‌هنر",
+        "hemistich2": "جهان‌جوی را نام ضحاک شر"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p08_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Distant desert palace of Mirdas.",
+          "imagePrompt": "Torchlit Arabian-Persian desert palace under a crescent moon; restless young Prince Zahhak paces the balcony.",
+          "chainPreviousPanel": false,
+          "narrationBox": "در دشتِ نیزه‌وران، جوانی آزمند چشم به تاج پدر دوخته بود: ضحاک.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p08_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak",
+            "Iblis"
+          ],
+          "continuityNote": "Iblis approaches Zahhak in disguise.",
+          "imagePrompt": "Hooded Iblis with subtle glowing red eyes whispers beside Zahhak in a shadowy colonnade.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iblis",
+              "text": "پدرت پیر است و تاج، زیبندهٔ توست، امیر!",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p08_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak",
+            "Iblis"
+          ],
+          "continuityNote": "The deadly pit trap for King Mirdas.",
+          "imagePrompt": "Dark garden path at night where Iblis digs a concealed pit covered with dry leaves.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p08_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Zahhak seizes his father's crown.",
+          "imagePrompt": "Zahhak sits coldly upon the desert throne at dawn, wearing black-and-crimson robes.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-zahhak-and-iblis.md",
+      "pageNumber": 9,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "به خورشیدگر بر به بوسید کتف",
+        "hemistich2": "از آن پس پدید آمد آن کارِ شگفت"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p09_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Zahhak",
+            "Iblis"
+          ],
+          "continuityNote": "Iblis returns disguised as a master chef.",
+          "imagePrompt": "Lavish torchlit banquet hall: Iblis in dark chef's garb serves spiced delicacies to delighted Zahhak on his throne.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "هر چه می‌خواهی از من بخواه!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p09_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Zahhak",
+            "Iblis"
+          ],
+          "continuityNote": "Iblis kisses Zahhak's bare shoulders.",
+          "imagePrompt": "Tight eerie close-up of hooded Iblis leaning down to kiss Zahhak's bare shoulders while dark smoke curls around them.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iblis",
+              "text": "تنها بوسه‌ای بر شانه‌های شاه...",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p09_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Iblis vanishes into the ground.",
+          "imagePrompt": "Iblis dissolves into a vortex of black smoke and crimson embers as guards recoil in terror.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "فُش!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-zahhak-and-iblis.md",
+      "pageNumber": 10,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "دو مار سیه از دو کتفش برست",
+        "hemistich2": "غمی گشت و از هر سویی چاره جست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p10_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Two black serpents erupt from Zahhak's shoulders.",
+          "imagePrompt": "Horror comic panel: Zahhak screams in agony as two thick, glistening black venomous serpents burst from his shoulders.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "فیس!"
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p10_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Cutting the serpents only makes them grow back.",
+          "imagePrompt": "Physicians slash at the black serpents with blades, only for the serpents to regenerate instantly like dark roots.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "این لعنت را از من دور کنید!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p10_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak",
+            "Iblis"
+          ],
+          "continuityNote": "Iblis returns as a physician with a horrific prescription.",
+          "imagePrompt": "Iblis disguised as a dark-robed physician leans over terrified Zahhak with a sinister grin.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iblis",
+              "text": "خوراکِ این ماران، تنها مغزِ جوانان است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "06-fall-of-jamshid.md",
+      "pageNumber": 11,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "سوی شاه تازی نهادند روی",
+        "hemistich2": "همه نامدارانِ پرخاشجوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p11_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Rebellious Iranian nobles march to Zahhak.",
+          "imagePrompt": "Discontented armored nobles ride through dust storms toward Zahhak's black banners.",
+          "chainPreviousPanel": false,
+          "narrationBox": "لشکریانِ بی‌سرپرستِ ایران، به درگاهِ ضحاک روی آوردند.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p11_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Zahhak marches on Iran's capital.",
+          "imagePrompt": "Zahhak rides a black steed at the head of a vast dark army, two serpents hissing from his iron-clad shoulders.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "06-fall-of-jamshid.md",
+      "pageNumber": 12,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "نهان گشت ازیشان چو خورشید زرد",
+        "hemistich2": "به صد سال کس روی جمشید ندید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p12_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Broken, crownless Jamshid flees into exile.",
+          "imagePrompt": "Tall vertical panel: a weary, bearded, crownless King Jamshid in tattered robes walks alone along a stormy windswept cliff above crashing waves.",
+          "chainPreviousPanel": false,
+          "narrationBox": "جمشید، تاج‌باخته و سرگردان، صد سال در گریز بود.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p12_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Jamshid"
+          ],
+          "continuityNote": "Jamshid boards a lone ship across the sea.",
+          "imagePrompt": "A small wooden ship sailing through dark storm waves toward the distant misty coast of China.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p12_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Zahhak's spies hunt Jamshid relentlessly.",
+          "imagePrompt": "Zahhak glaring over a dark map table lit by red candles, crushing a golden chess piece in his gauntleted hand.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "تا جمشید زنده است، تخت من لرزان است!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "06-fall-of-jamshid.md",
+      "pageNumber": 13,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "پدید آمد آن شاه ناپاک‌دین",
+        "hemistich2": "بیاوردش از پیشِ دریای چین"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p13_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "King Jamshid",
+            "Zahhak"
+          ],
+          "continuityNote": "Zahhak's vanguard corners Jamshid on the shore.",
+          "imagePrompt": "Midnight on the rocky sea coast of China under jagged lightning: Zahhak's dark armored soldiers surround lone Jamshid.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "رَعد!"
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p13_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "King Jamshid",
+            "Zahhak"
+          ],
+          "continuityNote": "Final confrontation between Zahhak and Jamshid.",
+          "imagePrompt": "Zahhak towers over kneeling, bound Jamshid; the two black serpents hiss over Zahhak's shoulders in the lightning glare.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "King Jamshid",
+              "text": "شکوه من گذشت... اما بیداد تو نیز پایدار نخواهد ماند!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p13_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Tragic execution of Jamshid.",
+          "imagePrompt": "Dramatic silhouette shot against crimson lightning as Zahhak raises his dark blade and ends Jamshid's seven-hundred-year life.",
+          "chainPreviousPanel": true,
+          "narrationBox": "چراغِ عصر زرین خاموش شد و شبِ هزارساله آغاز گشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "06-fall-of-jamshid.md",
+      "pageNumber": 14,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "به بیدادگر بر جهان تیره گشت",
+        "hemistich2": "همه راستی‌ها به هم خیره گشت"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p14_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Zahhak sits on the stolen Persian throne.",
+          "imagePrompt": "Zahhak enthroned in the darkened marble hall of Jamshid, black banners hanging from the columns.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p14_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Tyranny spreads across the land.",
+          "imagePrompt": "Armored guards dragging innocent youths through shadowed streets while mothers weep.",
+          "chainPreviousPanel": true,
+          "narrationBox": "مارهایِ ضحاک، هر شب خون و مغزِ جوانان را می‌طلبیدند.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p14_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Smoke rises over devastated villages.",
+          "imagePrompt": "A once-green Persian valley now shrouded in gray ash and torchlight.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p14_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Blacksmith's forge glowing in the darkness.",
+          "imagePrompt": "Inside a humble dimly lit smithy, a muscular blacksmith's hammer strikes a glowing iron anvil with fierce sparks.",
+          "chainPreviousPanel": true,
+          "narrationBox": "اما در دلِ این تاریکی، جرقه‌ای دیگر در حال شکل‌گیری بود...",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "06-fall-of-jamshid.md",
+      "pageNumber": 15,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "نهان‌داشت کاوه دلِ پر ز درد",
+        "hemistich2": "ز بیدادِ ضحاکِ ناپاک‌مرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p15_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Zahhak's nightmare vision of the future.",
+          "imagePrompt": "Wide shot of Zahhak waking in terror upon his dark bed, clutching his chest as crimson shadows dance on the walls.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست که در خواب، گرز بر سرم کوبید؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p15_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Close-up of hissing serpents.",
+          "imagePrompt": "Close-up of Zahhak's terrified face framed by the glowing eyes of his two black serpents.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p15_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Vision of a leather apron turned into a banner.",
+          "imagePrompt": "A prophetic golden flash showing a leather blacksmith's apron raised like a radiant battle banner against storm clouds.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "06-fall-of-jamshid.md",
+      "pageNumber": 16,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "به بیدادگر بر سرآید زمان",
+        "hemistich2": "به جلد سوم آید درفشِ کیان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p16_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Jamshid",
+            "King Tahmuras"
+          ],
+          "continuityNote": "Memory of the fallen golden era.",
+          "imagePrompt": "A fading golden mirage of Jamshid's marble palace beneath dark storm clouds.",
+          "chainPreviousPanel": false,
+          "narrationBox": "پایان جلد دوم — دیوبند و شکوه ازدست‌رفته.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p16_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "Teaser for Volume 3: Kaveh & Fereydun.",
+          "imagePrompt": "Dramatic teaser shot of a massive cow-headed mace (Gorz-e Gavsar) gleaming against a stormy sky.",
+          "chainPreviousPanel": true,
+          "narrationBox": "در جلد سوم: درفش کاویانی و قیام فریدون...",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    }
+  ]
+}
