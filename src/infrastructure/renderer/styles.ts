@@ -241,23 +241,30 @@ body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offse
 body.editor-mode .bubble:hover .tail-handle,
 body.editor-mode .bubble.selected .tail-handle { display: block; }
 
-/* Shout Bubble */
+/* Shout Bubble (High-Impact Comic Action Style) */
 .bubble-shout {
-  background: #fef08a; border: 3px solid #111; border-radius: 6px;
-  transform: rotate(-2.5deg); font-weight: 900; font-size: 14px;
-  box-shadow: 4px 4px 0 #b91c1c, 6px 6px 0 #111;
+  background: linear-gradient(135deg, #fef08a 0%, #fde047 100%);
+  border: 3.5px solid #111;
+  border-radius: 14px 4px 16px 6px / 6px 16px 4px 14px;
+  font-weight: 900; font-size: 14px; letter-spacing: 0.2px;
+  box-shadow: 4px 4px 0 #dc2626, 7px 7px 0 #111;
 }
 
-/* Thought Bubble */
+/* Thought Bubble (Soft Cloud Style) */
 .bubble-thought {
-  border-style: dashed; border-radius: 26px; background: #f8fafc; font-style: italic;
+  border: 2.5px solid #111;
+  border-radius: 46% 54% 48% 52% / 55% 45% 58% 42%;
+  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #f1f5f9 100%);
+  font-style: italic; font-weight: 600;
+  box-shadow: 0 0 0 3px #ffffff, 3px 5px 0 1px rgba(15,23,42,0.75);
 }
 
-/* Whisper Bubble */
+/* Whisper Bubble (Dashed Soft Style) */
 .bubble-whisper {
-  border: 2px dashed #475569; background: #f1f5f9; color: #334155;
+  border: 2px dashed #475569; background: rgba(241, 245, 249, 0.94); color: #334155;
+  border-radius: 22px;
   font-size: 12px; font-weight: 600;
-  box-shadow: 2px 2px 0 rgba(0,0,0,0.4);
+  box-shadow: 2px 2px 0 rgba(51,65,85,0.45);
 }
 
 /* Default Bubble Positions */
@@ -300,7 +307,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 .poem-scroll .sep { color: #d4af37; margin: 0 8px; font-size: 13px; }
 
 .page-badge {
-  position: absolute; bottom: 12px; left: 16px; z-index: 40;
+  position: absolute; bottom: 12px; z-index: 40;
   background: linear-gradient(135deg, #1c1209, #2f1e0e);
   color: #fde68a; border: 2px solid #d4af37; border-radius: 999px;
   min-width: 30px; height: 26px; padding: 0 9px;
@@ -308,6 +315,9 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   font-family: 'Amiri', 'Vazirmatn', serif; font-size: 14px; font-weight: 700;
   box-shadow: 0 3px 10px rgba(0,0,0,0.65);
 }
+/* RTL Book outer corners: even pages on right, odd pages on left */
+.page-badge.page-even { right: 16px; left: auto; }
+.page-badge.page-odd { left: 16px; right: auto; }
 
 /* Floating Selected Element Inspector */
 .inspector-bar {

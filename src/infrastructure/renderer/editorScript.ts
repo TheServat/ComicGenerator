@@ -197,8 +197,13 @@ function renderBubbleTail(el) {
   const p2 = (bx - px).toFixed(1) + ',' + (by - py).toFixed(1);
   const tip = tx.toFixed(1) + ',' + ty.toFixed(1);
 
+  const isWhisper = el.classList.contains('bubble-whisper');
+  const strokeColor = isWhisper ? '#475569' : '#111';
+  const strokeWidth = isWhisper ? '2' : '3';
+  const dashAttr = isWhisper ? ' stroke-dasharray="4 3"' : '';
+
   svg.innerHTML =
-    '<polygon points="' + p1 + ' ' + tip + ' ' + p2 + '" fill="' + fill + '" stroke="#111" stroke-width="3" stroke-linejoin="round" />' +
+    '<polygon points="' + p1 + ' ' + tip + ' ' + p2 + '" fill="' + fill + '" stroke="' + strokeColor + '" stroke-width="' + strokeWidth + '"' + dashAttr + ' stroke-linejoin="round" />' +
     '<line x1="' + (bx + px * 0.85).toFixed(1) + '" y1="' + (by + py * 0.85).toFixed(1) + '" x2="' + (bx - px * 0.85).toFixed(1) + '" y2="' + (by - py * 0.85).toFixed(1) + '" stroke="' + fill + '" stroke-width="5" />';
 }
 

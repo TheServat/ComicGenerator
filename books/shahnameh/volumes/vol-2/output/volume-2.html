@@ -247,23 +247,30 @@ body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offse
 body.editor-mode .bubble:hover .tail-handle,
 body.editor-mode .bubble.selected .tail-handle { display: block; }
 
-/* Shout Bubble */
+/* Shout Bubble (High-Impact Comic Action Style) */
 .bubble-shout {
-  background: #fef08a; border: 3px solid #111; border-radius: 6px;
-  transform: rotate(-2.5deg); font-weight: 900; font-size: 14px;
-  box-shadow: 4px 4px 0 #b91c1c, 6px 6px 0 #111;
+  background: linear-gradient(135deg, #fef08a 0%, #fde047 100%);
+  border: 3.5px solid #111;
+  border-radius: 14px 4px 16px 6px / 6px 16px 4px 14px;
+  font-weight: 900; font-size: 14px; letter-spacing: 0.2px;
+  box-shadow: 4px 4px 0 #dc2626, 7px 7px 0 #111;
 }
 
-/* Thought Bubble */
+/* Thought Bubble (Soft Cloud Style) */
 .bubble-thought {
-  border-style: dashed; border-radius: 26px; background: #f8fafc; font-style: italic;
+  border: 2.5px solid #111;
+  border-radius: 46% 54% 48% 52% / 55% 45% 58% 42%;
+  background: radial-gradient(circle at 30% 30%, #ffffff 0%, #f1f5f9 100%);
+  font-style: italic; font-weight: 600;
+  box-shadow: 0 0 0 3px #ffffff, 3px 5px 0 1px rgba(15,23,42,0.75);
 }
 
-/* Whisper Bubble */
+/* Whisper Bubble (Dashed Soft Style) */
 .bubble-whisper {
-  border: 2px dashed #475569; background: #f1f5f9; color: #334155;
+  border: 2px dashed #475569; background: rgba(241, 245, 249, 0.94); color: #334155;
+  border-radius: 22px;
   font-size: 12px; font-weight: 600;
-  box-shadow: 2px 2px 0 rgba(0,0,0,0.4);
+  box-shadow: 2px 2px 0 rgba(51,65,85,0.45);
 }
 
 /* Default Bubble Positions */
@@ -306,7 +313,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 .poem-scroll .sep { color: #d4af37; margin: 0 8px; font-size: 13px; }
 
 .page-badge {
-  position: absolute; bottom: 12px; left: 16px; z-index: 40;
+  position: absolute; bottom: 12px; z-index: 40;
   background: linear-gradient(135deg, #1c1209, #2f1e0e);
   color: #fde68a; border: 2px solid #d4af37; border-radius: 999px;
   min-width: 30px; height: 26px; padding: 0 9px;
@@ -314,6 +321,9 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   font-family: 'Amiri', 'Vazirmatn', serif; font-size: 14px; font-weight: 700;
   box-shadow: 0 3px 10px rgba(0,0,0,0.65);
 }
+/* RTL Book outer corners: even pages on right, odd pages on left */
+.page-badge.page-even { right: 16px; left: auto; }
+.page-badge.page-odd { left: 16px; right: auto; }
 
 /* Floating Selected Element Inspector */
 .inspector-bar {
@@ -447,7 +457,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p2_poem">
         <div class="editable" contenteditable="false">برفت اهریمن را به افسون ببست <span class="sep">❖</span> چو بر تیزرو بارگی برنشست</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p2_badge" contenteditable="false">۲</span>
+      <span class="page-badge page-even draggable editable" data-id="p2_badge" contenteditable="false">۲</span>
     </main>
   </section>
 
@@ -511,7 +521,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p3_poem">
         <div class="editable" contenteditable="false">نبشتن به خسرو بیاموختند <span class="sep">❖</span> دلش را به دانش برافروختند</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p3_badge" contenteditable="false">۳</span>
+      <span class="page-badge page-odd draggable editable" data-id="p3_badge" contenteditable="false">۳</span>
     </main>
   </section>
 
@@ -565,7 +575,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p4_poem">
         <div class="editable" contenteditable="false">منم گفت با فرّهٔ ایزدی <span class="sep">❖</span> همم شهریاری همم موبدی</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p4_badge" contenteditable="false">۴</span>
+      <span class="page-badge page-even draggable editable" data-id="p4_badge" contenteditable="false">۴</span>
     </main>
   </section>
 
@@ -636,7 +646,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p5_poem">
         <div class="editable" contenteditable="false">به فرّ کیانی یکی تخت ساخت <span class="sep">❖</span> چه مایه بدو گوهر اندر نشاخت</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p5_badge" contenteditable="false">۵</span>
+      <span class="page-badge page-odd draggable editable" data-id="p5_badge" contenteditable="false">۵</span>
     </main>
   </section>
 
@@ -698,7 +708,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p6_poem">
         <div class="editable" contenteditable="false">منی کرد آن شاه یزدان‌شناس <span class="sep">❖</span> ز یزدان بپیچید و شد ناسپاس</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p6_badge" contenteditable="false">۶</span>
+      <span class="page-badge page-even draggable editable" data-id="p6_badge" contenteditable="false">۶</span>
     </main>
   </section>
 
@@ -739,7 +749,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p7_poem">
         <div class="editable" contenteditable="false">چو این گفته شد فرّ یزدان ازوی <span class="sep">❖</span> بگشت و جهان شد پر از گفت‌وگوی</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p7_badge" contenteditable="false">۷</span>
+      <span class="page-badge page-odd draggable editable" data-id="p7_badge" contenteditable="false">۷</span>
     </main>
   </section>
 
@@ -803,7 +813,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p8_poem">
         <div class="editable" contenteditable="false">پسر بد مر او را یکی بی‌هنر <span class="sep">❖</span> جهان‌جوی را نام ضحاک شر</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p8_badge" contenteditable="false">۸</span>
+      <span class="page-badge page-even draggable editable" data-id="p8_badge" contenteditable="false">۸</span>
     </main>
   </section>
 
@@ -865,7 +875,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p9_poem">
         <div class="editable" contenteditable="false">به خورشیدگر بر به بوسید کتف <span class="sep">❖</span> از آن پس پدید آمد آن کارِ شگفت</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p9_badge" contenteditable="false">۹</span>
+      <span class="page-badge page-odd draggable editable" data-id="p9_badge" contenteditable="false">۹</span>
     </main>
   </section>
 
@@ -927,7 +937,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p10_poem">
         <div class="editable" contenteditable="false">دو مار سیه از دو کتفش برست <span class="sep">❖</span> غمی گشت و از هر سویی چاره جست</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p10_badge" contenteditable="false">۱۰</span>
+      <span class="page-badge page-even draggable editable" data-id="p10_badge" contenteditable="false">۱۰</span>
     </main>
   </section>
 
@@ -963,7 +973,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p11_poem">
         <div class="editable" contenteditable="false">سوی شاه تازی نهادند روی <span class="sep">❖</span> همه نامدارانِ پرخاشجوی</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p11_badge" contenteditable="false">۱۱</span>
+      <span class="page-badge page-odd draggable editable" data-id="p11_badge" contenteditable="false">۱۱</span>
     </main>
   </section>
 
@@ -1017,7 +1027,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p12_poem">
         <div class="editable" contenteditable="false">نهان گشت ازیشان چو خورشید زرد <span class="sep">❖</span> به صد سال کس روی جمشید ندید</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p12_badge" contenteditable="false">۱۲</span>
+      <span class="page-badge page-even draggable editable" data-id="p12_badge" contenteditable="false">۱۲</span>
     </main>
   </section>
 
@@ -1076,7 +1086,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p13_poem">
         <div class="editable" contenteditable="false">پدید آمد آن شاه ناپاک‌دین <span class="sep">❖</span> بیاوردش از پیشِ دریای چین</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p13_badge" contenteditable="false">۱۳</span>
+      <span class="page-badge page-odd draggable editable" data-id="p13_badge" contenteditable="false">۱۳</span>
     </main>
   </section>
 
@@ -1137,7 +1147,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p14_poem">
         <div class="editable" contenteditable="false">به بیدادگر بر جهان تیره گشت <span class="sep">❖</span> همه راستی‌ها به هم خیره گشت</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p14_badge" contenteditable="false">۱۴</span>
+      <span class="page-badge page-even draggable editable" data-id="p14_badge" contenteditable="false">۱۴</span>
     </main>
   </section>
 
@@ -1186,7 +1196,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p15_poem">
         <div class="editable" contenteditable="false">نهان‌داشت کاوه دلِ پر ز درد <span class="sep">❖</span> ز بیدادِ ضحاکِ ناپاک‌مرد</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p15_badge" contenteditable="false">۱۵</span>
+      <span class="page-badge page-odd draggable editable" data-id="p15_badge" contenteditable="false">۱۵</span>
     </main>
   </section>
 
@@ -1227,7 +1237,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="draggable poem-scroll" data-id="p16_poem">
         <div class="editable" contenteditable="false">به بیدادگر بر سرآید زمان <span class="sep">❖</span> به جلد سوم آید درفشِ کیان</div>
       </div>
-      <span class="page-badge draggable editable" data-id="p16_badge" contenteditable="false">۱۶</span>
+      <span class="page-badge page-even draggable editable" data-id="p16_badge" contenteditable="false">۱۶</span>
     </main>
   </section>
   </main>
@@ -1461,8 +1471,13 @@ function renderBubbleTail(el) {
   const p2 = (bx - px).toFixed(1) + ',' + (by - py).toFixed(1);
   const tip = tx.toFixed(1) + ',' + ty.toFixed(1);
 
+  const isWhisper = el.classList.contains('bubble-whisper');
+  const strokeColor = isWhisper ? '#475569' : '#111';
+  const strokeWidth = isWhisper ? '2' : '3';
+  const dashAttr = isWhisper ? ' stroke-dasharray="4 3"' : '';
+
   svg.innerHTML =
-    '<polygon points="' + p1 + ' ' + tip + ' ' + p2 + '" fill="' + fill + '" stroke="#111" stroke-width="3" stroke-linejoin="round" />' +
+    '<polygon points="' + p1 + ' ' + tip + ' ' + p2 + '" fill="' + fill + '" stroke="' + strokeColor + '" stroke-width="' + strokeWidth + '"' + dashAttr + ' stroke-linejoin="round" />' +
     '<line x1="' + (bx + px * 0.85).toFixed(1) + '" y1="' + (by + py * 0.85).toFixed(1) + '" x2="' + (bx - px * 0.85).toFixed(1) + '" y2="' + (by - py * 0.85).toFixed(1) + '" stroke="' + fill + '" stroke-width="5" />';
 }
 
