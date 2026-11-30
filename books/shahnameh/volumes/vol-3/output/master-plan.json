@@ -1,0 +1,3321 @@
+{
+  "volumeTitle": "جلد سوم: درفش کاویانی و قیام فریدون",
+  "storyGapsFixed": [
+    "Expanded درفش کاویانی و قیام فریدون into a full 50-page graphic novel volume.",
+    "Synced all recurring characters directly with books/shahnameh/character-bible.json."
+  ],
+  "characterBible": [
+    {
+      "id": "char_8",
+      "name": "Zahhak",
+      "visualDescription": "The cursed tyrant: sharp gaunt menacing features, piercing dark eyes, black iron-and-crimson royal armor, and two terrifying living black venomous serpents growing directly out of his shoulders.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Zahhak, dark Persian tyrant with sharp gaunt face, dark iron crown, black and crimson armor, two living black serpents growing from his shoulders. Left: menacing portrait. Right: full-body pose. Neutral light-gray background, dark fantasy comic ink art, no text."
+    },
+    {
+      "id": "char_9",
+      "name": "Iblis",
+      "visualDescription": "Ahriman's cunning mortal-disguised avatar: tall pale-skinned shadowy counselor in hooded charcoal-black robes with subtle glowing ember eyes.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Iblis, sinister hooded dark counselor in charcoal-black robes with subtle glowing red eyes and cunning smirk. Left: front portrait. Right: full-body pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_10",
+      "name": "Kaveh the Blacksmith",
+      "visualDescription": "Heroic revolutionary blacksmith: broad-chested, soot-stained weathered elder with thick gray-streaked dark beard, muscular forearms, wearing a heavy scarred leather blacksmith's apron and wielding a heavy iron hammer.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Kaveh the Blacksmith, muscular weathered Persian blacksmith with gray-streaked dark beard, scarred leather apron, holding a heavy iron hammer. Left: fierce determined portrait. Right: full-body standing pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_11",
+      "name": "Fereydun",
+      "visualDescription": "Noble liberator king: tall, radiant young Persian hero with proud eyes, dark beard, royal golden-trimmed steel armor, crimson cape, wielding the iconic ox-headed mace (Gorz-e Gavsar).",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Fereydun, noble young Persian hero-king in golden-trimmed steel armor and crimson cape, holding an ornate ox-headed steel mace. Left: front portrait. Right: full-body heroic pose. Neutral light-gray background, comic ink art, no text."
+    }
+  ],
+  "pages": [
+    {
+      "sourceFile": "01-cover.md",
+      "pageNumber": 1,
+      "layoutType": "splash_cover",
+      "shahnamehPoem": {
+        "hemistich1": "چو کاوه برون آمد از پیش شاه",
+        "hemistich2": "بر او انجمن گشت بازارگاه"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p01_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "Volume 3 splash cover.",
+          "imagePrompt": "Epic comic cover: Kaveh the Blacksmith raising his scarred leather apron as the radiant Derafsh Kaviani banner beside armored Fereydun wielding the ox-headed mace, storming toward Zahhak's dark citadel.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 2,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "دو پاکیزه از خانهٔ شهریار",
+        "hemistich2": "برون آمدندی به نامِ شکار"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p02_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 2, Panel 1: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 2.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p02_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 2, Panel 2: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 2.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p02_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 2, Panel 3: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 2.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 3,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "که هر شب یکی را به جایِ گوسفند",
+        "hemistich2": "رهانیده بردند سوی کمند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p03_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 3, Panel 1: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 3.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "هر شب دو جوان قربانی ماران ضحاک می‌شدند، مگر به تدبیر ارمایل و گرمایل.",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p03_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 3, Panel 2: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 3.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p03_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 3, Panel 3: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 3.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "دو پاکیزه از خانهٔ شهریار",
+        "hemistich2": "برون آمدندی به نامِ شکار"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p04_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 4, Panel 1: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 4.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p04_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 4, Panel 2: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 4.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p04_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 4, Panel 3: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 4.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p04_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 4, Panel 4: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 4.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 5,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "که هر شب یکی را به جایِ گوسفند",
+        "hemistich2": "رهانیده بردند سوی کمند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p05_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 5, Panel 1: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 5.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "هر شب دو جوان قربانی ماران ضحاک می‌شدند، مگر به تدبیر ارمایل و گرمایل.",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p05_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 5, Panel 2: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 5.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p05_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 5, Panel 3: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 5.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 6,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "دو پاکیزه از خانهٔ شهریار",
+        "hemistich2": "برون آمدندی به نامِ شکار"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p06_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 6, Panel 1: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 6.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p06_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 6, Panel 2: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 6.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "که هر شب یکی را به جایِ گوسفند",
+        "hemistich2": "رهانیده بردند سوی کمند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p07_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 7, Panel 1: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 7.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "هر شب دو جوان قربانی ماران ضحاک می‌شدند، مگر به تدبیر ارمایل و گرمایل.",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p07_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 7, Panel 2: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 7.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p07_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 7, Panel 3: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 7.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p07_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 7, Panel 4: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 7.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p07_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 7, Panel 5: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 7.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 8,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "دو پاکیزه از خانهٔ شهریار",
+        "hemistich2": "برون آمدندی به نامِ شکار"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p08_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 8, Panel 1: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 8.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p08_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 8, Panel 2: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 8.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p08_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 8, Panel 3: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 8.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 9,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "که هر شب یکی را به جایِ گوسفند",
+        "hemistich2": "رهانیده بردند سوی کمند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p09_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 9, Panel 1: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 9.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "هر شب دو جوان قربانی ماران ضحاک می‌شدند، مگر به تدبیر ارمایل و گرمایل.",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p09_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 9, Panel 2: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 9.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p09_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 9, Panel 3: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 9.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 10,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "دو پاکیزه از خانهٔ شهریار",
+        "hemistich2": "برون آمدندی به نامِ شکار"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p10_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 10, Panel 1: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 10.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p10_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 10, Panel 2: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 10.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p10_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 10, Panel 3: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 10.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p10_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 10, Panel 4: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 10.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-zahhak-tyranny.md",
+      "pageNumber": 11,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "که هر شب یکی را به جایِ گوسفند",
+        "hemistich2": "رهانیده بردند سوی کمند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p11_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 11, Panel 1: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 11.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "هر شب دو جوان قربانی ماران ضحاک می‌شدند، مگر به تدبیر ارمایل و گرمایل.",
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "کیست این «فریدون» که خواب از من ربوده است؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p11_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 11, Panel 2: Dark dungeon kitchens of Zahhak",
+          "imagePrompt": "Torchlit underground palace kitchen; two compassionate royal cooks secretly release a young captive toward the mountains. (Sequence beat 11.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p11_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Zahhak"
+          ],
+          "continuityNote": "بیداد ضحاک و ارمایل و گرمایل — Page 11, Panel 3: Zahhak's nightmare of Fereydun",
+          "imagePrompt": "Zahhak wakes screaming on his dark throne-bed as a vision of three radiant warriors strikes him with an ox-headed mace. (Sequence beat 11.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 12,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد و بنهاد پیشِ گوان",
+        "hemistich2": "ز بهرِ پرستشِ فرّخ جوان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p12_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 12, Panel 1: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 12.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p12_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 12, Panel 2: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 12.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "ز البرز کوه آن زمانِ نهان",
+        "hemistich2": "برآمد یکی اختر اندر جهان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p13_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 13, Panel 1: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 13.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در دامنه‌ی البرز با شیر گاوِ شگفت‌آورِ برمایه پرورش یافت.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p13_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 13, Panel 2: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 13.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p13_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 13, Panel 3: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 13.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p13_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 13, Panel 4: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 13.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p13_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 13, Panel 5: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 13.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 14,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد و بنهاد پیشِ گوان",
+        "hemistich2": "ز بهرِ پرستشِ فرّخ جوان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p14_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 14, Panel 1: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 14.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p14_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 14, Panel 2: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 14.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p14_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 14, Panel 3: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 14.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 15,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "ز البرز کوه آن زمانِ نهان",
+        "hemistich2": "برآمد یکی اختر اندر جهان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p15_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 15, Panel 1: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 15.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در دامنه‌ی البرز با شیر گاوِ شگفت‌آورِ برمایه پرورش یافت.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p15_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 15, Panel 2: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 15.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p15_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 15, Panel 3: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 15.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد و بنهاد پیشِ گوان",
+        "hemistich2": "ز بهرِ پرستشِ فرّخ جوان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p16_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 16, Panel 1: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 16.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p16_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 16, Panel 2: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 16.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p16_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 16, Panel 3: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 16.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p16_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 16, Panel 4: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 16.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 17,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "ز البرز کوه آن زمانِ نهان",
+        "hemistich2": "برآمد یکی اختر اندر جهان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p17_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 17, Panel 1: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 17.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در دامنه‌ی البرز با شیر گاوِ شگفت‌آورِ برمایه پرورش یافت.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p17_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 17, Panel 2: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 17.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p17_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 17, Panel 3: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 17.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 18,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد و بنهاد پیشِ گوان",
+        "hemistich2": "ز بهرِ پرستشِ فرّخ جوان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p18_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 18, Panel 1: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 18.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p18_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 18, Panel 2: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 18.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "ز البرز کوه آن زمانِ نهان",
+        "hemistich2": "برآمد یکی اختر اندر جهان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p19_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 19, Panel 1: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 19.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در دامنه‌ی البرز با شیر گاوِ شگفت‌آورِ برمایه پرورش یافت.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p19_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 19, Panel 2: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 19.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p19_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 19, Panel 3: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 19.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p19_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 19, Panel 4: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 19.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p19_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 19, Panel 5: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 19.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 20,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد و بنهاد پیشِ گوان",
+        "hemistich2": "ز بهرِ پرستشِ فرّخ جوان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p20_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 20, Panel 1: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 20.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p20_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 20, Panel 2: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 20.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p20_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 20, Panel 3: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 20.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-birth-of-fereydun.md",
+      "pageNumber": 21,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "ز البرز کوه آن زمانِ نهان",
+        "hemistich2": "برآمد یکی اختر اندر جهان"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p21_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 21, Panel 1: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 21.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در دامنه‌ی البرز با شیر گاوِ شگفت‌آورِ برمایه پرورش یافت.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "کینِ پدر و خونِ برمایه را از ضحاک خواهم ستاند!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p21_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 21, Panel 2: Young Fereydun raised in secret Alborz meadow",
+          "imagePrompt": "Sunlit emerald meadow high in the Alborz mountains where young Fereydun grows strong beside the majestic dappled cow Barmayeh. (Sequence beat 21.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p21_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "زایش فریدون و گاو برمایه — Page 21, Panel 3: Fereydun learns of his father's murder",
+          "imagePrompt": "Sixteen-year-old Fereydun clenching his fists in wrath as his mother reveals Zahhak's crimes. (Sequence beat 21.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "بدرید و بسپرد محضر به پای",
+        "hemistich2": "به خشم اندر آمد ز ایوان خدای"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p22_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 22, Panel 1: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 22.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هفده فرزندم را بردید! دیگر امضا نخواهم کرد!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p22_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 22, Panel 2: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 22.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p22_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 22, Panel 3: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 22.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p22_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 22, Panel 4: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 22.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 23,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "فرو هِشت ازو سرخ و زرد و بنفش",
+        "hemistich2": "همی خواندش کاویانی درفش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p23_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 23, Panel 1: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 23.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کاوه طومارِ دروغین ضحاک را درید و پیش‌بندِ چرمی خود را درفشِ آزادی کرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p23_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 23, Panel 2: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 23.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p23_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 23, Panel 3: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 23.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 24,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "بدرید و بسپرد محضر به پای",
+        "hemistich2": "به خشم اندر آمد ز ایوان خدای"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p24_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 24, Panel 1: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 24.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هفده فرزندم را بردید! دیگر امضا نخواهم کرد!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p24_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 24, Panel 2: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 24.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": "هورا!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "فرو هِشت ازو سرخ و زرد و بنفش",
+        "hemistich2": "همی خواندش کاویانی درفش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p25_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 25, Panel 1: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 25.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کاوه طومارِ دروغین ضحاک را درید و پیش‌بندِ چرمی خود را درفشِ آزادی کرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p25_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 25, Panel 2: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 25.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p25_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 25, Panel 3: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 25.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p25_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 25, Panel 4: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 25.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p25_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 25, Panel 5: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 25.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 26,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "بدرید و بسپرد محضر به پای",
+        "hemistich2": "به خشم اندر آمد ز ایوان خدای"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p26_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 26, Panel 1: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 26.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هفده فرزندم را بردید! دیگر امضا نخواهم کرد!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p26_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 26, Panel 2: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 26.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p26_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 26, Panel 3: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 26.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 27,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "فرو هِشت ازو سرخ و زرد و بنفش",
+        "hemistich2": "همی خواندش کاویانی درفش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p27_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 27, Panel 1: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 27.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کاوه طومارِ دروغین ضحاک را درید و پیش‌بندِ چرمی خود را درفشِ آزادی کرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p27_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 27, Panel 2: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 27.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p27_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 27, Panel 3: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 27.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "هورا!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "بدرید و بسپرد محضر به پای",
+        "hemistich2": "به خشم اندر آمد ز ایوان خدای"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p28_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 28, Panel 1: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 28.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هفده فرزندم را بردید! دیگر امضا نخواهم کرد!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p28_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 28, Panel 2: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 28.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p28_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 28, Panel 3: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 28.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p28_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 28, Panel 4: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 28.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 29,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "فرو هِشت ازو سرخ و زرد و بنفش",
+        "hemistich2": "همی خواندش کاویانی درفش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p29_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 29, Panel 1: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 29.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کاوه طومارِ دروغین ضحاک را درید و پیش‌بندِ چرمی خود را درفشِ آزادی کرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p29_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 29, Panel 2: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 29.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p29_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 29, Panel 3: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 29.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 30,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "بدرید و بسپرد محضر به پای",
+        "hemistich2": "به خشم اندر آمد ز ایوان خدای"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p30_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 30, Panel 1: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 30.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هفده فرزندم را بردید! دیگر امضا نخواهم کرد!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p30_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 30, Panel 2: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 30.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": "هورا!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-kaveh-rebellion.md",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "فرو هِشت ازو سرخ و زرد و بنفش",
+        "hemistich2": "همی خواندش کاویانی درفش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p31_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 31, Panel 1: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 31.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کاوه طومارِ دروغین ضحاک را درید و پیش‌بندِ چرمی خود را درفشِ آزادی کرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Kaveh the Blacksmith",
+              "text": "هر که دل در گروِ آزادی دارد، به دنبال من آید!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p31_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 31, Panel 2: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 31.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p31_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 31, Panel 3: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 31.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p31_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith",
+            "Zahhak"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 31, Panel 4: Kaveh tears up Zahhak's false scroll",
+          "imagePrompt": "Inside Zahhak's dark court: muscular Kaveh the Blacksmith rips Zahhak's parchment scroll in fury before trembling nobles. (Sequence beat 31.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p31_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "قیام کاوهٔ آهنگر و درفش کاویانی — Page 31, Panel 5: Kaveh raises his leather apron in the bazaar",
+          "imagePrompt": "Crowded sunlit Persian bazaar: Kaveh hoists his scarred leather apron atop a wooden spear as hundreds of citizens rally behind him. (Sequence beat 31.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 32,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "نگارید بر گرز، سرِ گاوِ نر",
+        "hemistich2": "که روشن کند نامِ او در هنر"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p32_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 32, Panel 1: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 32.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این گرز، کوبنده‌ی کاخِ ستم خواهد بود!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p32_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 32, Panel 2: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 32.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p32_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 32, Panel 3: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 32.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 33,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "به اروندرود اندر آورد روی",
+        "hemistich2": "سپاهی چو کوهِ گران پویه جوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p33_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 33, Panel 1: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 33.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "لشکرِ درفش کاویانی از آب‌های خروشانِ اروند گذشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p33_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 33, Panel 2: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 33.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p33_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 33, Panel 3: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 33.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "شَرَق!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "نگارید بر گرز، سرِ گاوِ نر",
+        "hemistich2": "که روشن کند نامِ او در هنر"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p34_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 34, Panel 1: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 34.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این گرز، کوبنده‌ی کاخِ ستم خواهد بود!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p34_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 34, Panel 2: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 34.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p34_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 34, Panel 3: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 34.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p34_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 34, Panel 4: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 34.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 35,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "به اروندرود اندر آورد روی",
+        "hemistich2": "سپاهی چو کوهِ گران پویه جوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p35_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 35, Panel 1: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 35.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "لشکرِ درفش کاویانی از آب‌های خروشانِ اروند گذشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p35_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 35, Panel 2: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 35.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p35_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 35, Panel 3: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 35.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 36,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "نگارید بر گرز، سرِ گاوِ نر",
+        "hemistich2": "که روشن کند نامِ او در هنر"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p36_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 36, Panel 1: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 36.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این گرز، کوبنده‌ی کاخِ ستم خواهد بود!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p36_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 36, Panel 2: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 36.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "شَرَق!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "به اروندرود اندر آورد روی",
+        "hemistich2": "سپاهی چو کوهِ گران پویه جوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p37_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 37, Panel 1: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 37.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "لشکرِ درفش کاویانی از آب‌های خروشانِ اروند گذشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p37_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 37, Panel 2: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 37.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p37_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 37, Panel 3: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 37.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p37_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 37, Panel 4: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 37.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p37_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 37, Panel 5: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 37.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 38,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "نگارید بر گرز، سرِ گاوِ نر",
+        "hemistich2": "که روشن کند نامِ او در هنر"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p38_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 38, Panel 1: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 38.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این گرز، کوبنده‌ی کاخِ ستم خواهد بود!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p38_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 38, Panel 2: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 38.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p38_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 38, Panel 3: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 38.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 39,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "به اروندرود اندر آورد روی",
+        "hemistich2": "سپاهی چو کوهِ گران پویه جوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p39_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 39, Panel 1: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 39.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "لشکرِ درفش کاویانی از آب‌های خروشانِ اروند گذشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p39_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 39, Panel 2: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 39.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p39_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 39, Panel 3: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 39.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "شَرَق!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "نگارید بر گرز، سرِ گاوِ نر",
+        "hemistich2": "که روشن کند نامِ او در هنر"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p40_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 40, Panel 1: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 40.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این گرز، کوبنده‌ی کاخِ ستم خواهد بود!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p40_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 40, Panel 2: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 40.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p40_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 40, Panel 3: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 40.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p40_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 40, Panel 4: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 40.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-gorz-e-gavsar.md",
+      "pageNumber": 41,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "به اروندرود اندر آورد روی",
+        "hemistich2": "سپاهی چو کوهِ گران پویه جوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p41_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 41, Panel 1: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 41.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "لشکرِ درفش کاویانی از آب‌های خروشانِ اروند گذشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p41_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Kaveh the Blacksmith"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 41, Panel 2: Forging the ox-headed mace",
+          "imagePrompt": "Blazing smithy where Kaveh and Fereydun lift the gleaming, freshly forged steel ox-headed mace (Gorz-e Gavsar) from glowing coals. (Sequence beat 41.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p41_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "ساخت گرز گاوسر و گذر از اروند — Page 41, Panel 3: Crossing the roaring Arvand River",
+          "imagePrompt": "Wide epic shot of Fereydun's cavalry plunging fearlessly across the roaring waters of the Arvand river toward Zahhak's fortress. (Sequence beat 41.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 42,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "بزد گرزِ گاوسر بر سرش",
+        "hemistich2": "فرو ریخت آن مغز و خونِ ترش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p42_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 42, Panel 1: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 42.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "زمانِ بیدادِ هزارساله به سر آمد، ضحاک!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p42_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 42, Panel 2: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 42.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "کَرَک!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد ضحاک را چون نوند",
+        "hemistich2": "به کوه دماوند کردش ببند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p43_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 43, Panel 1: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 43.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ضحاک در کوه دماوند به بند کشیده شد و روشنایی به ایران بازگشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p43_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 43, Panel 2: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 43.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p43_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 43, Panel 3: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 43.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p43_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 43, Panel 4: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 43.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p43_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 43, Panel 5: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 43.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 44,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "بزد گرزِ گاوسر بر سرش",
+        "hemistich2": "فرو ریخت آن مغز و خونِ ترش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p44_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 44, Panel 1: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 44.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "زمانِ بیدادِ هزارساله به سر آمد، ضحاک!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p44_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 44, Panel 2: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 44.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p44_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 44, Panel 3: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 44.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 45,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد ضحاک را چون نوند",
+        "hemistich2": "به کوه دماوند کردش ببند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p45_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 45, Panel 1: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 45.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ضحاک در کوه دماوند به بند کشیده شد و روشنایی به ایران بازگشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p45_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 45, Panel 2: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 45.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p45_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 45, Panel 3: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 45.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "کَرَک!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "بزد گرزِ گاوسر بر سرش",
+        "hemistich2": "فرو ریخت آن مغز و خونِ ترش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p46_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 46, Panel 1: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 46.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "زمانِ بیدادِ هزارساله به سر آمد، ضحاک!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p46_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 46, Panel 2: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 46.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p46_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 46, Panel 3: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 46.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p46_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 46, Panel 4: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 46.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 47,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد ضحاک را چون نوند",
+        "hemistich2": "به کوه دماوند کردش ببند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p47_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 47, Panel 1: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 47.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ضحاک در کوه دماوند به بند کشیده شد و روشنایی به ایران بازگشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p47_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 47, Panel 2: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 47.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p47_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 47, Panel 3: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 47.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 48,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "بزد گرزِ گاوسر بر سرش",
+        "hemistich2": "فرو ریخت آن مغز و خونِ ترش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p48_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 48, Panel 1: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 48.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "زمانِ بیدادِ هزارساله به سر آمد، ضحاک!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p48_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 48, Panel 2: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 48.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "کَرَک!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد ضحاک را چون نوند",
+        "hemistich2": "به کوه دماوند کردش ببند"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p49_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 49, Panel 1: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 49.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ضحاک در کوه دماوند به بند کشیده شد و روشنایی به ایران بازگشت.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p49_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 49, Panel 2: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 49.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p49_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 49, Panel 3: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 49.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p49_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 49, Panel 4: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 49.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p49_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 49, Panel 5: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 49.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-mount-damavand.md",
+      "pageNumber": 50,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "بزد گرزِ گاوسر بر سرش",
+        "hemistich2": "فرو ریخت آن مغز و خونِ ترش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p50_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 50, Panel 1: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 50.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "زمانِ بیدادِ هزارساله به سر آمد، ضحاک!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p50_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 50, Panel 2: Zahhak chained inside Mount Damavand",
+          "imagePrompt": "Deep icy volcanic cavern inside Mount Damavand: Zahhak bound with massive iron chains to the rock wall while Fereydun turns away. (Sequence beat 50.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p50_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Zahhak"
+          ],
+          "continuityNote": "فتح بیت‌المقدس و بندِ دماوند — Page 50, Panel 3: Fereydun strikes down Zahhak in the palace",
+          "imagePrompt": "Dynamic action duel inside the shattered black-marble throne hall: Fereydun swings the ox-headed mace against Zahhak. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    }
+  ]
+}

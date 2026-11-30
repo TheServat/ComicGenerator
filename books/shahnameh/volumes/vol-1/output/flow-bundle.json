@@ -14,38 +14,38 @@
     {
       "id": "char_1",
       "name": "King Keyumars",
-      "description": "The primordial first king of Persia: a majestic, tall, wise elder with weathered noble features, piercing calm eyes, and a flowing long white beard. He wears layered royal leopard-skin robes draped over broad shoulders, a crown woven from hammered gold and fresh green leaves, and carries a gnarled ancient wooden staff.",
-      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Keyumars, a majestic primordial Persian elder king with a long flowing white beard, calm noble face, wearing royal spotted leopard-skin robes and a crown of hammered gold intertwined with green leaves, holding a gnarled wooden staff. Left side: front-facing medium portrait. Right side: full-body standing pose. Neutral plain light-gray studio background, crisp comic ink linework with rich painterly cel-shading, no text, no labels, no borders."
+      "description": "The primordial first king of Persia: a majestic, tall, wise elder with weathered noble features, piercing calm eyes, and a flowing long white beard. Wears layered royal spotted leopard-skin robes, a hammered gold-and-green-leaf crown, and carries a gnarled wooden staff.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Keyumars, majestic Persian elder king with long white beard, royal spotted leopard-skin robes, hammered gold and green leaf crown, holding a gnarled wooden staff. Left: front portrait. Right: full-body standing pose. Neutral light-gray studio background, crisp comic ink linework, no text."
     },
     {
       "id": "char_2",
       "name": "Prince Siamak",
-      "description": "Keyumars's noble, athletic young son: handsome, muscular, with long dark wavy hair, a neat short dark beard, and fierce determined eyes. He wears fitted warrior-style leopard-skin garments with leather wraps around his forearms and calves, zero metal armor, and wields a long wooden spear with a gleaming bronze tip.",
-      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Prince Siamak, an athletic handsome young Persian warrior prince with long dark wavy hair, short dark beard, fierce noble expression, wearing fitted spotted leopard-skin warrior pelts and leather shin wraps with no metal armor, holding a long wooden spear with a bronze tip. Left side: front-facing portrait. Right side: full-body heroic standing pose. Neutral plain light-gray studio background, crisp comic ink linework with rich painterly shading, no text, no labels, no borders."
+      "description": "Keyumars's noble athletic son: handsome, muscular, long dark wavy hair, short dark beard, fierce determined eyes. Wears fitted warrior leopard-skin pelts and leather forearm/shin wraps with zero metal armor, wielding a bronze-tipped wooden spear.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Prince Siamak, athletic young Persian warrior prince with long dark wavy hair, short dark beard, fitted spotted leopard-skin warrior pelts, leather wraps, bronze-tipped wooden spear. Left: front portrait. Right: full-body heroic pose. Neutral light-gray background, crisp ink linework, no text."
     },
     {
       "id": "char_3",
       "name": "Ahriman",
-      "description": "The ancient spirit of evil and envy: a towering, shadowy, semi-ethereal monstrous silhouette formed of jagged black smoke, charred obsidian plates, and volcanic embers, distinguished by two fierce glowing crimson-red eyes and a crown-like aura of dark flame.",
-      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Ahriman, a terrifying ancient Persian demon-lord made of towering jagged black shadow, cracked obsidian flesh, swirling dark smoke, and glowing crimson-red eyes radiating malice. Left side: menacing front portrait. Right side: full-body looming pose. Neutral plain light-gray studio background, high-contrast dark fantasy comic ink art with fiery rim lighting, no text, no labels, no borders."
+      "description": "Ancient spirit of evil and envy: towering shadowy semi-ethereal silhouette formed of jagged black smoke, cracked obsidian plates, and volcanic embers, with glowing crimson-red eyes and a dark-flame aura.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Ahriman, terrifying ancient Persian demon-lord of jagged black shadow, cracked obsidian flesh, swirling dark smoke, glowing crimson-red eyes. Left: menacing front portrait. Right: full-body looming pose. Neutral light-gray background, dark fantasy comic ink art, no text."
     },
     {
       "id": "char_4",
       "name": "Black Demon (Div)",
-      "description": "Ahriman's monstrous son and warlord: a hulking, heavily muscled, charcoal-black skinned giant demon with twisted ram-like obsidian horns, jagged fangs, glowing amber-red eyes, scarred hides, and massive clawed hands.",
-      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of the Black Demon (Div), a towering hulking muscular charcoal-black monster from Persian mythology with curved obsidian horns, jagged fangs, glowing red-amber eyes, and massive razor-sharp dark claws. Left side: roaring front portrait. Right side: full-body aggressive standing pose. Neutral plain light-gray studio background, gritty modern dark-fantasy comic book ink and painterly shading, no text, no labels, no borders."
+      "description": "Ahriman's monstrous warlord son: hulking, heavily muscled charcoal-black giant demon with curved ram-like obsidian horns, jagged fangs, glowing amber-red eyes, and massive clawed hands.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of the Black Demon (Div), hulking muscular charcoal-black giant monster with curved obsidian horns, jagged fangs, glowing amber-red eyes, razor claws. Left: roaring front portrait. Right: full-body aggressive pose. Neutral light-gray background, comic ink art, no text."
     },
     {
       "id": "char_5",
       "name": "King Hushang",
-      "description": "Siamak's brilliant, heroic son and Keyumars's grandson: a noble young Persian king with sharp eyes, dark shoulder-length hair, royal golden circlet crown, spotted leopard-skin mantle over bronze-trimmed leather tunic, wielding a heavy bronze battle-axe.",
-      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Hushang, a heroic young Persian warrior-king with dark shoulder-length hair, golden circlet crown, spotted leopard-skin cape over leather armor, holding a bronze battle-axe. Left side: front portrait. Right side: full-body heroic standing pose. Neutral plain light-gray studio background, crisp comic ink linework, no text, no labels, no borders."
+      "description": "Siamak's heroic son: sharp-eyed young Persian king with dark shoulder-length hair, golden circlet crown, spotted leopard-skin mantle over bronze-trimmed leather tunic, wielding a bronze battle-axe.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Hushang, heroic young Persian warrior-king with dark shoulder-length hair, golden circlet crown, leopard-skin cape over leather armor, bronze battle-axe. Left: front portrait. Right: full-body standing pose. Neutral light-gray background, comic ink art, no text."
     },
     {
       "id": "char_6",
       "name": "King Tahmuras",
-      "description": "Hushang's resolute son, known as Divband (the Demon-Binder): a broad-shouldered Persian king with braided dark beard, bronze scale-mail armor, crimson royal cloak, and a glowing golden lasso coiled at his belt.",
-      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Tahmuras, a resolute Persian warrior-king with a neat dark braided beard, bronze scale armor, crimson cloak, and a golden lasso. Left side: front portrait. Right side: full-body commanding pose. Neutral plain light-gray studio background, epic comic book ink art, no text, no labels, no borders."
+      "description": "Hushang's resolute son, the Demon-Binder: broad-shouldered Persian king with neat braided dark beard, bronze scale-mail armor, crimson royal cloak, and glowing golden lasso.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Tahmuras, resolute Persian warrior-king with dark braided beard, bronze scale armor, crimson cloak, coiled golden lasso. Left: front portrait. Right: full-body commanding pose. Neutral light-gray background, comic ink art, no text."
     }
   ],
   "panels": [
@@ -59,9 +59,9 @@
       "charactersToUse": [
         "King Keyumars"
       ],
-      "continuityNote": "Opening splash cover establishing Keyumars on Alborz peak.",
+      "continuityNote": "Opening splash cover of Volume 1.",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic modern comic book cover illustration, low-angle heroic wide shot. King Keyumars stands triumphantly atop a jagged snow-capped peak of the Alborz mountains at sunset, golden sun behind him, Simurgh silhouette in the sky, early humans and loyal lion and leopard below."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic comic book cover illustration: King Keyumars standing heroically atop snow-capped Alborz peaks at sunset, golden sun and Simurgh silhouette behind him, loyal lion, leopard, and early humans below."
     },
     {
       "id": "p2_1",
@@ -73,9 +73,9 @@
       "charactersToUse": [
         "King Keyumars"
       ],
-      "continuityNote": "Morning court outside mountain cave.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 2, Panel 1: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing shot in crisp morning sunlight outside a massive stone cave in the Alborz mountains. King Keyumars sits serenely on a carved stone throne holding his gnarled staff while early humans and tame wild beasts gather around."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 2.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p2_2",
@@ -87,9 +87,9 @@
       "charactersToUse": [
         "King Keyumars"
       ],
-      "continuityNote": "Close-up of Keyumars's wise noble face.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 2, Panel 2: Keyumars emerges as first king",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up portrait of King Keyumars with calm wise eyes, long white beard, and gold-and-leaf crown under warm golden light."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 2.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p2_3",
@@ -101,257 +101,289 @@
       "charactersToUse": [
         "King Keyumars"
       ],
-      "continuityNote": "Peaceful wild beasts resting at Keyumars's feet.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 2, Panel 3: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide low strip shot of a tiger, leopard, and deer resting peacefully beside Keyumars's stone throne while humans listen attentively."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 2.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p3_1",
       "pageNumber": 3,
-      "layoutType": "bleed_merge",
-      "panelIndex": 1,
-      "fileName": "p03_1.png",
-      "aspectRatio": "4:3",
-      "charactersToUse": [
-        "Prince Siamak"
-      ],
-      "continuityNote": "Siamak keeping watch on sunlit mountain ridge.",
-      "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Prince Siamak standing heroically on a high sunlit Alborz ridge holding his bronze-tipped wooden spear, looking down toward a darkening canyon."
-    },
-    {
-      "id": "p3_2",
-      "pageNumber": 3,
-      "layoutType": "bleed_merge",
-      "panelIndex": 2,
-      "fileName": "p03_2.png",
-      "aspectRatio": "4:3",
-      "charactersToUse": [
-        "Ahriman",
-        "Black Demon (Div)"
-      ],
-      "continuityNote": "Ahriman summons Black Demon from volcanic abyss.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Subterranean volcanic cavern glowing with crimson embers. Shadowy Ahriman towers above the hulking horned Black Demon (Div), pointing upward in wrath."
-    },
-    {
-      "id": "p4_1",
-      "pageNumber": 4,
-      "layoutType": "diagonal_action",
-      "panelIndex": 1,
-      "fileName": "p04_1.png",
-      "aspectRatio": "16:9",
-      "charactersToUse": [
-        "Prince Siamak",
-        "Black Demon (Div)"
-      ],
-      "continuityNote": "Stormy valley clash begins.",
-      "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy mountain valley lit by crimson lightning. Prince Siamak charges forward with his bronze-tipped spear against the hulking Black Demon."
-    },
-    {
-      "id": "p4_2",
-      "pageNumber": 4,
-      "layoutType": "diagonal_action",
-      "panelIndex": 2,
-      "fileName": "p04_2.png",
-      "aspectRatio": "16:9",
-      "charactersToUse": [
-        "Prince Siamak",
-        "Black Demon (Div)"
-      ],
-      "continuityNote": "Brutal close-quarters struggle.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic close-up action shot of the Black Demon's massive claws clashing against Siamak's wooden spear amid flying sparks and ash."
-    },
-    {
-      "id": "p4_3",
-      "pageNumber": 4,
-      "layoutType": "diagonal_action",
-      "panelIndex": 3,
-      "fileName": "p04_3.png",
-      "aspectRatio": "16:9",
-      "charactersToUse": [
-        "Prince Siamak",
-        "Black Demon (Div)"
-      ],
-      "continuityNote": "Tragic fall of Prince Siamak.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dramatic tragic wide shot under dark storm clouds: Siamak's broken spear lies on the rocky ground as the Black Demon towers victoriously over the fallen prince."
-    },
-    {
-      "id": "p5_1",
-      "pageNumber": 5,
       "layoutType": "asymmetric_story",
       "panelIndex": 1,
-      "fileName": "p05_1.png",
+      "fileName": "p03_1.png",
       "aspectRatio": "9:16",
       "charactersToUse": [
         "King Keyumars"
       ],
-      "continuityNote": "Keyumars receives the tragic news.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 3, Panel 1: Keyumars emerges as first king",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tall vertical dramatic shot of King Keyumars falling to his knees outside his mountain cave in deep grief, clutching his wooden staff as storm winds blow his white beard."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 3.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p3_2",
+      "pageNumber": 3,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p03_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 3, Panel 2: Cosmic dawn over Alborz peaks",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 3.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p3_3",
+      "pageNumber": 3,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p03_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 3, Panel 3: Keyumars emerges as first king",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 3.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p4_1",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p04_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 4, Panel 1: Cosmic dawn over Alborz peaks",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 4.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p4_2",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p04_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 4, Panel 2: Keyumars emerges as first king",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 4.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p4_3",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p04_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 4, Panel 3: Cosmic dawn over Alborz peaks",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 4.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p4_4",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p04_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 4, Panel 4: Keyumars emerges as first king",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 4.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p5_1",
+      "pageNumber": 5,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p05_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 5, Panel 1: Keyumars emerges as first king",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 5.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p5_2",
       "pageNumber": 5,
-      "layoutType": "asymmetric_story",
+      "layoutType": "diagonal_action",
       "panelIndex": 2,
       "fileName": "p05_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "charactersToUse": [
-        "King Keyumars",
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Young Hushang comforts his grandfather.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 5, Panel 2: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium shot of young Prince Hushang placing a steady hand on grieving Keyumars's shoulder inside the dim stone cave."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 5.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p5_3",
       "pageNumber": 5,
-      "layoutType": "asymmetric_story",
+      "layoutType": "diagonal_action",
       "panelIndex": 3,
       "fileName": "p05_3.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "charactersToUse": [
         "King Keyumars"
       ],
-      "continuityNote": "Divine messenger Soroush inspires Keyumars.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 5, Panel 3: Keyumars emerges as first king",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden beam of light pierces the dark cave as Keyumars looks up with renewed resolve and royal dignity."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 5.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p6_1",
       "pageNumber": 6,
-      "layoutType": "grid_quad",
+      "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p06_1.png",
       "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang",
         "King Keyumars"
       ],
-      "continuityNote": "Hushang takes command of the army.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 6, Panel 1: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Hushang raises his gleaming bronze battle-axe before Keyumars on a sunlit cliff as warriors gather."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 6.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p6_2",
       "pageNumber": 6,
-      "layoutType": "grid_quad",
+      "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p06_2.png",
       "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Wild beasts join Hushang's ranks.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 6, Panel 2: Keyumars emerges as first king",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Lions, fierce tigers, wolves, and leopards marching side by side with human warriors across mountain crags."
-    },
-    {
-      "id": "p6_3",
-      "pageNumber": 6,
-      "layoutType": "grid_quad",
-      "panelIndex": 3,
-      "fileName": "p06_3.png",
-      "aspectRatio": "4:3",
-      "charactersToUse": [
-        "Black Demon (Div)"
-      ],
-      "continuityNote": "Black Demon prepares his dark legion.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. The Black Demon snarling atop an obsidian boulder, rallying shadowy horned fiends beneath a red sky."
-    },
-    {
-      "id": "p6_4",
-      "pageNumber": 6,
-      "layoutType": "grid_quad",
-      "panelIndex": 4,
-      "fileName": "p06_4.png",
-      "aspectRatio": "4:3",
-      "charactersToUse": [
-        "King Hushang"
-      ],
-      "continuityNote": "Hushang charges down the pass.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic action shot of Hushang charging downward through dust and rocks with his bronze axe raised high."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 6.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p7_1",
       "pageNumber": 7,
-      "layoutType": "diagonal_action",
+      "layoutType": "manga_five",
       "panelIndex": 1,
       "fileName": "p07_1.png",
       "aspectRatio": "16:9",
       "charactersToUse": [
-        "King Hushang",
-        "Black Demon (Div)"
+        "King Keyumars"
       ],
-      "continuityNote": "Beasts overwhelm the demon vanguard.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 7, Panel 1: Keyumars emerges as first king",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide battle shot in a volcanic pass: lions and leopards leap upon shadowy lesser demons while Hushang closes in on the Black Demon."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 7.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p7_2",
       "pageNumber": 7,
-      "layoutType": "diagonal_action",
+      "layoutType": "manga_five",
       "panelIndex": 2,
       "fileName": "p07_2.png",
-      "aspectRatio": "16:9",
+      "aspectRatio": "3:4",
       "charactersToUse": [
-        "King Hushang",
-        "Black Demon (Div)"
+        "King Keyumars"
       ],
-      "continuityNote": "Decisive duel between Hushang and Black Demon.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 7, Panel 2: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up kinetic clash: Hushang's bronze axe deflects the Black Demon's massive claws with blinding sparks."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 7.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p7_3",
       "pageNumber": 7,
-      "layoutType": "diagonal_action",
+      "layoutType": "manga_five",
       "panelIndex": 3,
       "fileName": "p07_3.png",
-      "aspectRatio": "16:9",
+      "aspectRatio": "3:4",
       "charactersToUse": [
-        "King Hushang",
-        "Black Demon (Div)"
+        "King Keyumars"
       ],
-      "continuityNote": "Black Demon falls defeated.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 7, Panel 3: Keyumars emerges as first king",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dramatic finishing blow as Hushang strikes down the towering Black Demon amidst shattered obsidian rock and clearing storm clouds."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 7.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p7_4",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p07_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 7, Panel 4: Cosmic dawn over Alborz peaks",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 7.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p7_5",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p07_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 7, Panel 5: Keyumars emerges as first king",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 7.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p8_1",
       "pageNumber": 8,
-      "layoutType": "bleed_merge",
+      "layoutType": "cinematic_inset",
       "panelIndex": 1,
       "fileName": "p08_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "charactersToUse": [
-        "King Keyumars",
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Keyumars passes peacefully after victory.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 8, Panel 1: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars rests peacefully on a stone dais bathed in golden sunset light, placing his hand in blessing upon Hushang's head."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 8.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p8_2",
       "pageNumber": 8,
-      "layoutType": "bleed_merge",
+      "layoutType": "cinematic_inset",
       "panelIndex": 2,
       "fileName": "p08_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "1:1",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Coronation of King Hushang.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 8, Panel 2: Keyumars emerges as first king",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Hushang stands tall before his cheering people on the Alborz terrace, wearing the golden royal crown as dawn breaks."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 8.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p8_3",
+      "pageNumber": 8,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p08_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 8, Panel 3: Cosmic dawn over Alborz peaks",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 8.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p9_1",
@@ -361,11 +393,11 @@
       "fileName": "p09_1.png",
       "aspectRatio": "9:16",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Hushang spots a monstrous black serpent.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 9, Panel 1: Keyumars emerges as first king",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tall vertical panel: Hushang and companions freeze on a rocky mountain trail at twilight as a colossal, glistening black serpent with glowing eyes emerges from behind boulders."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 9.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p9_2",
@@ -375,11 +407,11 @@
       "fileName": "p09_2.png",
       "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Hushang grabs a heavy flint stone.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 9, Panel 2: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up of Hushang's strong hands lifting a jagged heavy flint rock from the mountain path."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 9.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p9_3",
@@ -389,322 +421,2030 @@
       "fileName": "p09_3.png",
       "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Hushang hurls the flint stone.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 9, Panel 3: Keyumars emerges as first king",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic motion shot of Hushang hurling the flint rock with all his might toward the serpent."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 9.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p10_1",
       "pageNumber": 10,
-      "layoutType": "cinematic_inset",
+      "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p10_1.png",
-      "aspectRatio": "3:4",
+      "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Sparks erupt as flint strikes boulder.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 10, Panel 1: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide dramatic twilight shot: the thrown flint misses the fleeing serpent and slams into a dark boulder, unleashing a blinding shower of golden-orange sparks that ignite dry brushwood."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 10.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p10_2",
       "pageNumber": 10,
-      "layoutType": "cinematic_inset",
+      "layoutType": "grid_quad",
       "panelIndex": 2,
       "fileName": "p10_2.png",
-      "aspectRatio": "1:1",
+      "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Close-up of Hushang's amazed eyes reflecting the flame.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 10, Panel 2: Keyumars emerges as first king",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight square close-up of King Hushang's face illuminated by dancing orange firelight, eyes wide with awe and wonder."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 10.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p10_3",
       "pageNumber": 10,
-      "layoutType": "cinematic_inset",
+      "layoutType": "grid_quad",
       "panelIndex": 3,
       "fileName": "p10_3.png",
-      "aspectRatio": "16:9",
+      "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "First sacred bonfire blazes against the night.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 10, Panel 3: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. The first sacred bonfire blazing brightly against the twilight mountains as Hushang's companions kneel in reverence."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 10.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p10_4",
+      "pageNumber": 10,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p10_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 10, Panel 4: Keyumars emerges as first king",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 10.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p11_1",
       "pageNumber": 11,
-      "layoutType": "grid_quad",
+      "layoutType": "diagonal_action",
       "panelIndex": 1,
       "fileName": "p11_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "First Jashn-e Sadeh celebration.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 11, Panel 1: Keyumars emerges as first king",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. People dancing and raising torches around a towering bonfire on a mountain plateau under a starry Persian sky."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 11.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p11_2",
       "pageNumber": 11,
-      "layoutType": "grid_quad",
+      "layoutType": "diagonal_action",
       "panelIndex": 2,
       "fileName": "p11_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Hushang teaches forging iron from ore.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 11, Panel 2: Cosmic dawn over Alborz peaks",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Hushang beside a glowing stone forge, hammering molten red iron into a gleaming blade on an anvil."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. (Sequence beat 11.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p11_3",
       "pageNumber": 11,
-      "layoutType": "grid_quad",
+      "layoutType": "diagonal_action",
       "panelIndex": 3,
       "fileName": "p11_3.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Digging irrigation canals for farming.",
+      "continuityNote": "آغاز کتاب و ستایش خرد — Page 11, Panel 3: Keyumars emerges as first king",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Humans using newly forged iron spades to channel mountain river water into lush green valleys."
-    },
-    {
-      "id": "p11_4",
-      "pageNumber": 11,
-      "layoutType": "grid_quad",
-      "panelIndex": 4,
-      "fileName": "p11_4.png",
-      "aspectRatio": "4:3",
-      "charactersToUse": [
-        "King Hushang"
-      ],
-      "continuityNote": "Domesticating cattle and weaving garments.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A thriving mountain settlement with plowed fields, oxen, and people wearing woven wool and fur."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars standing in leopard-skin robes upon a sunlit cliff, looking over untouched green valleys. (Sequence beat 11.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p12_1",
       "pageNumber": 12,
-      "layoutType": "manga_five",
+      "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p12_1.png",
-      "aspectRatio": "16:9",
+      "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Panoramic view of civilization flourishing.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 12, Panel 1: Morning court outside mountain cave",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide 16:9 panoramic view of early Iranian villages flourishing with stone huts, glowing forges, and green terraced fields beneath the Alborz mountains."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 12.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p12_2",
       "pageNumber": 12,
-      "layoutType": "manga_five",
+      "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p12_2.png",
-      "aspectRatio": "3:4",
-      "charactersToUse": [
-        "King Hushang"
-      ],
-      "continuityNote": "Blacksmith hammering a plowshare.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Vertical shot of an early Persian blacksmith lifting a glowing iron plowshare with tongs."
-    },
-    {
-      "id": "p12_3",
-      "pageNumber": 12,
-      "layoutType": "manga_five",
-      "panelIndex": 3,
-      "fileName": "p12_3.png",
-      "aspectRatio": "3:4",
-      "charactersToUse": [
-        "King Hushang"
-      ],
-      "continuityNote": "Scribe carving early symbols on stone.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Vertical shot of wise elders observing sparks and planning laws of justice under Hushang's rule."
-    },
-    {
-      "id": "p12_4",
-      "pageNumber": 12,
-      "layoutType": "manga_five",
-      "panelIndex": 4,
-      "fileName": "p12_4.png",
       "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars",
+        "Prince Siamak"
       ],
-      "continuityNote": "Hushang inspecting a gleaming bronze-iron shield.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 12, Panel 2: Keyumars counsels young Siamak",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Hushang holding a newly forged shield reflecting the firelight."
-    },
-    {
-      "id": "p12_5",
-      "pageNumber": 12,
-      "layoutType": "manga_five",
-      "panelIndex": 5,
-      "fileName": "p12_5.png",
-      "aspectRatio": "4:3",
-      "charactersToUse": [
-        "King Hushang"
-      ],
-      "continuityNote": "Elders blessing the thriving harvest.",
-      "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Golden wheat fields swaying in the morning breeze as villagers gather the first harvest."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 12.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p13_1",
       "pageNumber": 13,
-      "layoutType": "asymmetric_story",
+      "layoutType": "manga_five",
       "panelIndex": 1,
       "fileName": "p13_1.png",
-      "aspectRatio": "9:16",
+      "aspectRatio": "16:9",
       "charactersToUse": [
-        "King Hushang",
-        "King Tahmuras"
+        "King Keyumars",
+        "Prince Siamak"
       ],
-      "continuityNote": "Aging Hushang counsels young Tahmuras.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 13, Panel 1: Keyumars counsels young Siamak",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tall vertical shot inside a grand stone hall lit by wall torches: an aging Hushang stands beside his resolute son Tahmuras, holding the golden crown."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 13.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p13_2",
       "pageNumber": 13,
-      "layoutType": "asymmetric_story",
+      "layoutType": "manga_five",
       "panelIndex": 2,
       "fileName": "p13_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars"
       ],
-      "continuityNote": "Hushang warns of Ahriman's lingering malice.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 13, Panel 2: Morning court outside mountain cave",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up of aging Hushang's stern eyes as he speaks of the unseen shadow."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 13.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p13_3",
       "pageNumber": 13,
-      "layoutType": "asymmetric_story",
+      "layoutType": "manga_five",
       "panelIndex": 3,
       "fileName": "p13_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 13, Panel 3: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 13.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p13_4",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p13_4.png",
       "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Tahmuras"
+        "King Keyumars"
       ],
-      "continuityNote": "Young Tahmuras vows to bind the demons.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 13, Panel 4: Morning court outside mountain cave",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium shot of young Tahmuras gripping his sword hilt with fierce determination."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 13.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p13_5",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p13_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 13, Panel 5: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 13.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p14_1",
       "pageNumber": 14,
-      "layoutType": "bleed_merge",
+      "layoutType": "cinematic_inset",
       "panelIndex": 1,
       "fileName": "p14_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "charactersToUse": [
-        "Ahriman"
+        "King Keyumars"
       ],
-      "continuityNote": "Ahriman senses the new fire's light.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 14, Panel 1: Morning court outside mountain cave",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Deep in the dark abyss, Ahriman recoils in rage as distant golden light of human civilization pierces the cavern shadows."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 14.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p14_2",
       "pageNumber": 14,
-      "layoutType": "bleed_merge",
+      "layoutType": "cinematic_inset",
       "panelIndex": 2,
       "fileName": "p14_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "1:1",
       "charactersToUse": [
-        "King Tahmuras"
+        "King Keyumars",
+        "Prince Siamak"
       ],
-      "continuityNote": "Tahmuras stands ready on the mountain ramparts.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 14, Panel 2: Keyumars counsels young Siamak",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Tahmuras stands atop a stone rampart overlooking a glowing Persian city at night, holding a golden lasso."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 14.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p14_3",
+      "pageNumber": 14,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p14_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 14, Panel 3: Morning court outside mountain cave",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 14.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p15_1",
       "pageNumber": 15,
-      "layoutType": "cinematic_inset",
+      "layoutType": "asymmetric_story",
       "panelIndex": 1,
       "fileName": "p15_1.png",
-      "aspectRatio": "3:4",
+      "aspectRatio": "9:16",
       "charactersToUse": [
-        "King Hushang"
+        "King Keyumars",
+        "Prince Siamak"
       ],
-      "continuityNote": "Monument to the Dawn of Kingship.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 15, Panel 1: Keyumars counsels young Siamak",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide epic sunset view of the Alborz mountains with sacred fire altars burning along the ridges above thriving valleys."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 15.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p15_2",
       "pageNumber": 15,
-      "layoutType": "cinematic_inset",
+      "layoutType": "asymmetric_story",
       "panelIndex": 2,
       "fileName": "p15_2.png",
-      "aspectRatio": "1:1",
+      "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Tahmuras"
+        "King Keyumars"
       ],
-      "continuityNote": "Close-up of Tahmuras wearing the crown.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 15, Panel 2: Morning court outside mountain cave",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Close-up portrait of King Tahmuras donning the royal crown under torchlight."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 15.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p15_3",
       "pageNumber": 15,
-      "layoutType": "cinematic_inset",
+      "layoutType": "asymmetric_story",
       "panelIndex": 3,
       "fileName": "p15_3.png",
-      "aspectRatio": "16:9",
+      "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Tahmuras"
+        "King Keyumars",
+        "Prince Siamak"
       ],
-      "continuityNote": "Teaser of the coming Demon-Binder era.",
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 15, Panel 3: Keyumars counsels young Siamak",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide silhouette of Tahmuras riding out toward dark storm-swept peaks with his golden lasso glowing."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 15.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
       "id": "p16_1",
       "pageNumber": 16,
-      "layoutType": "bleed_merge",
+      "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p16_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 16, Panel 1: Morning court outside mountain cave",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 16.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p16_2",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p16_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 16, Panel 2: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 16.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p16_3",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p16_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 16, Panel 3: Morning court outside mountain cave",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 16.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p16_4",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p16_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 16, Panel 4: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 16.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p17_1",
+      "pageNumber": 17,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p17_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 17, Panel 1: Keyumars counsels young Siamak",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 17.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p17_2",
+      "pageNumber": 17,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p17_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 17, Panel 2: Morning court outside mountain cave",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 17.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p17_3",
+      "pageNumber": 17,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p17_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 17, Panel 3: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 17.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p18_1",
+      "pageNumber": 18,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p18_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 18, Panel 1: Morning court outside mountain cave",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 18.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p18_2",
+      "pageNumber": 18,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p18_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 18, Panel 2: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 18.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_1",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p19_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 19, Panel 1: Keyumars counsels young Siamak",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 19.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_2",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p19_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 19, Panel 2: Morning court outside mountain cave",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 19.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_3",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p19_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 19, Panel 3: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 19.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_4",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p19_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 19, Panel 4: Morning court outside mountain cave",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 19.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_5",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p19_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 19, Panel 5: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 19.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p20_1",
+      "pageNumber": 20,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p20_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 20, Panel 1: Morning court outside mountain cave",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 20.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p20_2",
+      "pageNumber": 20,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p20_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 20, Panel 2: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 20.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p20_3",
+      "pageNumber": 20,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p20_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 20, Panel 3: Morning court outside mountain cave",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 20.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p21_1",
+      "pageNumber": 21,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p21_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 21, Panel 1: Keyumars counsels young Siamak",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 21.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p21_2",
+      "pageNumber": 21,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p21_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 21, Panel 2: Morning court outside mountain cave",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions, tigers, and deer rest calmly. (Sequence beat 21.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p21_3",
+      "pageNumber": 21,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p21_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "Prince Siamak"
+      ],
+      "continuityNote": "پادشاهی کیومرث بر کوهسار — Page 21, Panel 3: Keyumars counsels young Siamak",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Keyumars walks beside tall Prince Siamak along a mountain path overlooking the valley. (Sequence beat 21.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p22_1",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p22_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 22, Panel 1: Ahriman summons Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 22.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p22_2",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p22_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 22, Panel 2: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 22.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p22_3",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p22_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 22, Panel 3: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 22.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p22_4",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p22_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 22, Panel 4: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 22.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p23_1",
+      "pageNumber": 23,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p23_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 23, Panel 1: Siamak clashes with Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 23.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p23_2",
+      "pageNumber": 23,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p23_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 23, Panel 2: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 23.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p23_3",
+      "pageNumber": 23,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p23_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 23, Panel 3: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 23.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p24_1",
+      "pageNumber": 24,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p24_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 24, Panel 1: Ahriman summons Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 24.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p24_2",
+      "pageNumber": 24,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p24_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 24, Panel 2: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 24.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_1",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p25_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 25, Panel 1: Siamak clashes with Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 25.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_2",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p25_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 25, Panel 2: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 25.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_3",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p25_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 25, Panel 3: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 25.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_4",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p25_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 25, Panel 4: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 25.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_5",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p25_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 25, Panel 5: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 25.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p26_1",
+      "pageNumber": 26,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p26_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 26, Panel 1: Ahriman summons Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 26.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p26_2",
+      "pageNumber": 26,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p26_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 26, Panel 2: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 26.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p26_3",
+      "pageNumber": 26,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p26_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 26, Panel 3: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 26.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p27_1",
+      "pageNumber": 27,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p27_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 27, Panel 1: Siamak clashes with Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 27.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p27_2",
+      "pageNumber": 27,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p27_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 27, Panel 2: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 27.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p27_3",
+      "pageNumber": 27,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p27_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 27, Panel 3: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 27.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p28_1",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p28_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 28, Panel 1: Ahriman summons Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 28.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p28_2",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p28_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 28, Panel 2: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 28.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p28_3",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p28_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 28, Panel 3: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 28.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p28_4",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p28_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 28, Panel 4: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 28.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p29_1",
+      "pageNumber": 29,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p29_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 29, Panel 1: Siamak clashes with Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 29.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p29_2",
+      "pageNumber": 29,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p29_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 29, Panel 2: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 29.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p29_3",
+      "pageNumber": 29,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p29_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 29, Panel 3: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 29.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p30_1",
+      "pageNumber": 30,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p30_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 30, Panel 1: Ahriman summons Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 30.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p30_2",
+      "pageNumber": 30,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p30_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 30, Panel 2: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 30.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_1",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p31_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 31, Panel 1: Siamak clashes with Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 31.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_2",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p31_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 31, Panel 2: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 31.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_3",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p31_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 31, Panel 3: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 31.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_4",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p31_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Ahriman",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 31, Panel 4: Ahriman summons Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. (Sequence beat 31.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_5",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p31_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Prince Siamak",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "رشک اهریمن و نبرد سیامک — Page 31, Panel 5: Siamak clashes with Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. (Sequence beat 31.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p32_1",
+      "pageNumber": 32,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p32_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 32, Panel 1: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 32.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p32_2",
+      "pageNumber": 32,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p32_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 32, Panel 2: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 32.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p32_3",
+      "pageNumber": 32,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p32_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 32, Panel 3: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 32.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p33_1",
+      "pageNumber": 33,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p33_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 33, Panel 1: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 33.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p33_2",
+      "pageNumber": 33,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p33_2.png",
       "aspectRatio": "4:3",
       "charactersToUse": [
         "King Keyumars",
         "King Hushang"
       ],
-      "continuityNote": "Legacy of Keyumars and Hushang.",
-      "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Ethereal golden-lit montage vision of Keyumars's crown and Hushang's sacred fire shining above the Alborz peaks."
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 33, Panel 2: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 33.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     },
     {
-      "id": "p16_2",
-      "pageNumber": 16,
-      "layoutType": "bleed_merge",
-      "panelIndex": 2,
-      "fileName": "p16_2.png",
+      "id": "p33_3",
+      "pageNumber": 33,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p33_3.png",
       "aspectRatio": "4:3",
       "charactersToUse": [
-        "King Tahmuras",
-        "King Jamshid"
+        "King Hushang",
+        "Black Demon (Div)"
       ],
-      "continuityNote": "Preview of Volume 2.",
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 33, Panel 3: Hushang strikes down the Black Demon",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dramatic teaser shot of Tahmuras binding shadowy demons while a golden winged sun-crown gleams in the distance."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 33.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p34_1",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p34_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 34, Panel 1: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 34.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p34_2",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p34_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 34, Panel 2: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 34.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p34_3",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p34_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 34, Panel 3: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 34.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p34_4",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p34_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 34, Panel 4: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 34.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p35_1",
+      "pageNumber": 35,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p35_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 35, Panel 1: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 35.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p35_2",
+      "pageNumber": 35,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p35_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 35, Panel 2: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 35.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p35_3",
+      "pageNumber": 35,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p35_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 35, Panel 3: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 35.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p36_1",
+      "pageNumber": 36,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p36_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 36, Panel 1: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 36.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p36_2",
+      "pageNumber": 36,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p36_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 36, Panel 2: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 36.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_1",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p37_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 37, Panel 1: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 37.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_2",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p37_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 37, Panel 2: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 37.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_3",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p37_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 37, Panel 3: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 37.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_4",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p37_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 37, Panel 4: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 37.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_5",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p37_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 37, Panel 5: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 37.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p38_1",
+      "pageNumber": 38,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p38_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 38, Panel 1: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 38.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p38_2",
+      "pageNumber": 38,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p38_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 38, Panel 2: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 38.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p38_3",
+      "pageNumber": 38,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p38_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 38, Panel 3: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 38.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p39_1",
+      "pageNumber": 39,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p39_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 39, Panel 1: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 39.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p39_2",
+      "pageNumber": 39,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p39_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 39, Panel 2: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 39.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p39_3",
+      "pageNumber": 39,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p39_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 39, Panel 3: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 39.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p40_1",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p40_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 40, Panel 1: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 40.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p40_2",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p40_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 40, Panel 2: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 40.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p40_3",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p40_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 40, Panel 3: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 40.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p40_4",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p40_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 40, Panel 4: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 40.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p41_1",
+      "pageNumber": 41,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p41_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 41, Panel 1: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 41.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p41_2",
+      "pageNumber": 41,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p41_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Keyumars",
+        "King Hushang"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 41, Panel 2: Keyumars blesses Hushang for battle",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. (Sequence beat 41.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p41_3",
+      "pageNumber": 41,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p41_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "Black Demon (Div)"
+      ],
+      "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ — Page 41, Panel 3: Hushang strikes down the Black Demon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon amidst lions and leopards. (Sequence beat 41.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p42_1",
+      "pageNumber": 42,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p42_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 42, Panel 1: Flint sparks ignite the first flame",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 42.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p42_2",
+      "pageNumber": 42,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p42_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 42, Panel 2: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 42.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_1",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p43_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 43, Panel 1: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 43.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_2",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p43_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 43, Panel 2: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 43.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_3",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p43_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 43, Panel 3: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 43.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_4",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p43_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 43, Panel 4: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 43.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_5",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p43_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 43, Panel 5: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 43.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p44_1",
+      "pageNumber": 44,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p44_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 44, Panel 1: Flint sparks ignite the first flame",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 44.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p44_2",
+      "pageNumber": 44,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p44_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 44, Panel 2: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 44.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p44_3",
+      "pageNumber": 44,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p44_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 44, Panel 3: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 44.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p45_1",
+      "pageNumber": 45,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p45_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 45, Panel 1: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 45.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p45_2",
+      "pageNumber": 45,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p45_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 45, Panel 2: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 45.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p45_3",
+      "pageNumber": 45,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p45_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 45, Panel 3: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 45.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p46_1",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p46_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 46, Panel 1: Flint sparks ignite the first flame",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 46.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p46_2",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p46_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 46, Panel 2: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 46.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p46_3",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p46_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 46, Panel 3: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 46.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p46_4",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p46_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 46, Panel 4: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 46.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p47_1",
+      "pageNumber": 47,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p47_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 47, Panel 1: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 47.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p47_2",
+      "pageNumber": 47,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p47_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 47, Panel 2: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 47.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p47_3",
+      "pageNumber": 47,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p47_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 47, Panel 3: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 47.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p48_1",
+      "pageNumber": 48,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p48_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 48, Panel 1: Flint sparks ignite the first flame",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 48.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p48_2",
+      "pageNumber": 48,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p48_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 48, Panel 2: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 48.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_1",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p49_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 49, Panel 1: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 49.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_2",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p49_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 49, Panel 2: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 49.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_3",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p49_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 49, Panel 3: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 49.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_4",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p49_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 49, Panel 4: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 49.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_5",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p49_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 49, Panel 5: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 49.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p50_1",
+      "pageNumber": 50,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p50_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 50, Panel 1: Flint sparks ignite the first flame",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 50.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p50_2",
+      "pageNumber": 50,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p50_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "King Hushang",
+        "King Tahmuras"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 50, Panel 2: Forging iron and passing crown to Tahmuras",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. (Sequence beat 50.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p50_3",
+      "pageNumber": 50,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p50_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "King Hushang"
+      ],
+      "continuityNote": "پیدایش آتش، جشن سده و آهنگری — Page 50, Panel 3: Flint sparks ignite the first flame",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Rocky Persian highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
     }
   ]
 }

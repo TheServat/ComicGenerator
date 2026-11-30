@@ -1,0 +1,2539 @@
+{
+  "projectTitle": "جلد چهارم: سه پسر فریدون و کین ایرج",
+  "artDirection": {
+    "masterStyle": "Gritty modern epic comic book art, highly detailed illustration, rich cinematic colors, crisp ink outlines, natural textures, ancient Persian historical aesthetic, dramatic lighting.",
+    "negativePrompt": "text, letters, typography, speech bubbles, captions, watermark, signature, white borders, black frames, comic panel borders, split panels, cropped head, deformed hands, extra limbs"
+  },
+  "qaRules": {
+    "forbidText": true,
+    "forbidBorders": true,
+    "strictCharacterMatch": true,
+    "maxAutoRetries": 2
+  },
+  "characters": [
+    {
+      "id": "char_11",
+      "name": "Fereydun",
+      "description": "Noble liberator king: tall, radiant young Persian hero with proud eyes, dark beard, royal golden-trimmed steel armor, crimson cape, wielding the iconic ox-headed mace (Gorz-e Gavsar).",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Fereydun, noble young Persian hero-king in golden-trimmed steel armor and crimson cape, holding an ornate ox-headed steel mace. Left: front portrait. Right: full-body heroic pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_12",
+      "name": "Iraj",
+      "description": "Fereydun's gentle, wise youngest son: handsome, serene expression, slender noble build, wearing sky-blue and silver Persian royal tunic and golden circlet.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Prince Iraj, handsome gentle young Persian prince in sky-blue and silver royal tunic with golden circlet. Left: calm portrait. Right: full-body standing pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_13",
+      "name": "Salm",
+      "description": "Fereydun's envious eldest son: sharp-eyed, stern, wearing dark emerald-and-gold western-style Persian armor and heavy fur-lined cloak.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Prince Salm, stern envious Persian prince in dark emerald and gold armor with fur-lined cloak. Left: cold portrait. Right: full-body pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_14",
+      "name": "Tur",
+      "description": "Fereydun's fierce, hot-tempered middle son: heavy-set warrior with scarred brow, dark bronze steppe armor, wolf-pelt shoulders, and curved saber.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of Prince Tur, fierce muscular warrior prince in dark bronze armor, wolf-pelt shoulders, curved saber. Left: scowling portrait. Right: full-body pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_15",
+      "name": "Manuchehr",
+      "description": "Iraj's vengeful, noble grandson: fierce young Persian king with gleaming silver-and-gold scale armor, royal plumed helmet, and long lance.",
+      "referencePrompt": "Full-body standing character turnaround and close-up face portrait on a clean neutral background, full figure visible head to toe, no labels, no text. Modern epic comic book character reference sheet of King Manuchehr, fierce young Persian king in silver-and-gold scale armor and plumed helmet. Left: front portrait. Right: full-body heroic pose. Neutral light-gray background, comic ink art, no text."
+    }
+  ],
+  "panels": [
+    {
+      "id": "p1_1",
+      "pageNumber": 1,
+      "layoutType": "splash_cover",
+      "panelIndex": 1,
+      "fileName": "p01_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "Volume 4 splash cover.",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic tragic comic cover: aging King Fereydun holding a golden crown above the three divided realms, while gentle Prince Iraj stands in radiant blue light flanked by the dark envious silhouettes of his brothers Salm and Tur."
+    },
+    {
+      "id": "p2_1",
+      "pageNumber": 2,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p02_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 2, Panel 1: Three princes ride to Yemen",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 2.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p2_2",
+      "pageNumber": 2,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p02_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 2, Panel 2: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 2.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p2_3",
+      "pageNumber": 2,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p02_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 2, Panel 3: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 2.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p3_1",
+      "pageNumber": 3,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p03_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 3, Panel 1: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 3.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p3_2",
+      "pageNumber": 3,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p03_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 3, Panel 2: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 3.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p3_3",
+      "pageNumber": 3,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p03_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 3, Panel 3: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 3.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p4_1",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p04_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 4, Panel 1: Three princes ride to Yemen",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 4.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p4_2",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p04_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 4, Panel 2: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 4.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p4_3",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p04_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 4, Panel 3: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 4.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p4_4",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p04_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 4, Panel 4: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 4.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p5_1",
+      "pageNumber": 5,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p05_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 5, Panel 1: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 5.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p5_2",
+      "pageNumber": 5,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p05_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 5, Panel 2: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 5.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p5_3",
+      "pageNumber": 5,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p05_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 5, Panel 3: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 5.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p6_1",
+      "pageNumber": 6,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p06_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 6, Panel 1: Three princes ride to Yemen",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 6.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p6_2",
+      "pageNumber": 6,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p06_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 6, Panel 2: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 6.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p7_1",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p07_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 1: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 7.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p7_2",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p07_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 2: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 7.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p7_3",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p07_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 3: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 7.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p7_4",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p07_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 4: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 7.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p7_5",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p07_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 5: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 7.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p8_1",
+      "pageNumber": 8,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p08_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 8, Panel 1: Three princes ride to Yemen",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 8.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p8_2",
+      "pageNumber": 8,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p08_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 8, Panel 2: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 8.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p8_3",
+      "pageNumber": 8,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p08_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 8, Panel 3: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 8.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p9_1",
+      "pageNumber": 9,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p09_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 9, Panel 1: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 9.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p9_2",
+      "pageNumber": 9,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p09_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 9, Panel 2: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 9.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p9_3",
+      "pageNumber": 9,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p09_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 9, Panel 3: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 9.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p10_1",
+      "pageNumber": 10,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p10_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 10, Panel 1: Three princes ride to Yemen",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 10.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p10_2",
+      "pageNumber": 10,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p10_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 10, Panel 2: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 10.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p10_3",
+      "pageNumber": 10,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p10_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 10, Panel 3: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 10.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p10_4",
+      "pageNumber": 10,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p10_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 10, Panel 4: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 10.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p11_1",
+      "pageNumber": 11,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p11_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 11, Panel 1: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 11.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p11_2",
+      "pageNumber": 11,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p11_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 11, Panel 2: Three princes ride to Yemen",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 11.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p11_3",
+      "pageNumber": 11,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p11_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj"
+      ],
+      "continuityNote": "سفر به یمن و جادوهای سرو — Page 11, Panel 3: Fereydun tests his sons disguised as a dragon",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 11.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p12_1",
+      "pageNumber": 12,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p12_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 12, Panel 1: Dividing the world map in the throne room",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 12.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p12_2",
+      "pageNumber": 12,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p12_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 12, Panel 2: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 12.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p13_1",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p13_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 1: Salm and Tur conspire in envy",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 13.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p13_2",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p13_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 2: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 13.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p13_3",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p13_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 3: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 13.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p13_4",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p13_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 4: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 13.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p13_5",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p13_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 5: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 13.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p14_1",
+      "pageNumber": 14,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p14_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 14, Panel 1: Dividing the world map in the throne room",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 14.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p14_2",
+      "pageNumber": 14,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p14_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 14, Panel 2: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 14.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p14_3",
+      "pageNumber": 14,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p14_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 14, Panel 3: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 14.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p15_1",
+      "pageNumber": 15,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p15_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 15, Panel 1: Salm and Tur conspire in envy",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 15.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p15_2",
+      "pageNumber": 15,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p15_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 15, Panel 2: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 15.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p15_3",
+      "pageNumber": 15,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p15_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 15, Panel 3: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 15.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p16_1",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p16_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 16, Panel 1: Dividing the world map in the throne room",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 16.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p16_2",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p16_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 16, Panel 2: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 16.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p16_3",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p16_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 16, Panel 3: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 16.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p16_4",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p16_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 16, Panel 4: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 16.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p17_1",
+      "pageNumber": 17,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p17_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 17, Panel 1: Salm and Tur conspire in envy",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 17.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p17_2",
+      "pageNumber": 17,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p17_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 17, Panel 2: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 17.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p17_3",
+      "pageNumber": 17,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p17_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 17, Panel 3: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 17.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p18_1",
+      "pageNumber": 18,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p18_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 18, Panel 1: Dividing the world map in the throne room",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 18.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p18_2",
+      "pageNumber": 18,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p18_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 18, Panel 2: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 18.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_1",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p19_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 1: Salm and Tur conspire in envy",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 19.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_2",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p19_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 2: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 19.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_3",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p19_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 3: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 19.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_4",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p19_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 4: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 19.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p19_5",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p19_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 5: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 19.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p20_1",
+      "pageNumber": 20,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p20_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 20, Panel 1: Dividing the world map in the throne room",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 20.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p20_2",
+      "pageNumber": 20,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p20_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 20, Panel 2: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 20.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p20_3",
+      "pageNumber": 20,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p20_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 20, Panel 3: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 20.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p21_1",
+      "pageNumber": 21,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p21_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 21, Panel 1: Salm and Tur conspire in envy",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 21.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p21_2",
+      "pageNumber": 21,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p21_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Iraj",
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 21, Panel 2: Dividing the world map in the throne room",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 21.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p21_3",
+      "pageNumber": 21,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p21_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Salm",
+        "Tur"
+      ],
+      "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 21, Panel 3: Salm and Tur conspire in envy",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 21.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p22_1",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p22_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 22, Panel 1: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 22.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p22_2",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p22_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 22, Panel 2: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 22.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p22_3",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p22_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 22, Panel 3: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 22.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p22_4",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p22_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 22, Panel 4: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 22.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p23_1",
+      "pageNumber": 23,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p23_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 23, Panel 1: Tur strikes down Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 23.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p23_2",
+      "pageNumber": 23,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p23_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 23, Panel 2: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 23.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p23_3",
+      "pageNumber": 23,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p23_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 23, Panel 3: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 23.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p24_1",
+      "pageNumber": 24,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p24_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 24, Panel 1: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 24.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p24_2",
+      "pageNumber": 24,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p24_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 24, Panel 2: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 24.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_1",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p25_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 1: Tur strikes down Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 25.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_2",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p25_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 2: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 25.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_3",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p25_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 3: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 25.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_4",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p25_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 4: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 25.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p25_5",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p25_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 5: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 25.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p26_1",
+      "pageNumber": 26,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p26_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 26, Panel 1: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 26.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p26_2",
+      "pageNumber": 26,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p26_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 26, Panel 2: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 26.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p26_3",
+      "pageNumber": 26,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p26_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 26, Panel 3: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 26.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p27_1",
+      "pageNumber": 27,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p27_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 27, Panel 1: Tur strikes down Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 27.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p27_2",
+      "pageNumber": 27,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p27_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 27, Panel 2: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 27.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p27_3",
+      "pageNumber": 27,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p27_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 27, Panel 3: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 27.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p28_1",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p28_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 28, Panel 1: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 28.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p28_2",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p28_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 28, Panel 2: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 28.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p28_3",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p28_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 28, Panel 3: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 28.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p28_4",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p28_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 28, Panel 4: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 28.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p29_1",
+      "pageNumber": 29,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p29_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 29, Panel 1: Tur strikes down Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 29.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p29_2",
+      "pageNumber": 29,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p29_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 29, Panel 2: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 29.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p29_3",
+      "pageNumber": 29,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p29_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 29, Panel 3: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 29.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p30_1",
+      "pageNumber": 30,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p30_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 30, Panel 1: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 30.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p30_2",
+      "pageNumber": 30,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p30_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 30, Panel 2: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 30.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_1",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p31_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 1: Tur strikes down Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 31.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_2",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p31_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 2: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 31.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_3",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p31_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 3: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 31.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_4",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p31_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 4: Iraj offers to give up the crown for peace",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 31.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p31_5",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p31_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Iraj",
+        "Tur"
+      ],
+      "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 5: Tur strikes down Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 31.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p32_1",
+      "pageNumber": 32,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p32_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 32, Panel 1: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 32.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p32_2",
+      "pageNumber": 32,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p32_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 32, Panel 2: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 32.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p32_3",
+      "pageNumber": 32,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p32_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 32, Panel 3: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 32.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p33_1",
+      "pageNumber": 33,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p33_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 33, Panel 1: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 33.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p33_2",
+      "pageNumber": 33,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p33_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 33, Panel 2: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 33.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p33_3",
+      "pageNumber": 33,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p33_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 33, Panel 3: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 33.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p34_1",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p34_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 34, Panel 1: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 34.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p34_2",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p34_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 34, Panel 2: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 34.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p34_3",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p34_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 34, Panel 3: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 34.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p34_4",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p34_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 34, Panel 4: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 34.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p35_1",
+      "pageNumber": 35,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p35_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 35, Panel 1: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 35.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p35_2",
+      "pageNumber": 35,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p35_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 35, Panel 2: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 35.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p35_3",
+      "pageNumber": 35,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p35_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 35, Panel 3: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 35.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p36_1",
+      "pageNumber": 36,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p36_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 36, Panel 1: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 36.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p36_2",
+      "pageNumber": 36,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p36_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 36, Panel 2: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 36.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_1",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p37_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 1: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 37.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_2",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p37_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 2: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 37.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_3",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p37_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 3: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 37.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_4",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p37_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 4: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 37.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p37_5",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p37_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 5: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 37.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p38_1",
+      "pageNumber": 38,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p38_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 38, Panel 1: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 38.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p38_2",
+      "pageNumber": 38,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p38_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 38, Panel 2: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 38.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p38_3",
+      "pageNumber": 38,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p38_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 38, Panel 3: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 38.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p39_1",
+      "pageNumber": 39,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p39_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 39, Panel 1: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 39.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p39_2",
+      "pageNumber": 39,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p39_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 39, Panel 2: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 39.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p39_3",
+      "pageNumber": 39,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p39_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 39, Panel 3: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 39.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p40_1",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p40_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 40, Panel 1: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 40.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p40_2",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p40_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 40, Panel 2: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 40.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p40_3",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p40_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 40, Panel 3: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 40.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p40_4",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p40_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 40, Panel 4: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 40.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p41_1",
+      "pageNumber": 41,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p41_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 41, Panel 1: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 41.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p41_2",
+      "pageNumber": 41,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p41_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 41, Panel 2: Fereydun mourning in the garden of Iraj",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 41.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p41_3",
+      "pageNumber": 41,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p41_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Fereydun",
+        "Manuchehr"
+      ],
+      "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 41, Panel 3: Fereydun arms young Manuchehr",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 41.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p42_1",
+      "pageNumber": 42,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p42_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 42, Panel 1: Night ambush and clash with Tur",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 42.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p42_2",
+      "pageNumber": 42,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p42_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 42, Panel 2: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 42.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_1",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p43_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 1: Final victory over Salm and coronation",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 43.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_2",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p43_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 2: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 43.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_3",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p43_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 3: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 43.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_4",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p43_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 4: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 43.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p43_5",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p43_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 5: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 43.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p44_1",
+      "pageNumber": 44,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p44_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 44, Panel 1: Night ambush and clash with Tur",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 44.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p44_2",
+      "pageNumber": 44,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p44_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 44, Panel 2: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 44.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p44_3",
+      "pageNumber": 44,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p44_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 44, Panel 3: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 44.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p45_1",
+      "pageNumber": 45,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 1,
+      "fileName": "p45_1.png",
+      "aspectRatio": "9:16",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 45, Panel 1: Final victory over Salm and coronation",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 45.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p45_2",
+      "pageNumber": 45,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 2,
+      "fileName": "p45_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 45, Panel 2: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 45.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p45_3",
+      "pageNumber": 45,
+      "layoutType": "asymmetric_story",
+      "panelIndex": 3,
+      "fileName": "p45_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 45, Panel 3: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 45.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p46_1",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "panelIndex": 1,
+      "fileName": "p46_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 46, Panel 1: Night ambush and clash with Tur",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 46.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p46_2",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "panelIndex": 2,
+      "fileName": "p46_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 46, Panel 2: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 46.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p46_3",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "panelIndex": 3,
+      "fileName": "p46_3.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 46, Panel 3: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 46.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p46_4",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "panelIndex": 4,
+      "fileName": "p46_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 46, Panel 4: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 46.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p47_1",
+      "pageNumber": 47,
+      "layoutType": "diagonal_action",
+      "panelIndex": 1,
+      "fileName": "p47_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 47, Panel 1: Final victory over Salm and coronation",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 47.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p47_2",
+      "pageNumber": 47,
+      "layoutType": "diagonal_action",
+      "panelIndex": 2,
+      "fileName": "p47_2.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 47, Panel 2: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 47.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p47_3",
+      "pageNumber": 47,
+      "layoutType": "diagonal_action",
+      "panelIndex": 3,
+      "fileName": "p47_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 47, Panel 3: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 47.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p48_1",
+      "pageNumber": 48,
+      "layoutType": "bleed_merge",
+      "panelIndex": 1,
+      "fileName": "p48_1.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 48, Panel 1: Night ambush and clash with Tur",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 48.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p48_2",
+      "pageNumber": 48,
+      "layoutType": "bleed_merge",
+      "panelIndex": 2,
+      "fileName": "p48_2.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 48, Panel 2: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 48.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_1",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 1,
+      "fileName": "p49_1.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 1: Final victory over Salm and coronation",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 49.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_2",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 2,
+      "fileName": "p49_2.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 2: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 49.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_3",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 3,
+      "fileName": "p49_3.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 3: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 49.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_4",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 4,
+      "fileName": "p49_4.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 4: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 49.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p49_5",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "panelIndex": 5,
+      "fileName": "p49_5.png",
+      "aspectRatio": "4:3",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 5: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 49.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p50_1",
+      "pageNumber": 50,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 1,
+      "fileName": "p50_1.png",
+      "aspectRatio": "3:4",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 50, Panel 1: Night ambush and clash with Tur",
+      "chainPreviousPanel": false,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 50.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p50_2",
+      "pageNumber": 50,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 2,
+      "fileName": "p50_2.png",
+      "aspectRatio": "1:1",
+      "charactersToUse": [
+        "Manuchehr",
+        "Salm"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 50, Panel 2: Final victory over Salm and coronation",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 50.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    },
+    {
+      "id": "p50_3",
+      "pageNumber": 50,
+      "layoutType": "cinematic_inset",
+      "panelIndex": 3,
+      "fileName": "p50_3.png",
+      "aspectRatio": "16:9",
+      "charactersToUse": [
+        "Manuchehr",
+        "Tur"
+      ],
+      "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 50, Panel 3: Night ambush and clash with Tur",
+      "chainPreviousPanel": true,
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+    }
+  ]
+}

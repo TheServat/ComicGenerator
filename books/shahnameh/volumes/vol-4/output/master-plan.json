@@ -1,0 +1,3443 @@
+{
+  "volumeTitle": "جلد چهارم: سه پسر فریدون و کین ایرج",
+  "storyGapsFixed": [
+    "Expanded سه پسر فریدون و کین ایرج into a full 50-page graphic novel volume.",
+    "Synced all recurring characters directly with books/shahnameh/character-bible.json."
+  ],
+  "characterBible": [
+    {
+      "id": "char_11",
+      "name": "Fereydun",
+      "visualDescription": "Noble liberator king: tall, radiant young Persian hero with proud eyes, dark beard, royal golden-trimmed steel armor, crimson cape, wielding the iconic ox-headed mace (Gorz-e Gavsar).",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Fereydun, noble young Persian hero-king in golden-trimmed steel armor and crimson cape, holding an ornate ox-headed steel mace. Left: front portrait. Right: full-body heroic pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_12",
+      "name": "Iraj",
+      "visualDescription": "Fereydun's gentle, wise youngest son: handsome, serene expression, slender noble build, wearing sky-blue and silver Persian royal tunic and golden circlet.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Prince Iraj, handsome gentle young Persian prince in sky-blue and silver royal tunic with golden circlet. Left: calm portrait. Right: full-body standing pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_13",
+      "name": "Salm",
+      "visualDescription": "Fereydun's envious eldest son: sharp-eyed, stern, wearing dark emerald-and-gold western-style Persian armor and heavy fur-lined cloak.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Prince Salm, stern envious Persian prince in dark emerald and gold armor with fur-lined cloak. Left: cold portrait. Right: full-body pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_14",
+      "name": "Tur",
+      "visualDescription": "Fereydun's fierce, hot-tempered middle son: heavy-set warrior with scarred brow, dark bronze steppe armor, wolf-pelt shoulders, and curved saber.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Prince Tur, fierce muscular warrior prince in dark bronze armor, wolf-pelt shoulders, curved saber. Left: scowling portrait. Right: full-body pose. Neutral light-gray background, comic ink art, no text."
+    },
+    {
+      "id": "char_15",
+      "name": "Manuchehr",
+      "visualDescription": "Iraj's vengeful, noble grandson: fierce young Persian king with gleaming silver-and-gold scale armor, royal plumed helmet, and long lance.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of King Manuchehr, fierce young Persian king in silver-and-gold scale armor and plumed helmet. Left: front portrait. Right: full-body heroic pose. Neutral light-gray background, comic ink art, no text."
+    }
+  ],
+  "pages": [
+    {
+      "sourceFile": "01-cover.md",
+      "pageNumber": 1,
+      "layoutType": "splash_cover",
+      "shahnamehPoem": {
+        "hemistich1": "فریدون فرخ فرشته نبود",
+        "hemistich2": "ز مشک و ز عنبر سرشته نبود"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p01_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "Volume 4 splash cover.",
+          "imagePrompt": "Epic tragic comic cover: aging King Fereydun holding a golden crown above the three divided realms, while gentle Prince Iraj stands in radiant blue light flanked by the dark envious silhouettes of his brothers Salm and Tur.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 2,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "سه فرزندِ شاهِ جهاندارِ پاک",
+        "hemistich2": "نترسنده از باد و از بیم و باک"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p02_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 2, Panel 1: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 2.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "باید هوشمندانه از آزمونِ شاهِ یمن بگذریم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p02_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 2, Panel 2: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 2.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p02_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 2, Panel 3: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 2.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 3,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "همه جادویی‌های او بشکست",
+        "hemistich2": "به هوش و به فرّ بزرگی نشست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p03_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 3, Panel 1: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 3.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در هیبت اژدها، گوهرِ وجودِ فرزندانش را آزمود.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p03_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 3, Panel 2: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 3.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p03_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 3, Panel 3: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 3.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 4,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "سه فرزندِ شاهِ جهاندارِ پاک",
+        "hemistich2": "نترسنده از باد و از بیم و باک"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p04_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 4, Panel 1: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 4.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "باید هوشمندانه از آزمونِ شاهِ یمن بگذریم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p04_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 4, Panel 2: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 4.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p04_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 4, Panel 3: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 4.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p04_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 4, Panel 4: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 4.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 5,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "همه جادویی‌های او بشکست",
+        "hemistich2": "به هوش و به فرّ بزرگی نشست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p05_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 5, Panel 1: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 5.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در هیبت اژدها، گوهرِ وجودِ فرزندانش را آزمود.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p05_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 5, Panel 2: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 5.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p05_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 5, Panel 3: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 5.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 6,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "سه فرزندِ شاهِ جهاندارِ پاک",
+        "hemistich2": "نترسنده از باد و از بیم و باک"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p06_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 6, Panel 1: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 6.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "باید هوشمندانه از آزمونِ شاهِ یمن بگذریم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p06_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 6, Panel 2: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 6.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 7,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "همه جادویی‌های او بشکست",
+        "hemistich2": "به هوش و به فرّ بزرگی نشست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p07_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 1: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 7.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در هیبت اژدها، گوهرِ وجودِ فرزندانش را آزمود.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p07_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 2: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 7.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p07_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 3: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 7.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p07_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 4: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 7.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p07_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 7, Panel 5: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 7.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 8,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "سه فرزندِ شاهِ جهاندارِ پاک",
+        "hemistich2": "نترسنده از باد و از بیم و باک"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p08_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 8, Panel 1: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 8.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "باید هوشمندانه از آزمونِ شاهِ یمن بگذریم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p08_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 8, Panel 2: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 8.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p08_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 8, Panel 3: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 8.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 9,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "همه جادویی‌های او بشکست",
+        "hemistich2": "به هوش و به فرّ بزرگی نشست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p09_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 9, Panel 1: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 9.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در هیبت اژدها، گوهرِ وجودِ فرزندانش را آزمود.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p09_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 9, Panel 2: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 9.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p09_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 9, Panel 3: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 9.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 10,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "سه فرزندِ شاهِ جهاندارِ پاک",
+        "hemistich2": "نترسنده از باد و از بیم و باک"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p10_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 10, Panel 1: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 10.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "باید هوشمندانه از آزمونِ شاهِ یمن بگذریم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p10_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 10, Panel 2: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 10.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p10_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 10, Panel 3: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 10.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p10_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 10, Panel 4: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 10.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01-yemen-brides.md",
+      "pageNumber": 11,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "همه جادویی‌های او بشکست",
+        "hemistich2": "به هوش و به فرّ بزرگی نشست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p11_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 11, Panel 1: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 11.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون در هیبت اژدها، گوهرِ وجودِ فرزندانش را آزمود.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p11_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 11, Panel 2: Three princes ride to Yemen",
+          "imagePrompt": "Three royal Persian princes riding across golden desert dunes toward a towering sandstone palace in Yemen. (Sequence beat 11.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p11_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj"
+          ],
+          "continuityNote": "سفر به یمن و جادوهای سرو — Page 11, Panel 3: Fereydun tests his sons disguised as a dragon",
+          "imagePrompt": "On the road home, a colossal fire-breathing dragon tests the courage of the three princes: Iraj stands firm with wisdom. (Sequence beat 11.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 12,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "نخستین به سلم اندرون بنگرید",
+        "hemistich2": "همه روم و خاور مر او را گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p12_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 12, Panel 1: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 12.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ایرانِ آباد از آنِ ایرجِ پاک‌نهاد است.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p12_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 12, Panel 2: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 12.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 13,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "وزان پس چو نوبت به ایرج رسید",
+        "hemistich2": "مر او را پدر شهرِ ایران گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p13_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 1: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 13.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون روم را به سلم، توران را به تور و ایرانِ دلِ جهان را به ایرج سپرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p13_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 2: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 13.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p13_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 3: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 13.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p13_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 4: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 13.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p13_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 13, Panel 5: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 13.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 14,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "نخستین به سلم اندرون بنگرید",
+        "hemistich2": "همه روم و خاور مر او را گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p14_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 14, Panel 1: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 14.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ایرانِ آباد از آنِ ایرجِ پاک‌نهاد است.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p14_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 14, Panel 2: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 14.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p14_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 14, Panel 3: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 14.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 15,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "وزان پس چو نوبت به ایرج رسید",
+        "hemistich2": "مر او را پدر شهرِ ایران گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p15_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 15, Panel 1: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 15.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون روم را به سلم، توران را به تور و ایرانِ دلِ جهان را به ایرج سپرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p15_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 15, Panel 2: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 15.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p15_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 15, Panel 3: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 15.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 16,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "نخستین به سلم اندرون بنگرید",
+        "hemistich2": "همه روم و خاور مر او را گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p16_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 16, Panel 1: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 16.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ایرانِ آباد از آنِ ایرجِ پاک‌نهاد است.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p16_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 16, Panel 2: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 16.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p16_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 16, Panel 3: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 16.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p16_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 16, Panel 4: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 16.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 17,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "وزان پس چو نوبت به ایرج رسید",
+        "hemistich2": "مر او را پدر شهرِ ایران گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p17_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 17, Panel 1: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 17.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون روم را به سلم، توران را به تور و ایرانِ دلِ جهان را به ایرج سپرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p17_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 17, Panel 2: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 17.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p17_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 17, Panel 3: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 17.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 18,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "نخستین به سلم اندرون بنگرید",
+        "hemistich2": "همه روم و خاور مر او را گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p18_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 18, Panel 1: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 18.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ایرانِ آباد از آنِ ایرجِ پاک‌نهاد است.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p18_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 18, Panel 2: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 18.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 19,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "وزان پس چو نوبت به ایرج رسید",
+        "hemistich2": "مر او را پدر شهرِ ایران گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p19_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 1: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 19.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون روم را به سلم، توران را به تور و ایرانِ دلِ جهان را به ایرج سپرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p19_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 2: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 19.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p19_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 3: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 19.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p19_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 4: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 19.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p19_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 19, Panel 5: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 19.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 20,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "نخستین به سلم اندرون بنگرید",
+        "hemistich2": "همه روم و خاور مر او را گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p20_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 20, Panel 1: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 20.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ایرانِ آباد از آنِ ایرجِ پاک‌نهاد است.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p20_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 20, Panel 2: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 20.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p20_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 20, Panel 3: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 20.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-division-of-world.md",
+      "pageNumber": 21,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "وزان پس چو نوبت به ایرج رسید",
+        "hemistich2": "مر او را پدر شهرِ ایران گزید"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p21_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 21, Panel 1: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 21.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون روم را به سلم، توران را به تور و ایرانِ دلِ جهان را به ایرج سپرد.",
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "چرا کوچک‌ترین برادر، تاجِ ایران را ببرد؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p21_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Iraj",
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 21, Panel 2: Dividing the world map in the throne room",
+          "imagePrompt": "Grand royal hall: King Fereydun stands before a carved stone map of the world, bestowing crowns upon Salm, Tur, and Iraj. (Sequence beat 21.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p21_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Salm",
+            "Tur"
+          ],
+          "continuityNote": "بخش کردن جهان میان سلم، تور و ایرج — Page 21, Panel 3: Salm and Tur conspire in envy",
+          "imagePrompt": "Dimly lit border tent at night; Salm and Tur lean over a torchlit map, faces twisted in jealousy. (Sequence beat 21.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 22,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "که من نه ستیزم نه جویم نبرد",
+        "hemistich2": "به پیشِ برادر شوم روی‌زرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p22_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 22, Panel 1: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 22.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "تاج و تخت را به شما می‌سپارم؛ تنها برادری را نشکنید.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p22_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 22, Panel 2: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 22.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p22_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 22, Panel 3: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 22.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p22_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 22, Panel 4: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 22.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 23,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد خنجر به خشم اندرون",
+        "hemistich2": "به دل برزد و شد جهان پر ز خون"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p23_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 23, Panel 1: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 23.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ایرجِ بی‌گناه کشته شد و دلِ پیرِ فریدون در هم شکست.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p23_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 23, Panel 2: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 23.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p23_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 23, Panel 3: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 23.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 24,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "که من نه ستیزم نه جویم نبرد",
+        "hemistich2": "به پیشِ برادر شوم روی‌زرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p24_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 24, Panel 1: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 24.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "تاج و تخت را به شما می‌سپارم؛ تنها برادری را نشکنید.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p24_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 24, Panel 2: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 24.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "آه!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 25,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد خنجر به خشم اندرون",
+        "hemistich2": "به دل برزد و شد جهان پر ز خون"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p25_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 1: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 25.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ایرجِ بی‌گناه کشته شد و دلِ پیرِ فریدون در هم شکست.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p25_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 2: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 25.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p25_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 3: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 25.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p25_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 4: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 25.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p25_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 25, Panel 5: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 25.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 26,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "که من نه ستیزم نه جویم نبرد",
+        "hemistich2": "به پیشِ برادر شوم روی‌زرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p26_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 26, Panel 1: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 26.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "تاج و تخت را به شما می‌سپارم؛ تنها برادری را نشکنید.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p26_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 26, Panel 2: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 26.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p26_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 26, Panel 3: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 26.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 27,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد خنجر به خشم اندرون",
+        "hemistich2": "به دل برزد و شد جهان پر ز خون"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p27_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 27, Panel 1: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 27.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ایرجِ بی‌گناه کشته شد و دلِ پیرِ فریدون در هم شکست.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p27_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 27, Panel 2: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 27.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p27_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 27, Panel 3: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 27.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "آه!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 28,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "که من نه ستیزم نه جویم نبرد",
+        "hemistich2": "به پیشِ برادر شوم روی‌زرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p28_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 28, Panel 1: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 28.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "تاج و تخت را به شما می‌سپارم؛ تنها برادری را نشکنید.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p28_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 28, Panel 2: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 28.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p28_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 28, Panel 3: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 28.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p28_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 28, Panel 4: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 28.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 29,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد خنجر به خشم اندرون",
+        "hemistich2": "به دل برزد و شد جهان پر ز خون"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p29_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 29, Panel 1: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 29.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ایرجِ بی‌گناه کشته شد و دلِ پیرِ فریدون در هم شکست.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p29_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 29, Panel 2: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 29.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p29_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 29, Panel 3: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 29.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 30,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "که من نه ستیزم نه جویم نبرد",
+        "hemistich2": "به پیشِ برادر شوم روی‌زرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p30_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 30, Panel 1: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 30.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "تاج و تخت را به شما می‌سپارم؛ تنها برادری را نشکنید.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p30_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 30, Panel 2: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 30.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "آه!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-murder-of-iraj.md",
+      "pageNumber": 31,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "بیاورد خنجر به خشم اندرون",
+        "hemistich2": "به دل برزد و شد جهان پر ز خون"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p31_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 1: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 31.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "ایرجِ بی‌گناه کشته شد و دلِ پیرِ فریدون در هم شکست.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p31_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 2: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 31.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p31_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 3: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 31.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p31_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 4: Iraj offers to give up the crown for peace",
+          "imagePrompt": "Inside Tur's royal pavilion, gentle unarmed Iraj bows calmly before furious Tur and cold Salm. (Sequence beat 31.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p31_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Iraj",
+            "Tur"
+          ],
+          "continuityNote": "سفر صلح‌آمیز ایرج و فاجعه — Page 31, Panel 5: Tur strikes down Iraj",
+          "imagePrompt": "Tragic dramatic shadow shot inside the tent as enraged Tur strikes down unarmed Prince Iraj. (Sequence beat 31.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 32,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "همی ریخت خون‌ابه بر رویِ زرد",
+        "hemistich2": "دلِ شاه پر درد و سر پر ز گرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p32_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 32, Panel 1: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 32.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ای یزدان، به من عمر بده تا کینِ ایرج را ببینم...",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p32_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 32, Panel 2: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 32.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p32_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 32, Panel 3: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 32.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 33,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر بر تختِ زرین نشست",
+        "hemistich2": "کمر بر میانِ کین‌خواهی ببست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p33_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 33, Panel 1: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 33.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون سال‌ها گریست تا آنکه منوچهر، نوهٔ ایرج، همچون خورشید برآمد.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p33_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 33, Panel 2: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 33.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p33_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 33, Panel 3: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 33.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 34,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "همی ریخت خون‌ابه بر رویِ زرد",
+        "hemistich2": "دلِ شاه پر درد و سر پر ز گرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p34_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 34, Panel 1: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 34.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ای یزدان، به من عمر بده تا کینِ ایرج را ببینم...",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p34_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 34, Panel 2: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 34.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p34_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 34, Panel 3: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 34.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p34_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 34, Panel 4: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 34.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 35,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر بر تختِ زرین نشست",
+        "hemistich2": "کمر بر میانِ کین‌خواهی ببست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p35_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 35, Panel 1: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 35.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون سال‌ها گریست تا آنکه منوچهر، نوهٔ ایرج، همچون خورشید برآمد.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p35_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 35, Panel 2: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 35.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p35_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 35, Panel 3: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 35.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 36,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "همی ریخت خون‌ابه بر رویِ زرد",
+        "hemistich2": "دلِ شاه پر درد و سر پر ز گرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p36_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 36, Panel 1: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 36.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ای یزدان، به من عمر بده تا کینِ ایرج را ببینم...",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p36_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 36, Panel 2: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 36.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 37,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر بر تختِ زرین نشست",
+        "hemistich2": "کمر بر میانِ کین‌خواهی ببست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p37_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 1: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 37.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون سال‌ها گریست تا آنکه منوچهر، نوهٔ ایرج، همچون خورشید برآمد.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p37_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 2: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 37.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p37_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 3: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 37.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p37_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 4: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 37.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p37_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 37, Panel 5: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 37.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 38,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "همی ریخت خون‌ابه بر رویِ زرد",
+        "hemistich2": "دلِ شاه پر درد و سر پر ز گرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p38_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 38, Panel 1: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 38.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ای یزدان، به من عمر بده تا کینِ ایرج را ببینم...",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p38_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 38, Panel 2: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 38.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p38_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 38, Panel 3: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 38.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 39,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر بر تختِ زرین نشست",
+        "hemistich2": "کمر بر میانِ کین‌خواهی ببست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p39_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 39, Panel 1: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 39.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون سال‌ها گریست تا آنکه منوچهر، نوهٔ ایرج، همچون خورشید برآمد.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p39_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 39, Panel 2: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 39.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p39_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 39, Panel 3: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 39.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 40,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "همی ریخت خون‌ابه بر رویِ زرد",
+        "hemistich2": "دلِ شاه پر درد و سر پر ز گرد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p40_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 40, Panel 1: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 40.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ای یزدان، به من عمر بده تا کینِ ایرج را ببینم...",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p40_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 40, Panel 2: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 40.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p40_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 40, Panel 3: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 40.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p40_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 40, Panel 4: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 40.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-grief-and-manuchehr.md",
+      "pageNumber": 41,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر بر تختِ زرین نشست",
+        "hemistich2": "کمر بر میانِ کین‌خواهی ببست"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p41_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 41, Panel 1: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 41.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "فریدون سال‌ها گریست تا آنکه منوچهر، نوهٔ ایرج، همچون خورشید برآمد.",
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "این شمشیر، پاسخِ خونِ نیای تو ایرج است!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p41_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 41, Panel 2: Fereydun mourning in the garden of Iraj",
+          "imagePrompt": "Aging broken-hearted King Fereydun sitting in a quiet cypress garden clutching Iraj's golden crown. (Sequence beat 41.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p41_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Fereydun",
+            "Manuchehr"
+          ],
+          "continuityNote": "سوگ فریدون و بالیدن منوچهر — Page 41, Panel 3: Fereydun arms young Manuchehr",
+          "imagePrompt": "Fereydun places his royal sword and blessing upon fierce young Manuchehr in gleaming silver-and-gold armor. (Sequence beat 41.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 42,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر برزد یکی نعره سخت",
+        "hemistich2": "که لرزان شد از بیم او تاج و تخت"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p42_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 42, Panel 1: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 42.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "گریزگاه نیست، تور! پاسخِ خونِ ایرج را بده!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p42_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 42, Panel 2: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 42.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "شَرَق!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 43,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "بدین‌سان بشد کینِ ایرج تمام",
+        "hemistich2": "نشست از برِ تختِ شاهی به نام"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p43_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 1: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 43.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کینِ ایرج ستانده شد و فصلِ پهلوانی سام و زال آغاز گردید.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p43_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 2: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 43.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p43_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 3: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 43.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p43_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 4: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 43.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p43_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 43, Panel 5: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 43.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 44,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر برزد یکی نعره سخت",
+        "hemistich2": "که لرزان شد از بیم او تاج و تخت"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p44_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 44, Panel 1: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 44.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "گریزگاه نیست، تور! پاسخِ خونِ ایرج را بده!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p44_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 44, Panel 2: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 44.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p44_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 44, Panel 3: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 44.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 45,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "بدین‌سان بشد کینِ ایرج تمام",
+        "hemistich2": "نشست از برِ تختِ شاهی به نام"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p45_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 45, Panel 1: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 45.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کینِ ایرج ستانده شد و فصلِ پهلوانی سام و زال آغاز گردید.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p45_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 45, Panel 2: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 45.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p45_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 45, Panel 3: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 45.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "شَرَق!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 46,
+      "layoutType": "grid_quad",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر برزد یکی نعره سخت",
+        "hemistich2": "که لرزان شد از بیم او تاج و تخت"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p46_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 46, Panel 1: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 46.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "گریزگاه نیست، تور! پاسخِ خونِ ایرج را بده!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p46_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 46, Panel 2: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 46.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p46_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 46, Panel 3: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 46.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p46_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 46, Panel 4: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 46.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 47,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "بدین‌سان بشد کینِ ایرج تمام",
+        "hemistich2": "نشست از برِ تختِ شاهی به نام"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p47_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 47, Panel 1: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 47.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کینِ ایرج ستانده شد و فصلِ پهلوانی سام و زال آغاز گردید.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p47_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 47, Panel 2: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 47.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p47_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 47, Panel 3: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 47.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 48,
+      "layoutType": "bleed_merge",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر برزد یکی نعره سخت",
+        "hemistich2": "که لرزان شد از بیم او تاج و تخت"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p48_1.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 48, Panel 1: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 48.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "گریزگاه نیست، تور! پاسخِ خونِ ایرج را بده!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p48_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 48, Panel 2: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 48.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": "شَرَق!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 49,
+      "layoutType": "manga_five",
+      "shahnamehPoem": {
+        "hemistich1": "بدین‌سان بشد کینِ ایرج تمام",
+        "hemistich2": "نشست از برِ تختِ شاهی به نام"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p49_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 1: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 49.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "کینِ ایرج ستانده شد و فصلِ پهلوانی سام و زال آغاز گردید.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p49_2.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 2: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 49.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p49_3.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 3: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 49.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 4,
+          "fileName": "p49_4.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 4: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 49.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 5,
+          "fileName": "p49_5.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 49, Panel 5: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 49.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "05-revenge-of-manuchehr.md",
+      "pageNumber": 50,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "منوچهر برزد یکی نعره سخت",
+        "hemistich2": "که لرزان شد از بیم او تاج و تخت"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p50_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 50, Panel 1: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 50.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "گریزگاه نیست، تور! پاسخِ خونِ ایرج را بده!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p50_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Manuchehr",
+            "Salm"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 50, Panel 2: Final victory over Salm and coronation",
+          "imagePrompt": "Dawn breaks over the victorious Iranian camp as Manuchehr defeats Salm and brings peace back to Fereydun's realm. (Sequence beat 50.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p50_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Manuchehr",
+            "Tur"
+          ],
+          "continuityNote": "نبرد بزرگ و کیفر سلم و تور — Page 50, Panel 3: Night ambush and clash with Tur",
+          "imagePrompt": "Moonlit battlefield ablaze with torches: Manuchehr charges on horseback through Tur's ranks, shattering their shields. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        }
+      ]
+    }
+  ]
+}
