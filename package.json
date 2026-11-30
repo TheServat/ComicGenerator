@@ -5,6 +5,9 @@
   "main": "src/main.ts",
   "scripts": {
     "start": "tsx src/main.ts",
+    "web": "tsx src/main.ts --web",
+    "web:build": "cd web && npm run build",
+    "web:dev": "cd web && npm run dev",
     "build": "tsx src/main.ts --build",
     "status": "tsx src/main.ts --status",
     "plan": "tsx src/main.ts --plan",

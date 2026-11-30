@@ -11,5 +11,5 @@
     "rootDir": "src"
   },
   "include": ["src/**/*.ts"],
-  "exclude": ["node_modules", "flow", "dist"]
+  "exclude": ["node_modules", "flow", "dist", "web"]
 }

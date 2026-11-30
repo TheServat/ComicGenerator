@@ -1,0 +1,91 @@
+export interface BookSummary {
+  book: {
+    slug: string;
+    seriesTitle: string;
+    publisherBadge: string;
+    masterStyle: string;
+  };
+  volumes: {
+    slug: string;
+    issueBadge: string;
+    volumeTitle: string;
+    targetPages?: number;
+    outputHtmlName: string;
+  }[];
+}
+
+export interface PdfTrimSize {
+  key: string;
+  label: string;
+  widthMm: number;
+  heightMm: number;
+}
+
+export interface PromptFile {
+  fileName: string;
+  order: number;
+  content: string;
+}
+
+export interface ProjectConfig {
+  seriesTitle: string;
+  issueBadge: string;
+  publisherBadge: string;
+  priceTag: string;
+  targetPages: number;
+  masterStyle: string;
+  negativePrompt: string;
+  qaRules: {
+    forbidText: boolean;
+    forbidBorders: boolean;
+    strictCharacterMatch: boolean;
+    maxAutoRetries: number;
+  };
+  outputHtmlName: string;
+}
+
+export interface StatusResponse {
+  status: {
+    bookSlug: string;
+    volumeSlug: string;
+    promptFiles: PromptFile[];
+    hasMasterPlan: boolean;
+    hasFlowBundle: boolean;
+    hasHtmlBook: boolean;
+    totalPages: number;
+    totalPanels: number;
+    totalCharacters: number;
+    generatedPanels: string[];
+    missingPanels: string[];
+    generatedCharacters: string[];
+    missingCharacters: string[];
+  };
+  config: ProjectConfig;
+  plan: {
+    volumeTitle: string;
+    storyGapsFixed: string[];
+    pages: {
+      pageNumber: number;
+      layoutType: string;
+      shahnamehPoem: { hemistich1: string; hemistich2: string };
+      panels: {
+        panelIndex: number;
+        fileName: string;
+        aspectRatio: string;
+        charactersToTag: string[];
+        continuityNote: string;
+        speechBubbles: { speaker: string; text: string; type: string }[];
+      }[];
+    }[];
+  } | null;
+  characterAssets: {
+    id?: string;
+    name: string;
+    visualDescription: string;
+    flowIngredientPrompt: string;
+    fileName: string;
+    exists: boolean;
+  }[];
+  pdfFiles: string[];
+  trims: PdfTrimSize[];
+}

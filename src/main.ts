@@ -13,6 +13,7 @@ import { FileSystemComicRepository } from "./infrastructure/persistence/FileSyst
 import { ComicHtmlRenderer } from "./infrastructure/renderer/ComicHtmlRenderer";
 import { BlessedTuiApp } from "./presentation/cli/BlessedTuiApp";
 import { CliApp } from "./presentation/cli/CliApp";
+import { WebApiServer } from "./presentation/web/WebApiServer";
 
 dotenv.config();
 
@@ -42,6 +43,13 @@ async function bootstrap() {
     generatePanels: new GeneratePanelsUseCase(repo, imageGen, log),
     exportPdf: new ExportPdfUseCase(repo, buildBook, pdfExporter),
   };
+
+  if (args[0] === "--web") {
+    const port = Number(args[1]) || 4170;
+    const server = new WebApiServer(deps);
+    await server.start(port);
+    return;
+  }
 
   if (args.length === 0 && process.stdout.isTTY) {
     tui = new BlessedTuiApp(deps);

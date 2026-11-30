@@ -4,7 +4,7 @@ import eslintPluginPrettierRecommended from "eslint-plugin-prettier/recommended"
 
 export default tseslint.config(
   {
-    ignores: ["dist/**", "node_modules/**", "flow/**", "books/**"],
+    ignores: ["dist/**", "node_modules/**", "flow/**", "books/**", "web/**"],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,
