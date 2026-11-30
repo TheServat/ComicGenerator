@@ -62,7 +62,7 @@
       ],
       "continuityNote": "Volume 2 splash cover.",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic comic cover: radiant King Jamshid in gold-and-turquoise robes atop a floating jeweled throne carried by chained demons, while below in dark crimson shadow Zahhak looms with two hissing black serpents on his shoulders."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic comic cover: radiant King Jamshid in gold-and-turquoise robes atop a floating jeweled throne carried by chained demons, while below in dark crimson shadow Zahhak looms with two hissing black serpents."
     },
     {
       "id": "p2_1",
@@ -75,9 +75,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 2, Panel 1: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 1/50, Panel 1]: Tahmuras snares Ahriman",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 2.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 1.1: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p2_2",
@@ -90,9 +90,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 2, Panel 2: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 1/50, Panel 2]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 2.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 1.2: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p2_3",
@@ -105,9 +105,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 2, Panel 3: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 1/50, Panel 3]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 2.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 1.3: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p3_1",
@@ -120,9 +120,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 3, Panel 1: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 2/50, Panel 1]: Demons teach thirty scripts",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 3.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 2.1: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p3_2",
@@ -135,9 +135,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 3, Panel 2: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 2/50, Panel 2]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 3.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 2.2: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p3_3",
@@ -150,9 +150,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 3, Panel 3: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 2/50, Panel 3]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 3.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 2.3: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p4_1",
@@ -165,9 +165,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 4, Panel 1: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 3/50, Panel 1]: Tahmuras snares Ahriman",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 4.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 3.1: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p4_2",
@@ -180,9 +180,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 4, Panel 2: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 3/50, Panel 2]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 4.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 3.2: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p4_3",
@@ -195,9 +195,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 4, Panel 3: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 3/50, Panel 3]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 4.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 3.3: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p4_4",
@@ -210,9 +210,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 4, Panel 4: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 3/50, Panel 4]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 4.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 3.4: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p5_1",
@@ -225,9 +225,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 5, Panel 1: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 4/50, Panel 1]: Demons teach thirty scripts",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 5.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 4.1: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p5_2",
@@ -240,9 +240,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 5, Panel 2: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 4/50, Panel 2]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 5.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 4.2: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p5_3",
@@ -255,9 +255,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 5, Panel 3: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 4/50, Panel 3]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 5.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 4.3: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p6_1",
@@ -270,9 +270,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 6, Panel 1: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 5/50, Panel 1]: Tahmuras snares Ahriman",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 6.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 5.1: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p6_2",
@@ -285,9 +285,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 6, Panel 2: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 5/50, Panel 2]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 6.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 5.2: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p7_1",
@@ -300,9 +300,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 7, Panel 1: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 6/50, Panel 1]: Demons teach thirty scripts",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 7.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 6.1: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p7_2",
@@ -315,9 +315,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 7, Panel 2: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 6/50, Panel 2]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 7.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 6.2: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p7_3",
@@ -330,9 +330,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 7, Panel 3: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 6/50, Panel 3]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 7.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 6.3: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p7_4",
@@ -345,9 +345,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 7, Panel 4: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 6/50, Panel 4]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 7.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 6.4: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p7_5",
@@ -360,9 +360,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 7, Panel 5: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 6/50, Panel 5]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 7.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 6.5: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p8_1",
@@ -375,9 +375,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 8, Panel 1: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 7/50, Panel 1]: Tahmuras snares Ahriman",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 8.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 7.1: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p8_2",
@@ -390,9 +390,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 8, Panel 2: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 7/50, Panel 2]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 8.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 7.2: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p8_3",
@@ -405,9 +405,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 8, Panel 3: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 7/50, Panel 3]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 8.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 7.3: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p9_1",
@@ -420,9 +420,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 9, Panel 1: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 8/50, Panel 1]: Demons teach thirty scripts",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 9.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 8.1: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p9_2",
@@ -435,9 +435,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 9, Panel 2: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 8/50, Panel 2]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 9.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 8.2: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p9_3",
@@ -450,9 +450,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 9, Panel 3: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 8/50, Panel 3]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 9.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 8.3: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p10_1",
@@ -465,9 +465,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 10, Panel 1: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 9/50, Panel 1]: Tahmuras snares Ahriman",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 10.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 9.1: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p10_2",
@@ -480,9 +480,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 10, Panel 2: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 9/50, Panel 2]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 10.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 9.2: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p10_3",
@@ -495,9 +495,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 10, Panel 3: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 9/50, Panel 3]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 10.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 9.3: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p10_4",
@@ -510,9 +510,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 10, Panel 4: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 9/50, Panel 4]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 10.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 9.4: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p11_1",
@@ -525,9 +525,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 11, Panel 1: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 10/50, Panel 1]: Demons teach thirty scripts",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 11.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 10.1: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p11_2",
@@ -540,9 +540,9 @@
         "King Tahmuras",
         "Ahriman"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 11, Panel 2: Tahmuras snares Ahriman with golden lasso",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 10/50, Panel 2]: Tahmuras snares Ahriman",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. (Sequence beat 11.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Mountain fortress at dusk; King Tahmuras in bronze scale armor lassos shadowy Ahriman with a glowing golden rope. Visual beat 10.2: emphasize golden lasso glow. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p11_3",
@@ -555,9 +555,9 @@
         "King Tahmuras",
         "Black Demon (Div)"
       ],
-      "continuityNote": "طهمورث دیوبند و راز نوشتن — Page 11, Panel 3: Captive demons teach thirty scripts",
+      "continuityNote": "طهمورث دیوبند و راز نوشتن [Story Page 10/50, Panel 3]: Demons teach thirty scripts",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. (Sequence beat 11.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Chained demons inscribing ancient parchment scrolls with diverse scripts before King Tahmuras. Visual beat 10.3: emphasize ancient calligraphy scrolls. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p12_1",
@@ -569,9 +569,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 12, Panel 1: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 11/50, Panel 1]: Jamshid builds marble palaces",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 12.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 11.1: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p12_2",
@@ -583,9 +583,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 12, Panel 2: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 11/50, Panel 2]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 12.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 11.2: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p13_1",
@@ -597,9 +597,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 13, Panel 1: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 12/50, Panel 1]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 13.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 12.1: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p13_2",
@@ -611,9 +611,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 13, Panel 2: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 12/50, Panel 2]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 13.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 12.2: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p13_3",
@@ -625,9 +625,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 13, Panel 3: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 12/50, Panel 3]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 13.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 12.3: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p13_4",
@@ -639,9 +639,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 13, Panel 4: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 12/50, Panel 4]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 13.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 12.4: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p13_5",
@@ -653,9 +653,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 13, Panel 5: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 12/50, Panel 5]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 13.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 12.5: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p14_1",
@@ -667,9 +667,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 14, Panel 1: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 13/50, Panel 1]: Jamshid builds marble palaces",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 14.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 13.1: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p14_2",
@@ -681,9 +681,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 14, Panel 2: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 13/50, Panel 2]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 14.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 13.2: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p14_3",
@@ -695,9 +695,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 14, Panel 3: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 13/50, Panel 3]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 14.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 13.3: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p15_1",
@@ -709,9 +709,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 15, Panel 1: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 14/50, Panel 1]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 15.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 14.1: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p15_2",
@@ -723,9 +723,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 15, Panel 2: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 14/50, Panel 2]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 15.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 14.2: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p15_3",
@@ -737,9 +737,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 15, Panel 3: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 14/50, Panel 3]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 15.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 14.3: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p16_1",
@@ -751,9 +751,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 16, Panel 1: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 15/50, Panel 1]: Jamshid builds marble palaces",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 16.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 15.1: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p16_2",
@@ -765,9 +765,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 16, Panel 2: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 15/50, Panel 2]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 16.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 15.2: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p16_3",
@@ -779,9 +779,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 16, Panel 3: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 15/50, Panel 3]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 16.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 15.3: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p16_4",
@@ -793,9 +793,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 16, Panel 4: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 15/50, Panel 4]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 16.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 15.4: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p17_1",
@@ -807,9 +807,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 17, Panel 1: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 16/50, Panel 1]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 17.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 16.1: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p17_2",
@@ -821,9 +821,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 17, Panel 2: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 16/50, Panel 2]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 17.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 16.2: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p17_3",
@@ -835,9 +835,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 17, Panel 3: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 16/50, Panel 3]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 17.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 16.3: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p18_1",
@@ -849,9 +849,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 18, Panel 1: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 17/50, Panel 1]: Jamshid builds marble palaces",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 18.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 17.1: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p18_2",
@@ -863,9 +863,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 18, Panel 2: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 17/50, Panel 2]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 18.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 17.2: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p19_1",
@@ -877,9 +877,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 19, Panel 1: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 18/50, Panel 1]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 19.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 18.1: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p19_2",
@@ -891,9 +891,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 19, Panel 2: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 18/50, Panel 2]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 19.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 18.2: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p19_3",
@@ -905,9 +905,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 19, Panel 3: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 18/50, Panel 3]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 19.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 18.3: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p19_4",
@@ -919,9 +919,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 19, Panel 4: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 18/50, Panel 4]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 19.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 18.4: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p19_5",
@@ -933,9 +933,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 19, Panel 5: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 18/50, Panel 5]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 19.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 18.5: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p20_1",
@@ -947,9 +947,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 20, Panel 1: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 19/50, Panel 1]: Jamshid builds marble palaces",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 20.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 19.1: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p20_2",
@@ -961,9 +961,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 20, Panel 2: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 19/50, Panel 2]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 20.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 19.2: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p20_3",
@@ -975,9 +975,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 20, Panel 3: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 19/50, Panel 3]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 20.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 19.3: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p21_1",
@@ -989,9 +989,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 21, Panel 1: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 20/50, Panel 1]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 21.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 20.1: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p21_2",
@@ -1003,9 +1003,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 21, Panel 2: Jamshid builds marble palaces and workshops",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 20/50, Panel 2]: Jamshid builds marble palaces",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. (Sequence beat 21.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Sun-drenched monumental white marble Persian palace with winged bull columns, smiths, and silk weavers. Visual beat 20.2: emphasize golden age architecture. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p21_3",
@@ -1017,9 +1017,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "عصر زرین جمشید و جشن نوروز — Page 21, Panel 3: Jamshid's flying throne on Nowruz",
+      "continuityNote": "عصر زرین جمشید و جشن نوروز [Story Page 20/50, Panel 3]: Jamshid's flying throne on Nowruz",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons as crowds cheer below. (Sequence beat 21.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. King Jamshid seated on a jeweled golden throne soaring across a bright spring sky, carried by chained demons. Visual beat 20.3: emphasize soaring aerial majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p22_1",
@@ -1031,9 +1031,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 22, Panel 1: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 21/50, Panel 1]: Jamshid's arrogance before the court",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 22.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 21.1: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p22_2",
@@ -1045,9 +1045,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 22, Panel 2: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 21/50, Panel 2]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 22.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 21.2: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p22_3",
@@ -1059,9 +1059,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 22, Panel 3: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 21/50, Panel 3]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 22.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 21.3: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p22_4",
@@ -1073,9 +1073,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 22, Panel 4: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 21/50, Panel 4]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 22.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 21.4: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p23_1",
@@ -1087,9 +1087,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 23, Panel 1: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 22/50, Panel 1]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 23.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 22.1: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p23_2",
@@ -1101,9 +1101,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 23, Panel 2: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 22/50, Panel 2]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 23.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 22.2: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p23_3",
@@ -1115,9 +1115,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 23, Panel 3: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 22/50, Panel 3]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 23.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 22.3: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p24_1",
@@ -1129,9 +1129,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 24, Panel 1: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 23/50, Panel 1]: Jamshid's arrogance before the court",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 24.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 23.1: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p24_2",
@@ -1143,9 +1143,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 24, Panel 2: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 23/50, Panel 2]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 24.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 23.2: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p25_1",
@@ -1157,9 +1157,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 25, Panel 1: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 24/50, Panel 1]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 25.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 24.1: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p25_2",
@@ -1171,9 +1171,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 25, Panel 2: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 24/50, Panel 2]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 25.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 24.2: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p25_3",
@@ -1185,9 +1185,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 25, Panel 3: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 24/50, Panel 3]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 25.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 24.3: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p25_4",
@@ -1199,9 +1199,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 25, Panel 4: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 24/50, Panel 4]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 25.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 24.4: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p25_5",
@@ -1213,9 +1213,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 25, Panel 5: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 24/50, Panel 5]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 25.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 24.5: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p26_1",
@@ -1227,9 +1227,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 26, Panel 1: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 25/50, Panel 1]: Jamshid's arrogance before the court",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 26.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 25.1: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p26_2",
@@ -1241,9 +1241,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 26, Panel 2: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 25/50, Panel 2]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 26.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 25.2: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p26_3",
@@ -1255,9 +1255,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 26, Panel 3: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 25/50, Panel 3]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 26.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 25.3: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p27_1",
@@ -1269,9 +1269,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 27, Panel 1: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 26/50, Panel 1]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 27.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 26.1: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p27_2",
@@ -1283,9 +1283,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 27, Panel 2: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 26/50, Panel 2]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 27.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 26.2: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p27_3",
@@ -1297,9 +1297,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 27, Panel 3: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 26/50, Panel 3]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 27.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 26.3: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p28_1",
@@ -1311,9 +1311,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 28, Panel 1: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 27/50, Panel 1]: Jamshid's arrogance before the court",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 28.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 27.1: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p28_2",
@@ -1325,9 +1325,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 28, Panel 2: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 27/50, Panel 2]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 28.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 27.2: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p28_3",
@@ -1339,9 +1339,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 28, Panel 3: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 27/50, Panel 3]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 28.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 27.3: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p28_4",
@@ -1353,9 +1353,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 28, Panel 4: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 27/50, Panel 4]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 28.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 27.4: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p29_1",
@@ -1367,9 +1367,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 29, Panel 1: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 28/50, Panel 1]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 29.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 28.1: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p29_2",
@@ -1381,9 +1381,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 29, Panel 2: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 28/50, Panel 2]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 29.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 28.2: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p29_3",
@@ -1395,9 +1395,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 29, Panel 3: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 28/50, Panel 3]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 29.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 28.3: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p30_1",
@@ -1409,9 +1409,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 30, Panel 1: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 29/50, Panel 1]: Jamshid's arrogance before the court",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 30.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 29.1: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p30_2",
@@ -1423,9 +1423,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 30, Panel 2: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 29/50, Panel 2]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 30.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 29.2: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p31_1",
@@ -1437,9 +1437,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 31, Panel 1: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 30/50, Panel 1]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 31.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 30.1: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p31_2",
@@ -1451,9 +1451,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 31, Panel 2: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 30/50, Panel 2]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 31.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 30.2: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p31_3",
@@ -1465,9 +1465,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 31, Panel 3: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 30/50, Panel 3]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 31.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 30.3: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p31_4",
@@ -1479,9 +1479,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 31, Panel 4: Jamshid's arrogance before the court",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 30/50, Panel 4]: Jamshid's arrogance before the court",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. (Sequence beat 31.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Darkening columned throne hall; prideful King Jamshid stands atop his dais demanding worship while elders bow in dread. Visual beat 30.4: emphasize gathering storm shadows. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p31_5",
@@ -1493,9 +1493,9 @@
       "charactersToUse": [
         "King Jamshid"
       ],
-      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی — Page 31, Panel 5: Golden Farr-e Izadi departs",
+      "continuityNote": "غرور جمشید و گسستن فرّهٔ ایزدی [Story Page 30/50, Panel 5]: Golden Farr-e Izadi departs",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. (Sequence beat 31.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. A radiant golden-winged aura rises from Jamshid's crown into the stormy sky, leaving him pale and mortal. Visual beat 30.5: emphasize departing golden aura. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p32_1",
@@ -1508,9 +1508,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 32, Panel 1: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 31/50, Panel 1]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 32.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 31.1: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p32_2",
@@ -1522,9 +1522,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 32, Panel 2: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 31/50, Panel 2]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 32.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 31.2: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p32_3",
@@ -1537,9 +1537,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 32, Panel 3: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 31/50, Panel 3]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 32.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 31.3: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p33_1",
@@ -1551,9 +1551,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 33, Panel 1: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 32/50, Panel 1]: Two black serpents erupt",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 33.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 32.1: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p33_2",
@@ -1566,9 +1566,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 33, Panel 2: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 32/50, Panel 2]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 33.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 32.2: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p33_3",
@@ -1580,9 +1580,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 33, Panel 3: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 32/50, Panel 3]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 33.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 32.3: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p34_1",
@@ -1595,9 +1595,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 34, Panel 1: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 33/50, Panel 1]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 34.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 33.1: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p34_2",
@@ -1609,9 +1609,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 34, Panel 2: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 33/50, Panel 2]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 34.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 33.2: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p34_3",
@@ -1624,9 +1624,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 34, Panel 3: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 33/50, Panel 3]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 34.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 33.3: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p34_4",
@@ -1638,9 +1638,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 34, Panel 4: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 33/50, Panel 4]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 34.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 33.4: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p35_1",
@@ -1652,9 +1652,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 35, Panel 1: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 34/50, Panel 1]: Two black serpents erupt",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 35.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 34.1: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p35_2",
@@ -1667,9 +1667,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 35, Panel 2: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 34/50, Panel 2]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 35.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 34.2: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p35_3",
@@ -1681,9 +1681,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 35, Panel 3: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 34/50, Panel 3]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 35.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 34.3: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p36_1",
@@ -1696,9 +1696,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 36, Panel 1: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 35/50, Panel 1]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 36.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 35.1: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p36_2",
@@ -1710,9 +1710,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 36, Panel 2: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 35/50, Panel 2]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 36.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 35.2: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p37_1",
@@ -1724,9 +1724,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 37, Panel 1: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 36/50, Panel 1]: Two black serpents erupt",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 37.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 36.1: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p37_2",
@@ -1739,9 +1739,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 37, Panel 2: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 36/50, Panel 2]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 37.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 36.2: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p37_3",
@@ -1753,9 +1753,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 37, Panel 3: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 36/50, Panel 3]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 37.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 36.3: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p37_4",
@@ -1768,9 +1768,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 37, Panel 4: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 36/50, Panel 4]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 37.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 36.4: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p37_5",
@@ -1782,9 +1782,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 37, Panel 5: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 36/50, Panel 5]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 37.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 36.5: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p38_1",
@@ -1797,9 +1797,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 38, Panel 1: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 37/50, Panel 1]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 38.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 37.1: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p38_2",
@@ -1811,9 +1811,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 38, Panel 2: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 37/50, Panel 2]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 38.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 37.2: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p38_3",
@@ -1826,9 +1826,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 38, Panel 3: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 37/50, Panel 3]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 38.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 37.3: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p39_1",
@@ -1840,9 +1840,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 39, Panel 1: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 38/50, Panel 1]: Two black serpents erupt",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 39.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 38.1: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p39_2",
@@ -1855,9 +1855,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 39, Panel 2: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 38/50, Panel 2]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 39.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 38.2: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p39_3",
@@ -1869,9 +1869,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 39, Panel 3: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 38/50, Panel 3]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 39.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 38.3: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p40_1",
@@ -1884,9 +1884,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 40, Panel 1: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 39/50, Panel 1]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 40.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 39.1: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p40_2",
@@ -1898,9 +1898,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 40, Panel 2: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 39/50, Panel 2]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 40.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 39.2: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p40_3",
@@ -1913,9 +1913,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 40, Panel 3: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 39/50, Panel 3]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 40.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 39.3: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p40_4",
@@ -1927,9 +1927,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 40, Panel 4: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 39/50, Panel 4]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 40.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 39.4: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p41_1",
@@ -1941,9 +1941,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 41, Panel 1: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 40/50, Panel 1]: Two black serpents erupt",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 41.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 40.1: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p41_2",
@@ -1956,9 +1956,9 @@
         "Zahhak",
         "Iblis"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 41, Panel 2: Iblis tempts Zahhak and kisses his shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 40/50, Panel 2]: Iblis kisses Zahhak's shoulders",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. (Sequence beat 41.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Torchlit desert banquet hall; hooded Iblis leans down to kiss Zahhak's bare shoulders amid curling black smoke. Visual beat 40.2: emphasize sinister dark smoke. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p41_3",
@@ -1970,9 +1970,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "ضحاک و مارانِ ابلیس — Page 41, Panel 3: Two black serpents erupt from Zahhak's shoulders",
+      "continuityNote": "ضحاک و مارانِ ابلیس [Story Page 40/50, Panel 3]: Two black serpents erupt",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. (Sequence beat 41.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Zahhak screams in horror as two thick, glistening black venomous serpents burst from his shoulders. Visual beat 40.3: emphasize visceral dark fantasy. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p42_1",
@@ -1985,9 +1985,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 42, Panel 1: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 41/50, Panel 1]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 42.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 41.1: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p42_2",
@@ -1999,9 +1999,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 42, Panel 2: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 41/50, Panel 2]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 42.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 41.2: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p43_1",
@@ -2013,9 +2013,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 43, Panel 1: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 42/50, Panel 1]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 43.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 42.1: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p43_2",
@@ -2028,9 +2028,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 43, Panel 2: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 42/50, Panel 2]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 43.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 42.2: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p43_3",
@@ -2042,9 +2042,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 43, Panel 3: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 42/50, Panel 3]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 43.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 42.3: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p43_4",
@@ -2057,9 +2057,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 43, Panel 4: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 42/50, Panel 4]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 43.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 42.4: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p43_5",
@@ -2071,9 +2071,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 43, Panel 5: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 42/50, Panel 5]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 43.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 42.5: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p44_1",
@@ -2086,9 +2086,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 44, Panel 1: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 43/50, Panel 1]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 44.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 43.1: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p44_2",
@@ -2100,9 +2100,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 44, Panel 2: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 43/50, Panel 2]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 44.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 43.2: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p44_3",
@@ -2115,9 +2115,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 44, Panel 3: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 43/50, Panel 3]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 44.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 43.3: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p45_1",
@@ -2129,9 +2129,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 45, Panel 1: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 44/50, Panel 1]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 45.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 44.1: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p45_2",
@@ -2144,9 +2144,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 45, Panel 2: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 44/50, Panel 2]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 45.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 44.2: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p45_3",
@@ -2158,9 +2158,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 45, Panel 3: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 44/50, Panel 3]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 45.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 44.3: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p46_1",
@@ -2173,9 +2173,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 46, Panel 1: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 45/50, Panel 1]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 46.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 45.1: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p46_2",
@@ -2187,9 +2187,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 46, Panel 2: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 45/50, Panel 2]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 46.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 45.2: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p46_3",
@@ -2202,9 +2202,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 46, Panel 3: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 45/50, Panel 3]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 46.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 45.3: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p46_4",
@@ -2216,9 +2216,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 46, Panel 4: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 45/50, Panel 4]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 46.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 45.4: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p47_1",
@@ -2230,9 +2230,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 47, Panel 1: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 46/50, Panel 1]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 47.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 46.1: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p47_2",
@@ -2245,9 +2245,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 47, Panel 2: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 46/50, Panel 2]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 47.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 46.2: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p47_3",
@@ -2259,9 +2259,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 47, Panel 3: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 46/50, Panel 3]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 47.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 46.3: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p48_1",
@@ -2274,9 +2274,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 48, Panel 1: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 47/50, Panel 1]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 48.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 47.1: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p48_2",
@@ -2288,9 +2288,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 48, Panel 2: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 47/50, Panel 2]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 48.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 47.2: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p49_1",
@@ -2302,9 +2302,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 49, Panel 1: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 48/50, Panel 1]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 49.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Tight emotional close-up. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 48.1: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p49_2",
@@ -2317,9 +2317,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 49, Panel 2: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 48/50, Panel 2]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 49.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 48.2: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p49_3",
@@ -2331,9 +2331,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 49, Panel 3: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 48/50, Panel 3]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 49.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 48.3: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p49_4",
@@ -2346,9 +2346,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 49, Panel 4: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 48/50, Panel 4]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 49.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 48.4: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p49_5",
@@ -2360,9 +2360,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 49, Panel 5: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 48/50, Panel 5]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 49.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 48.5: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p50_1",
@@ -2375,9 +2375,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 50, Panel 1: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 49/50, Panel 1]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 50.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Low-angle heroic composition. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 49.1: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p50_2",
@@ -2389,9 +2389,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 50, Panel 2: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 49/50, Panel 2]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 50.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 49.2: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p50_3",
@@ -2404,9 +2404,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 50, Panel 3: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 49/50, Panel 3]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 49.3: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p51_1",
@@ -2418,9 +2418,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 51, Panel 1: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 50/50, Panel 1]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Dynamic diagonal action shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 50.1: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p51_2",
@@ -2433,9 +2433,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 51, Panel 2: Zahhak corners Jamshid on the sea coast",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 50/50, Panel 2]: Zahhak corners Jamshid on the sea coast",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Stormy midnight coast of China under lightning; Zahhak in black iron armor with shoulder serpents towers over crownless Jamshid. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Wide establishing comic shot. Stormy midnight coast of China under lightning; Zahhak in black iron armor towers over crownless Jamshid. Visual beat 50.2: emphasize crimson lightning contrast. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p51_3",
@@ -2447,9 +2447,9 @@
       "charactersToUse": [
         "Zahhak"
       ],
-      "continuityNote": "سقوط جمشید و شبِ هزارساله — Page 51, Panel 3: Zahhak rules Iran in darkness",
+      "continuityNote": "سقوط جمشید و شبِ هزارساله [Story Page 50/50, Panel 3]: Zahhak rules Iran in darkness",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders)."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Medium dramatic over-the-shoulder shot. Zahhak enthroned in the darkened marble hall under black banners while shadows sweep the kingdom. Visual beat 50.3: emphasize oppressive tyranny. Full-bleed comic panel artwork, no text, no speech bubbles, no borders."
     },
     {
       "id": "p52_1",
@@ -2462,9 +2462,9 @@
         "King Jamshid",
         "Zahhak"
       ],
-      "continuityNote": "End page / Back cover teaser for دیوبند و شکوه ازدست‌رفته",
+      "continuityNote": "Back cover for دیوبند و شکوه ازدست‌رفته",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Atmospheric comic book back-cover illustration fading into twilight: Epic comic cover: radiant King Jamshid in gold-and-turquoise robes atop a floating jeweled throne carried by chained demons, while below in dark crimson shadow Zahhak looms with two hissing black serpents on his shoulders."
+      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Atmospheric comic book back-cover art fading into twilight: Epic comic cover: radiant King Jamshid in gold-and-turquoise robes atop a floating jeweled throne carried by chained demons, while below in dark crimson shadow Zahhak looms with two hissing black serpents."
     },
     {
       "id": "p52_2",
@@ -2474,7 +2474,7 @@
       "fileName": "p52_2.png",
       "aspectRatio": "4:3",
       "charactersToUse": [],
-      "continuityNote": "Series emblem and next-volume teaser.",
+      "continuityNote": "Series emblem.",
       "chainPreviousPanel": false,
       "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text."
     }

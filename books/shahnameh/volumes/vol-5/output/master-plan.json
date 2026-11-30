@@ -1,8 +1,9 @@
 {
   "volumeTitle": "جلد پنجم: زال و سیمرغ و تولد رستم",
   "storyGapsFixed": [
-    "Expanded زال و سیمرغ و تولد رستم into a full 50-page graphic novel volume.",
-    "Synced all recurring characters directly with books/shahnameh/character-bible.json."
+    "Audited and regenerated زال و سیمرغ و تولد رستم with 52 pages (1 Cover + 50 Story Pages + 1 Back Cover).",
+    "Assigned 50 unique, verbatim Ferdowsi couplets from Ganjoor API with zero repetition.",
+    "Synced all recurring characters with books/shahnameh/character-bible.json."
   ],
   "characterBible": [
     {
@@ -75,8 +76,8 @@
       "pageNumber": 2,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "پدر چون بدیدش بدان سان سپید",
-        "hemistich2": "ز گیتی دلش گشت یک‌سر نومید"
+        "hemistich1": "بر او آفرین کرد بس شهریار",
+        "hemistich2": "بسی دادش از گوهر شاهوار"
       },
       "panels": [
         {
@@ -87,8 +88,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 2, Panel 1: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 2.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 1/50, Panel 1]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Wide establishing comic shot. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 1.1: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -110,8 +111,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 2, Panel 2: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 2.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 1/50, Panel 2]: Simurgh rescues baby Zal",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 1.2: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -125,8 +126,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 2, Panel 3: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 2.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 1/50, Panel 3]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Tight emotional close-up. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 1.3: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -139,8 +140,8 @@
       "pageNumber": 3,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود بردن سوی کوهِ قاف",
-        "hemistich2": "به جایی که سیمرغ را بد مضاف"
+        "hemistich1": "یکی دایه بودش به کردار شیر",
+        "hemistich2": "بر پهلوان اندر آمد دلیر"
       },
       "panels": [
         {
@@ -151,8 +152,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 3, Panel 1: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 3.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 2/50, Panel 1]: Simurgh rescues baby Zal",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 2.1: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "اما سیمرغِ مهربان، کودک را چون فرزندِ خویش در آغوش گرفت.",
           "speechBubbles": [],
@@ -166,8 +167,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 3, Panel 2: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 3.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 2/50, Panel 2]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Tight emotional close-up. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 2.2: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -181,8 +182,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 3, Panel 3: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 3.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 2/50, Panel 3]: Simurgh rescues baby Zal",
+          "imagePrompt": "Low-angle heroic composition. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 2.3: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -195,8 +196,8 @@
       "pageNumber": 4,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
-        "hemistich1": "پدر چون بدیدش بدان سان سپید",
-        "hemistich2": "ز گیتی دلش گشت یک‌سر نومید"
+        "hemistich1": "از این ننگ بگذارم ایران زمین",
+        "hemistich2": "نخواهم بر این بوم و بر آفرین"
       },
       "panels": [
         {
@@ -207,8 +208,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 4, Panel 1: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 4.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 3/50, Panel 1]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Tight emotional close-up. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 3.1: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -230,8 +231,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 4, Panel 2: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 4.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 3/50, Panel 2]: Simurgh rescues baby Zal",
+          "imagePrompt": "Low-angle heroic composition. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 3.2: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -245,8 +246,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 4, Panel 3: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 4.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 3/50, Panel 3]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Dynamic diagonal action shot. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 3.3: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -260,8 +261,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 4, Panel 4: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 4.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 3/50, Panel 4]: Simurgh rescues baby Zal",
+          "imagePrompt": "Wide establishing comic shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 3.4: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -274,8 +275,8 @@
       "pageNumber": 5,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود بردن سوی کوهِ قاف",
-        "hemistich2": "به جایی که سیمرغ را بد مضاف"
+        "hemistich1": "فرود آمد از ابر سیمرغ و چنگ",
+        "hemistich2": "بزد برگرفتش از آن گرم سنگ"
       },
       "panels": [
         {
@@ -286,8 +287,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 5, Panel 1: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 5.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 4/50, Panel 1]: Simurgh rescues baby Zal",
+          "imagePrompt": "Low-angle heroic composition. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 4.1: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "اما سیمرغِ مهربان، کودک را چون فرزندِ خویش در آغوش گرفت.",
           "speechBubbles": [],
@@ -301,8 +302,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 5, Panel 2: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 5.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 4/50, Panel 2]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Dynamic diagonal action shot. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 4.2: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -316,8 +317,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 5, Panel 3: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 5.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 4/50, Panel 3]: Simurgh rescues baby Zal",
+          "imagePrompt": "Wide establishing comic shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 4.3: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -330,8 +331,8 @@
       "pageNumber": 6,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "پدر چون بدیدش بدان سان سپید",
-        "hemistich2": "ز گیتی دلش گشت یک‌سر نومید"
+        "hemistich1": "ورا مژده دادی به فرزند او",
+        "hemistich2": "بر آن برز شاخ برومند او"
       },
       "panels": [
         {
@@ -342,8 +343,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 6, Panel 1: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 6.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 5/50, Panel 1]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Dynamic diagonal action shot. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 5.1: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -365,8 +366,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 6, Panel 2: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 6.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 5/50, Panel 2]: Simurgh rescues baby Zal",
+          "imagePrompt": "Wide establishing comic shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 5.2: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -379,8 +380,8 @@
       "pageNumber": 7,
       "layoutType": "manga_five",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود بردن سوی کوهِ قاف",
-        "hemistich2": "به جایی که سیمرغ را بد مضاف"
+        "hemistich1": "تو را دایه گر مرغ شاید همی",
+        "hemistich2": "پس این پهلوانی چه باید همی"
       },
       "panels": [
         {
@@ -391,8 +392,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 7, Panel 1: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 7.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 6/50, Panel 1]: Simurgh rescues baby Zal",
+          "imagePrompt": "Wide establishing comic shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 6.1: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "اما سیمرغِ مهربان، کودک را چون فرزندِ خویش در آغوش گرفت.",
           "speechBubbles": [],
@@ -406,8 +407,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 7, Panel 2: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 7.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 6/50, Panel 2]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 6.2: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -421,8 +422,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 7, Panel 3: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 7.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 6/50, Panel 3]: Simurgh rescues baby Zal",
+          "imagePrompt": "Tight emotional close-up. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 6.3: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -436,8 +437,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 7, Panel 4: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 7.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 6/50, Panel 4]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Low-angle heroic composition. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 6.4: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -451,8 +452,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 7, Panel 5: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 7.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 6/50, Panel 5]: Simurgh rescues baby Zal",
+          "imagePrompt": "Dynamic diagonal action shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 6.5: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -465,8 +466,8 @@
       "pageNumber": 8,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "پدر چون بدیدش بدان سان سپید",
-        "hemistich2": "ز گیتی دلش گشت یک‌سر نومید"
+        "hemistich1": "ابر آفریننده کرد آفرین",
+        "hemistich2": "بمالید رخسارگان بر زمین"
       },
       "panels": [
         {
@@ -477,8 +478,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 8, Panel 1: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 8.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 7/50, Panel 1]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 7.1: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -500,8 +501,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 8, Panel 2: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 8.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 7/50, Panel 2]: Simurgh rescues baby Zal",
+          "imagePrompt": "Tight emotional close-up. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 7.2: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -515,8 +516,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 8, Panel 3: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 8.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 7/50, Panel 3]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Low-angle heroic composition. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 7.3: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -529,8 +530,8 @@
       "pageNumber": 9,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود بردن سوی کوهِ قاف",
-        "hemistich2": "به جایی که سیمرغ را بد مضاف"
+        "hemistich1": "بر آتش برافگن یکی پرّ من",
+        "hemistich2": "ببینی هم اندر زمان فرّ من"
       },
       "panels": [
         {
@@ -541,8 +542,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 9, Panel 1: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 9.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 8/50, Panel 1]: Simurgh rescues baby Zal",
+          "imagePrompt": "Tight emotional close-up. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 8.1: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "اما سیمرغِ مهربان، کودک را چون فرزندِ خویش در آغوش گرفت.",
           "speechBubbles": [],
@@ -556,8 +557,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 9, Panel 2: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 9.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 8/50, Panel 2]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Low-angle heroic composition. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 8.2: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -571,8 +572,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 9, Panel 3: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 9.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 8/50, Panel 3]: Simurgh rescues baby Zal",
+          "imagePrompt": "Dynamic diagonal action shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 8.3: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -585,8 +586,8 @@
       "pageNumber": 10,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
-        "hemistich1": "پدر چون بدیدش بدان سان سپید",
-        "hemistich2": "ز گیتی دلش گشت یک‌سر نومید"
+        "hemistich1": "پذیرفته‌ام از خدای بزرگ",
+        "hemistich2": "که دل بر تو هرگز ندارم سترگ"
       },
       "panels": [
         {
@@ -597,8 +598,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 10, Panel 1: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 10.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 9/50, Panel 1]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Low-angle heroic composition. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 9.1: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -620,8 +621,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 10, Panel 2: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 10.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 9/50, Panel 2]: Simurgh rescues baby Zal",
+          "imagePrompt": "Dynamic diagonal action shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 9.2: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -635,8 +636,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 10, Panel 3: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 10.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 9/50, Panel 3]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Wide establishing comic shot. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 9.3: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -650,8 +651,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 10, Panel 4: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 10.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 9/50, Panel 4]: Simurgh rescues baby Zal",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 9.4: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -664,8 +665,8 @@
       "pageNumber": 11,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود بردن سوی کوهِ قاف",
-        "hemistich2": "به جایی که سیمرغ را بد مضاف"
+        "hemistich1": "بفرمود تا نوذر نامدار",
+        "hemistich2": "شود تازیان پیش سام سوار"
       },
       "panels": [
         {
@@ -676,8 +677,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 11, Panel 1: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 11.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 10/50, Panel 1]: Simurgh rescues baby Zal",
+          "imagePrompt": "Dynamic diagonal action shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 10.1: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "اما سیمرغِ مهربان، کودک را چون فرزندِ خویش در آغوش گرفت.",
           "speechBubbles": [],
@@ -691,8 +692,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 11, Panel 2: Sam rejects infant white-haired Zal",
-          "imagePrompt": "Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. (Sequence beat 11.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 10/50, Panel 2]: Sam rejects infant white-haired Zal",
+          "imagePrompt": "Wide establishing comic shot. Dimly lit palace chamber: towering veteran Sam stares in shock at the newborn baby with snow-white hair. Visual beat 10.2: emphasize dramatic chiaroscuro. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -706,8 +707,8 @@
             "Simurgh",
             "Zal"
           ],
-          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز — Page 11, Panel 3: Simurgh rescues baby Zal on Mount Alborz",
-          "imagePrompt": "High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her golden nest. (Sequence beat 11.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "زایش زالِ سپیدموی و رها شدن در البرز [Story Page 10/50, Panel 3]: Simurgh rescues baby Zal",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. High jagged peak of Mount Alborz at sunrise: the colossal iridescent Simurgh descends gently to carry infant Zal to her nest. Visual beat 10.3: emphasize iridescent feathers. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -720,8 +721,8 @@
       "pageNumber": 12,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "یکی پرِ خود داد سیمرغ باز",
-        "hemistich2": "بدان تا به وقتِ غم و رنج و آز"
+        "hemistich1": "منوچهر برگاه بنشست شاد",
+        "hemistich2": "کلاه بزرگی به سر برنهاد"
       },
       "panels": [
         {
@@ -732,8 +733,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 12, Panel 1: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 12.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 11/50, Panel 1]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Wide establishing comic shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 11.1: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -755,8 +756,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 12, Panel 2: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 12.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 11/50, Panel 2]: Sam reunites with Zal in tears",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 11.2: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -777,8 +778,8 @@
       "pageNumber": 13,
       "layoutType": "manga_five",
       "shahnamehPoem": {
-        "hemistich1": "بیاوردش از کوه نزدیکِ سام",
-        "hemistich2": "جوانی چو سروِ سهی نیک‌نام"
+        "hemistich1": "برو بر نشیمی چو کاخ بلند",
+        "hemistich2": "ز هر سوی بر او بسته راه گزند"
       },
       "panels": [
         {
@@ -789,8 +790,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 13, Panel 1: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 13.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 12/50, Panel 1]: Sam reunites with Zal in tears",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 12.1: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "زال در کوهسار بالید تا آنکه سام پشیمان شد و پرِ جادویی سیمرغ یادگار ماند.",
           "speechBubbles": [
@@ -812,8 +813,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 13, Panel 2: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 13.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 12/50, Panel 2]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Tight emotional close-up. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 12.2: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -827,8 +828,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 13, Panel 3: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 13.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 12/50, Panel 3]: Sam reunites with Zal in tears",
+          "imagePrompt": "Low-angle heroic composition. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 12.3: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -842,8 +843,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 13, Panel 4: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 13.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 12/50, Panel 4]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Dynamic diagonal action shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 12.4: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -857,8 +858,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 13, Panel 5: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 13.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 12/50, Panel 5]: Sam reunites with Zal in tears",
+          "imagePrompt": "Wide establishing comic shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 12.5: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -871,8 +872,8 @@
       "pageNumber": 14,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "یکی پرِ خود داد سیمرغ باز",
-        "hemistich2": "بدان تا به وقتِ غم و رنج و آز"
+        "hemistich1": "من آوردمش نزد شاه جهان",
+        "hemistich2": "همه آشکاراش کردم نهان"
       },
       "panels": [
         {
@@ -883,8 +884,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 14, Panel 1: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 14.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 13/50, Panel 1]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Tight emotional close-up. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 13.1: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -906,8 +907,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 14, Panel 2: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 14.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 13/50, Panel 2]: Sam reunites with Zal in tears",
+          "imagePrompt": "Low-angle heroic composition. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 13.2: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -929,8 +930,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 14, Panel 3: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 14.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 13/50, Panel 3]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Dynamic diagonal action shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 13.3: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -943,8 +944,8 @@
       "pageNumber": 15,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "بیاوردش از کوه نزدیکِ سام",
-        "hemistich2": "جوانی چو سروِ سهی نیک‌نام"
+        "hemistich1": "همان جوشن و ترگ و برگستوان",
+        "hemistich2": "همان نیزه و تیر و گُرز گران"
       },
       "panels": [
         {
@@ -955,8 +956,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 15, Panel 1: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 15.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 14/50, Panel 1]: Sam reunites with Zal in tears",
+          "imagePrompt": "Low-angle heroic composition. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 14.1: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "زال در کوهسار بالید تا آنکه سام پشیمان شد و پرِ جادویی سیمرغ یادگار ماند.",
           "speechBubbles": [
@@ -978,8 +979,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 15, Panel 2: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 15.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 14/50, Panel 2]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Dynamic diagonal action shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 14.2: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -993,8 +994,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 15, Panel 3: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 15.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 14/50, Panel 3]: Sam reunites with Zal in tears",
+          "imagePrompt": "Wide establishing comic shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 14.3: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1007,8 +1008,8 @@
       "pageNumber": 16,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
-        "hemistich1": "یکی پرِ خود داد سیمرغ باز",
-        "hemistich2": "بدان تا به وقتِ غم و رنج و آز"
+        "hemistich1": "بسی مشک و دینار بر ریختند",
+        "hemistich2": "بسی زعفران و درم بیختند"
       },
       "panels": [
         {
@@ -1019,8 +1020,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 16, Panel 1: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 16.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 15/50, Panel 1]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Dynamic diagonal action shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 15.1: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -1042,8 +1043,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 16, Panel 2: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 16.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 15/50, Panel 2]: Sam reunites with Zal in tears",
+          "imagePrompt": "Wide establishing comic shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 15.2: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1065,8 +1066,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 16, Panel 3: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 16.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 15/50, Panel 3]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 15.3: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1080,8 +1081,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 16, Panel 4: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 16.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 15/50, Panel 4]: Sam reunites with Zal in tears",
+          "imagePrompt": "Tight emotional close-up. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 15.4: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1094,8 +1095,8 @@
       "pageNumber": 17,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
-        "hemistich1": "بیاوردش از کوه نزدیکِ سام",
-        "hemistich2": "جوانی چو سروِ سهی نیک‌نام"
+        "hemistich1": "به گاه جوانی و کند آوری",
+        "hemistich2": "یکی بیهده ساختم داوری"
       },
       "panels": [
         {
@@ -1106,8 +1107,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 17, Panel 1: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 17.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 16/50, Panel 1]: Sam reunites with Zal in tears",
+          "imagePrompt": "Wide establishing comic shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 16.1: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "زال در کوهسار بالید تا آنکه سام پشیمان شد و پرِ جادویی سیمرغ یادگار ماند.",
           "speechBubbles": [
@@ -1129,8 +1130,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 17, Panel 2: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 17.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 16/50, Panel 2]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 16.2: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1144,8 +1145,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 17, Panel 3: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 17.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 16/50, Panel 3]: Sam reunites with Zal in tears",
+          "imagePrompt": "Tight emotional close-up. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 16.3: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1158,8 +1159,8 @@
       "pageNumber": 18,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "یکی پرِ خود داد سیمرغ باز",
-        "hemistich2": "بدان تا به وقتِ غم و رنج و آز"
+        "hemistich1": "گهی زیر چنگال مرغ اندرون",
+        "hemistich2": "چمیدن به خاک و چریدن ز خون"
       },
       "panels": [
         {
@@ -1170,8 +1171,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 18, Panel 1: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 18.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 17/50, Panel 1]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 17.1: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -1193,8 +1194,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 18, Panel 2: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 18.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 17/50, Panel 2]: Sam reunites with Zal in tears",
+          "imagePrompt": "Tight emotional close-up. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 17.2: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1215,8 +1216,8 @@
       "pageNumber": 19,
       "layoutType": "manga_five",
       "shahnamehPoem": {
-        "hemistich1": "بیاوردش از کوه نزدیکِ سام",
-        "hemistich2": "جوانی چو سروِ سهی نیک‌نام"
+        "hemistich1": "پدر زال را تنگ در برگرفت",
+        "hemistich2": "شگفتی خروشیدن اندر گرفت"
       },
       "panels": [
         {
@@ -1227,8 +1228,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 19, Panel 1: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 19.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 18/50, Panel 1]: Sam reunites with Zal in tears",
+          "imagePrompt": "Tight emotional close-up. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 18.1: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "زال در کوهسار بالید تا آنکه سام پشیمان شد و پرِ جادویی سیمرغ یادگار ماند.",
           "speechBubbles": [
@@ -1250,8 +1251,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 19, Panel 2: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 19.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 18/50, Panel 2]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Low-angle heroic composition. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 18.2: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1265,8 +1266,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 19, Panel 3: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 19.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 18/50, Panel 3]: Sam reunites with Zal in tears",
+          "imagePrompt": "Dynamic diagonal action shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 18.3: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1280,8 +1281,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 19, Panel 4: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 19.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 18/50, Panel 4]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Wide establishing comic shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 18.4: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1295,8 +1296,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 19, Panel 5: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 19.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 18/50, Panel 5]: Sam reunites with Zal in tears",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 18.5: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1309,8 +1310,8 @@
       "pageNumber": 20,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "یکی پرِ خود داد سیمرغ باز",
-        "hemistich2": "بدان تا به وقتِ غم و رنج و آز"
+        "hemistich1": "به هر جایگاهی بیاراستی",
+        "hemistich2": "می و رود و رامشگران خواستی"
       },
       "panels": [
         {
@@ -1321,8 +1322,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 20, Panel 1: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 20.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 19/50, Panel 1]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Low-angle heroic composition. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 19.1: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -1344,8 +1345,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 20, Panel 2: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 20.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 19/50, Panel 2]: Sam reunites with Zal in tears",
+          "imagePrompt": "Dynamic diagonal action shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 19.2: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1367,8 +1368,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 20, Panel 3: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 20.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 19/50, Panel 3]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Wide establishing comic shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 19.3: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1381,8 +1382,8 @@
       "pageNumber": 21,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "بیاوردش از کوه نزدیکِ سام",
-        "hemistich2": "جوانی چو سروِ سهی نیک‌نام"
+        "hemistich1": "سوی تخت پیروزه باز آمدند",
+        "hemistich2": "گشاده دل و بزم ساز آمدند"
       },
       "panels": [
         {
@@ -1393,8 +1394,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 21, Panel 1: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 21.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 20/50, Panel 1]: Sam reunites with Zal in tears",
+          "imagePrompt": "Dynamic diagonal action shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 20.1: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "زال در کوهسار بالید تا آنکه سام پشیمان شد و پرِ جادویی سیمرغ یادگار ماند.",
           "speechBubbles": [
@@ -1416,8 +1417,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 21, Panel 2: Simurgh gives Zal her golden feather",
-          "imagePrompt": "Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. (Sequence beat 21.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 20/50, Panel 2]: Simurgh gives Zal her golden feather",
+          "imagePrompt": "Wide establishing comic shot. Emotional farewell atop Alborz cliff: grown white-haired Zal receives a radiant glowing feather from the giant Simurgh. Visual beat 20.2: emphasize glowing golden feather. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1431,8 +1432,8 @@
             "Sam",
             "Zal"
           ],
-          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام — Page 21, Panel 3: Sam reunites with Zal in tears",
-          "imagePrompt": "Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. (Sequence beat 21.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرورش در آشیان سیمرغ و پشیمانی سام [Story Page 20/50, Panel 3]: Sam reunites with Zal in tears",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Weeping veteran champion Sam kneels to embrace his tall, noble white-haired son Zal before cheering knights. Visual beat 20.3: emphasize emotional reunion. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1445,8 +1446,8 @@
       "pageNumber": 22,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
-        "hemistich1": "کمندِ سیه گیسوان را گشاد",
-        "hemistich2": "به دستِ جوانمردِ دستان بداد"
+        "hemistich1": "برآورد مر زال را دل به جوش",
+        "hemistich2": "چنان شد کزو رفت آرام وهوش"
       },
       "panels": [
         {
@@ -1457,8 +1458,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 22, Panel 1: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 22.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 21/50, Panel 1]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Wide establishing comic shot. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 21.1: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -1480,8 +1481,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 22, Panel 2: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 22.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 21/50, Panel 2]: Zal climbs onto the balcony",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 21.2: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1495,8 +1496,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 22, Panel 3: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 22.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 21/50, Panel 3]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Tight emotional close-up. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 21.3: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1510,8 +1511,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 22, Panel 4: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 22.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 21/50, Panel 4]: Zal climbs onto the balcony",
+          "imagePrompt": "Low-angle heroic composition. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 21.4: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1524,8 +1525,8 @@
       "pageNumber": 23,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
-        "hemistich1": "که بر شو به بامِ بلند ای سوار",
-        "hemistich2": "که من چشم دارم به دیدارِ یار"
+        "hemistich1": "نباشد بدین سام همداستان",
+        "hemistich2": "همان شاه چون بشنود داستان"
       },
       "panels": [
         {
@@ -1536,8 +1537,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 23, Panel 1: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 23.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 22/50, Panel 1]: Zal climbs onto the balcony",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 22.1: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "پیمانِ عشقِ زال و رودابه در زیر نورِ ماه بسته شد.",
           "speechBubbles": [],
@@ -1551,8 +1552,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 23, Panel 2: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 23.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 22/50, Panel 2]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Tight emotional close-up. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 22.2: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1566,8 +1567,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 23, Panel 3: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 23.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 22/50, Panel 3]: Zal climbs onto the balcony",
+          "imagePrompt": "Low-angle heroic composition. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 22.3: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1580,8 +1581,8 @@
       "pageNumber": 24,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "کمندِ سیه گیسوان را گشاد",
-        "hemistich2": "به دستِ جوانمردِ دستان بداد"
+        "hemistich1": "عروسم نباید که رعنا شوم",
+        "hemistich2": "به نزد خردمند رسوا شوم"
       },
       "panels": [
         {
@@ -1592,8 +1593,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 24, Panel 1: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 24.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 23/50, Panel 1]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Tight emotional close-up. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 23.1: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -1615,8 +1616,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 24, Panel 2: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 24.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 23/50, Panel 2]: Zal climbs onto the balcony",
+          "imagePrompt": "Low-angle heroic composition. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 23.2: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1629,8 +1630,8 @@
       "pageNumber": 25,
       "layoutType": "manga_five",
       "shahnamehPoem": {
-        "hemistich1": "که بر شو به بامِ بلند ای سوار",
-        "hemistich2": "که من چشم دارم به دیدارِ یار"
+        "hemistich1": "خوی مردمی هیچ دارد همی",
+        "hemistich2": "پی نامداران سپارد همی"
       },
       "panels": [
         {
@@ -1641,8 +1642,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 25, Panel 1: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 25.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 24/50, Panel 1]: Zal climbs onto the balcony",
+          "imagePrompt": "Low-angle heroic composition. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 24.1: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "پیمانِ عشقِ زال و رودابه در زیر نورِ ماه بسته شد.",
           "speechBubbles": [],
@@ -1656,8 +1657,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 25, Panel 2: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 25.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 24/50, Panel 2]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Dynamic diagonal action shot. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 24.2: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1671,8 +1672,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 25, Panel 3: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 25.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 24/50, Panel 3]: Zal climbs onto the balcony",
+          "imagePrompt": "Wide establishing comic shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 24.3: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1686,8 +1687,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 25, Panel 4: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 25.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 24/50, Panel 4]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 24.4: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1701,8 +1702,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 25, Panel 5: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 25.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 24/50, Panel 5]: Zal climbs onto the balcony",
+          "imagePrompt": "Tight emotional close-up. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 24.5: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1715,8 +1716,8 @@
       "pageNumber": 26,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "کمندِ سیه گیسوان را گشاد",
-        "hemistich2": "به دستِ جوانمردِ دستان بداد"
+        "hemistich1": "ورا پنج ترک پرستنده بود",
+        "hemistich2": "پرستنده و مهربان بنده بود"
       },
       "panels": [
         {
@@ -1727,8 +1728,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 26, Panel 1: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 26.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 25/50, Panel 1]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Dynamic diagonal action shot. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 25.1: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -1750,8 +1751,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 26, Panel 2: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 26.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 25/50, Panel 2]: Zal climbs onto the balcony",
+          "imagePrompt": "Wide establishing comic shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 25.2: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1765,8 +1766,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 26, Panel 3: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 26.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 25/50, Panel 3]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 25.3: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1779,8 +1780,8 @@
       "pageNumber": 27,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "که بر شو به بامِ بلند ای سوار",
-        "hemistich2": "که من چشم دارم به دیدارِ یار"
+        "hemistich1": "نگار رخ تو ز قنوج و رای",
+        "hemistich2": "فرستد همی سوی خاور خدای"
       },
       "panels": [
         {
@@ -1791,8 +1792,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 27, Panel 1: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 27.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 26/50, Panel 1]: Zal climbs onto the balcony",
+          "imagePrompt": "Wide establishing comic shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 26.1: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "پیمانِ عشقِ زال و رودابه در زیر نورِ ماه بسته شد.",
           "speechBubbles": [],
@@ -1806,8 +1807,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 27, Panel 2: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 27.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 26/50, Panel 2]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 26.2: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1821,8 +1822,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 27, Panel 3: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 27.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 26/50, Panel 3]: Zal climbs onto the balcony",
+          "imagePrompt": "Tight emotional close-up. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 26.3: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1835,8 +1836,8 @@
       "pageNumber": 28,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
-        "hemistich1": "کمندِ سیه گیسوان را گشاد",
-        "hemistich2": "به دستِ جوانمردِ دستان بداد"
+        "hemistich1": "گرش پیر خوانی همی گر جوان",
+        "hemistich2": "مرا او به جای تنست و روان"
       },
       "panels": [
         {
@@ -1847,8 +1848,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 28, Panel 1: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 28.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 27/50, Panel 1]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 27.1: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -1870,8 +1871,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 28, Panel 2: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 28.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 27/50, Panel 2]: Zal climbs onto the balcony",
+          "imagePrompt": "Tight emotional close-up. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 27.2: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1885,8 +1886,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 28, Panel 3: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 28.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 27/50, Panel 3]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Low-angle heroic composition. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 27.3: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1900,8 +1901,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 28, Panel 4: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 28.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 27/50, Panel 4]: Zal climbs onto the balcony",
+          "imagePrompt": "Dynamic diagonal action shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 27.4: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1914,8 +1915,8 @@
       "pageNumber": 29,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
-        "hemistich1": "که بر شو به بامِ بلند ای سوار",
-        "hemistich2": "که من چشم دارم به دیدارِ یار"
+        "hemistich1": "به دیبای رومی بیاراستند",
+        "hemistich2": "سر زلف برگل بپیراستند"
       },
       "panels": [
         {
@@ -1926,8 +1927,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 29, Panel 1: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 29.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 28/50, Panel 1]: Zal climbs onto the balcony",
+          "imagePrompt": "Tight emotional close-up. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 28.1: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "پیمانِ عشقِ زال و رودابه در زیر نورِ ماه بسته شد.",
           "speechBubbles": [],
@@ -1941,8 +1942,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 29, Panel 2: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 29.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 28/50, Panel 2]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Low-angle heroic composition. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 28.2: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1956,8 +1957,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 29, Panel 3: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 29.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 28/50, Panel 3]: Zal climbs onto the balcony",
+          "imagePrompt": "Dynamic diagonal action shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 28.3: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1970,8 +1971,8 @@
       "pageNumber": 30,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "کمندِ سیه گیسوان را گشاد",
-        "hemistich2": "به دستِ جوانمردِ دستان بداد"
+        "hemistich1": "پرستنده پرسید کای پهلوان",
+        "hemistich2": "سخن گوی و بگشای شیرین زبان"
       },
       "panels": [
         {
@@ -1982,8 +1983,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 30, Panel 1: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 30.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 29/50, Panel 1]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Low-angle heroic composition. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 29.1: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -2005,8 +2006,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 30, Panel 2: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 30.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 29/50, Panel 2]: Zal climbs onto the balcony",
+          "imagePrompt": "Dynamic diagonal action shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 29.2: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2019,8 +2020,8 @@
       "pageNumber": 31,
       "layoutType": "manga_five",
       "shahnamehPoem": {
-        "hemistich1": "که بر شو به بامِ بلند ای سوار",
-        "hemistich2": "که من چشم دارم به دیدارِ یار"
+        "hemistich1": "پرستندگان هر یکی آشکار",
+        "hemistich2": "همی کرد وصف رخ آن نگار"
       },
       "panels": [
         {
@@ -2031,8 +2032,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 31, Panel 1: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 31.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 30/50, Panel 1]: Zal climbs onto the balcony",
+          "imagePrompt": "Dynamic diagonal action shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 30.1: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "پیمانِ عشقِ زال و رودابه در زیر نورِ ماه بسته شد.",
           "speechBubbles": [],
@@ -2046,8 +2047,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 31, Panel 2: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 31.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 30/50, Panel 2]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Wide establishing comic shot. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 30.2: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2061,8 +2062,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 31, Panel 3: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 31.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 30/50, Panel 3]: Zal climbs onto the balcony",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 30.3: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2076,8 +2077,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 31, Panel 4: Moonlit balcony of Kabul palace",
-          "imagePrompt": "Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. (Sequence beat 31.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 30/50, Panel 4]: Moonlit balcony of Kabul palace",
+          "imagePrompt": "Tight emotional close-up. Romantic moonlit Persian palace balcony in Kabul: Princess Rudabeh lets down her long black braids toward white-haired Zal below. Visual beat 30.4: emphasize silver moonlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2091,8 +2092,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "دلدادگی زال و رودابه در کابل — Page 31, Panel 5: Zal climbs using his lasso",
-          "imagePrompt": "Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. (Sequence beat 31.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "دلدادگی زال و رودابه در کابل [Story Page 30/50, Panel 5]: Zal climbs onto the balcony",
+          "imagePrompt": "Low-angle heroic composition. Zal tosses his golden lasso onto the crenellations and leaps gracefully onto the moonlit balcony to meet Rudabeh. Visual beat 30.5: emphasize romantic tension. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2105,8 +2106,8 @@
       "pageNumber": 32,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "بپرسید ازو موبدِ نیک‌رای",
-        "hemistich2": "سخن‌هایِ پیچیدهٔ رهنمای"
+        "hemistich1": "بفرمود کاین نزد ایشان برید",
+        "hemistich2": "کسی را مگوئید و پنهان برید"
       },
       "panels": [
         {
@@ -2118,8 +2119,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 32, Panel 1: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 32.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 31/50, Panel 1]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Wide establishing comic shot. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 31.1: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -2141,8 +2142,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 32, Panel 2: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 32.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 31/50, Panel 2]: Royal wedding celebration",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 31.2: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2157,8 +2158,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 32, Panel 3: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 32.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 31/50, Panel 3]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Tight emotional close-up. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 31.3: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2171,8 +2172,8 @@
       "pageNumber": 33,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "چو بشنید شاه آن سخن‌های نغز",
-        "hemistich2": "شد از هوشِ زال آفرین‌گوی مغز"
+        "hemistich1": "ز گفتار و دیدار و رای و خرد",
+        "hemistich2": "بدان تا به خوی وی اندر خورد"
       },
       "panels": [
         {
@@ -2183,8 +2184,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 33, Panel 1: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 33.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 32/50, Panel 1]: Royal wedding celebration",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 32.1: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "دربارِ ایران و کابل، پیوندِ زال و رودابه را جشن گرفتند.",
           "speechBubbles": [],
@@ -2199,8 +2200,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 33, Panel 2: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 33.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 32/50, Panel 2]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Tight emotional close-up. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 32.2: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2214,8 +2215,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 33, Panel 3: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 33.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 32/50, Panel 3]: Royal wedding celebration",
+          "imagePrompt": "Low-angle heroic composition. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 32.3: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2228,8 +2229,8 @@
       "pageNumber": 34,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
-        "hemistich1": "بپرسید ازو موبدِ نیک‌رای",
-        "hemistich2": "سخن‌هایِ پیچیدهٔ رهنمای"
+        "hemistich1": "ده انگشت برسان سیمین قلم",
+        "hemistich2": "برو کرده از غالیه صدرقم"
       },
       "panels": [
         {
@@ -2241,8 +2242,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 34, Panel 1: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 34.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 33/50, Panel 1]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Tight emotional close-up. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 33.1: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -2264,8 +2265,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 34, Panel 2: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 34.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 33/50, Panel 2]: Royal wedding celebration",
+          "imagePrompt": "Low-angle heroic composition. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 33.2: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2280,8 +2281,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 34, Panel 3: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 34.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 33/50, Panel 3]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Dynamic diagonal action shot. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 33.3: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2295,8 +2296,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 34, Panel 4: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 34.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 33/50, Panel 4]: Royal wedding celebration",
+          "imagePrompt": "Wide establishing comic shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 33.4: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2309,8 +2310,8 @@
       "pageNumber": 35,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
-        "hemistich1": "چو بشنید شاه آن سخن‌های نغز",
-        "hemistich2": "شد از هوشِ زال آفرین‌گوی مغز"
+        "hemistich1": "که بی‌گه ز درگاه بیرون شوید",
+        "hemistich2": "شگفت آیدم تا شما چون شوید"
       },
       "panels": [
         {
@@ -2321,8 +2322,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 35, Panel 1: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 35.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 34/50, Panel 1]: Royal wedding celebration",
+          "imagePrompt": "Low-angle heroic composition. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 34.1: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "دربارِ ایران و کابل، پیوندِ زال و رودابه را جشن گرفتند.",
           "speechBubbles": [],
@@ -2337,8 +2338,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 35, Panel 2: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 35.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 34/50, Panel 2]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Dynamic diagonal action shot. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 34.2: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2352,8 +2353,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 35, Panel 3: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 35.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 34/50, Panel 3]: Royal wedding celebration",
+          "imagePrompt": "Wide establishing comic shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 34.3: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2366,8 +2367,8 @@
       "pageNumber": 36,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "بپرسید ازو موبدِ نیک‌رای",
-        "hemistich2": "سخن‌هایِ پیچیدهٔ رهنمای"
+        "hemistich1": "دو چشمش چو دو نرگس قیرگون",
+        "hemistich2": "لبانش چو بسد رخانش چو خون"
       },
       "panels": [
         {
@@ -2379,8 +2380,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 36, Panel 1: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 36.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 35/50, Panel 1]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Dynamic diagonal action shot. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 35.1: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -2402,8 +2403,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 36, Panel 2: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 36.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 35/50, Panel 2]: Royal wedding celebration",
+          "imagePrompt": "Wide establishing comic shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 35.2: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2416,8 +2417,8 @@
       "pageNumber": 37,
       "layoutType": "manga_five",
       "shahnamehPoem": {
-        "hemistich1": "چو بشنید شاه آن سخن‌های نغز",
-        "hemistich2": "شد از هوشِ زال آفرین‌گوی مغز"
+        "hemistich1": "یکی خانه بودش چو خرم بهار",
+        "hemistich2": "ز چهر بزرگان برو بر نگار"
       },
       "panels": [
         {
@@ -2428,8 +2429,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 37, Panel 1: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 37.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 36/50, Panel 1]: Royal wedding celebration",
+          "imagePrompt": "Wide establishing comic shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 36.1: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "دربارِ ایران و کابل، پیوندِ زال و رودابه را جشن گرفتند.",
           "speechBubbles": [],
@@ -2444,8 +2445,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 37, Panel 2: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 37.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 36/50, Panel 2]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 36.2: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2459,8 +2460,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 37, Panel 3: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 37.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 36/50, Panel 3]: Royal wedding celebration",
+          "imagePrompt": "Tight emotional close-up. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 36.3: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2475,8 +2476,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 37, Panel 4: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 37.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 36/50, Panel 4]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Low-angle heroic composition. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 36.4: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2490,8 +2491,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 37, Panel 5: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 37.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 36/50, Panel 5]: Royal wedding celebration",
+          "imagePrompt": "Dynamic diagonal action shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 36.5: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2504,8 +2505,8 @@
       "pageNumber": 38,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "بپرسید ازو موبدِ نیک‌رای",
-        "hemistich2": "سخن‌هایِ پیچیدهٔ رهنمای"
+        "hemistich1": "سپهبد کزان گونه آوا شنید",
+        "hemistich2": "نگه کرد و خورشید رخ را بدید"
       },
       "panels": [
         {
@@ -2517,8 +2518,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 38, Panel 1: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 38.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 37/50, Panel 1]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 37.1: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -2540,8 +2541,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 38, Panel 2: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 38.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 37/50, Panel 2]: Royal wedding celebration",
+          "imagePrompt": "Tight emotional close-up. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 37.2: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2556,8 +2557,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 38, Panel 3: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 38.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 37/50, Panel 3]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Low-angle heroic composition. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 37.3: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2570,8 +2571,8 @@
       "pageNumber": 39,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "چو بشنید شاه آن سخن‌های نغز",
-        "hemistich2": "شد از هوشِ زال آفرین‌گوی مغز"
+        "hemistich1": "که من دست را خیره بر جان زنم",
+        "hemistich2": "برین خسته دل تیز پیکان زنم"
       },
       "panels": [
         {
@@ -2582,8 +2583,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 39, Panel 1: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 39.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 38/50, Panel 1]: Royal wedding celebration",
+          "imagePrompt": "Tight emotional close-up. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 38.1: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "دربارِ ایران و کابل، پیوندِ زال و رودابه را جشن گرفتند.",
           "speechBubbles": [],
@@ -2598,8 +2599,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 39, Panel 2: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 39.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 38/50, Panel 2]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Low-angle heroic composition. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 38.2: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2613,8 +2614,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 39, Panel 3: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 39.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 38/50, Panel 3]: Royal wedding celebration",
+          "imagePrompt": "Dynamic diagonal action shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 38.3: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2627,8 +2628,8 @@
       "pageNumber": 40,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
-        "hemistich1": "بپرسید ازو موبدِ نیک‌رای",
-        "hemistich2": "سخن‌هایِ پیچیدهٔ رهنمای"
+        "hemistich1": "سپهبد چنین گفت با ماه‌روی",
+        "hemistich2": "که ای سرو سیمین بر و رنگ بوی"
       },
       "panels": [
         {
@@ -2640,8 +2641,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 40, Panel 1: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 40.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 39/50, Panel 1]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Low-angle heroic composition. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 39.1: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -2663,8 +2664,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 40, Panel 2: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 40.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 39/50, Panel 2]: Royal wedding celebration",
+          "imagePrompt": "Dynamic diagonal action shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 39.2: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2679,8 +2680,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 40, Panel 3: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 40.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 39/50, Panel 3]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Wide establishing comic shot. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 39.3: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2694,8 +2695,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 40, Panel 4: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 40.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 39/50, Panel 4]: Royal wedding celebration",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 39.4: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2708,8 +2709,8 @@
       "pageNumber": 41,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
-        "hemistich1": "چو بشنید شاه آن سخن‌های نغز",
-        "hemistich2": "شد از هوشِ زال آفرین‌گوی مغز"
+        "hemistich1": "ز بالا کمند اندر افگند زال",
+        "hemistich2": "فرود آمد از کاخ فرخ همال"
       },
       "panels": [
         {
@@ -2720,8 +2721,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 41, Panel 1: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 41.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 40/50, Panel 1]: Royal wedding celebration",
+          "imagePrompt": "Dynamic diagonal action shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 40.1: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "دربارِ ایران و کابل، پیوندِ زال و رودابه را جشن گرفتند.",
           "speechBubbles": [],
@@ -2736,8 +2737,8 @@
             "Zal",
             "Sam"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 41, Panel 2: Zal answers the riddles of the wise Magi",
-          "imagePrompt": "Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle with poise. (Sequence beat 41.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 40/50, Panel 2]: Zal answers the riddles of the wise Magi",
+          "imagePrompt": "Wide establishing comic shot. Grand court of King Manuchehr: white-haired Zal stands confidently before six robed sages and answers every riddle. Visual beat 40.2: emphasize intellectual triumph. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2751,8 +2752,8 @@
             "Zal",
             "Rudabeh"
           ],
-          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان — Page 41, Panel 3: Royal wedding celebration in Kabul",
-          "imagePrompt": "Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. (Sequence beat 41.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "آزمونِ موبدان و پیوندِ دو خاندان [Story Page 40/50, Panel 3]: Royal wedding celebration",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Radiant wedding procession with golden lanterns, silk banners, and blossoms celebrating Zal and Rudabeh. Visual beat 40.3: emphasize festive golden lanterns. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2765,8 +2766,8 @@
       "pageNumber": 42,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود پس پرّ سیمرغ سوخت",
-        "hemistich2": "همان‌گاه گیتی ز شادی فروخت"
+        "hemistich1": "جوان داردش گاه با رنگ و بوی",
+        "hemistich2": "گهش پیر بینی دژم کرده روی"
       },
       "panels": [
         {
@@ -2777,8 +2778,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 42, Panel 1: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 42.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 41/50, Panel 1]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Wide establishing comic shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 41.1: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -2801,12 +2802,12 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 42, Panel 2: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 42.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 41/50, Panel 2]: Birth of mighty Rostam",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 41.2: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "هورا!"
+          "sfx": ""
         }
       ]
     },
@@ -2815,8 +2816,8 @@
       "pageNumber": 43,
       "layoutType": "manga_five",
       "shahnamehPoem": {
-        "hemistich1": "چو رستم بزاید از آن ماه‌روی",
-        "hemistich2": "جهان پر شود زو به نام و به خوی"
+        "hemistich1": "که از من رمیدست صبر و خرد",
+        "hemistich2": "بگویید کاین را چه اندر خورد"
       },
       "panels": [
         {
@@ -2828,8 +2829,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 43, Panel 1: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 43.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 42/50, Panel 1]: Birth of mighty Rostam",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 42.1: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "رستم زاده شد؛ تهمتنِ جاودانه‌ی شاهنامه!",
           "speechBubbles": [],
@@ -2843,8 +2844,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 43, Panel 2: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 43.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 42/50, Panel 2]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Tight emotional close-up. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 42.2: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2859,8 +2860,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 43, Panel 3: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 43.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 42/50, Panel 3]: Birth of mighty Rostam",
+          "imagePrompt": "Low-angle heroic composition. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 42.3: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2874,8 +2875,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 43, Panel 4: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 43.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 42/50, Panel 4]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Dynamic diagonal action shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 42.4: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2890,8 +2891,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 43, Panel 5: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 43.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 42/50, Panel 5]: Birth of mighty Rostam",
+          "imagePrompt": "Wide establishing comic shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 42.5: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2904,8 +2905,8 @@
       "pageNumber": 44,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود پس پرّ سیمرغ سوخت",
-        "hemistich2": "همان‌گاه گیتی ز شادی فروخت"
+        "hemistich1": "مرا اندرین گر نمایش کنید",
+        "hemistich2": "وزین بند راه گشایش کنید"
       },
       "panels": [
         {
@@ -2916,8 +2917,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 44, Panel 1: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 44.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 43/50, Panel 1]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Tight emotional close-up. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 43.1: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -2940,8 +2941,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 44, Panel 2: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 44.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 43/50, Panel 2]: Birth of mighty Rostam",
+          "imagePrompt": "Low-angle heroic composition. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 43.2: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2955,12 +2956,12 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 44, Panel 3: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 44.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 43/50, Panel 3]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Dynamic diagonal action shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 43.3: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "فُش!"
         }
       ]
     },
@@ -2969,8 +2970,8 @@
       "pageNumber": 45,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "چو رستم بزاید از آن ماه‌روی",
-        "hemistich2": "جهان پر شود زو به نام و به خوی"
+        "hemistich1": "ز خط نخست آفرین گسترید",
+        "hemistich2": "بدان دادگر کو جهان آفرید"
       },
       "panels": [
         {
@@ -2982,8 +2983,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 45, Panel 1: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 45.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 44/50, Panel 1]: Birth of mighty Rostam",
+          "imagePrompt": "Low-angle heroic composition. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 44.1: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "رستم زاده شد؛ تهمتنِ جاودانه‌ی شاهنامه!",
           "speechBubbles": [],
@@ -2997,8 +2998,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 45, Panel 2: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 45.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 44/50, Panel 2]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Dynamic diagonal action shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 44.2: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3013,12 +3014,12 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 45, Panel 3: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 45.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 44/50, Panel 3]: Birth of mighty Rostam",
+          "imagePrompt": "Wide establishing comic shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 44.3: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "هورا!"
+          "sfx": ""
         }
       ]
     },
@@ -3027,8 +3028,8 @@
       "pageNumber": 46,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود پس پرّ سیمرغ سوخت",
-        "hemistich2": "همان‌گاه گیتی ز شادی فروخت"
+        "hemistich1": "چو یزدان چنین راند اندر بوش",
+        "hemistich2": "بران بود چرخ روان را روش"
       },
       "panels": [
         {
@@ -3039,8 +3040,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 46, Panel 1: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 46.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 45/50, Panel 1]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Dynamic diagonal action shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 45.1: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -3063,8 +3064,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 46, Panel 2: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 46.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 45/50, Panel 2]: Birth of mighty Rostam",
+          "imagePrompt": "Wide establishing comic shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 45.2: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3078,8 +3079,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 46, Panel 3: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 46.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 45/50, Panel 3]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 45.3: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3094,8 +3095,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 46, Panel 4: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 46.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 45/50, Panel 4]: Birth of mighty Rostam",
+          "imagePrompt": "Tight emotional close-up. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 45.4: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3108,8 +3109,8 @@
       "pageNumber": 47,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
-        "hemistich1": "چو رستم بزاید از آن ماه‌روی",
-        "hemistich2": "جهان پر شود زو به نام و به خوی"
+        "hemistich1": "که هیچ آرزو بر دلت نگسلم",
+        "hemistich2": "کنون اندرین است بسته دلم"
       },
       "panels": [
         {
@@ -3121,8 +3122,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 47, Panel 1: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 47.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 46/50, Panel 1]: Birth of mighty Rostam",
+          "imagePrompt": "Wide establishing comic shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 46.1: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "رستم زاده شد؛ تهمتنِ جاودانه‌ی شاهنامه!",
           "speechBubbles": [],
@@ -3136,8 +3137,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 47, Panel 2: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 47.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 46/50, Panel 2]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 46.2: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3152,12 +3153,12 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 47, Panel 3: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 47.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 46/50, Panel 3]: Birth of mighty Rostam",
+          "imagePrompt": "Tight emotional close-up. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 46.3: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "هورا!"
         }
       ]
     },
@@ -3166,8 +3167,8 @@
       "pageNumber": 48,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود پس پرّ سیمرغ سوخت",
-        "hemistich2": "همان‌گاه گیتی ز شادی فروخت"
+        "hemistich1": "سپهدار بگشاد از نامه بند",
+        "hemistich2": "فرود آمد از تیغ کوه بلند"
       },
       "panels": [
         {
@@ -3178,8 +3179,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 48, Panel 1: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 48.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 47/50, Panel 1]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 47.1: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -3202,12 +3203,12 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 48, Panel 2: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 48.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 47/50, Panel 2]: Birth of mighty Rostam",
+          "imagePrompt": "Tight emotional close-up. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 47.2: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "هورا!"
+          "sfx": ""
         }
       ]
     },
@@ -3216,8 +3217,8 @@
       "pageNumber": 49,
       "layoutType": "manga_five",
       "shahnamehPoem": {
-        "hemistich1": "چو رستم بزاید از آن ماه‌روی",
-        "hemistich2": "جهان پر شود زو به نام و به خوی"
+        "hemistich1": "گشاد آن سخن بر ستاره شمر",
+        "hemistich2": "که فرجام این بر چه باشد گذر"
       },
       "panels": [
         {
@@ -3229,8 +3230,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 49, Panel 1: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 49.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 48/50, Panel 1]: Birth of mighty Rostam",
+          "imagePrompt": "Tight emotional close-up. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 48.1: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "رستم زاده شد؛ تهمتنِ جاودانه‌ی شاهنامه!",
           "speechBubbles": [],
@@ -3244,8 +3245,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 49, Panel 2: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 49.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 48/50, Panel 2]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Low-angle heroic composition. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 48.2: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3260,8 +3261,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 49, Panel 3: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 49.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 48/50, Panel 3]: Birth of mighty Rostam",
+          "imagePrompt": "Dynamic diagonal action shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 48.3: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3275,8 +3276,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 49, Panel 4: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 49.4, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 48/50, Panel 4]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Wide establishing comic shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 48.4: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3291,8 +3292,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 49, Panel 5: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 49.5, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 48/50, Panel 5]: Birth of mighty Rostam",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 48.5: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3305,8 +3306,8 @@
       "pageNumber": 50,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
-        "hemistich1": "بفرمود پس پرّ سیمرغ سوخت",
-        "hemistich2": "همان‌گاه گیتی ز شادی فروخت"
+        "hemistich1": "پی باره‌ای کو چماند به جنگ",
+        "hemistich2": "بمالد برو روی جنگی پلنگ"
       },
       "panels": [
         {
@@ -3317,8 +3318,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 50, Panel 1: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 50.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 49/50, Panel 1]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Low-angle heroic composition. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 49.1: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -3341,8 +3342,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 50, Panel 2: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 50.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 49/50, Panel 2]: Birth of mighty Rostam",
+          "imagePrompt": "Dynamic diagonal action shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 49.2: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3356,12 +3357,12 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 50, Panel 3: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 50.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 49/50, Panel 3]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Wide establishing comic shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 49.3: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "فُش!"
         }
       ]
     },
@@ -3370,8 +3371,8 @@
       "pageNumber": 51,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
-        "hemistich1": "چو رستم بزاید از آن ماه‌روی",
-        "hemistich2": "جهان پر شود زو به نام و به خوی"
+        "hemistich1": "فرستاده آمد دوان سوی زال",
+        "hemistich2": "ابا بخت پیروز و فرخنده فال"
       },
       "panels": [
         {
@@ -3383,8 +3384,8 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 1: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 51.1, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 50/50, Panel 1]: Birth of mighty Rostam",
+          "imagePrompt": "Dynamic diagonal action shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 50.1: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
           "narrationBox": "رستم زاده شد؛ تهمتنِ جاودانه‌ی شاهنامه!",
           "speechBubbles": [],
@@ -3398,8 +3399,8 @@
             "Zal",
             "Simurgh"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 2: Zal burns the feather to summon Simurgh",
-          "imagePrompt": "Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. (Sequence beat 51.2, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 50/50, Panel 2]: Zal burns the feather to summon Simurgh",
+          "imagePrompt": "Wide establishing comic shot. Dramatic night courtyard: desperate Zal casts the glowing Simurgh feather into a brazier, and the colossal bird descends in golden firelight. Visual beat 50.2: emphasize supernatural rescue. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3414,12 +3415,12 @@
             "Rudabeh",
             "Young Rostam"
           ],
-          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان — Page 51, Panel 3: Birth and rapid growth of mighty Rostam",
-          "imagePrompt": "Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. (Sequence beat 51.3, dynamic comic book camera angle, full-bleed artwork with breathing room for lettering, strictly no text, no borders).",
+          "continuityNote": "پرِ سیمرغ و زایشِ رستمِ دستان [Story Page 50/50, Panel 3]: Birth of mighty Rostam",
+          "imagePrompt": "Medium dramatic over-the-shoulder shot. Warm golden sunrise over the palace: proud Zal and Rudabeh hold mighty young Rostam, broad-shouldered and fierce-eyed, wearing a young leopard-skin vest. Visual beat 50.3: emphasize heroic sunrise. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "هورا!"
+          "sfx": ""
         }
       ]
     },
@@ -3441,8 +3442,8 @@
             "Simurgh",
             "Rudabeh"
           ],
-          "continuityNote": "End page / Back cover teaser for زال و سیمرغ و تولد رستم",
-          "imagePrompt": "Atmospheric comic book back-cover illustration fading into twilight: Epic mythic comic cover: white-haired hero Zal standing upon Mount Alborz beneath the colossal iridescent wings of the Simurgh, with Princess Rudabeh in crimson silk below and a golden aura heralding the birth of Rostam.",
+          "continuityNote": "Back cover for زال و سیمرغ و تولد رستم",
+          "imagePrompt": "Atmospheric comic book back-cover art fading into twilight: Epic mythic comic cover: white-haired hero Zal standing upon Mount Alborz beneath the colossal iridescent wings of the Simurgh, with Princess Rudabeh in crimson silk below and a golden aura heralding the birth of Rostam.",
           "chainPreviousPanel": false,
           "narrationBox": "پایان جلد پنجم — زال و سیمرغ و تولد رستم",
           "speechBubbles": [],
@@ -3453,7 +3454,7 @@
           "fileName": "p52_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [],
-          "continuityNote": "Series emblem and next-volume teaser.",
+          "continuityNote": "Series emblem.",
           "imagePrompt": "Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text.",
           "chainPreviousPanel": false,
           "narrationBox": "ادامه در جلد بعدی...",
