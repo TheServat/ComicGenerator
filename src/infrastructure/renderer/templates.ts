@@ -1,0 +1,166 @@
+import { ComicPage, ComicPanel, ProjectConfig } from "../../domain/comic/types";
+
+function renderPanelHtml(
+  pageNumber: number,
+  panel: ComicPanel,
+  panelExistsFn: (fileName: string) => boolean,
+  isCover = false,
+): string {
+  const exists = panelExistsFn(panel.fileName);
+  const mediaHtml = exists
+    ? `<img src="./panels/${panel.fileName}" alt="${panel.fileName}" class="panel-img" draggable="false" />`
+    : `<div class="panel-placeholder">
+         <span>Waiting for panel image:</span>
+         <code>output/panels/${panel.fileName}</code>
+         <small>Ratio: ${panel.aspectRatio}</small>
+       </div>`;
+
+  if (isCover) {
+    return `<div class="panel-media-wrap">${mediaHtml}</div>`;
+  }
+
+  const panelId = `p${pageNumber}_${panel.panelIndex}`;
+
+  const addBar = `<div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('${panelId}', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('${panelId}', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('${panelId}', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('${panelId}')" title="زوم تصویر پنل">🔍</button>
+  </div>`;
+
+  const narrationHtml = panel.narrationBox?.trim()
+    ? `<div class="draggable narration-box" data-id="p${pageNumber}_n${panel.panelIndex}">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">${panel.narrationBox}</div>
+       </div>`
+    : "";
+
+  const bubblesHtml = (panel.speechBubbles || [])
+    .map((b, idx) => {
+      const id = `p${pageNumber}_b${panel.panelIndex}_${idx}`;
+      const tailClass = b.tailDirection === "left" ? "tail-left" : "tail-right";
+      return `
+      <div class="draggable bubble bubble-${b.type} pos-${b.position} ${tailClass}" data-id="${id}">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">${b.text}</div>
+      </div>`;
+    })
+    .join("\n");
+
+  const sfxHtml = panel.sfx?.trim()
+    ? `<div class="draggable sfx-text" data-id="p${pageNumber}_sfx${panel.panelIndex}">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">${panel.sfx}</div>
+       </div>`
+    : "";
+
+  return `<div class="panel-media-wrap">${mediaHtml}</div>${addBar}${narrationHtml}${bubblesHtml}${sfxHtml}`;
+}
+
+function renderSlot(
+  className: string,
+  pageNumber: number,
+  panel: ComicPanel | undefined,
+  panelExistsFn: (fileName: string) => boolean,
+): string {
+  if (!panel) return `<div class="panel-slot ${className}"></div>`;
+  const panelId = `p${pageNumber}_${panel.panelIndex}`;
+  return `<div class="panel-slot ${className}" data-panel-id="${panelId}">${renderPanelHtml(pageNumber, panel, panelExistsFn)}</div>`;
+}
+
+export function renderPageHtml(
+  page: ComicPage,
+  volumeTitle: string,
+  config: ProjectConfig,
+  panelExistsFn: (fileName: string) => boolean,
+): string {
+  const p = page.panels;
+
+  if (page.layoutType === "splash_cover" && p[0]) {
+    return `
+    <section class="comic-page cover-page">
+      <div class="cover-art">
+        ${renderPanelHtml(page.pageNumber, p[0], panelExistsFn, true)}
+      </div>
+      <div class="draggable cover-corner-box" data-id="cover_corner">
+        <div class="pub">${config.publisherBadge}</div>
+        <div class="issue">${config.issueBadge}</div>
+        <div class="price">${config.priceTag}</div>
+      </div>
+      <div class="draggable cover-masthead" data-id="cover_masthead">
+        <span class="issue-badge">${config.issueBadge}</span>
+        <h1 class="series-title editable" contenteditable="false">${config.seriesTitle}</h1>
+        <div class="volume-subtitle editable" contenteditable="false">${volumeTitle}</div>
+      </div>
+      <div class="draggable cover-poem-ribbon" data-id="p${page.pageNumber}_poem">
+        <span class="editable" contenteditable="false">${page.shahnamehPoem.hemistich1} ❖ ${page.shahnamehPoem.hemistich2}</span>
+      </div>
+    </section>`;
+  }
+
+  let bodyHtml = "";
+  switch (page.layoutType) {
+    case "bleed_merge":
+      bodyHtml = `<div class="layout-bleed-merge">
+        ${renderSlot("bleed-top", page.pageNumber, p[0], panelExistsFn)}
+        ${renderSlot("bleed-bottom", page.pageNumber, p[1], panelExistsFn)}
+      </div>`;
+      break;
+    case "cinematic_inset":
+      bodyHtml = `<div class="layout-cinematic-inset">
+        ${renderSlot("inset-bg", page.pageNumber, p[0], panelExistsFn)}
+        ${renderSlot("inset-overlay", page.pageNumber, p[1], panelExistsFn)}
+        ${renderSlot("inset-bottom", page.pageNumber, p[2], panelExistsFn)}
+      </div>`;
+      break;
+    case "diagonal_action":
+      bodyHtml = `<div class="layout-diagonal">
+        ${renderSlot("diag-1", page.pageNumber, p[0], panelExistsFn)}
+        ${renderSlot("diag-2", page.pageNumber, p[1], panelExistsFn)}
+        ${renderSlot("diag-3", page.pageNumber, p[2], panelExistsFn)}
+      </div>`;
+      break;
+    case "grid_quad":
+      bodyHtml = `<div class="layout-grid-quad">
+        ${renderSlot("quad-cell", page.pageNumber, p[0], panelExistsFn)}
+        ${renderSlot("quad-cell", page.pageNumber, p[1], panelExistsFn)}
+        ${renderSlot("quad-cell", page.pageNumber, p[2], panelExistsFn)}
+        ${renderSlot("quad-cell", page.pageNumber, p[3], panelExistsFn)}
+      </div>`;
+      break;
+    case "manga_five":
+      bodyHtml = `<div class="layout-manga-five">
+        ${renderSlot("manga-banner", page.pageNumber, p[0], panelExistsFn)}
+        ${renderSlot("manga-cell", page.pageNumber, p[1], panelExistsFn)}
+        ${renderSlot("manga-cell", page.pageNumber, p[2], panelExistsFn)}
+        ${renderSlot("manga-cell", page.pageNumber, p[3], panelExistsFn)}
+        ${renderSlot("manga-cell", page.pageNumber, p[4], panelExistsFn)}
+      </div>`;
+      break;
+    default:
+      bodyHtml = `<div class="layout-asymmetric">
+        ${renderSlot("asym-tall", page.pageNumber, p[0], panelExistsFn)}
+        ${renderSlot("asym-top", page.pageNumber, p[1], panelExistsFn)}
+        ${renderSlot("asym-bottom", page.pageNumber, p[2], panelExistsFn)}
+      </div>`;
+      break;
+  }
+
+  return `
+  <section class="comic-page">
+    <main class="comic-canvas">
+      ${bodyHtml}
+      <div class="draggable poem-scroll" data-id="p${page.pageNumber}_poem">
+        <div class="editable" contenteditable="false">${page.shahnamehPoem.hemistich1} <span class="sep">❖</span> ${page.shahnamehPoem.hemistich2}</div>
+      </div>
+      <span class="page-badge">${page.pageNumber}</span>
+    </main>
+  </section>`;
+}

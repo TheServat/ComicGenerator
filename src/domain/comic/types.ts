@@ -1,0 +1,162 @@
+export type AspectRatio = "3:4" | "16:9" | "4:3" | "1:1" | "9:16";
+
+export type LayoutType =
+  | "splash_cover"
+  | "bleed_merge"
+  | "cinematic_inset"
+  | "diagonal_action"
+  | "asymmetric_story"
+  | "grid_quad"
+  | "manga_five";
+
+export type BubbleType = "speech" | "shout" | "thought" | "whisper";
+
+export type BubblePosition =
+  | "top-right"
+  | "top-left"
+  | "bottom-right"
+  | "bottom-left";
+
+export type TailDirection = "left" | "right";
+
+export interface QARules {
+  forbidText: boolean;
+  forbidBorders: boolean;
+  strictCharacterMatch: boolean;
+  maxAutoRetries: number;
+}
+
+export interface ProjectConfig {
+  seriesTitle: string;
+  issueBadge: string;
+  publisherBadge: string;
+  priceTag: string;
+  masterStyle: string;
+  negativePrompt: string;
+  qaRules: QARules;
+  outputHtmlName: string;
+}
+
+export interface RawPromptFile {
+  fileName: string;
+  order: number;
+  content: string;
+}
+
+export interface CharacterProfile {
+  id?: string;
+  name: string;
+  visualDescription: string;
+  flowIngredientPrompt: string;
+}
+
+export interface SpeechBubble {
+  speaker: string;
+  text: string;
+  type: BubbleType;
+  position: BubblePosition;
+  tailDirection: TailDirection;
+}
+
+export interface ComicPanel {
+  panelIndex: number;
+  fileName: string;
+  aspectRatio: AspectRatio;
+  charactersToTag: string[];
+  continuityNote: string;
+  imagePrompt: string;
+  chainPreviousPanel?: boolean;
+  narrationBox?: string;
+  speechBubbles: SpeechBubble[];
+  sfx?: string;
+}
+
+export interface PoemCouplet {
+  hemistich1: string;
+  hemistich2: string;
+}
+
+export interface ComicPage {
+  sourceFile: string;
+  pageNumber: number;
+  layoutType: LayoutType;
+  shahnamehPoem: PoemCouplet;
+  panels: ComicPanel[];
+}
+
+export interface MasterPlan {
+  volumeTitle: string;
+  storyGapsFixed: string[];
+  characterBible: CharacterProfile[];
+  pages: ComicPage[];
+}
+
+export interface FlowBundleCharacter {
+  id: string;
+  name: string;
+  description: string;
+  referencePrompt: string;
+}
+
+export interface FlowBundlePanel {
+  id: string;
+  pageNumber: number;
+  layoutType: LayoutType;
+  panelIndex: number;
+  fileName: string;
+  aspectRatio: AspectRatio;
+  charactersToUse: string[];
+  continuityNote: string;
+  prompt: string;
+  chainPreviousPanel: boolean;
+}
+
+export interface FlowBundle {
+  projectTitle: string;
+  artDirection: {
+    masterStyle: string;
+    negativePrompt: string;
+  };
+  qaRules: QARules;
+  characters: FlowBundleCharacter[];
+  panels: FlowBundlePanel[];
+}
+
+export interface ProjectStatus {
+  bookSlug: string;
+  volumeSlug: string;
+  promptFiles: RawPromptFile[];
+  hasMasterPlan: boolean;
+  hasFlowBundle: boolean;
+  hasHtmlBook: boolean;
+  totalPages: number;
+  totalPanels: number;
+  totalCharacters: number;
+  generatedPanels: string[];
+  missingPanels: string[];
+  generatedCharacters: string[];
+  missingCharacters: string[];
+}
+
+export interface BookMetadata {
+  slug: string;
+  seriesTitle: string;
+  publisherBadge: string;
+  priceTag: string;
+  masterStyle: string;
+  negativePrompt: string;
+  qaRules: QARules;
+}
+
+export interface VolumeMetadata {
+  slug: string;
+  issueBadge: string;
+  volumeTitle: string;
+  outputHtmlName: string;
+}
+
+export interface BookSummary {
+  book: BookMetadata;
+  volumes: VolumeMetadata[];
+}
+

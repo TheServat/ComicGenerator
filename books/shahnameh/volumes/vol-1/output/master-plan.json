@@ -1,0 +1,292 @@
+{
+  "volumeTitle": "آغاز پادشاهی: کیومرث و سیامک",
+  "storyGapsFixed": [
+    "Bridged Keyumars's iconic mountain silhouette on the Page 1 cover directly to his stone-cave court on Page 2 by maintaining identical leopard-skin robes, gold-and-leaf crown, and loyal wild beasts.",
+    "Connected Prince Siamak's peaceful mountain vigil with the subterranean emergence of Ahriman's envy on Page 3, establishing the exact bronze-tipped spear and unarmored leopard-pelt look carried into Page 4.",
+    "Expanded the Page 4 battle into a three-beat escalation showing the combined charge of humans and beasts before isolating the climactic duel between Siamak and the Black Demon."
+  ],
+  "characterBible": [
+    {
+      "name": "Keyumars",
+      "visualDescription": "Primordial first king of Persia, imposing wise elder with a long flowing white beard, weathered noble face, wearing royal leopard-skin robes, a crown woven of gold and fresh green leaves, carrying a gnarled wooden staff.",
+      "flowIngredientPrompt": "Gritty modern epic comic book character reference sheet of Keyumars, primordial elderly Persian king, front portrait and full-body standing pose on a neutral plain parchment background, long flowing white beard, noble commanding posture, wearing royal leopard-skin robes and a crown of beaten gold and green leaves, holding a gnarled wooden staff, crisp ink outlines, rich cinematic colors, ancient Persian aesthetic, no text.",
+      "id": "char_1"
+    },
+    {
+      "name": "Siamak",
+      "visualDescription": "Noble young Persian prince, athletic and handsome, long dark hair, short dark beard, wearing warrior-style leopard pelts without metal armor, wielding a bronze-tipped wooden spear.",
+      "flowIngredientPrompt": "Gritty modern epic comic book character reference sheet of Prince Siamak, athletic young Persian warrior, front portrait and full-body standing pose on a neutral plain parchment background, long dark hair, short dark beard, intense noble gaze, wearing rugged warrior-style leopard pelts without armor, holding a bronze-tipped spear, crisp ink outlines, rich cinematic colors, no text.",
+      "id": "char_2"
+    },
+    {
+      "name": "Ahriman",
+      "visualDescription": "Monstrous primordial spirit of darkness and envy, towering shadowy form wreathed in black smoke and hellish embers, jagged obsidian features and glowing crimson eyes.",
+      "flowIngredientPrompt": "Gritty modern epic comic book character reference sheet of Ahriman, primordial demonic entity of darkness, front portrait and full-body standing pose on a neutral plain dark-gray background, towering shadowy humanoid silhouette, jagged obsidian horns and skin, glowing crimson eyes, swirling black smoke and fiery embers, crisp ink outlines, dramatic dark lighting, no text.",
+      "id": "char_3"
+    },
+    {
+      "name": "Black Demon",
+      "visualDescription": "Ahriman's terrifying horned son (Div-e Siah), massive muscular obsidian-skinned monster with huge curved horns, razor-sharp dark claws, and burning yellow-red eyes.",
+      "flowIngredientPrompt": "Gritty modern epic comic book character reference sheet of the Black Demon Div-e Siah, towering hulking horned monster, front portrait and full-body standing pose on a neutral plain gray background, massive muscular dark-ash body, thick curved black horns, huge jagged dark claws, feral glowing red eyes, crisp ink outlines, rich cinematic dark colors, no text.",
+      "id": "char_4"
+    }
+  ],
+  "pages": [
+    {
+      "sourceFile": "01-cover.md",
+      "pageNumber": 1,
+      "layoutType": "splash_cover",
+      "shahnamehPoem": {
+        "hemistich1": "کیومرث شد بر جهان کدخدای",
+        "hemistich2": "نخستین به کوه اندرون ساخت جای"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p01_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Keyumars"
+          ],
+          "continuityNote": "Establishes Keyumars's crown of gold and green leaves, leopard-skin robes, Alborz mountain setting, and loyal wild beasts.",
+          "imagePrompt": "Gritty modern epic comic book cover splash art, full-bleed illustration with breathing room in upper sky area. Center hero shot of King Keyumars standing majestically on a jagged peak of the snow-capped Alborz mountains at sunset, an imposing elder with a long white beard wearing royal leopard-skin robes and a crown of gold and green leaves. Behind him, a glowing golden sun breaks through dramatic swirling clouds with the mythic silhouette of the Simurgh soaring in the distance. In the rocky foreground below him, early humans in animal pelts stand alongside a loyal lion and leopard looking up in reverence. Crisp ink outlines, rich golden-hour cinematic lighting, natural textures, strictly no text, no borders, no speech bubbles.",
+          "speechBubbles": [],
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-keyumars-throne.md",
+      "pageNumber": 2,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "سر تخت و بختش برآمد ز کوه",
+        "hemistich2": "پلنگینه پوشید خود با گروه"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p02_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "Keyumars"
+          ],
+          "continuityNote": "Keyumars wears the exact same leopard-skin robe and leaf-and-gold crown from Page 1, now seated outside a cave in morning sunlight.",
+          "imagePrompt": "Gritty modern epic comic book panel art, tall vertical framing with open sky space in top-left corner for lettering. Outside a massive natural stone cave high in the Alborz mountains bathed in warm golden morning sunlight, King Keyumars sits serenely on a carved natural stone throne, wearing his leopard-skin robe and gold-and-green-leaf crown, holding a gnarled wooden staff. Crisp ink outlines, natural rock and fur textures, dramatic morning rays, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [
+            {
+              "speaker": "کیومرث",
+              "text": "آیینِ زیستن را از کوه و نور بیاموزید.",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
+          "chainPreviousPanel": false,
+          "narrationBox": "در سپیده‌دمِ جهان، کیومرث بر کوه البرز تخت نهاد.",
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p02_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [],
+          "continuityNote": "Matches the golden morning sunlight and mountain cave ledge of Panel 1.",
+          "imagePrompt": "Gritty modern epic comic book panel art, medium shot with clear background space at top-left corner. Primitive early humans dressed in rugged leopard and deer pelts sit attentively on boulders outside the mountain stone cave in golden morning sunlight, leaning forward in awe and reverence as they listen to their king off-frame. Crisp ink outlines, rich warm cinematic colors, detailed natural fur and stone textures, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [
+            {
+              "speaker": "مرد کوهستان",
+              "text": "سخنانت جانِ ما را روشن می‌کند، ای شاه!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p02_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Keyumars"
+          ],
+          "continuityNote": "Shows Keyumars's lower robes and staff base beside the tamed beasts in the same morning lighting.",
+          "imagePrompt": "Gritty modern epic comic book panel art, low-angle shot at the base of the carved stone throne in warm morning light, leaving top corner clear for caption. A powerful striped tiger, a spotted leopard, and a graceful wild deer rest calmly side by side at the feet of Keyumars, whose leopard-skin hem and wooden staff rest nearby. Peaceful mythic aura, crisp ink outlines, richly textured fur and sunlit stone, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [],
+          "chainPreviousPanel": true,
+          "narrationBox": "حتی ددانِ وحشی، رامِ شکوه و فرّ او بودند.",
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-siamak-and-ahriman.md",
+      "pageNumber": 3,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "به گیتی نبودش کسی دشمنا",
+        "hemistich2": "مگر بدکنش ریمن اهرمنا"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p03_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Siamak"
+          ],
+          "continuityNote": "Introduces Prince Siamak in warrior leopard pelts with a bronze-tipped spear in bright mountain daylight above gathering abyssal shadows.",
+          "imagePrompt": "Gritty modern epic comic book panel art, vertical dramatic framing with open sky in top corners. Prince Siamak, athletic handsome young Persian warrior with long dark hair and short dark beard, wearing warrior-style leopard pelts and holding a bronze-tipped spear, stands proudly on a sunlit Alborz mountain ridge overlooking the valleys below, while dark ominous clouds gather far beneath the cliffs. Crisp ink outlines, rich cinematic contrast between bright sunlight and creeping shadow, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [
+            {
+              "speaker": "سیامک",
+              "text": "تا من زنده‌ام، سایه‌ای بر این کوه نمی‌افتد!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
+          "chainPreviousPanel": false,
+          "narrationBox": "سیامک، فرزندِ برومندِ شاه، نگهبانِ کوه و آرامش بود.",
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p03_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Ahriman"
+          ],
+          "continuityNote": "Transitions from the dark shadows beneath the mountains into Ahriman's fiery subterranean abyss.",
+          "imagePrompt": "Gritty modern epic comic book close-up square panel art, slight dark space in top-left corner. Deep inside a fiery jagged dark abyss, the monstrous shadowy face of Ahriman emerges from swirling black smoke and glowing embers, his blazing crimson eyes narrowed with pure envy and malice. Crisp ink outlines, intense dark-red and obsidian cinematic lighting, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [
+            {
+              "speaker": "اهریمن",
+              "text": "این شکوه و شادیِ بشر... تابِ دیدنش را ندارم!",
+              "type": "thought",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "sfx": "غُرّش!"
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p03_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Ahriman",
+            "Black Demon"
+          ],
+          "continuityNote": "Continues inside Ahriman's fiery subterranean cavern, introducing the horned Black Demon and his dark army.",
+          "imagePrompt": "Gritty modern epic comic book widescreen panel art with breathing room near top corners. In a vast jagged fiery subterranean abyss, the looming dark shadow of Ahriman raises clawed hands, summoning his towering muscular horned Black Demon son and a snarling legion of grotesque shadowy creatures surging forward out of smoke and magma light. Crisp ink outlines, dramatic crimson and charcoal cinematic lighting, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [
+            {
+              "speaker": "اهریمن",
+              "text": "برخیز پسرم! تاج و جانِ سیامک را بر باد ده!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            },
+            {
+              "speaker": "دیو سیاه",
+              "text": "فرمان از توست پدر، زمین را سیاه خواهم کرد!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "sfx": "هیاهو!"
+        }
+      ]
+    },
+    {
+      "sourceFile": "04-battle-of-siamak.md",
+      "pageNumber": 4,
+      "layoutType": "diagonal_action",
+      "shahnamehPoem": {
+        "hemistich1": "یکی بچه بودش چو گرگ سترگ",
+        "hemistich2": "دلاور شده با سپاه بزرگ"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p04_1.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Siamak"
+          ],
+          "continuityNote": "Siamak wears his exact warrior leopard pelts without armor and carries the bronze-tipped spear from Page 3.",
+          "imagePrompt": "Gritty modern epic comic book widescreen action panel art, slanted dynamic perspective with sky space at top corners. In a dark, stormy, rocky valley at the foot of the Alborz mountains lit by lightning and drifting ash, Prince Siamak in unarmored leopard-skin garments leads warriors in animal pelts alongside fierce roaring lions and leopards charging headlong against a surging horde of grotesque shadowy demons. Crisp ink outlines, dramatic dark-red and stormy-blue lighting, flying dust, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [
+            {
+              "speaker": "سیامک",
+              "text": "به پیش ای دلیران! کوهستان پشتِ ماست!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
+          "chainPreviousPanel": false,
+          "narrationBox": "دره به لرزه افتاد؛ انسان و دد، همدوش علیه تاریکی تاختند.",
+          "sfx": "رَعد!"
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p04_2.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Siamak",
+            "Black Demon"
+          ],
+          "continuityNote": "Same stormy valley, dark-red and stormy-blue lighting, Siamak unarmored in leopard pelts.",
+          "imagePrompt": "Gritty modern epic comic book widescreen action panel art, intense mid-air dynamic angle with space in top-right corner. Amid flying sparks and ash in the stormy rocky valley, Prince Siamak wearing only leopard-skin garments without armor leaps fiercely forward thrusting his bronze-tipped spear straight toward the towering, muscular, horned Black Demon who swings massive obsidian claws downward. Crisp ink outlines, high-energy motion lines, stormy-blue and crimson lighting, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [
+            {
+              "speaker": "دیو سیاه",
+              "text": "آدمیزادِ بی‌زره! مرگت به دستِ من است!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "sfx": "چاک!"
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p04_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Siamak",
+            "Black Demon"
+          ],
+          "continuityNote": "Direct visual continuation of the spear-versus-claws clash in the same lightning-lit storm.",
+          "imagePrompt": "Gritty modern epic comic book widescreen climax panel art, dramatic close-up clash with open space at bottom-left corner. Siamak's bronze-tipped spear collides against the towering Black Demon's massive dark claws in an explosive burst of fiery sparks, shattered stone, and swirling dust; Siamak's face is fierce and resolute beneath lightning flashes as the horned monster looms over him. Crisp ink outlines, dramatic dark-red and stormy-blue cinematic lighting, strictly no text, no speech bubbles, no borders.",
+          "speechBubbles": [
+            {
+              "speaker": "سیامک",
+              "text": "نورِ ایران‌زمین هرگز خاموش نخواهد شد!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "sfx": "غُرّش!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Page 3: Prince Siamak and the Envy of Ahriman
+- Split-atmosphere composition (bright mountain foreground transitioning into a dark subterranean shadow in the background).
+- Foreground: Prince Siamak, Keyumars's noble young son—athletic, handsome, long dark hair, short dark beard, wearing warrior-style leopard pelts and holding a bronze-tipped spear, standing proudly on a mountain ridge.
+- Background/Shadow: Deep within a fiery, jagged dark abyss below the mountains, the monstrous shadow of Ahriman with glowing red eyes watches Siamak with pure envy, summoning his terrifying horned Black Demon son (Div) to lead an army of dark creatures.

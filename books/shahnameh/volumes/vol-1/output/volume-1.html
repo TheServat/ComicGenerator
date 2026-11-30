@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>شاهنامه - آغاز پادشاهی: کیومرث و سیامک</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Lalezar&family=Vazirmatn:wght@500;700;900&display=swap" rel="stylesheet">
+  <style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #111318;
+  color: #e5e7eb;
+  font-family: 'Vazirmatn', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 68px 16px 48px;
+}
+
+/* Top Studio Toolbar */
+.studio-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 9999;
+  background: rgba(15, 17, 23, 0.96);
+  border-bottom: 1px solid #2a303c;
+  padding: 8px 18px;
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+  backdrop-filter: blur(10px);
+  font-size: 12.5px;
+}
+.studio-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.studio-title { font-weight: 900; color: #fbbf24; font-size: 14px; margin-left: 8px; }
+.btn {
+  background: #2563eb; color: #fff; border: 1px solid rgba(255,255,255,0.1);
+  padding: 6px 11px; border-radius: 6px; font-family: inherit;
+  font-weight: 700; cursor: pointer; font-size: 12px; display: inline-flex; align-items: center; gap: 5px;
+  transition: background 0.15s, transform 0.1s;
+}
+.btn:hover { filter: brightness(1.1); }
+.btn:active { transform: scale(0.97); }
+.btn.secondary { background: #262b36; color: #e5e7eb; }
+.btn.active { background: #d97706; color: #fff; border-color: #fbbf24; }
+.btn.danger { background: #991b1b; }
+.btn.success { background: #059669; }
+.select-input {
+  background: #1f242d; color: #e5e7eb; border: 1px solid #374151;
+  padding: 5px 8px; border-radius: 6px; font-family: inherit; font-size: 12px;
+}
+
+/* Pages Container & View Modes */
+.pages-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+  transform-origin: top center;
+  transition: transform 0.15s ease;
+}
+.pages-stage.mode-spread {
+  display: grid;
+  grid-template-columns: repeat(2, 794px);
+  gap: 24px;
+  justify-content: center;
+}
+.pages-stage.mode-single .comic-page { display: none; }
+.pages-stage.mode-single .comic-page.active-page { display: block; }
+
+/* Single/Spread Navigation Footer */
+.reader-nav {
+  display: none;
+  position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 9998;
+  background: rgba(15, 17, 23, 0.94); border: 1px solid #374151;
+  padding: 8px 16px; border-radius: 999px; gap: 14px; align-items: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+.reader-nav.visible { display: flex; }
+
+/* Comic Page Frame */
+.comic-page {
+  position: relative;
+  width: 794px;
+  height: 1123px;
+  background: #f8f5ec;
+  background-image: radial-gradient(rgba(0,0,0,0.03) 1px, transparent 0);
+  background-size: 12px 12px;
+  padding: 16px;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.85);
+  overflow: hidden;
+  page-break-after: always;
+}
+.cover-page { padding: 0; background: #09090b; }
+.cover-art { width: 100%; height: 100%; position: relative; }
+
+/* Cover Masthead & Comic Issue Corner Box */
+.cover-corner-box {
+  position: absolute; top: 20px; right: 20px; z-index: 25;
+  width: 82px; background: #fef08a; border: 3px solid #111;
+  box-shadow: 4px 4px 0 #111; text-align: center; color: #111;
+  padding: 6px 4px;
+}
+.cover-corner-box .pub { font-size: 10px; font-weight: 900; border-bottom: 2px solid #111; padding-bottom: 3px; }
+.cover-corner-box .issue { font-size: 15px; font-weight: 900; color: #b91c1c; padding: 4px 0; }
+.cover-corner-box .price { font-size: 9.5px; font-weight: 700; border-top: 2px solid #111; padding-top: 3px; }
+
+.cover-masthead {
+  position: absolute; top: 24px; left: 50%; transform: translateX(-50%);
+  text-align: center; z-index: 20; width: 78%;
+}
+.issue-badge {
+  display: inline-block; background: #b91c1c; color: #fef08a;
+  border: 3px solid #111; padding: 3px 16px; font-weight: 900; font-size: 14px;
+  box-shadow: 3px 3px 0 #111; margin-bottom: 4px;
+}
+.series-title {
+  font-family: 'Lalezar', cursive; font-size: 98px; line-height: 0.92;
+  color: #fbbf24;
+  -webkit-text-stroke: 3px #1a0f08;
+  text-shadow: 0 6px 0 #1a0f08, 0 12px 26px rgba(0,0,0,0.88);
+}
+.volume-subtitle {
+  display: inline-block; margin-top: 6px;
+  background: rgba(20, 12, 8, 0.9); color: #f8e4a8;
+  border: 2px solid #d4af37; padding: 6px 22px; font-weight: 700; font-size: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.75);
+}
+.cover-poem-ribbon {
+  position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%);
+  background: linear-gradient(135deg, rgba(28, 16, 8, 0.95), rgba(54, 30, 14, 0.95));
+  border: 2px solid #d4af37; color: #fde68a; padding: 10px 26px;
+  font-family: 'Amiri', serif; font-size: 21px; white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.85); z-index: 20;
+}
+
+/* Inner Comic Canvas & Panels */
+.comic-canvas { position: relative; width: 100%; height: 100%; }
+.panel-slot { position: relative; overflow: visible; background: #18181b; }
+.panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; }
+.panel-img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  user-select: none; -webkit-user-drag: none;
+  transition: transform 0.1s ease;
+}
+.panel-placeholder {
+  width: 100%; height: 100%; background: #1e222b; color: #9ca3af;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 6px; font-family: monospace; font-size: 13px; text-align: center; padding: 12px;
+}
+.panel-placeholder code { color: #fbbf24; }
+
+/* Panel Quick-Add Toolbar (Editor Mode Only) */
+.panel-add-bar {
+  display: none;
+  position: absolute; top: 8px; left: 8px; z-index: 45;
+  background: rgba(15, 17, 23, 0.88); border: 1px solid #374151;
+  border-radius: 6px; padding: 3px 6px; gap: 4px;
+}
+body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
+.mini-add-btn {
+  background: #2563eb; color: #fff; border: none; border-radius: 4px;
+  padding: 2px 7px; font-size: 11px; font-family: inherit; font-weight: 700; cursor: pointer;
+}
+.mini-add-btn.nar { background: #d97706; }
+.mini-add-btn.sfx { background: #dc2626; }
+.mini-add-btn.cam { background: #4b5563; }
+
+/* Layouts (RTL-aware) */
+.layout-bleed-merge { position: relative; width: 100%; height: 100%; border: 4px solid #111; overflow: hidden; }
+.bleed-top { position: absolute; top: 0; left: 0; right: 0; height: 57%; z-index: 2; }
+.bleed-top .panel-media-wrap { -webkit-mask-image: linear-gradient(to bottom, black 74%, transparent 100%); mask-image: linear-gradient(to bottom, black 74%, transparent 100%); }
+.bleed-bottom { position: absolute; bottom: 0; left: 0; right: 0; height: 57%; z-index: 1; }
+
+.layout-cinematic-inset { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 67% 31%; gap: 2%; }
+.inset-bg, .inset-bottom { border: 4px solid #111; }
+.inset-overlay {
+  position: absolute; top: 43%; left: 26px; width: 240px; height: 240px;
+  border: 5px solid #111; outline: 4px solid #f8f5ec;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.8); z-index: 15; transform: rotate(-2deg);
+}
+
+.layout-diagonal { position: relative; width: 100%; height: 100%; background: #111; border: 4px solid #111; }
+.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 39%; z-index: 3; }
+.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 80%, 0 98%); }
+.diag-2 { position: absolute; top: 31%; left: 0; right: 0; height: 40%; z-index: 2; }
+.diag-2 .panel-media-wrap { clip-path: polygon(0 18%, 100% 0, 100% 98%, 0 80%); }
+.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 39%; z-index: 1; }
+.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 18%, 100% 100%, 0 100%); }
+
+.layout-asymmetric { width: 100%; height: 100%; display: grid; grid-template-columns: 44% 54%; grid-template-rows: 49% 49%; gap: 2%; }
+.asym-tall { grid-row: 1 / 3; border: 4px solid #111; }
+.asym-top, .asym-bottom { border: 4px solid #111; }
+
+.layout-grid-quad { width: 100%; height: 100%; display: grid; grid-template-columns: 49% 49%; grid-template-rows: 49% 49%; gap: 2%; }
+.quad-cell { border: 4px solid #111; }
+
+.layout-manga-five { width: 100%; height: 100%; display: grid; grid-template-columns: 49% 49%; grid-template-rows: 30% 34% 32%; gap: 2%; }
+.manga-banner { grid-column: 1 / 3; border: 4px solid #111; }
+.manga-cell { border: 4px solid #111; }
+
+/* Draggable Elements */
+.draggable { user-select: none; z-index: 30; }
+body.editor-mode .draggable { cursor: grab; }
+body.editor-mode .draggable:active { cursor: grabbing; }
+body.editor-mode .draggable:hover { outline: 2px dashed rgba(59, 130, 246, 0.85); outline-offset: 2px; }
+body.editor-mode .draggable.selected { outline: 2px solid #fbbf24; outline-offset: 3px; }
+.editable:focus { outline: none; cursor: text; user-select: text; }
+
+/* Narration Box */
+.narration-box {
+  position: absolute; top: 12px; right: 12px; max-width: 260px;
+  background: linear-gradient(180deg, #fef9c3 0%, #fde68a 100%);
+  border: 3px solid #111;
+  box-shadow: 4px 4px 0 #111; padding: 7px 12px;
+  font-size: 13px; line-height: 1.65; font-weight: 700; color: #111;
+}
+
+/* Authentic Comic Speech Bubbles with Dual-Layer Tails */
+.bubble {
+  position: absolute; max-width: 230px; min-width: 105px;
+  background: #ffffff; color: #111; border: 3px solid #111;
+  border-radius: 50% 48% 52% 46% / 44% 50% 48% 52%;
+  padding: 11px 16px; text-align: center;
+  font-size: 13px; line-height: 1.55; font-weight: 700;
+  box-shadow: 3px 4px 0 rgba(0,0,0,0.85);
+}
+/* Outer black tail */
+.bubble::before {
+  content: ""; position: absolute; bottom: -16px; width: 0; height: 0;
+  border-style: solid; z-index: 1;
+}
+/* Inner white tail */
+.bubble::after {
+  content: ""; position: absolute; bottom: -11px; width: 0; height: 0;
+  border-style: solid; z-index: 2;
+}
+.bubble.tail-right::before {
+  right: 26px; border-width: 16px 0 0 17px; border-color: #111 transparent transparent transparent;
+}
+.bubble.tail-right::after {
+  right: 28px; border-width: 13px 0 0 14px; border-color: #ffffff transparent transparent transparent;
+}
+.bubble.tail-left::before {
+  left: 26px; border-width: 16px 17px 0 0; border-color: #111 transparent transparent transparent;
+}
+.bubble.tail-left::after {
+  left: 28px; border-width: 13px 14px 0 0; border-color: #ffffff transparent transparent transparent;
+}
+
+/* Shout Bubble */
+.bubble-shout {
+  background: #fef08a; border: 3px solid #111; border-radius: 6px;
+  transform: rotate(-2.5deg); font-weight: 900; font-size: 14px;
+  box-shadow: 4px 4px 0 #b91c1c, 6px 6px 0 #111;
+}
+.bubble-shout.tail-right::after { border-color: #fef08a transparent transparent transparent; }
+.bubble-shout.tail-left::after { border-color: #fef08a transparent transparent transparent; }
+
+/* Thought Bubble (Cloud + Trailing Circles) */
+.bubble-thought {
+  border-style: dashed; border-radius: 26px; background: #f8fafc; font-style: italic;
+}
+.bubble-thought::before {
+  bottom: -13px; width: 10px; height: 10px; border-radius: 50%;
+  background: #f8fafc; border: 2px solid #111;
+}
+.bubble-thought::after {
+  bottom: -23px; width: 6px; height: 6px; border-radius: 50%;
+  background: #f8fafc; border: 2px solid #111;
+}
+.bubble-thought.tail-right::before { right: 26px; left: auto; }
+.bubble-thought.tail-right::after { right: 20px; left: auto; }
+.bubble-thought.tail-left::before { left: 26px; right: auto; }
+.bubble-thought.tail-left::after { left: 20px; right: auto; }
+
+/* Whisper Bubble */
+.bubble-whisper {
+  border: 2px dashed #475569; background: #f1f5f9; color: #334155;
+  font-size: 12px; font-weight: 600;
+  box-shadow: 2px 2px 0 rgba(0,0,0,0.4);
+}
+.bubble-whisper.tail-right::after { border-color: #f1f5f9 transparent transparent transparent; }
+.bubble-whisper.tail-left::after { border-color: #f1f5f9 transparent transparent transparent; }
+
+/* Default Bubble Positions */
+.pos-top-right { top: 14px; right: 16px; }
+.pos-top-left { top: 14px; left: 16px; }
+.pos-bottom-right { bottom: 24px; right: 16px; }
+.pos-bottom-left { bottom: 24px; left: 16px; }
+
+/* Bubble Hover Tools */
+.bubble-tools {
+  display: none; position: absolute; top: -26px; left: 50%; transform: translateX(-50%);
+  background: #111; border-radius: 5px; padding: 2px 5px; gap: 3px; z-index: 60;
+  white-space: nowrap;
+}
+body.editor-mode .draggable:hover .bubble-tools,
+body.editor-mode .draggable.selected .bubble-tools { display: flex; }
+.tool-btn {
+  background: #374151; color: #fff; border: none; border-radius: 3px;
+  min-width: 20px; height: 18px; padding: 0 4px; font-size: 11px; cursor: pointer; line-height: 1;
+}
+.tool-btn:hover { background: #4b5563; }
+
+/* Comic SFX */
+.sfx-text {
+  position: absolute; bottom: 28px; left: 26px;
+  font-family: 'Lalezar', cursive; font-size: 46px; line-height: 1;
+  color: #ef4444; -webkit-text-stroke: 2px #111;
+  text-shadow: 4px 4px 0 #fbbf24, 6px 6px 0 #111;
+  transform: rotate(-10deg); letter-spacing: 1px;
+}
+
+/* Floating Shahnameh Poetry Scroll */
+.poem-scroll {
+  position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+  background: linear-gradient(135deg, rgba(28, 17, 9, 0.95), rgba(52, 31, 16, 0.95));
+  border: 2px solid #d4af37; box-shadow: 0 4px 16px rgba(0,0,0,0.75);
+  padding: 6px 20px; color: #fde68a; font-family: 'Amiri', serif;
+  font-size: 18px; white-space: nowrap; z-index: 40;
+}
+.poem-scroll .sep { color: #d4af37; margin: 0 8px; font-size: 13px; }
+
+.page-badge {
+  position: absolute; bottom: 8px; left: 10px; z-index: 40;
+  background: #111; color: #f8f5ec; border: 2px solid #f8f5ec;
+  width: 26px; height: 26px; display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 900;
+}
+
+/* Floating Selected Element Inspector */
+.inspector-bar {
+  display: none; position: fixed; bottom: 18px; right: 18px; z-index: 9999;
+  background: rgba(15, 17, 23, 0.96); border: 1px solid #374151;
+  border-radius: 10px; padding: 10px 14px; gap: 8px; align-items: center;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.7);
+}
+.inspector-bar.visible { display: flex; flex-wrap: wrap; }
+
+@page {
+  size: 794px 1123px;
+  margin: 0;
+}
+@media print {
+  body { background: none; padding: 0; gap: 0; }
+  .studio-bar, .reader-nav, .inspector-bar, .bubble-tools, .panel-add-bar { display: none !important; }
+  .pages-stage { transform: none !important; display: block !important; gap: 0 !important; }
+  .pages-stage.mode-single .comic-page { display: block !important; }
+  .comic-page { box-shadow: none; margin: 0; }
+  .draggable { outline: none !important; }
+}
+</style>
+</head>
+<body class="editor-mode">
+  <header class="studio-bar">
+    <div class="studio-group">
+      <span class="studio-title">📖 شاهنامه</span>
+      <button id="btn-mode-editor" class="btn active" onclick="setMode('editor')">✏️ ویرایشگر</button>
+      <button id="btn-mode-reader" class="btn secondary" onclick="setMode('reader')">👁️ حالت مطالعه</button>
+      <select class="select-input" onchange="setViewLayout(this.value)" title="نحوه نمایش صفحات">
+        <option value="scroll">اسکرول عمودی</option>
+        <option value="single">تک‌صفحه‌ای (ورق‌زدن)</option>
+        <option value="spread">دوصفحه‌ای (کتاب باز)</option>
+      </select>
+      <select class="select-input" onchange="jumpToPage(this.value)" title="پرش به صفحه">
+        <option value="0">صفحه 1</option><option value="1">صفحه 2</option><option value="2">صفحه 3</option><option value="3">صفحه 4</option>
+      </select>
+      <select class="select-input" onchange="setZoom(this.value)" title="بزرگنمایی">
+        <option value="0.75">75%</option>
+        <option value="1" selected>100%</option>
+        <option value="1.25">125%</option>
+      </select>
+    </div>
+    <div class="studio-group">
+      <button class="btn secondary" onclick="undo()" title="Ctrl+Z">↩️</button>
+      <button class="btn secondary" onclick="redo()" title="Ctrl+Y">↪️</button>
+      <button class="btn secondary" onclick="resetLayout()">بازنشانی</button>
+      <button class="btn success" onclick="exportStandaloneHtml()">💾 خروجی HTML نهایی</button>
+      <button class="btn" onclick="window.print()">🖨️ چاپ / PDF</button>
+    </div>
+  </header>
+
+  <main id="pages-stage" class="pages-stage mode-scroll">
+    
+    <section class="comic-page cover-page">
+      <div class="cover-art">
+        <div class="panel-media-wrap"><img src="./panels/p01_1.png" alt="p01_1.png" class="panel-img" draggable="false" /></div>
+      </div>
+      <div class="draggable cover-corner-box" data-id="cover_corner">
+        <div class="pub">نشر اسطوره</div>
+        <div class="issue">جلد اول</div>
+        <div class="price">نسخه کلکسیونی</div>
+      </div>
+      <div class="draggable cover-masthead" data-id="cover_masthead">
+        <span class="issue-badge">جلد اول</span>
+        <h1 class="series-title editable" contenteditable="false">شاهنامه</h1>
+        <div class="volume-subtitle editable" contenteditable="false">آغاز پادشاهی: کیومرث و سیامک</div>
+      </div>
+      <div class="draggable cover-poem-ribbon" data-id="p1_poem">
+        <span class="editable" contenteditable="false">کیومرث شد بر جهان کدخدای ❖ نخستین به کوه اندرون ساخت جای</span>
+      </div>
+    </section>
+
+  <section class="comic-page">
+    <main class="comic-canvas">
+      <div class="layout-asymmetric">
+        <div class="panel-slot asym-tall" data-panel-id="p2_1"><div class="panel-media-wrap"><img src="./panels/p02_1.png" alt="p02_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p2_1', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_1', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p2_1')" title="زوم تصویر پنل">🔍</button>
+  </div><div class="draggable narration-box" data-id="p2_n1">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">در سپیده‌دمِ جهان، کیومرث بر کوه البرز تخت نهاد.</div>
+       </div>
+      <div class="draggable bubble bubble-speech pos-bottom-right tail-left" data-id="p2_b1_0">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">آیینِ زیستن را از کوه و نور بیاموزید.</div>
+      </div></div>
+        <div class="panel-slot asym-top" data-panel-id="p2_2"><div class="panel-media-wrap"><img src="./panels/p02_2.png" alt="p02_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p2_2', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_2', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p2_2')" title="زوم تصویر پنل">🔍</button>
+  </div>
+      <div class="draggable bubble bubble-speech pos-top-left tail-right" data-id="p2_b2_0">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">سخنانت جانِ ما را روشن می‌کند، ای شاه!</div>
+      </div></div>
+        <div class="panel-slot asym-bottom" data-panel-id="p2_3"><div class="panel-media-wrap"><img src="./panels/p02_3.png" alt="p02_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p2_3', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_3', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p2_3')" title="زوم تصویر پنل">🔍</button>
+  </div><div class="draggable narration-box" data-id="p2_n3">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">حتی ددانِ وحشی، رامِ شکوه و فرّ او بودند.</div>
+       </div></div>
+      </div>
+      <div class="draggable poem-scroll" data-id="p2_poem">
+        <div class="editable" contenteditable="false">سر تخت و بختش برآمد ز کوه <span class="sep">❖</span> پلنگینه پوشید خود با گروه</div>
+      </div>
+      <span class="page-badge">2</span>
+    </main>
+  </section>
+
+  <section class="comic-page">
+    <main class="comic-canvas">
+      <div class="layout-cinematic-inset">
+        <div class="panel-slot inset-bg" data-panel-id="p3_1"><div class="panel-media-wrap"><img src="./panels/p03_1.png" alt="p03_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p3_1', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_1', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p3_1')" title="زوم تصویر پنل">🔍</button>
+  </div><div class="draggable narration-box" data-id="p3_n1">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">سیامک، فرزندِ برومندِ شاه، نگهبانِ کوه و آرامش بود.</div>
+       </div>
+      <div class="draggable bubble bubble-speech pos-top-right tail-left" data-id="p3_b1_0">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">تا من زنده‌ام، سایه‌ای بر این کوه نمی‌افتد!</div>
+      </div></div>
+        <div class="panel-slot inset-overlay" data-panel-id="p3_2"><div class="panel-media-wrap"><img src="./panels/p03_2.png" alt="p03_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p3_2', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_2', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p3_2')" title="زوم تصویر پنل">🔍</button>
+  </div>
+      <div class="draggable bubble bubble-thought pos-top-left tail-right" data-id="p3_b2_0">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">این شکوه و شادیِ بشر... تابِ دیدنش را ندارم!</div>
+      </div><div class="draggable sfx-text" data-id="p3_sfx2">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">غُرّش!</div>
+       </div></div>
+        <div class="panel-slot inset-bottom" data-panel-id="p3_3"><div class="panel-media-wrap"><div class="panel-placeholder">
+         <span>Waiting for panel image:</span>
+         <code>output/panels/p03_3.png</code>
+         <small>Ratio: 16:9</small>
+       </div></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p3_3', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_3', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p3_3')" title="زوم تصویر پنل">🔍</button>
+  </div>
+      <div class="draggable bubble bubble-shout pos-top-right tail-left" data-id="p3_b3_0">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">برخیز پسرم! تاج و جانِ سیامک را بر باد ده!</div>
+      </div>
+
+      <div class="draggable bubble bubble-shout pos-bottom-left tail-right" data-id="p3_b3_1">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">فرمان از توست پدر، زمین را سیاه خواهم کرد!</div>
+      </div><div class="draggable sfx-text" data-id="p3_sfx3">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">هیاهو!</div>
+       </div></div>
+      </div>
+      <div class="draggable poem-scroll" data-id="p3_poem">
+        <div class="editable" contenteditable="false">به گیتی نبودش کسی دشمنا <span class="sep">❖</span> مگر بدکنش ریمن اهرمنا</div>
+      </div>
+      <span class="page-badge">3</span>
+    </main>
+  </section>
+
+  <section class="comic-page">
+    <main class="comic-canvas">
+      <div class="layout-diagonal">
+        <div class="panel-slot diag-1" data-panel-id="p4_1"><div class="panel-media-wrap"><img src="./panels/p04_1.png" alt="p04_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p4_1', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p4_1', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p4_1', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p4_1')" title="زوم تصویر پنل">🔍</button>
+  </div><div class="draggable narration-box" data-id="p4_n1">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">دره به لرزه افتاد؛ انسان و دد، همدوش علیه تاریکی تاختند.</div>
+       </div>
+      <div class="draggable bubble bubble-shout pos-top-left tail-right" data-id="p4_b1_0">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">به پیش ای دلیران! کوهستان پشتِ ماست!</div>
+      </div><div class="draggable sfx-text" data-id="p4_sfx1">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">رَعد!</div>
+       </div></div>
+        <div class="panel-slot diag-2" data-panel-id="p4_2"><div class="panel-media-wrap"><img src="./panels/p04_2.png" alt="p04_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p4_2', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p4_2', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p4_2', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p4_2')" title="زوم تصویر پنل">🔍</button>
+  </div>
+      <div class="draggable bubble bubble-shout pos-top-right tail-left" data-id="p4_b2_0">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">آدمیزادِ بی‌زره! مرگت به دستِ من است!</div>
+      </div><div class="draggable sfx-text" data-id="p4_sfx2">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">چاک!</div>
+       </div></div>
+        <div class="panel-slot diag-3" data-panel-id="p4_3"><div class="panel-media-wrap"><img src="./panels/p04_3.png" alt="p04_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
+    <button class="mini-add-btn" type="button" onclick="addToPanel('p4_3', 'bubble')">+ حباب</button>
+    <button class="mini-add-btn nar" type="button" onclick="addToPanel('p4_3', 'narration')">+ راوی</button>
+    <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p4_3', 'sfx')">+ افکت</button>
+    <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p4_3')" title="زوم تصویر پنل">🔍</button>
+  </div>
+      <div class="draggable bubble bubble-shout pos-bottom-left tail-right" data-id="p4_b3_0">
+        <div class="bubble-tools" title="ابزار حباب">
+          <button class="tool-btn flip-btn" type="button" title="چرخش دم">⇄</button>
+          <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+        </div>
+        <div class="editable" contenteditable="false">نورِ ایران‌زمین هرگز خاموش نخواهد شد!</div>
+      </div><div class="draggable sfx-text" data-id="p4_sfx3">
+         <div class="bubble-tools">
+           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
+         </div>
+         <div class="editable" contenteditable="false">غُرّش!</div>
+       </div></div>
+      </div>
+      <div class="draggable poem-scroll" data-id="p4_poem">
+        <div class="editable" contenteditable="false">یکی بچه بودش چو گرگ سترگ <span class="sep">❖</span> دلاور شده با سپاه بزرگ</div>
+      </div>
+      <span class="page-badge">4</span>
+    </main>
+  </section>
+  </main>
+
+  <nav id="reader-nav" class="reader-nav">
+    <button class="btn secondary" onclick="prevPage()">▶ صفحه قبل</button>
+    <span id="page-counter">1 / 4</span>
+    <button class="btn secondary" onclick="nextPage()">صفحه بعد ◀</button>
+  </nav>
+
+  <aside id="inspector-bar" class="inspector-bar">
+    <span style="font-size:12px;color:#fbbf24;font-weight:700;">تنظیمات المان:</span>
+    <select id="insp-bubble-type" class="select-input" onchange="changeSelectedType(this.value)">
+      <option value="speech">💬 گفتار</option>
+      <option value="shout">💥 فریاد</option>
+      <option value="thought">💭 فکر</option>
+      <option value="whisper">🤫 نجوا</option>
+    </select>
+    <button class="btn secondary" onclick="adjustSelected('fontSize', 1)">فونت +</button>
+    <button class="btn secondary" onclick="adjustSelected('fontSize', -1)">فونت -</button>
+    <button class="btn secondary" onclick="adjustSelected('maxWidth', 20)">عرض +</button>
+    <button class="btn secondary" onclick="adjustSelected('maxWidth', -20)">عرض -</button>
+    <button class="btn secondary" onclick="adjustSelected('rotate', -3)">↺</button>
+    <button class="btn secondary" onclick="adjustSelected('rotate', 3)">↻</button>
+    <button class="btn danger" onclick="deleteSelected()">🗑️ حذف</button>
+  </aside>
+
+  <script>
+const STORAGE_KEY = "comic_studio_v2_شاهنامه_آغاز پادشاهی: کیومرث و سیامک";
+let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"elements":{},"added":{},"images":{}}');
+if (!state.elements) state = { elements: state, added: {}, images: {} };
+if (!state.added) state.added = {};
+if (!state.images) state.images = {};
+
+const undoStack = [];
+const redoStack = [];
+let selectedEl = null;
+let currentMode = 'editor';
+let viewLayout = 'scroll';
+let currentPageIdx = 0;
+let zoomLevel = 1;
+
+function pushUndo() {
+  undoStack.push(JSON.stringify(state));
+  if (undoStack.length > 40) undoStack.shift();
+  redoStack.length = 0;
+}
+
+function saveState() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+
+function undo() {
+  if (!undoStack.length) return;
+  redoStack.push(JSON.stringify(state));
+  state = JSON.parse(undoStack.pop());
+  saveState();
+  location.reload();
+}
+
+function redo() {
+  if (!redoStack.length) return;
+  undoStack.push(JSON.stringify(state));
+  state = JSON.parse(redoStack.pop());
+  saveState();
+  location.reload();
+}
+
+function setMode(mode) {
+  currentMode = mode;
+  document.body.classList.toggle('editor-mode', mode === 'editor');
+  document.getElementById('btn-mode-editor').classList.toggle('active', mode === 'editor');
+  document.getElementById('btn-mode-reader').classList.toggle('active', mode === 'reader');
+  if (mode === 'reader') selectElement(null);
+}
+
+function setViewLayout(layout) {
+  viewLayout = layout;
+  const stage = document.getElementById('pages-stage');
+  stage.classList.remove('mode-scroll', 'mode-single', 'mode-spread');
+  stage.classList.add('mode-' + layout);
+  document.getElementById('reader-nav').classList.toggle('visible', layout === 'single');
+  updateSinglePage();
+}
+
+function setZoom(val) {
+  zoomLevel = parseFloat(val);
+  document.getElementById('pages-stage').style.transform = 'scale(' + zoomLevel + ')';
+}
+
+function updateSinglePage() {
+  const pages = Array.from(document.querySelectorAll('.comic-page'));
+  if (!pages.length) return;
+  if (currentPageIdx < 0) currentPageIdx = 0;
+  if (currentPageIdx >= pages.length) currentPageIdx = pages.length - 1;
+  pages.forEach((p, i) => p.classList.toggle('active-page', i === currentPageIdx));
+  const label = document.getElementById('page-counter');
+  if (label) label.textContent = (currentPageIdx + 1) + ' / ' + pages.length;
+}
+
+function prevPage() { currentPageIdx--; updateSinglePage(); }
+function nextPage() { currentPageIdx++; updateSinglePage(); }
+function jumpToPage(idx) {
+  const pages = document.querySelectorAll('.comic-page');
+  currentPageIdx = parseInt(idx, 10);
+  if (viewLayout === 'single') {
+    updateSinglePage();
+  } else if (pages[currentPageIdx]) {
+    pages[currentPageIdx].scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+function selectElement(el) {
+  if (selectedEl) selectedEl.classList.remove('selected');
+  selectedEl = el;
+  const bar = document.getElementById('inspector-bar');
+  if (el && currentMode === 'editor') {
+    el.classList.add('selected');
+    bar.classList.add('visible');
+    const typeSelect = document.getElementById('insp-bubble-type');
+    if (el.classList.contains('bubble')) {
+      typeSelect.style.display = 'inline-block';
+      const types = ['speech', 'shout', 'thought', 'whisper'];
+      const found = types.find(t => el.classList.contains('bubble-' + t)) || 'speech';
+      typeSelect.value = found;
+    } else {
+      typeSelect.style.display = 'none';
+    }
+  } else {
+    bar.classList.remove('visible');
+  }
+}
+
+function changeSelectedType(newType) {
+  if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
+  selectedEl.classList.add('bubble-' + newType);
+  state.elements[id] = { ...(state.elements[id] || {}), bubbleType: newType };
+  saveState();
+}
+
+function adjustSelected(prop, delta) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = state.elements[id] || {};
+  if (prop === 'fontSize') {
+    const base = cur.fontSize || parseFloat(getComputedStyle(selectedEl).fontSize) || 13;
+    const next = Math.max(10, Math.min(72, base + delta));
+    selectedEl.style.fontSize = next + 'px';
+    cur.fontSize = next;
+  } else if (prop === 'maxWidth') {
+    const base = cur.maxWidth || parseFloat(getComputedStyle(selectedEl).maxWidth) || 230;
+    const next = Math.max(80, Math.min(500, base + delta));
+    selectedEl.style.maxWidth = next + 'px';
+    cur.maxWidth = next;
+  } else if (prop === 'rotate') {
+    const base = cur.rotate || 0;
+    const next = base + delta;
+    selectedEl.dataset.rot = next;
+    applyTransform(selectedEl);
+    cur.rotate = next;
+  }
+  state.elements[id] = cur;
+  saveState();
+}
+
+function deleteSelected() {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.style.display = 'none';
+  state.elements[id] = { ...(state.elements[id] || {}), hidden: true };
+  saveState();
+  selectElement(null);
+}
+
+function applyTransform(el) {
+  const dx = el.dataset.dx || 0;
+  const dy = el.dataset.dy || 0;
+  const rot = el.dataset.rot || 0;
+  el.style.translate = dx + 'px ' + dy + 'px';
+  if (rot !== 0 && rot !== '0') {
+    el.style.rotate = rot + 'deg';
+  }
+}
+
+function bindDraggable(el) {
+  const id = el.dataset.id;
+  const st = state.elements[id];
+  if (st) {
+    if (st.hidden) el.style.display = 'none';
+    if (st.dx !== undefined) el.dataset.dx = st.dx;
+    if (st.dy !== undefined) el.dataset.dy = st.dy;
+    if (st.rot !== undefined) el.dataset.rot = st.rot;
+    applyTransform(el);
+    if (st.fontSize) el.style.fontSize = st.fontSize + 'px';
+    if (st.maxWidth) el.style.maxWidth = st.maxWidth + 'px';
+    if (st.bubbleType && el.classList.contains('bubble')) {
+      el.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
+      el.classList.add('bubble-' + st.bubbleType);
+    }
+    if (st.tail) {
+      el.classList.remove('tail-left', 'tail-right');
+      el.classList.add(st.tail);
+    }
+    const ed = el.querySelector('.editable');
+    if (ed && st.html !== undefined) ed.innerHTML = st.html;
+  }
+
+  let startX, startY, initDx, initDy, dragging = false, moved = false;
+  el.addEventListener('pointerdown', (e) => {
+    if (currentMode !== 'editor') return;
+    if (e.target.closest('.tool-btn')) return;
+    const ed = el.querySelector('.editable');
+    if (ed && ed.getAttribute('contenteditable') === 'true') return;
+    selectElement(el);
+    dragging = true; moved = false;
+    startX = e.clientX; startY = e.clientY;
+    initDx = parseFloat(el.dataset.dx || '0');
+    initDy = parseFloat(el.dataset.dy || '0');
+    el.setPointerCapture(e.pointerId);
+  });
+
+  el.addEventListener('pointermove', (e) => {
+    if (!dragging) return;
+    const dx = initDx + (e.clientX - startX) / zoomLevel;
+    const dy = initDy + (e.clientY - startY) / zoomLevel;
+    if (Math.abs(dx - initDx) > 2 || Math.abs(dy - initDy) > 2) moved = true;
+    el.dataset.dx = dx; el.dataset.dy = dy;
+    applyTransform(el);
+  });
+
+  el.addEventListener('pointerup', () => {
+    if (!dragging) return;
+    dragging = false;
+    if (moved) {
+      pushUndo();
+      state.elements[id] = { ...(state.elements[id] || {}), dx: parseFloat(el.dataset.dx || '0'), dy: parseFloat(el.dataset.dy || '0') };
+      saveState();
+    }
+  });
+
+  const ed = el.querySelector('.editable');
+  if (ed) {
+    el.addEventListener('dblclick', () => {
+      if (currentMode !== 'editor') return;
+      ed.setAttribute('contenteditable', 'true');
+      ed.focus();
+    });
+    ed.addEventListener('blur', () => {
+      ed.setAttribute('contenteditable', 'false');
+      pushUndo();
+      state.elements[id] = { ...(state.elements[id] || {}), html: ed.innerHTML };
+      saveState();
+    });
+  }
+
+  const flipBtn = el.querySelector('.flip-btn');
+  if (flipBtn) {
+    flipBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      pushUndo();
+      const next = el.classList.contains('tail-right') ? 'tail-left' : 'tail-right';
+      el.classList.remove('tail-left', 'tail-right');
+      el.classList.add(next);
+      state.elements[id] = { ...(state.elements[id] || {}), tail: next };
+      saveState();
+    });
+  }
+
+  const hideBtn = el.querySelector('.hide-btn');
+  if (hideBtn) {
+    hideBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      pushUndo();
+      el.style.display = 'none';
+      state.elements[id] = { ...(state.elements[id] || {}), hidden: true };
+      saveState();
+    });
+  }
+}
+
+function createDynamicElement(panelId, item) {
+  const slot = document.querySelector('[data-panel-id="' + panelId + '"]');
+  if (!slot) return;
+  const div = document.createElement('div');
+  div.dataset.id = item.id;
+  if (item.kind === 'bubble') {
+    div.className = 'draggable bubble bubble-speech pos-top-right tail-right';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn flip-btn" type="button">⇄</button><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+  } else if (item.kind === 'narration') {
+    div.className = 'draggable narration-box';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+  } else if (item.kind === 'sfx') {
+    div.className = 'draggable sfx-text';
+    div.innerHTML = '<div class="bubble-tools"><button class="tool-btn hide-btn" type="button">×</button></div><div class="editable" contenteditable="false">' + item.text + '</div>';
+  }
+  slot.appendChild(div);
+  bindDraggable(div);
+  return div;
+}
+
+function addToPanel(panelId, kind) {
+  pushUndo();
+  const id = panelId + '_custom_' + Date.now();
+  const defaults = { bubble: 'متن دیالوگ جدید...', narration: 'توضیح راوی...', sfx: 'غُرّش!' };
+  const item = { id, kind, text: defaults[kind] };
+  if (!state.added[panelId]) state.added[panelId] = [];
+  state.added[panelId].push(item);
+  saveState();
+  const el = createDynamicElement(panelId, item);
+  if (el) selectElement(el);
+}
+
+function cyclePanelZoom(panelId) {
+  const slot = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
+  if (!slot) return;
+  pushUndo();
+  const cur = state.images[panelId]?.scale || 1;
+  const next = cur >= 1.4 ? 1 : +(cur + 0.15).toFixed(2);
+  slot.style.transform = 'scale(' + next + ')';
+  state.images[panelId] = { ...(state.images[panelId] || {}), scale: next };
+  saveState();
+}
+
+// Restore added elements & image transforms
+Object.entries(state.added).forEach(([panelId, items]) => {
+  items.forEach((item) => createDynamicElement(panelId, item));
+});
+Object.entries(state.images).forEach(([panelId, cfg]) => {
+  const img = document.querySelector('[data-panel-id="' + panelId + '"] .panel-img');
+  if (img && cfg.scale) img.style.transform = 'scale(' + cfg.scale + ')';
+});
+document.querySelectorAll('.draggable').forEach(bindDraggable);
+
+// Keyboard shortcuts
+document.addEventListener('keydown', (e) => {
+  const active = document.activeElement;
+  const isEditing = active && active.getAttribute('contenteditable') === 'true';
+  if (isEditing) return;
+
+  if (e.ctrlKey && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); }
+  if (e.ctrlKey && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); }
+  if (viewLayout === 'single') {
+    if (e.key === 'ArrowLeft') nextPage();
+    if (e.key === 'ArrowRight') prevPage();
+  }
+});
+
+function exportStandaloneHtml() {
+  const clone = document.documentElement.cloneNode(true);
+  clone.querySelector('.studio-bar')?.remove();
+  clone.querySelector('.reader-nav')?.remove();
+  clone.querySelector('.inspector-bar')?.remove();
+  clone.querySelectorAll('.bubble-tools, .panel-add-bar').forEach(el => el.remove());
+  clone.querySelector('body')?.classList.remove('editor-mode');
+  const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'comic-book-final.html';
+  a.click();
+}
+
+function resetLayout() {
+  if (!confirm('تمام تغییرات چیدمان و متون بازنشانی شود؟')) return;
+  localStorage.removeItem(STORAGE_KEY);
+  location.reload();
+}
+
+setMode('editor');
+</script>
+</body>
+</html>
