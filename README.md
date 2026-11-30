@@ -69,6 +69,8 @@ npm run build
 
 ## Project Structure
 
+> **For AI Agents:** See [AGENTS.md](AGENTS.md) for the complete content-production playbook, exact JSON schemas (`book.json`, `character-bible.json`, `volume.json`, `master-plan.json`), 7 layout specs, ages 10–16 editorial rules, and verification commands.
+
 ```text
 books/
   shahnameh/
