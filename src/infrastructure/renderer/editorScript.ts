@@ -50,6 +50,23 @@ function redo() {
   location.reload();
 }
 
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  if (!t) return;
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+}
+
+function toggleExportMenu(e) {
+  e.stopPropagation();
+  document.getElementById('export-dropdown')?.classList.toggle('open');
+}
+document.addEventListener('click', () => {
+  document.getElementById('export-dropdown')?.classList.remove('open');
+});
+
 function setMode(mode) {
   currentMode = mode;
   document.body.classList.toggle('editor-mode', mode === 'editor');
@@ -58,11 +75,13 @@ function setMode(mode) {
   if (mode === 'reader') selectElement(null);
 }
 
-function setViewLayout(layout) {
+function setViewLayout(layout, btn) {
   viewLayout = layout;
   const stage = document.getElementById('pages-stage');
   stage.classList.remove('mode-scroll', 'mode-single', 'mode-spread');
   stage.classList.add('mode-' + layout);
+  document.querySelectorAll('[data-view]').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
   document.getElementById('reader-nav').classList.toggle('visible', layout === 'single');
   updateSinglePage();
 }
@@ -97,29 +116,41 @@ function jumpToPage(idx) {
 function selectElement(el) {
   if (selectedEl) selectedEl.classList.remove('selected');
   selectedEl = el;
-  const bar = document.getElementById('inspector-bar');
+  const emptyRail = document.getElementById('rail-empty');
+  const selRail = document.getElementById('rail-selected');
+  const bubbleSec = document.getElementById('rail-bubble-section');
   if (el && currentMode === 'editor') {
     el.classList.add('selected');
-    bar.classList.add('visible');
-    const typeSelect = document.getElementById('insp-bubble-type');
+    if (emptyRail) emptyRail.style.display = 'none';
+    if (selRail) selRail.style.display = 'flex';
     const tailSelect = document.getElementById('insp-tail-dir');
     if (el.classList.contains('bubble')) {
-      typeSelect.style.display = 'inline-block';
-      tailSelect.style.display = 'inline-block';
+      if (bubbleSec) bubbleSec.style.display = 'flex';
       const types = ['speech', 'shout', 'thought', 'whisper'];
       const found = types.find(t => el.classList.contains('bubble-' + t)) || 'speech';
-      typeSelect.value = found;
+      document.querySelectorAll('#insp-bubble-chips .chip-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.type === found);
+      });
       const tails = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none'];
       const foundTail = tails.find(t => el.classList.contains(t))
         || (el.classList.contains('tail-left') ? 'tail-bottom-left' : 'tail-bottom-right');
-      tailSelect.value = foundTail;
+      if (tailSelect) tailSelect.value = foundTail;
     } else {
-      typeSelect.style.display = 'none';
-      tailSelect.style.display = 'none';
+      if (bubbleSec) bubbleSec.style.display = 'none';
     }
   } else {
-    bar.classList.remove('visible');
+    if (emptyRail) emptyRail.style.display = 'flex';
+    if (selRail) selRail.style.display = 'none';
   }
+}
+
+function setTextAlign(align) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.style.textAlign = align;
+  state.elements[id] = { ...(state.elements[id] || {}), textAlign: align };
+  saveState();
 }
 
 function startEditingNode(ed) {
@@ -376,9 +407,13 @@ function changeSelectedType(newType) {
   const id = selectedEl.dataset.id;
   selectedEl.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
   selectedEl.classList.add('bubble-' + newType);
+  document.querySelectorAll('#insp-bubble-chips .chip-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.type === newType);
+  });
   state.elements[id] = { ...(state.elements[id] || {}), bubbleType: newType };
   renderBubbleTail(selectedEl);
   saveState();
+  showToast('نوع حباب تغییر یافت');
 }
 
 function changeSelectedTail(newTail) {
@@ -463,6 +498,7 @@ function bindDraggable(el) {
     if (st.fontSize) el.style.fontSize = st.fontSize + 'px';
     if (st.maxWidth) el.style.maxWidth = st.maxWidth + 'px';
     if (st.fontFamily) el.style.fontFamily = st.fontFamily;
+    if (st.textAlign) el.style.textAlign = st.textAlign;
     if (st.zIndex) el.style.zIndex = st.zIndex;
     if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
@@ -740,7 +776,8 @@ function exportStandaloneHtml() {
   const clone = document.documentElement.cloneNode(true);
   clone.querySelector('.studio-bar')?.remove();
   clone.querySelector('.reader-nav')?.remove();
-  clone.querySelector('.inspector-bar')?.remove();
+  clone.querySelector('.inspector-rail')?.remove();
+  clone.querySelector('.toast')?.remove();
   clone.querySelectorAll('.bubble-tools, .panel-add-bar, .tail-handle').forEach(el => el.remove());
   clone.querySelector('body')?.classList.remove('editor-mode');
   const blob = new Blob(['<!DOCTYPE html>\\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
@@ -748,6 +785,7 @@ function exportStandaloneHtml() {
   a.href = URL.createObjectURL(blob);
   a.download = 'comic-book-final.html';
   a.click();
+  showToast('فایل HTML نهایی ذخیره شد ✓');
 }
 
 function resetLayout() {

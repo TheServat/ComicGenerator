@@ -15,7 +15,9 @@ export class ComicHtmlRenderer implements IBookRenderer {
       .join("\n");
 
     const pageOptions = plan.pages
-      .map((p, idx) => `<option value="${idx}">صفحه ${p.pageNumber}</option>`)
+      .map(
+        (p, idx) => `<option value="${idx}">صفحه ${p.pageNumber.toLocaleString("fa-IR")}</option>`,
+      )
       .join("");
 
     const storageKey = `comic_studio_v2_${config.seriesTitle}_${plan.volumeTitle}`;
@@ -31,14 +33,22 @@ export class ComicHtmlRenderer implements IBookRenderer {
 <body class="editor-mode">
   <header class="studio-bar">
     <div class="studio-group">
-      <span class="studio-title">📖 ${config.seriesTitle}</span>
-      <button id="btn-mode-editor" class="btn active" onclick="setMode('editor')">✏️ ویرایشگر</button>
-      <button id="btn-mode-reader" class="btn secondary" onclick="setMode('reader')">👁️ حالت مطالعه</button>
-      <select class="select-input" onchange="setViewLayout(this.value)" title="نحوه نمایش صفحات">
-        <option value="scroll">اسکرول عمودی</option>
-        <option value="single">تک‌صفحه‌ای (ورق‌زدن)</option>
-        <option value="spread">دوصفحه‌ای (کتاب باز)</option>
-      </select>
+      <div class="brand-pill">
+        <span>${config.seriesTitle}</span>
+        <span class="brand-badge">${config.issueBadge}</span>
+      </div>
+      <div class="segmented">
+        <button id="btn-mode-editor" class="seg-btn active" onclick="setMode('editor')">ویرایشگر</button>
+        <button id="btn-mode-reader" class="seg-btn" onclick="setMode('reader')">مطالعه</button>
+      </div>
+    </div>
+
+    <div class="studio-group">
+      <div class="segmented">
+        <button class="seg-btn active" data-view="scroll" onclick="setViewLayout('scroll', this)">اسکرول</button>
+        <button class="seg-btn" data-view="single" onclick="setViewLayout('single', this)">تک‌صفحه</button>
+        <button class="seg-btn" data-view="spread" onclick="setViewLayout('spread', this)">دوصفحه</button>
+      </div>
       <select class="select-input" onchange="jumpToPage(this.value)" title="پرش به صفحه">
         ${pageOptions}
       </select>
@@ -48,68 +58,108 @@ export class ComicHtmlRenderer implements IBookRenderer {
         <option value="1.25">125%</option>
       </select>
     </div>
+
     <div class="studio-group">
-      <button class="btn secondary" onclick="toggleGuides()" title="نمایش حاشیه امن چاپ">📏 راهنما</button>
-      <button class="btn secondary" onclick="undo()" title="Ctrl+Z">↩️</button>
-      <button class="btn secondary" onclick="redo()" title="Ctrl+Y">↪️</button>
-      <button class="btn secondary" onclick="exportProjectJson()" title="ذخیره نسخه پشتیبان چیدمان">📤 JSON</button>
-      <button class="btn secondary" onclick="importProjectJson()" title="بازیابی چیدمان از JSON">📥</button>
-      <button class="btn secondary" onclick="resetLayout()">بازنشانی</button>
-      <button class="btn success" onclick="exportStandaloneHtml()">💾 خروجی HTML نهایی</button>
-      <button class="btn" onclick="window.print()">🖨️ چاپ / PDF</button>
+      <button class="btn btn-icon" onclick="undo()" title="بازگشت (Ctrl+Z)">↩</button>
+      <button class="btn btn-icon" onclick="redo()" title="تکرار (Ctrl+Y)">↪</button>
+      <button class="btn btn-icon" onclick="toggleGuides()" title="خطوط راهنمای چاپ">⊞</button>
+      <div class="dropdown" id="export-dropdown">
+        <button class="btn primary" onclick="toggleExportMenu(event)">خروجی و ذخیره ▾</button>
+        <div class="dropdown-menu">
+          <button class="dropdown-item" onclick="exportProjectJson()"><span>ذخیره فایل چیدمان (برای PDF)</span><span>📤</span></button>
+          <button class="dropdown-item" onclick="importProjectJson()"><span>بازیابی چیدمان از JSON</span><span>📥</span></button>
+          <button class="dropdown-item" onclick="exportStandaloneHtml()"><span>خروجی HTML نهایی</span><span>💾</span></button>
+          <button class="dropdown-item" onclick="window.print()"><span>چاپ / PDF مرورگر</span><span>🖨️</span></button>
+          <button class="dropdown-item" style="color:#f87171" onclick="resetLayout()"><span>بازنشانی کامل چیدمان</span><span>↺</span></button>
+        </div>
+      </div>
     </div>
   </header>
+
+  <aside class="inspector-rail" id="inspector-rail">
+    <div id="rail-empty" class="rail-section">
+      <div class="rail-title"><span>راهنمای استودیو</span><span>✦</span></div>
+      <p style="font-size:11.5px;line-height:1.7;color:var(--text-muted)">
+        • برای ویرایش هر متن، روی آن <strong>دابل‌کلیک</strong> کنید.<br/>
+        • برای جابه‌جایی، حباب یا شعر را بکشید.<br/>
+        • با دو نقطه آبی و طلایی روی حباب، محل خروج و نوک فلش را تنظیم کنید.<br/>
+        • برای زوم/کادر تصویر، از دکمه‌های بالای هر پنل استفاده کنید.
+      </p>
+    </div>
+
+    <div id="rail-selected" style="display:none;flex-direction:column;gap:12px;">
+      <div class="rail-section">
+        <div class="rail-title"><span>متن و تایپوگرافی</span><button class="btn" style="padding:2px 7px;font-size:10.5px" onclick="editSelectedText()">✏️ ویرایش</button></div>
+        <select id="insp-font" class="select-input" onchange="changeSelectedFont(this.value)">
+          <option value="'Vazirmatn', sans-serif">فونت وزیرمتن</option>
+          <option value="'Lalezar', cursive">فونت لاله‌زار</option>
+          <option value="'Amiri', serif">فونت امیری</option>
+        </select>
+        <div class="rail-row">
+          <button class="btn" style="flex:1" onclick="adjustSelected('fontSize', 1)">فونت +</button>
+          <button class="btn" style="flex:1" onclick="adjustSelected('fontSize', -1)">فونت -</button>
+        </div>
+        <div class="rail-row">
+          <button class="btn" style="flex:1" onclick="setTextAlign('right')">راست</button>
+          <button class="btn" style="flex:1" onclick="setTextAlign('center')">وسط</button>
+          <button class="btn" style="flex:1" onclick="setTextAlign('left')">چپ</button>
+        </div>
+      </div>
+
+      <div class="rail-section" id="rail-bubble-section">
+        <div class="rail-title"><span>نوع حباب و فلش</span></div>
+        <div class="chip-grid" id="insp-bubble-chips">
+          <button class="chip-btn" data-type="speech" onclick="changeSelectedType('speech')">💬 گفتار</button>
+          <button class="chip-btn" data-type="shout" onclick="changeSelectedType('shout')">💥 فریاد</button>
+          <button class="chip-btn" data-type="thought" onclick="changeSelectedType('thought')">💭 فکر</button>
+          <button class="chip-btn" data-type="whisper" onclick="changeSelectedType('whisper')">🤫 نجوا</button>
+        </div>
+        <select id="insp-tail-dir" class="select-input" onchange="changeSelectedTail(this.value)">
+          <option value="tail-bottom-right">↘ فلش پایین-راست</option>
+          <option value="tail-bottom-left">↙ فلش پایین-چپ</option>
+          <option value="tail-top-right">↗ فلش بالا-راست</option>
+          <option value="tail-top-left">↖ فلش بالا-چپ</option>
+          <option value="tail-none">○ بدون فلش</option>
+        </select>
+      </div>
+
+      <div class="rail-section">
+        <div class="rail-title"><span>رنگ، ابعاد و لایه</span></div>
+        <div class="swatch-row">
+          <span class="swatch" style="background:#ffffff" title="پیش‌فرض / سفید" onclick="changeSelectedTheme('white')"></span>
+          <span class="swatch" style="background:#fef3c7" title="کاغذی" onclick="changeSelectedTheme('parchment')"></span>
+          <span class="swatch" style="background:#fef08a" title="زرد فریاد" onclick="changeSelectedTheme('gold')"></span>
+          <span class="swatch" style="background:#1e293b" title="تیره" onclick="changeSelectedTheme('dark')"></span>
+          <span class="swatch" style="background:#fee2e2" title="قرمز افکت" onclick="changeSelectedTheme('crimson')"></span>
+          <button class="btn" style="margin-right:auto;padding:2px 7px;font-size:10px" onclick="changeSelectedTheme('default')">ریست</button>
+        </div>
+        <div class="rail-row">
+          <button class="btn" style="flex:1" onclick="adjustSelected('maxWidth', 20)">عرض +</button>
+          <button class="btn" style="flex:1" onclick="adjustSelected('maxWidth', -20)">عرض -</button>
+          <button class="btn" onclick="adjustSelected('rotate', -3)">↺</button>
+          <button class="btn" onclick="adjustSelected('rotate', 3)">↻</button>
+        </div>
+        <div class="rail-row">
+          <button class="btn" style="flex:1" onclick="adjustLayer(1)">⬆️ جلو</button>
+          <button class="btn" style="flex:1" onclick="adjustLayer(-1)">⬇️ عقب</button>
+          <button class="btn" onclick="duplicateSelected()">📋 کپی</button>
+          <button class="btn danger" onclick="deleteSelected()">🗑️</button>
+        </div>
+      </div>
+    </div>
+  </aside>
 
   <main id="pages-stage" class="pages-stage mode-scroll">
     ${pagesHtml}
   </main>
 
   <nav id="reader-nav" class="reader-nav">
-    <button class="btn secondary" onclick="prevPage()">▶ صفحه قبل</button>
+    <button class="btn" onclick="prevPage()">▶ صفحه قبل</button>
     <span id="page-counter">1 / ${plan.pages.length}</span>
-    <button class="btn secondary" onclick="nextPage()">صفحه بعد ◀</button>
+    <button class="btn" onclick="nextPage()">صفحه بعد ◀</button>
   </nav>
 
-  <aside id="inspector-bar" class="inspector-bar">
-    <span style="font-size:12px;color:#fbbf24;font-weight:700;">تنظیمات المان:</span>
-    <select id="insp-bubble-type" class="select-input" onchange="changeSelectedType(this.value)">
-      <option value="speech">💬 گفتار</option>
-      <option value="shout">💥 فریاد</option>
-      <option value="thought">💭 فکر</option>
-      <option value="whisper">🤫 نجوا</option>
-    </select>
-    <select id="insp-tail-dir" class="select-input" onchange="changeSelectedTail(this.value)">
-      <option value="tail-bottom-right">↘ فلش پایین-راست</option>
-      <option value="tail-bottom-left">↙ فلش پایین-چپ</option>
-      <option value="tail-top-right">↗ فلش بالا-راست</option>
-      <option value="tail-top-left">↖ فلش بالا-چپ</option>
-      <option value="tail-none">○ بدون فلش</option>
-    </select>
-    <button class="btn secondary" onclick="editSelectedText()">✏️ ویرایش متن</button>
-    <select id="insp-font" class="select-input" onchange="changeSelectedFont(this.value)" title="فونت">
-      <option value="'Vazirmatn', sans-serif">فونت وزیرمتن</option>
-      <option value="'Lalezar', cursive">فونت لاله‌زار</option>
-      <option value="'Amiri', serif">فونت امیری</option>
-    </select>
-    <select id="insp-theme" class="select-input" onchange="changeSelectedTheme(this.value)" title="تم رنگ">
-      <option value="default">🎨 رنگ پیش‌فرض</option>
-      <option value="white">سفید کلاسیک</option>
-      <option value="parchment">کاغذی / کاهی</option>
-      <option value="gold">زرد فریاد</option>
-      <option value="dark">تیره (متن روشن)</option>
-      <option value="crimson">قرمز افکت</option>
-    </select>
-    <button class="btn secondary" onclick="adjustSelected('fontSize', 1)">فونت +</button>
-    <button class="btn secondary" onclick="adjustSelected('fontSize', -1)">فونت -</button>
-    <button class="btn secondary" onclick="adjustSelected('maxWidth', 20)">عرض +</button>
-    <button class="btn secondary" onclick="adjustSelected('maxWidth', -20)">عرض -</button>
-    <button class="btn secondary" onclick="adjustSelected('rotate', -3)">↺</button>
-    <button class="btn secondary" onclick="adjustSelected('rotate', 3)">↻</button>
-    <button class="btn secondary" onclick="adjustLayer(1)" title="آوردن به جلو">⬆️</button>
-    <button class="btn secondary" onclick="adjustLayer(-1)" title="فرستادن به عقب">⬇️</button>
-    <button class="btn secondary" onclick="duplicateSelected()" title="کپی المان">📋</button>
-    <button class="btn danger" onclick="deleteSelected()">🗑️ حذف</button>
-  </aside>
+  <div id="toast" class="toast"></div>
 
   <script>${buildEditorScript(storageKey)}</script>
 </body>
