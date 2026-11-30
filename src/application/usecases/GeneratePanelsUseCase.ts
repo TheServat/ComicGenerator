@@ -1,9 +1,6 @@
 import { formatCharacterFileName } from "../../domain/comic/layouts";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
-import {
-  IImageGeneratorPort,
-  ReferenceImage,
-} from "../../domain/ports/IImageGeneratorPort";
+import { IImageGeneratorPort, ReferenceImage } from "../../domain/ports/IImageGeneratorPort";
 
 export class GeneratePanelsUseCase {
   constructor(

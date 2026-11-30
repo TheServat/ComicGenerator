@@ -143,10 +143,7 @@ export class GeminiComicPlanner implements ILLMPlannerPort {
     private readonly onLog?: (msg: string) => void,
   ) {}
 
-  async buildComicPlan(
-    rawFiles: RawPromptFile[],
-    config: ProjectConfig,
-  ): Promise<MasterPlan> {
+  async buildComicPlan(rawFiles: RawPromptFile[], config: ProjectConfig): Promise<MasterPlan> {
     const layoutRules = Object.values(LAYOUT_SPECS)
       .map(
         (spec) =>
@@ -189,7 +186,9 @@ ${compiledInput}`;
 
   async proofreadPlan(draft: MasterPlan): Promise<MasterPlan> {
     const layoutRules = Object.values(LAYOUT_SPECS)
-      .map((spec) => `- ${spec.type}: ${spec.panelCount} panel(s) (${spec.aspectRatios.join(", ")})`)
+      .map(
+        (spec) => `- ${spec.type}: ${spec.panelCount} panel(s) (${spec.aspectRatios.join(", ")})`,
+      )
       .join("\n");
 
     const prompt = `You are a strict Persian literary editor, comic letterer, and Shahnameh scholar.

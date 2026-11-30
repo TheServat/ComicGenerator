@@ -24,19 +24,22 @@ export const LAYOUT_SPECS: Record<LayoutType, LayoutSpec> = {
     type: "cinematic_inset",
     panelCount: 3,
     aspectRatios: ["3:4", "1:1", "16:9"],
-    description: "Wide background with overlapping square close-up inset and bottom widescreen strip (3 panels: 3:4, 1:1, 16:9).",
+    description:
+      "Wide background with overlapping square close-up inset and bottom widescreen strip (3 panels: 3:4, 1:1, 16:9).",
   },
   diagonal_action: {
     type: "diagonal_action",
     panelCount: 3,
     aspectRatios: ["16:9", "16:9", "16:9"],
-    description: "Fast-paced action sequence with slanted dynamic cuts (3 panels: 16:9, 16:9, 16:9).",
+    description:
+      "Fast-paced action sequence with slanted dynamic cuts (3 panels: 16:9, 16:9, 16:9).",
   },
   asymmetric_story: {
     type: "asymmetric_story",
     panelCount: 3,
     aspectRatios: ["9:16", "4:3", "4:3"],
-    description: "Tall vertical hero panel beside two stacked story panels (3 panels: 9:16, 4:3, 4:3).",
+    description:
+      "Tall vertical hero panel beside two stacked story panels (3 panels: 9:16, 4:3, 4:3).",
   },
   grid_quad: {
     type: "grid_quad",
@@ -48,7 +51,8 @@ export const LAYOUT_SPECS: Record<LayoutType, LayoutSpec> = {
     type: "manga_five",
     panelCount: 5,
     aspectRatios: ["16:9", "3:4", "3:4", "4:3", "4:3"],
-    description: "Dynamic 5-panel graphic novel page: top establishing banner, two middle vertical panels, two bottom panels.",
+    description:
+      "Dynamic 5-panel graphic novel page: top establishing banner, two middle vertical panels, two bottom panels.",
   },
 };
 

@@ -16,9 +16,7 @@ function findExecutablePath(): string {
   for (const p of BROWSER_CANDIDATES) {
     if (fs.existsSync(p)) return p;
   }
-  throw new Error(
-    "Could not find Chrome or Microsoft Edge for headless PDF export.",
-  );
+  throw new Error("Could not find Chrome or Microsoft Edge for headless PDF export.");
 }
 
 export class PuppeteerPdfExporter implements IPdfExporter {

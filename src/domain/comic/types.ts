@@ -11,11 +11,7 @@ export type LayoutType =
 
 export type BubbleType = "speech" | "shout" | "thought" | "whisper";
 
-export type BubblePosition =
-  | "top-right"
-  | "top-left"
-  | "bottom-right"
-  | "bottom-left";
+export type BubblePosition = "top-right" | "top-left" | "bottom-right" | "bottom-left";
 
 export type TailDirection = "left" | "right";
 
@@ -159,4 +155,3 @@ export interface BookSummary {
   book: BookMetadata;
   volumes: VolumeMetadata[];
 }
-

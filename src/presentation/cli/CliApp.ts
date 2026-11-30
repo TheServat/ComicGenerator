@@ -224,7 +224,9 @@ export class CliApp {
     const seriesTitle = (await rl.question(`  Series Title [${cfg.seriesTitle}]: `)).trim();
     const issueBadge = (await rl.question(`  Issue Badge [${cfg.issueBadge}]: `)).trim();
     const publisherBadge = (await rl.question(`  Publisher [${cfg.publisherBadge}]: `)).trim();
-    const masterStyle = (await rl.question(`  Master Style [${cfg.masterStyle.slice(0, 50)}...]: `)).trim();
+    const masterStyle = (
+      await rl.question(`  Master Style [${cfg.masterStyle.slice(0, 50)}...]: `)
+    ).trim();
 
     this.deps.repo.saveProjectConfig({
       ...cfg,
@@ -250,8 +252,7 @@ export class CliApp {
     let idx = 1;
     for (const b of books) {
       for (const v of b.volumes) {
-        const isCurrent =
-          b.book.slug === active.bookSlug && v.slug === active.volumeSlug;
+        const isCurrent = b.book.slug === active.bookSlug && v.slug === active.volumeSlug;
         const marker = isCurrent ? color(" (active)", ANSI.green) : "";
         console.log(
           `  ${idx}. [${b.book.slug}] ${b.book.seriesTitle}  ->  ${v.slug} (${v.issueBadge})${marker}`,
@@ -265,7 +266,9 @@ export class CliApp {
       }
     }
 
-    const raw = (await rl.question(color("\n  Select number (or Enter to cancel): ", ANSI.cyan))).trim();
+    const raw = (
+      await rl.question(color("\n  Select number (or Enter to cancel): ", ANSI.cyan))
+    ).trim();
     if (!raw) return;
     const picked = choices[Number(raw) - 1];
     if (!picked) {
@@ -284,7 +287,9 @@ export class CliApp {
 
     if (sub === "1") {
       const slug = (await rl.question("  Book folder slug (e.g. rostam-tales): ")).trim();
-      const seriesTitle = (await rl.question("  Series Title in Persian (e.g. داستان‌های رستم): ")).trim();
+      const seriesTitle = (
+        await rl.question("  Series Title in Persian (e.g. داستان‌های رستم): ")
+      ).trim();
       const publisherBadge = (await rl.question("  Publisher Badge [نشر اسطوره]: ")).trim();
       const masterStyle = (await rl.question("  Master Art Style (Enter for default): ")).trim();
       if (!slug || !seriesTitle) {
@@ -312,7 +317,9 @@ export class CliApp {
         issueBadge,
         volumeTitle: volumeTitle || undefined,
       });
-      console.log(color(`✅ Created volume "${slug}" in "${bookSlug}" and switched to it!`, ANSI.green));
+      console.log(
+        color(`✅ Created volume "${slug}" in "${bookSlug}" and switched to it!`, ANSI.green),
+      );
     }
   }
 

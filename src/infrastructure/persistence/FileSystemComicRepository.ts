@@ -107,8 +107,7 @@ export class FileSystemComicRepository implements IComicRepository {
       const matchBook = books.find((b) => b.book.slug === this.activeBookSlug) || books[0];
       this.activeBookSlug = matchBook.book.slug;
       const matchVol =
-        matchBook.volumes.find((v) => v.slug === this.activeVolumeSlug) ||
-        matchBook.volumes[0];
+        matchBook.volumes.find((v) => v.slug === this.activeVolumeSlug) || matchBook.volumes[0];
       if (matchVol) {
         this.activeVolumeSlug = matchVol.slug;
       }

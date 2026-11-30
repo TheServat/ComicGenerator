@@ -1,11 +1,4 @@
-export type StandardTrimKey =
-  | "a4"
-  | "a5"
-  | "b5"
-  | "us_comic"
-  | "roghi"
-  | "vaziri"
-  | "rahli";
+export type StandardTrimKey = "a4" | "a5" | "b5" | "us_comic" | "roghi" | "vaziri" | "rahli";
 
 export interface PdfTrimSize {
   key: StandardTrimKey | "custom";

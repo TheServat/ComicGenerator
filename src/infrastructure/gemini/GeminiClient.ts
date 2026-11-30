@@ -8,10 +8,7 @@ export const TEXT_MODELS = [
   "gemini-2.5-flash",
 ];
 
-export const IMAGE_MODELS = [
-  "gemini-2.5-flash-image",
-  "gemini-2.0-flash-preview-image-generation",
-];
+export const IMAGE_MODELS = ["gemini-2.5-flash-image", "gemini-2.0-flash-preview-image-generation"];
 
 export const IMAGEN_FALLBACK_MODELS = ["imagen-3.0-generate-002"];
 
@@ -21,9 +18,7 @@ export class GeminiClient {
   constructor(apiKey?: string) {
     const key = apiKey || process.env.GEMINI_API_KEY;
     if (!key) {
-      throw new Error(
-        "GEMINI_API_KEY is missing. Please set it in your .env file.",
-      );
+      throw new Error("GEMINI_API_KEY is missing. Please set it in your .env file.");
     }
     this.ai = new GoogleGenAI({ apiKey: key });
   }
@@ -85,9 +80,7 @@ export class GeminiClient {
       } catch (error: any) {
         const status = error?.status ?? error?.error?.code;
         if (status === 503 || status === 404 || status === 400) {
-          params.onLog?.(
-            `Model ${model} unavailable (${status}). Switching to next fallback...`,
-          );
+          params.onLog?.(`Model ${model} unavailable (${status}). Switching to next fallback...`);
           continue;
         }
         throw error;

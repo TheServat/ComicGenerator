@@ -105,7 +105,7 @@ export function renderPageHtml(
     </section>`;
   }
 
-  let bodyHtml = "";
+  let bodyHtml: string;
   switch (page.layoutType) {
     case "bleed_merge":
       bodyHtml = `<div class="layout-bleed-merge">

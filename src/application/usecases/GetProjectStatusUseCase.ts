@@ -7,7 +7,7 @@ export class GetProjectStatusUseCase {
 
   execute(): ProjectStatus {
     const config = this.repo.loadProjectConfig();
-    let promptFiles: RawPromptFile[] = [];
+    let promptFiles: RawPromptFile[];
     try {
       promptFiles = this.repo.loadPromptFiles();
     } catch {

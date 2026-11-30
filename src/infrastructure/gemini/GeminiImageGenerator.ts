@@ -6,11 +6,7 @@ import {
   ReferenceImage,
   VisualQAResult,
 } from "../../domain/ports/IImageGeneratorPort";
-import {
-  GeminiClient,
-  IMAGE_MODELS,
-  IMAGEN_FALLBACK_MODELS,
-} from "./GeminiClient";
+import { GeminiClient, IMAGE_MODELS, IMAGEN_FALLBACK_MODELS } from "./GeminiClient";
 
 const qaSchema: Schema = {
   type: Type.OBJECT,
