@@ -191,7 +191,14 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
   display: grid; grid-template-columns: repeat(2, 794px); gap: 24px; justify-content: center;
 }
 .pages-stage.mode-single .comic-page { display: none; }
-.pages-stage.mode-single .comic-page.active-page { display: block; }
+.pages-stage.mode-single .comic-page.active-page {
+  display: block;
+  animation: pageReveal 0.34s var(--ease-spring);
+}
+@keyframes pageReveal {
+  from { opacity: 0; transform: translateY(10px) scale(0.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
 
 .reader-nav {
   display: none; position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); z-index: 9998;
@@ -201,14 +208,19 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
 }
 .reader-nav.visible { display: flex; }
 
-/* Comic Page Frame */
+/* Prestige Modern Comic Page Frame */
 .comic-page {
   position: relative; width: 794px; height: 1123px;
-  background: #f8f5ec;
-  background-image: radial-gradient(rgba(0,0,0,0.03) 1px, transparent 0);
-  background-size: 12px 12px;
-  padding: 16px;
-  box-shadow: 0 28px 70px rgba(0,0,0,0.85);
+  background: #faf8f4;
+  background-image:
+    radial-gradient(rgba(15, 23, 42, 0.025) 1px, transparent 0),
+    linear-gradient(180deg, rgba(255,255,255,0.65) 0%, rgba(244,239,230,0.4) 100%);
+  background-size: 16px 16px, 100% 100%;
+  padding: 18px;
+  border-radius: 4px;
+  box-shadow:
+    0 32px 80px rgba(0,0,0,0.85),
+    0 0 0 1px rgba(255,255,255,0.06);
   overflow: hidden; page-break-after: always;
 }
 body.show-guides .comic-page::after {
@@ -218,46 +230,120 @@ body.show-guides .comic-page::after {
 .panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
 .panel-media-wrap.pan-active .panel-img { pointer-events: none; }
 
-.cover-page { padding: 0; background: #09090b; }
+/* Cinema-Grade Front & Back Covers */
+.cover-page { padding: 0; background: #07080d; }
 .cover-art { width: 100%; height: 100%; position: relative; }
-
-/* Cover Masthead & Comic Issue Corner Box */
-.cover-corner-box {
-  position: absolute; top: 20px; right: 20px; z-index: 25;
-  width: 82px; background: #fef08a; border: 3px solid #111;
-  box-shadow: 4px 4px 0 #111; text-align: center; color: #111; padding: 6px 4px;
+.cover-art::before {
+  content: ""; position: absolute; inset: 0; z-index: 6; pointer-events: none;
+  background:
+    linear-gradient(180deg, rgba(7, 8, 13, 0.72) 0%, rgba(7, 8, 13, 0.14) 28%, rgba(7, 8, 13, 0.04) 55%, rgba(7, 8, 13, 0.78) 100%),
+    radial-gradient(ellipse at center, transparent 52%, rgba(7, 8, 13, 0.55) 100%);
 }
-.cover-corner-box .pub { font-size: 10px; font-weight: 900; border-bottom: 2px solid #111; padding-bottom: 3px; }
-.cover-corner-box .issue { font-size: 15px; font-weight: 900; color: #b91c1c; padding: 4px 0; }
-.cover-corner-box .price { font-size: 9.5px; font-weight: 700; border-top: 2px solid #111; padding-top: 3px; }
+.back-cover-page .cover-art::before {
+  background:
+    linear-gradient(180deg, rgba(7, 8, 13, 0.58) 0%, rgba(7, 8, 13, 0.45) 50%, rgba(7, 8, 13, 0.88) 100%),
+    radial-gradient(ellipse at center, rgba(7, 8, 13, 0.25) 0%, rgba(7, 8, 13, 0.75) 100%);
+}
 
+/* Sleek Obsidian-Gold Corner Seal */
+.cover-corner-box {
+  position: absolute; top: 22px; right: 22px; z-index: 25;
+  width: 84px;
+  background: rgba(10, 12, 18, 0.86);
+  border: 1px solid rgba(217, 179, 82, 0.55);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  text-align: center; color: #f8fafc; padding: 7px 6px;
+}
+.cover-corner-box .pub {
+  font-size: 9.5px; font-weight: 700; color: #cbd5e1; letter-spacing: 0.3px;
+  border-bottom: 1px solid rgba(217, 179, 82, 0.28); padding-bottom: 4px;
+}
+.cover-corner-box .issue {
+  font-size: 14px; font-weight: 900; color: #fbbf24; padding: 5px 0;
+}
+.cover-corner-box .price {
+  font-size: 9.5px; font-weight: 600; color: #94a3b8;
+  border-top: 1px solid rgba(217, 179, 82, 0.28); padding-top: 4px;
+}
+
+/* Prestige Cover Masthead */
 .cover-masthead {
-  position: absolute; top: 24px; left: 50%; transform: translateX(-50%);
-  text-align: center; z-index: 20; width: 78%;
+  position: absolute; top: 28px; left: 50%; transform: translateX(-50%);
+  text-align: center; z-index: 20; width: 76%;
 }
 .issue-badge {
-  display: inline-block; background: #b91c1c; color: #fef08a;
-  border: 3px solid #111; padding: 3px 16px; font-weight: 900; font-size: 14px;
-  box-shadow: 3px 3px 0 #111; margin-bottom: 4px;
+  display: inline-block;
+  background: linear-gradient(135deg, rgba(185, 28, 28, 0.92), rgba(127, 29, 29, 0.95));
+  color: #fef3c7;
+  border: 1px solid rgba(251, 191, 36, 0.65);
+  border-radius: 999px;
+  padding: 4px 18px; font-weight: 800; font-size: 12.5px;
+  letter-spacing: 0.4px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
+  margin-bottom: 6px;
 }
 .series-title {
-  font-family: 'Lalezar', cursive; font-size: 98px; line-height: 0.92;
-  color: #fbbf24; -webkit-text-stroke: 3px #1a0f08;
-  text-shadow: 0 6px 0 #1a0f08, 0 12px 26px rgba(0,0,0,0.88);
+  font-family: 'Lalezar', cursive; font-size: 100px; line-height: 0.94;
+  background: linear-gradient(180deg, #fff8dc 0%, #f5c542 48%, #c98612 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 5px 0 rgba(18, 10, 4, 0.95)) drop-shadow(0 14px 28px rgba(0, 0, 0, 0.85));
 }
 .volume-subtitle {
-  display: inline-block; margin-top: 6px;
-  background: rgba(20, 12, 8, 0.9); color: #f8e4a8;
-  border: 2px solid #d4af37; padding: 6px 22px; font-weight: 700; font-size: 18px;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.75);
+  display: inline-block; margin-top: 8px;
+  background: rgba(10, 12, 18, 0.84);
+  color: #f8e7b5;
+  border: 1px solid rgba(217, 179, 82, 0.55);
+  border-radius: 999px;
+  padding: 7px 24px; font-weight: 700; font-size: 16.5px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65);
 }
 .cover-poem-ribbon {
-  position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%);
-  background: linear-gradient(135deg, rgba(28, 16, 8, 0.95), rgba(54, 30, 14, 0.95));
-  border: 2px solid #d4af37; color: #fde68a; padding: 10px 26px;
-  font-family: 'Amiri', serif; font-size: 21px; white-space: nowrap;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.85); z-index: 20;
+  position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%);
+  background: rgba(10, 12, 18, 0.88);
+  border: 1px solid rgba(217, 179, 82, 0.58);
+  border-radius: 999px;
+  color: #fde68a; padding: 10px 28px;
+  font-family: 'Amiri', serif; font-size: 20px; white-space: nowrap;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  z-index: 20;
 }
+.cover-poem-ribbon .sep { color: #d4af37; margin: 0 10px; font-size: 13px; }
+
+/* Collector's Edition Back Cover */
+.back-cover-center {
+  position: absolute; top: 38%; left: 50%; transform: translate(-50%, -50%);
+  z-index: 20; text-align: center; width: 78%;
+  background: rgba(10, 12, 18, 0.76);
+  border: 1px solid rgba(217, 179, 82, 0.45);
+  border-radius: 18px; padding: 28px 32px;
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
+}
+.back-cover-kicker {
+  display: inline-block; font-family: 'Lalezar', cursive; font-size: 46px; line-height: 1;
+  background: linear-gradient(180deg, #fff8dc 0%, #f5c542 60%, #c98612 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  margin-bottom: 8px;
+}
+.back-cover-title { font-size: 18px; font-weight: 700; color: #f1f5f9; line-height: 1.6; }
+.back-cover-divider {
+  margin-top: 14px; display: flex; align-items: center; justify-content: center; gap: 12px; color: #d4af37;
+}
+.back-cover-divider::before, .back-cover-divider::after {
+  content: ""; width: 64px; height: 1px; background: linear-gradient(90deg, transparent, rgba(217, 179, 82, 0.65), transparent);
+}
+.back-cover-poem { bottom: 72px; }
+.back-cover-colophon {
+  position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%); z-index: 20;
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12px; font-weight: 600; color: rgba(241, 245, 249, 0.8);
+  letter-spacing: 0.4px;
+}
+.back-cover-colophon .dot { color: #d4af37; }
 
 /* Inner Comic Canvas & Panels */
 .comic-canvas { position: relative; width: 100%; height: 100%; }
@@ -287,21 +373,23 @@ body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
 }
 .mini-add-btn:hover { background: rgba(59, 130, 246, 0.28); color: #fff; }
 
-/* Layouts */
-.layout-bleed-merge { position: relative; width: 100%; height: 100%; border: 4px solid #111; overflow: hidden; }
+/* Layouts — Modern Sleek Ink Framing */
+.layout-bleed-merge { position: relative; width: 100%; height: 100%; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 18px rgba(10, 12, 18, 0.14); }
 .bleed-top { position: absolute; top: 0; left: 0; right: 0; height: 57%; z-index: 2; }
 .bleed-top .panel-media-wrap { -webkit-mask-image: linear-gradient(to bottom, black 74%, transparent 100%); mask-image: linear-gradient(to bottom, black 74%, transparent 100%); }
 .bleed-bottom { position: absolute; bottom: 0; left: 0; right: 0; height: 57%; z-index: 1; }
 
-.layout-cinematic-inset { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 67% 31%; gap: 2%; }
-.inset-bg, .inset-bottom { border: 4px solid #111; }
+.layout-cinematic-inset { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 67.5% 31%; gap: 1.5%; }
+.inset-bg, .inset-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
+.inset-bg .panel-media-wrap, .inset-bottom .panel-media-wrap { border-radius: 2px; }
 .inset-overlay {
   position: absolute; top: 43%; left: 26px; width: 240px; height: 240px;
-  border: 5px solid #111; outline: 4px solid #f8f5ec;
-  box-shadow: 0 12px 28px rgba(0,0,0,0.8); z-index: 15; transform: rotate(-2deg);
+  border: 3px solid #0e1015; border-radius: 6px; outline: 5px solid #faf8f4;
+  box-shadow: 0 16px 36px rgba(0,0,0,0.68); z-index: 15; transform: rotate(-1.5deg);
 }
+.inset-overlay .panel-media-wrap { border-radius: 3px; }
 
-.layout-diagonal { position: relative; width: 100%; height: 100%; background: #111; border: 4px solid #111; }
+.layout-diagonal { position: relative; width: 100%; height: 100%; background: #0e1015; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 18px rgba(10, 12, 18, 0.16); }
 .diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 39%; z-index: 3; }
 .diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 80%, 0 98%); }
 .diag-2 { position: absolute; top: 31%; left: 0; right: 0; height: 40%; z-index: 2; }
@@ -309,16 +397,16 @@ body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
 .diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 39%; z-index: 1; }
 .diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 18%, 100% 100%, 0 100%); }
 
-.layout-asymmetric { width: 100%; height: 100%; display: grid; grid-template-columns: 44% 54%; grid-template-rows: 49% 49%; gap: 2%; }
-.asym-tall { grid-row: 1 / 3; border: 4px solid #111; }
-.asym-top, .asym-bottom { border: 4px solid #111; }
+.layout-asymmetric { width: 100%; height: 100%; display: grid; grid-template-columns: 44.5% 54%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
+.asym-tall { grid-row: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
+.asym-top, .asym-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
 
-.layout-grid-quad { width: 100%; height: 100%; display: grid; grid-template-columns: 49% 49%; grid-template-rows: 49% 49%; gap: 2%; }
-.quad-cell { border: 4px solid #111; }
+.layout-grid-quad { width: 100%; height: 100%; display: grid; grid-template-columns: 49.25% 49.25%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
+.quad-cell { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
 
-.layout-manga-five { width: 100%; height: 100%; display: grid; grid-template-columns: 49% 49%; grid-template-rows: 30% 34% 32%; gap: 2%; }
-.manga-banner { grid-column: 1 / 3; border: 4px solid #111; }
-.manga-cell { border: 4px solid #111; }
+.layout-manga-five { width: 100%; height: 100%; display: grid; grid-template-columns: 49.25% 49.25%; grid-template-rows: 30.5% 34% 32.5%; gap: 1.5%; }
+.manga-banner { grid-column: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
+.manga-cell { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
 
 /* Draggable Elements */
 .draggable { user-select: none; z-index: 30; }
@@ -331,12 +419,16 @@ body.editor-mode .draggable.selected { outline: 2px solid #3b82f6; outline-offse
   user-select: text !important; -webkit-user-select: text !important; border-radius: 4px;
 }
 
-/* Narration Box */
+/* Editorial Narration Box */
 .narration-box {
-  position: absolute; top: 12px; right: 12px; max-width: 260px;
-  background: linear-gradient(180deg, #fef9c3 0%, #fde68a 100%);
-  border: 3px solid #111; box-shadow: 4px 4px 0 #111; padding: 7px 12px;
-  font-size: 13px; line-height: 1.65; font-weight: 700; color: #111;
+  position: absolute; top: 14px; right: 14px; max-width: 265px;
+  background: linear-gradient(180deg, rgba(255, 253, 248, 0.97) 0%, rgba(246, 239, 224, 0.97) 100%);
+  border: 1.5px solid #18181b;
+  border-right: 4px solid #d97706;
+  border-radius: 6px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.34);
+  padding: 8px 13px;
+  font-size: 12.8px; line-height: 1.7; font-weight: 700; color: #18181b;
 }
 
 /* Speech Bubbles & Unified 2-Pass SVG Bubble+Tail */
@@ -397,29 +489,35 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
 .sfx-text {
   position: absolute; bottom: 28px; left: 26px;
-  font-family: 'Lalezar', cursive; font-size: 46px; line-height: 1;
-  color: #ef4444; -webkit-text-stroke: 2px #111;
-  text-shadow: 4px 4px 0 #fbbf24, 6px 6px 0 #111;
-  transform: rotate(-10deg); letter-spacing: 1px;
+  font-family: 'Lalezar', cursive; font-size: 48px; line-height: 1;
+  background: linear-gradient(180deg, #fff3b0 0%, #f97316 52%, #dc2626 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1.8px #0e1015;
+  filter: drop-shadow(3px 3px 0 #0e1015) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.48));
+  transform: skewX(-8deg) rotate(-7deg); letter-spacing: 1px;
 }
 
 .poem-scroll {
   position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
-  background: linear-gradient(135deg, rgba(28, 17, 9, 0.95), rgba(52, 31, 16, 0.95));
-  border: 2px solid #d4af37; box-shadow: 0 4px 16px rgba(0,0,0,0.75);
-  padding: 6px 20px; color: #fde68a; font-family: 'Amiri', serif;
-  font-size: 18px; white-space: nowrap; z-index: 40;
+  background: rgba(11, 13, 20, 0.9);
+  border: 1px solid rgba(217, 179, 82, 0.58);
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  padding: 6px 22px; color: #fde68a; font-family: 'Amiri', serif;
+  font-size: 17.5px; white-space: nowrap; z-index: 40;
 }
-.poem-scroll .sep { color: #d4af37; margin: 0 8px; font-size: 13px; }
+.poem-scroll .sep { color: #d4af37; margin: 0 9px; font-size: 12px; }
 
 .page-badge {
-  position: absolute; bottom: 12px; z-index: 40;
-  background: linear-gradient(135deg, #1c1209, #2f1e0e);
-  color: #fde68a; border: 2px solid #d4af37; border-radius: 999px;
-  min-width: 30px; height: 26px; padding: 0 9px;
+  position: absolute; bottom: 11px; z-index: 40;
+  background: rgba(11, 13, 20, 0.9);
+  color: #fde68a; border: 1px solid rgba(217, 179, 82, 0.55); border-radius: 999px;
+  min-width: 32px; height: 26px; padding: 0 10px;
   display: inline-flex; align-items: center; justify-content: center;
-  font-family: 'Amiri', 'Vazirmatn', serif; font-size: 14px; font-weight: 700;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.65);
+  font-family: 'Amiri', 'Vazirmatn', serif; font-size: 13.5px; font-weight: 700;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
 }
 .page-badge.page-even { right: 16px; left: auto; }
 .page-badge.page-odd { left: 16px; right: auto; }

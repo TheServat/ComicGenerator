@@ -89,7 +89,29 @@ export function renderPageHtml(
 ): string {
   const p = page.panels;
 
-  if ((page.layoutType === "splash_cover" || page.sourceFile === "99-back-cover.md") && p[0]) {
+  if (page.sourceFile === "99-back-cover.md" && p[0]) {
+    return `
+    <section class="comic-page cover-page back-cover-page">
+      <div class="cover-art">
+        ${renderPanelHtml(page.pageNumber, p[0], panelExistsFn, true)}
+      </div>
+      <div class="back-cover-center draggable" data-id="back_cover_emblem">
+        <span class="back-cover-kicker editable" contenteditable="false">${config.seriesTitle}</span>
+        <div class="back-cover-title editable" contenteditable="false">${volumeTitle}</div>
+        <div class="back-cover-divider"><span>❖</span></div>
+      </div>
+      <div class="draggable cover-poem-ribbon back-cover-poem" data-id="p${page.pageNumber}_poem">
+        <span class="editable" contenteditable="false">${page.shahnamehPoem.hemistich1} <span class="sep">❖</span> ${page.shahnamehPoem.hemistich2}</span>
+      </div>
+      <div class="back-cover-colophon draggable" data-id="back_cover_footer">
+        <span class="editable" contenteditable="false">${config.publisherBadge}</span>
+        <span class="dot">•</span>
+        <span class="editable" contenteditable="false">${config.issueBadge}</span>
+      </div>
+    </section>`;
+  }
+
+  if (page.layoutType === "splash_cover" && p[0]) {
     return `
     <section class="comic-page cover-page">
       <div class="cover-art">
@@ -106,7 +128,7 @@ export function renderPageHtml(
         <div class="volume-subtitle editable" contenteditable="false">${volumeTitle}</div>
       </div>
       <div class="draggable cover-poem-ribbon" data-id="p${page.pageNumber}_poem">
-        <span class="editable" contenteditable="false">${page.shahnamehPoem.hemistich1} ❖ ${page.shahnamehPoem.hemistich2}</span>
+        <span class="editable" contenteditable="false">${page.shahnamehPoem.hemistich1} <span class="sep">❖</span> ${page.shahnamehPoem.hemistich2}</span>
       </div>
     </section>`;
   }
