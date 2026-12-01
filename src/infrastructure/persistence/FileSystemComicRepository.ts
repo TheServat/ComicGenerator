@@ -328,6 +328,8 @@ export class FileSystemComicRepository implements IComicRepository {
       seriesTitle: book.seriesTitle || DEFAULT_PROJECT_CONFIG.seriesTitle,
       publisherBadge: book.publisherBadge || DEFAULT_PROJECT_CONFIG.publisherBadge,
       priceTag: book.priceTag || DEFAULT_PROJECT_CONFIG.priceTag,
+      author: book.author,
+      foreword: book.foreword,
       masterStyle: book.masterStyle || DEFAULT_PROJECT_CONFIG.masterStyle,
       negativePrompt: book.negativePrompt || DEFAULT_PROJECT_CONFIG.negativePrompt,
       qaRules: {
@@ -351,6 +353,8 @@ export class FileSystemComicRepository implements IComicRepository {
       seriesTitle: config.seriesTitle,
       publisherBadge: config.publisherBadge,
       priceTag: config.priceTag,
+      ...(config.author ? { author: config.author } : {}),
+      ...(config.foreword ? { foreword: config.foreword } : {}),
       masterStyle: config.masterStyle,
       negativePrompt: config.negativePrompt,
       qaRules: config.qaRules,

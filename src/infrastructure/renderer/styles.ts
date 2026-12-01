@@ -345,6 +345,70 @@ body.show-guides .comic-page::after {
 }
 .back-cover-colophon .dot { color: #d4af37; }
 
+/* Prestige Collector's Foreword Page (سرآغاز) */
+.foreword-page {
+  background:
+    radial-gradient(ellipse 90% 60% at 50% 0%, rgba(217, 179, 82, 0.14), transparent 65%),
+    linear-gradient(180deg, #0d1018 0%, #131826 55%, #0b0d14 100%);
+  padding: 36px;
+  display: flex; align-items: stretch; justify-content: center;
+}
+.foreword-frame {
+  width: 100%; height: 100%;
+  border: 1.5px solid rgba(217, 179, 82, 0.48);
+  border-radius: 16px;
+  background: rgba(15, 19, 30, 0.72);
+  box-shadow: inset 0 0 0 8px rgba(10, 12, 18, 0.45), inset 0 0 0 9px rgba(217, 179, 82, 0.22);
+  padding: 52px 58px 46px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  color: #f1f5f9;
+}
+.foreword-header { text-align: center; }
+.foreword-kicker {
+  display: inline-block; font-size: 12.5px; font-weight: 700; color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 999px;
+  padding: 4px 18px; margin-bottom: 14px; background: rgba(251, 191, 36, 0.08);
+}
+.foreword-title {
+  font-family: 'Lalezar', cursive; font-size: 56px; line-height: 1.05;
+  background: linear-gradient(180deg, #fff8dc 0%, #f5c542 55%, #c98612 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.foreword-subtitle {
+  margin-top: 6px; font-size: 16px; font-weight: 600; color: #cbd5e1;
+}
+.foreword-divider {
+  margin: 18px auto 0; display: flex; align-items: center; justify-content: center; gap: 14px; color: #d4af37;
+}
+.foreword-divider::before, .foreword-divider::after {
+  content: ""; width: 96px; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(217, 179, 82, 0.65), transparent);
+}
+.foreword-quote {
+  margin: 16px auto 6px; text-align: center;
+  font-family: 'Amiri', serif; font-size: 21px; color: #fde68a;
+  background: rgba(217, 179, 82, 0.07);
+  border: 1px solid rgba(217, 179, 82, 0.32);
+  border-radius: 999px; padding: 10px 26px;
+}
+.foreword-body {
+  display: flex; flex-direction: column; gap: 18px;
+  font-size: 15.8px; line-height: 2.05; color: #e2e8f0; text-align: justify;
+}
+.foreword-salutation {
+  font-size: 17.5px; font-weight: 800; color: #fde68a;
+}
+.foreword-signature {
+  margin-top: 18px; padding-top: 20px;
+  border-top: 1px solid rgba(217, 179, 82, 0.25);
+  text-align: left; display: flex; flex-direction: column; align-items: flex-end; gap: 4px;
+}
+.foreword-author-label { font-size: 12.5px; color: #94a3b8; }
+.foreword-author-name {
+  font-family: 'Amiri', 'Vazirmatn', serif; font-size: 28px; font-weight: 700; color: #fbbf24;
+}
+.foreword-meta { font-size: 11.5px; color: #94a3b8; margin-top: 2px; }
+
 /* Inner Comic Canvas & Panels */
 .comic-canvas { position: relative; width: 100%; height: 100%; }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }

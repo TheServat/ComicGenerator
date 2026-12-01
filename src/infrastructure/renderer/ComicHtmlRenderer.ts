@@ -3,7 +3,7 @@ import { IBookRenderer } from "../../domain/ports/IBookRenderer";
 import { buildEditorScript } from "./editorScript";
 import { ICONS } from "./icons";
 import { COMIC_BOOK_CSS } from "./styles";
-import { renderPageHtml } from "./templates";
+import { renderForewordPageHtml, renderPageHtml } from "./templates";
 
 export class ComicHtmlRenderer implements IBookRenderer {
   render(
@@ -15,38 +15,44 @@ export class ComicHtmlRenderer implements IBookRenderer {
     let storyCounter = 0;
     const isSpecialCover = (p: { layoutType: string; sourceFile?: string }) =>
       p.layoutType === "splash_cover" || p.sourceFile === "99-back-cover.md";
+    const hasForeword = Boolean(config.foreword && config.foreword.paragraphs?.length);
 
-    const pagesHtml = plan.pages
-      .map((page) => {
-        if (!isSpecialCover(page)) storyCounter++;
-        return renderPageHtml(page, plan.volumeTitle, config, panelExistsFn, storyCounter);
-      })
-      .join("\n");
+    const renderedItems: { html: string; navLabel: string; pillLabel: string }[] = [];
+    plan.pages.forEach((page, idx) => {
+      const isBack = page.sourceFile === "99-back-cover.md";
+      const isFront = !isBack && page.layoutType === "splash_cover";
+      if (!isSpecialCover(page)) storyCounter++;
 
-    let navCounter = 0;
-    const pageOptions = plan.pages
-      .map((p, idx) => {
-        const label =
-          p.layoutType === "splash_cover"
-            ? "جلد"
-            : p.sourceFile === "99-back-cover.md"
-              ? "انتها"
-              : `صفحه ${(++navCounter).toLocaleString("fa-IR")}`;
-        return `<option value="${idx}">${label}</option>`;
-      })
+      const navLabel = isBack
+        ? "انتها"
+        : isFront
+          ? "جلد"
+          : `صفحه ${storyCounter.toLocaleString("fa-IR")}`;
+      const pillLabel = isBack ? "انتها" : isFront ? "جلد" : storyCounter.toLocaleString("fa-IR");
+
+      renderedItems.push({
+        html: renderPageHtml(page, plan.volumeTitle, config, panelExistsFn, storyCounter),
+        navLabel,
+        pillLabel,
+      });
+
+      if (idx === 0 && hasForeword) {
+        renderedItems.push({
+          html: renderForewordPageHtml(config, plan.volumeTitle),
+          navLabel: config.foreword?.title || "سرآغاز",
+          pillLabel: config.foreword?.title || "سرآغاز",
+        });
+      }
+    });
+
+    const pagesHtml = renderedItems.map((r) => r.html).join("\n");
+    const pageOptions = renderedItems
+      .map((r, idx) => `<option value="${idx}">${r.navLabel}</option>`)
       .join("");
-
-    let pillCounter = 0;
-    const pageGridPills = plan.pages
-      .map((p, idx) => {
-        const label =
-          p.layoutType === "splash_cover"
-            ? "جلد"
-            : p.sourceFile === "99-back-cover.md"
-              ? "انتها"
-              : (++pillCounter).toLocaleString("fa-IR");
-        return `<button class="chip-btn" onclick="jumpToPage(${idx})">${label}</button>`;
-      })
+    const pageGridPills = renderedItems
+      .map(
+        (r, idx) => `<button class="chip-btn" onclick="jumpToPage(${idx})">${r.pillLabel}</button>`,
+      )
       .join("");
 
     const volumeNavHtml =

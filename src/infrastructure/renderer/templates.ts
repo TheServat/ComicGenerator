@@ -80,6 +80,35 @@ function renderSlot(
   return `<div class="panel-slot ${className}" data-panel-id="${panelId}">${renderPanelHtml(pageNumber, panel, panelExistsFn)}</div>`;
 }
 
+export function renderForewordPageHtml(config: ProjectConfig, volumeTitle: string): string {
+  const fw = config.foreword;
+  if (!fw) return "";
+  const paragraphsHtml = fw.paragraphs
+    .map((p, i) => `<p class="foreword-p${i === 0 ? " foreword-salutation" : ""}">${p}</p>`)
+    .join("\n        ");
+
+  return `
+  <section class="comic-page foreword-page">
+    <div class="foreword-frame">
+      <div class="foreword-header">
+        <div class="foreword-kicker">${config.seriesTitle} • ${config.issueBadge}</div>
+        <h2 class="foreword-title">${fw.title}</h2>
+        ${fw.subtitle ? `<div class="foreword-subtitle">${fw.subtitle}</div>` : ""}
+        <div class="foreword-divider"><span>❖</span></div>
+      </div>
+      ${fw.quote ? `<blockquote class="foreword-quote">${fw.quote}</blockquote>` : ""}
+      <div class="foreword-body">
+        ${paragraphsHtml}
+      </div>
+      <div class="foreword-signature">
+        <div class="foreword-author-label">با مهر و آرزوی روزهای روشن</div>
+        <div class="foreword-author-name">${fw.authorName}</div>
+        <div class="foreword-meta">${volumeTitle} — ${config.publisherBadge}</div>
+      </div>
+    </div>
+  </section>`;
+}
+
 export function renderPageHtml(
   page: ComicPage,
   volumeTitle: string,

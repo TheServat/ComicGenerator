@@ -22,11 +22,21 @@ export interface QARules {
   maxAutoRetries: number;
 }
 
+export interface BookForeword {
+  title: string;
+  subtitle?: string;
+  paragraphs: string[];
+  quote?: string;
+  authorName: string;
+}
+
 export interface ProjectConfig {
   seriesTitle: string;
   issueBadge: string;
   publisherBadge: string;
   priceTag: string;
+  author?: string;
+  foreword?: BookForeword;
   targetPages: number;
   masterStyle: string;
   negativePrompt: string;
@@ -176,6 +186,8 @@ export interface BookMetadata {
   seriesTitle: string;
   publisherBadge: string;
   priceTag: string;
+  author?: string;
+  foreword?: BookForeword;
   masterStyle: string;
   negativePrompt: string;
   qaRules: QARules;

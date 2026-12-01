@@ -3,6 +3,20 @@
   "seriesTitle": "شاهنامه",
   "publisherBadge": "نشر اسطوره",
   "priceTag": "نسخه کلکسیونی",
+  "author": "سجاد ثروت‌جو",
+  "foreword": {
+    "title": "سرآغاز",
+    "subtitle": "سفری به سپیده‌دمِ افسانه‌های ایران‌زمین",
+    "quote": "توانا بُوَد هر که دانا بُوَد ❖ ز دانش، دلِ پیر، بُرنا بُوَد",
+    "paragraphs": [
+      "دوستِ جوان و همراهِ گرامی!",
+      "بیش از هزار سال پیش، شاعری بزرگ به نام «ابوالقاسم فردوسی» سی سال از عمرِ خود را گذاشت تا شگفت‌انگیزترین داستان‌های ایرانِ باستان را در کتابی جاودان به نام «شاهنامه» زنده نگه دارد؛ داستان‌هایی از قله‌های برفیِ البرز، پادشاهانِ دادگر، پهلوانانِ بی‌باک، پرنده‌های افسانه‌ای و نبردِ همیشگیِ روشنایی با تاریکی.",
+      "شاهنامه تنها کتابِ جنگ و تاج و تخت نیست؛ کتابِ «خرد»، «دوستی»، «شجاعت» و «امید» است. در این صفحات خواهی دید که چطور نخستین انسان‌ها یاد گرفتند در کنارِ هم بمانند، چطور از برخوردِ دو سنگِ سرد نخستین شعلهٔ آتش متولد شد و چطور یک جوانِ تیزهوش یا یک آهنگرِ ساده می‌تواند سرنوشتِ یک سرزمین را تغییر دهد.",
+      "در این مجموعهٔ مصور، کوشیده‌ایم روحِ اصیلِ شعرِ فردوسی را در پایینِ هر صفحه دست‌نخورده نگه داریم و هم‌زمان داستان را با زبانی زنده، امروزی و تصویرهایی پرانرژی برای تو روایت کنیم — طوری که با ورق زدنِ هر صفحه، خودت را میانِ بادهای کوهستانِ البرز، در کنارِ سیمرغ و همراهِ قهرمانانِ ایران حس کنی.",
+      "بیا صفحه را ورق بزنیم… آتشی که هزاران سال پیش در دلِ این کوه‌ها روشن شد، هنوز هم برای ما می‌درخشد!"
+    ],
+    "authorName": "سجاد ثروت‌جو"
+  },
   "masterStyle": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting.",
   "negativePrompt": "text, letters, typography, speech bubbles, captions, watermark, signature, white borders, black frames, comic panel borders, split panels, cropped head, deformed hands, extra limbs, gore, blood, graphic violence, horror, grotesque monsters, disturbing imagery, nudity, revealing outfits",
   "qaRules": {

@@ -351,6 +351,70 @@ body.show-guides .comic-page::after {
 }
 .back-cover-colophon .dot { color: #d4af37; }
 
+/* Prestige Collector's Foreword Page (سرآغاز) */
+.foreword-page {
+  background:
+    radial-gradient(ellipse 90% 60% at 50% 0%, rgba(217, 179, 82, 0.14), transparent 65%),
+    linear-gradient(180deg, #0d1018 0%, #131826 55%, #0b0d14 100%);
+  padding: 36px;
+  display: flex; align-items: stretch; justify-content: center;
+}
+.foreword-frame {
+  width: 100%; height: 100%;
+  border: 1.5px solid rgba(217, 179, 82, 0.48);
+  border-radius: 16px;
+  background: rgba(15, 19, 30, 0.72);
+  box-shadow: inset 0 0 0 8px rgba(10, 12, 18, 0.45), inset 0 0 0 9px rgba(217, 179, 82, 0.22);
+  padding: 52px 58px 46px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  color: #f1f5f9;
+}
+.foreword-header { text-align: center; }
+.foreword-kicker {
+  display: inline-block; font-size: 12.5px; font-weight: 700; color: #fbbf24;
+  border: 1px solid rgba(251, 191, 36, 0.4); border-radius: 999px;
+  padding: 4px 18px; margin-bottom: 14px; background: rgba(251, 191, 36, 0.08);
+}
+.foreword-title {
+  font-family: 'Lalezar', cursive; font-size: 56px; line-height: 1.05;
+  background: linear-gradient(180deg, #fff8dc 0%, #f5c542 55%, #c98612 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.foreword-subtitle {
+  margin-top: 6px; font-size: 16px; font-weight: 600; color: #cbd5e1;
+}
+.foreword-divider {
+  margin: 18px auto 0; display: flex; align-items: center; justify-content: center; gap: 14px; color: #d4af37;
+}
+.foreword-divider::before, .foreword-divider::after {
+  content: ""; width: 96px; height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(217, 179, 82, 0.65), transparent);
+}
+.foreword-quote {
+  margin: 16px auto 6px; text-align: center;
+  font-family: 'Amiri', serif; font-size: 21px; color: #fde68a;
+  background: rgba(217, 179, 82, 0.07);
+  border: 1px solid rgba(217, 179, 82, 0.32);
+  border-radius: 999px; padding: 10px 26px;
+}
+.foreword-body {
+  display: flex; flex-direction: column; gap: 18px;
+  font-size: 15.8px; line-height: 2.05; color: #e2e8f0; text-align: justify;
+}
+.foreword-salutation {
+  font-size: 17.5px; font-weight: 800; color: #fde68a;
+}
+.foreword-signature {
+  margin-top: 18px; padding-top: 20px;
+  border-top: 1px solid rgba(217, 179, 82, 0.25);
+  text-align: left; display: flex; flex-direction: column; align-items: flex-end; gap: 4px;
+}
+.foreword-author-label { font-size: 12.5px; color: #94a3b8; }
+.foreword-author-name {
+  font-family: 'Amiri', 'Vazirmatn', serif; font-size: 28px; font-weight: 700; color: #fbbf24;
+}
+.foreword-meta { font-size: 11.5px; color: #94a3b8; margin-top: 2px; }
+
 /* Inner Comic Canvas & Panels */
 .comic-canvas { position: relative; width: 100%; height: 100%; }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
@@ -578,7 +642,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <button class="seg-btn" data-view="spread" onclick="setViewLayout('spread', this)">دوصفحه</button>
       </div>
       <select class="select-input" onchange="jumpToPage(this.value)" title="پرش به صفحه">
-        <option value="0">جلد</option><option value="1">صفحه ۱</option><option value="2">صفحه ۲</option><option value="3">صفحه ۳</option><option value="4">صفحه ۴</option><option value="5">صفحه ۵</option><option value="6">صفحه ۶</option><option value="7">صفحه ۷</option><option value="8">صفحه ۸</option><option value="9">صفحه ۹</option><option value="10">صفحه ۱۰</option><option value="11">صفحه ۱۱</option><option value="12">صفحه ۱۲</option><option value="13">صفحه ۱۳</option><option value="14">صفحه ۱۴</option><option value="15">صفحه ۱۵</option><option value="16">صفحه ۱۶</option><option value="17">صفحه ۱۷</option><option value="18">صفحه ۱۸</option><option value="19">صفحه ۱۹</option><option value="20">صفحه ۲۰</option><option value="21">صفحه ۲۱</option><option value="22">صفحه ۲۲</option><option value="23">صفحه ۲۳</option><option value="24">صفحه ۲۴</option><option value="25">صفحه ۲۵</option><option value="26">صفحه ۲۶</option><option value="27">صفحه ۲۷</option><option value="28">صفحه ۲۸</option><option value="29">صفحه ۲۹</option><option value="30">صفحه ۳۰</option><option value="31">صفحه ۳۱</option><option value="32">صفحه ۳۲</option><option value="33">صفحه ۳۳</option><option value="34">صفحه ۳۴</option><option value="35">صفحه ۳۵</option><option value="36">صفحه ۳۶</option><option value="37">صفحه ۳۷</option><option value="38">صفحه ۳۸</option><option value="39">صفحه ۳۹</option><option value="40">صفحه ۴۰</option><option value="41">صفحه ۴۱</option><option value="42">صفحه ۴۲</option><option value="43">صفحه ۴۳</option><option value="44">صفحه ۴۴</option><option value="45">صفحه ۴۵</option><option value="46">صفحه ۴۶</option><option value="47">صفحه ۴۷</option><option value="48">صفحه ۴۸</option><option value="49">صفحه ۴۹</option><option value="50">صفحه ۵۰</option><option value="51">صفحه ۵۱</option><option value="52">صفحه ۵۲</option><option value="53">صفحه ۵۳</option><option value="54">صفحه ۵۴</option><option value="55">صفحه ۵۵</option><option value="56">صفحه ۵۶</option><option value="57">صفحه ۵۷</option><option value="58">صفحه ۵۸</option><option value="59">جلد</option>
+        <option value="0">جلد</option><option value="1">سرآغاز</option><option value="2">صفحه ۱</option><option value="3">صفحه ۲</option><option value="4">صفحه ۳</option><option value="5">صفحه ۴</option><option value="6">صفحه ۵</option><option value="7">صفحه ۶</option><option value="8">صفحه ۷</option><option value="9">صفحه ۸</option><option value="10">صفحه ۹</option><option value="11">صفحه ۱۰</option><option value="12">صفحه ۱۱</option><option value="13">صفحه ۱۲</option><option value="14">صفحه ۱۳</option><option value="15">صفحه ۱۴</option><option value="16">صفحه ۱۵</option><option value="17">صفحه ۱۶</option><option value="18">صفحه ۱۷</option><option value="19">صفحه ۱۸</option><option value="20">صفحه ۱۹</option><option value="21">صفحه ۲۰</option><option value="22">صفحه ۲۱</option><option value="23">صفحه ۲۲</option><option value="24">صفحه ۲۳</option><option value="25">صفحه ۲۴</option><option value="26">صفحه ۲۵</option><option value="27">صفحه ۲۶</option><option value="28">صفحه ۲۷</option><option value="29">صفحه ۲۸</option><option value="30">صفحه ۲۹</option><option value="31">صفحه ۳۰</option><option value="32">صفحه ۳۱</option><option value="33">صفحه ۳۲</option><option value="34">صفحه ۳۳</option><option value="35">صفحه ۳۴</option><option value="36">صفحه ۳۵</option><option value="37">صفحه ۳۶</option><option value="38">صفحه ۳۷</option><option value="39">صفحه ۳۸</option><option value="40">صفحه ۳۹</option><option value="41">صفحه ۴۰</option><option value="42">صفحه ۴۱</option><option value="43">صفحه ۴۲</option><option value="44">صفحه ۴۳</option><option value="45">صفحه ۴۴</option><option value="46">صفحه ۴۵</option><option value="47">صفحه ۴۶</option><option value="48">صفحه ۴۷</option><option value="49">صفحه ۴۸</option><option value="50">صفحه ۴۹</option><option value="51">صفحه ۵۰</option><option value="52">صفحه ۵۱</option><option value="53">صفحه ۵۲</option><option value="54">صفحه ۵۳</option><option value="55">صفحه ۵۴</option><option value="56">صفحه ۵۵</option><option value="57">صفحه ۵۶</option><option value="58">صفحه ۵۷</option><option value="59">صفحه ۵۸</option><option value="60">انتها</option>
       </select>
       <select class="select-input" onchange="setZoom(this.value)" title="بزرگنمایی">
         <option value="0.75">75%</option>
@@ -609,7 +673,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="rail-section">
         <div class="rail-title"><span class="rail-title-label"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> ناوبری صفحات (۶۰)</span></div>
         <div class="chip-grid" style="grid-template-columns:repeat(4,1fr)">
-          <button class="chip-btn" onclick="jumpToPage(0)">جلد</button><button class="chip-btn" onclick="jumpToPage(1)">۱</button><button class="chip-btn" onclick="jumpToPage(2)">۲</button><button class="chip-btn" onclick="jumpToPage(3)">۳</button><button class="chip-btn" onclick="jumpToPage(4)">۴</button><button class="chip-btn" onclick="jumpToPage(5)">۵</button><button class="chip-btn" onclick="jumpToPage(6)">۶</button><button class="chip-btn" onclick="jumpToPage(7)">۷</button><button class="chip-btn" onclick="jumpToPage(8)">۸</button><button class="chip-btn" onclick="jumpToPage(9)">۹</button><button class="chip-btn" onclick="jumpToPage(10)">۱۰</button><button class="chip-btn" onclick="jumpToPage(11)">۱۱</button><button class="chip-btn" onclick="jumpToPage(12)">۱۲</button><button class="chip-btn" onclick="jumpToPage(13)">۱۳</button><button class="chip-btn" onclick="jumpToPage(14)">۱۴</button><button class="chip-btn" onclick="jumpToPage(15)">۱۵</button><button class="chip-btn" onclick="jumpToPage(16)">۱۶</button><button class="chip-btn" onclick="jumpToPage(17)">۱۷</button><button class="chip-btn" onclick="jumpToPage(18)">۱۸</button><button class="chip-btn" onclick="jumpToPage(19)">۱۹</button><button class="chip-btn" onclick="jumpToPage(20)">۲۰</button><button class="chip-btn" onclick="jumpToPage(21)">۲۱</button><button class="chip-btn" onclick="jumpToPage(22)">۲۲</button><button class="chip-btn" onclick="jumpToPage(23)">۲۳</button><button class="chip-btn" onclick="jumpToPage(24)">۲۴</button><button class="chip-btn" onclick="jumpToPage(25)">۲۵</button><button class="chip-btn" onclick="jumpToPage(26)">۲۶</button><button class="chip-btn" onclick="jumpToPage(27)">۲۷</button><button class="chip-btn" onclick="jumpToPage(28)">۲۸</button><button class="chip-btn" onclick="jumpToPage(29)">۲۹</button><button class="chip-btn" onclick="jumpToPage(30)">۳۰</button><button class="chip-btn" onclick="jumpToPage(31)">۳۱</button><button class="chip-btn" onclick="jumpToPage(32)">۳۲</button><button class="chip-btn" onclick="jumpToPage(33)">۳۳</button><button class="chip-btn" onclick="jumpToPage(34)">۳۴</button><button class="chip-btn" onclick="jumpToPage(35)">۳۵</button><button class="chip-btn" onclick="jumpToPage(36)">۳۶</button><button class="chip-btn" onclick="jumpToPage(37)">۳۷</button><button class="chip-btn" onclick="jumpToPage(38)">۳۸</button><button class="chip-btn" onclick="jumpToPage(39)">۳۹</button><button class="chip-btn" onclick="jumpToPage(40)">۴۰</button><button class="chip-btn" onclick="jumpToPage(41)">۴۱</button><button class="chip-btn" onclick="jumpToPage(42)">۴۲</button><button class="chip-btn" onclick="jumpToPage(43)">۴۳</button><button class="chip-btn" onclick="jumpToPage(44)">۴۴</button><button class="chip-btn" onclick="jumpToPage(45)">۴۵</button><button class="chip-btn" onclick="jumpToPage(46)">۴۶</button><button class="chip-btn" onclick="jumpToPage(47)">۴۷</button><button class="chip-btn" onclick="jumpToPage(48)">۴۸</button><button class="chip-btn" onclick="jumpToPage(49)">۴۹</button><button class="chip-btn" onclick="jumpToPage(50)">۵۰</button><button class="chip-btn" onclick="jumpToPage(51)">۵۱</button><button class="chip-btn" onclick="jumpToPage(52)">۵۲</button><button class="chip-btn" onclick="jumpToPage(53)">۵۳</button><button class="chip-btn" onclick="jumpToPage(54)">۵۴</button><button class="chip-btn" onclick="jumpToPage(55)">۵۵</button><button class="chip-btn" onclick="jumpToPage(56)">۵۶</button><button class="chip-btn" onclick="jumpToPage(57)">۵۷</button><button class="chip-btn" onclick="jumpToPage(58)">۵۸</button><button class="chip-btn" onclick="jumpToPage(59)">جلد</button>
+          <button class="chip-btn" onclick="jumpToPage(0)">جلد</button><button class="chip-btn" onclick="jumpToPage(1)">سرآغاز</button><button class="chip-btn" onclick="jumpToPage(2)">۱</button><button class="chip-btn" onclick="jumpToPage(3)">۲</button><button class="chip-btn" onclick="jumpToPage(4)">۳</button><button class="chip-btn" onclick="jumpToPage(5)">۴</button><button class="chip-btn" onclick="jumpToPage(6)">۵</button><button class="chip-btn" onclick="jumpToPage(7)">۶</button><button class="chip-btn" onclick="jumpToPage(8)">۷</button><button class="chip-btn" onclick="jumpToPage(9)">۸</button><button class="chip-btn" onclick="jumpToPage(10)">۹</button><button class="chip-btn" onclick="jumpToPage(11)">۱۰</button><button class="chip-btn" onclick="jumpToPage(12)">۱۱</button><button class="chip-btn" onclick="jumpToPage(13)">۱۲</button><button class="chip-btn" onclick="jumpToPage(14)">۱۳</button><button class="chip-btn" onclick="jumpToPage(15)">۱۴</button><button class="chip-btn" onclick="jumpToPage(16)">۱۵</button><button class="chip-btn" onclick="jumpToPage(17)">۱۶</button><button class="chip-btn" onclick="jumpToPage(18)">۱۷</button><button class="chip-btn" onclick="jumpToPage(19)">۱۸</button><button class="chip-btn" onclick="jumpToPage(20)">۱۹</button><button class="chip-btn" onclick="jumpToPage(21)">۲۰</button><button class="chip-btn" onclick="jumpToPage(22)">۲۱</button><button class="chip-btn" onclick="jumpToPage(23)">۲۲</button><button class="chip-btn" onclick="jumpToPage(24)">۲۳</button><button class="chip-btn" onclick="jumpToPage(25)">۲۴</button><button class="chip-btn" onclick="jumpToPage(26)">۲۵</button><button class="chip-btn" onclick="jumpToPage(27)">۲۶</button><button class="chip-btn" onclick="jumpToPage(28)">۲۷</button><button class="chip-btn" onclick="jumpToPage(29)">۲۸</button><button class="chip-btn" onclick="jumpToPage(30)">۲۹</button><button class="chip-btn" onclick="jumpToPage(31)">۳۰</button><button class="chip-btn" onclick="jumpToPage(32)">۳۱</button><button class="chip-btn" onclick="jumpToPage(33)">۳۲</button><button class="chip-btn" onclick="jumpToPage(34)">۳۳</button><button class="chip-btn" onclick="jumpToPage(35)">۳۴</button><button class="chip-btn" onclick="jumpToPage(36)">۳۵</button><button class="chip-btn" onclick="jumpToPage(37)">۳۶</button><button class="chip-btn" onclick="jumpToPage(38)">۳۷</button><button class="chip-btn" onclick="jumpToPage(39)">۳۸</button><button class="chip-btn" onclick="jumpToPage(40)">۳۹</button><button class="chip-btn" onclick="jumpToPage(41)">۴۰</button><button class="chip-btn" onclick="jumpToPage(42)">۴۱</button><button class="chip-btn" onclick="jumpToPage(43)">۴۲</button><button class="chip-btn" onclick="jumpToPage(44)">۴۳</button><button class="chip-btn" onclick="jumpToPage(45)">۴۴</button><button class="chip-btn" onclick="jumpToPage(46)">۴۵</button><button class="chip-btn" onclick="jumpToPage(47)">۴۶</button><button class="chip-btn" onclick="jumpToPage(48)">۴۷</button><button class="chip-btn" onclick="jumpToPage(49)">۴۸</button><button class="chip-btn" onclick="jumpToPage(50)">۴۹</button><button class="chip-btn" onclick="jumpToPage(51)">۵۰</button><button class="chip-btn" onclick="jumpToPage(52)">۵۱</button><button class="chip-btn" onclick="jumpToPage(53)">۵۲</button><button class="chip-btn" onclick="jumpToPage(54)">۵۳</button><button class="chip-btn" onclick="jumpToPage(55)">۵۴</button><button class="chip-btn" onclick="jumpToPage(56)">۵۵</button><button class="chip-btn" onclick="jumpToPage(57)">۵۶</button><button class="chip-btn" onclick="jumpToPage(58)">۵۷</button><button class="chip-btn" onclick="jumpToPage(59)">۵۸</button><button class="chip-btn" onclick="jumpToPage(60)">انتها</button>
         </div>
       </div>
       <div class="rail-section">
@@ -731,6 +795,30 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <span class="editable" contenteditable="false">به نام خداوندِ جان و خرد <span class="sep">❖</span> کز این برتر، اندیشه، بر نگذرد</span>
       </div>
     </section>
+
+  <section class="comic-page foreword-page">
+    <div class="foreword-frame">
+      <div class="foreword-header">
+        <div class="foreword-kicker">شاهنامه • جلد اول</div>
+        <h2 class="foreword-title">سرآغاز</h2>
+        <div class="foreword-subtitle">سفری به سپیده‌دمِ افسانه‌های ایران‌زمین</div>
+        <div class="foreword-divider"><span>❖</span></div>
+      </div>
+      <blockquote class="foreword-quote">توانا بُوَد هر که دانا بُوَد ❖ ز دانش، دلِ پیر، بُرنا بُوَد</blockquote>
+      <div class="foreword-body">
+        <p class="foreword-p foreword-salutation">دوستِ جوان و همراهِ گرامی!</p>
+        <p class="foreword-p">بیش از هزار سال پیش، شاعری بزرگ به نام «ابوالقاسم فردوسی» سی سال از عمرِ خود را گذاشت تا شگفت‌انگیزترین داستان‌های ایرانِ باستان را در کتابی جاودان به نام «شاهنامه» زنده نگه دارد؛ داستان‌هایی از قله‌های برفیِ البرز، پادشاهانِ دادگر، پهلوانانِ بی‌باک، پرنده‌های افسانه‌ای و نبردِ همیشگیِ روشنایی با تاریکی.</p>
+        <p class="foreword-p">شاهنامه تنها کتابِ جنگ و تاج و تخت نیست؛ کتابِ «خرد»، «دوستی»، «شجاعت» و «امید» است. در این صفحات خواهی دید که چطور نخستین انسان‌ها یاد گرفتند در کنارِ هم بمانند، چطور از برخوردِ دو سنگِ سرد نخستین شعلهٔ آتش متولد شد و چطور یک جوانِ تیزهوش یا یک آهنگرِ ساده می‌تواند سرنوشتِ یک سرزمین را تغییر دهد.</p>
+        <p class="foreword-p">در این مجموعهٔ مصور، کوشیده‌ایم روحِ اصیلِ شعرِ فردوسی را در پایینِ هر صفحه دست‌نخورده نگه داریم و هم‌زمان داستان را با زبانی زنده، امروزی و تصویرهایی پرانرژی برای تو روایت کنیم — طوری که با ورق زدنِ هر صفحه، خودت را میانِ بادهای کوهستانِ البرز، در کنارِ سیمرغ و همراهِ قهرمانانِ ایران حس کنی.</p>
+        <p class="foreword-p">بیا صفحه را ورق بزنیم… آتشی که هزاران سال پیش در دلِ این کوه‌ها روشن شد، هنوز هم برای ما می‌درخشد!</p>
+      </div>
+      <div class="foreword-signature">
+        <div class="foreword-author-label">با مهر و آرزوی روزهای روشن</div>
+        <div class="foreword-author-name">سجاد ثروت‌جو</div>
+        <div class="foreword-meta">جلد اول: سپیده‌دم پادشاهی و پیدایش آتش — نشر اسطوره</div>
+      </div>
+    </div>
+  </section>
 
   <section class="comic-page">
     <main class="comic-canvas">
