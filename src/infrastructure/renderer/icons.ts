@@ -96,4 +96,20 @@ export const ICONS = {
   ),
   chevronUp: svg(`<path d="m18 15-6-6-6 6"/>`, "ico ico-sm"),
   chevronDown: svg(`<path d="m6 9 6 6 6-6"/>`, "ico ico-sm"),
+  lock: svg(
+    `<rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>`,
+    "ico ico-sm",
+  ),
+  paintbrush: svg(
+    `<path d="M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3Z"/><path d="M9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-7"/><path d="M14.5 17.5 4.5 15"/>`,
+    "ico ico-sm",
+  ),
+  maximize: svg(
+    `<polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/>`,
+    "ico ico-sm",
+  ),
+  focus: svg(
+    `<circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/>`,
+    "ico ico-sm",
+  ),
 };

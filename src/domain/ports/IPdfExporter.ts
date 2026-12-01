@@ -6,5 +6,6 @@ export interface IPdfExporter {
     pdfPath: string;
     trimSize: PdfTrimSize;
     layoutStatePath?: string;
+    bleedMarks?: boolean;
   }): Promise<string>;
 }

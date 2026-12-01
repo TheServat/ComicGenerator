@@ -12,12 +12,13 @@ export class ExportPdfUseCase {
     private readonly pdfExporter: IPdfExporter,
   ) {}
 
-  async execute(trimSize: PdfTrimSize): Promise<string> {
+  async execute(trimSize: PdfTrimSize, options?: { bleedMarks?: boolean }): Promise<string> {
     const config = this.repo.loadProjectConfig();
     const htmlPath = this.buildBook.execute();
     const { outputDir } = this.repo.getPaths();
     const baseName = path.basename(config.outputHtmlName, path.extname(config.outputHtmlName));
-    const pdfPath = path.join(outputDir, `${baseName}-${trimSize.key}.pdf`);
+    const bleedSuffix = options?.bleedMarks ? "-bleed" : "";
+    const pdfPath = path.join(outputDir, `${baseName}-${trimSize.key}${bleedSuffix}.pdf`);
     const layoutJsonPath = path.join(outputDir, "comic-layout.json");
 
     return this.pdfExporter.exportToPdf({
@@ -25,6 +26,7 @@ export class ExportPdfUseCase {
       pdfPath,
       trimSize,
       layoutStatePath: fs.existsSync(layoutJsonPath) ? layoutJsonPath : undefined,
+      bleedMarks: options?.bleedMarks,
     });
   }
 }

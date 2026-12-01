@@ -232,12 +232,29 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
   transform-origin: top center; transition: transform 0.15s ease;
 }
 .pages-stage.mode-spread {
-  display: grid; grid-template-columns: repeat(2, 794px); gap: 24px; justify-content: center;
+  display: grid; grid-template-columns: repeat(2, 794px); gap: 6px; justify-content: center;
+}
+.pages-stage.mode-spread .comic-page:nth-child(odd) {
+  box-shadow:
+    inset 18px 0 32px -12px rgba(8, 10, 16, 0.55),
+    0 32px 80px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+.pages-stage.mode-spread .comic-page:nth-child(even) {
+  box-shadow:
+    inset -18px 0 32px -12px rgba(8, 10, 16, 0.55),
+    0 32px 80px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
 }
 .pages-stage.mode-single .comic-page { display: none; }
 .pages-stage.mode-single .comic-page.active-page {
   display: block;
   animation: pageReveal 0.34s var(--ease-spring);
+}
+.pages-stage.mode-single .comic-page.foreword-page.active-page,
+.pages-stage.mode-single .comic-page.guide-page.active-page,
+.pages-stage.mode-single .comic-page.glossary-page.active-page {
+  display: flex;
 }
 @keyframes pageReveal {
   from { opacity: 0; transform: translateY(10px) scale(0.99); }
@@ -618,6 +635,60 @@ body.editor-mode .inline-editable.selected {
 .guide-name { font-size: 12.5px; font-weight: 800; color: #fde68a; }
 .guide-desc { font-size: 11px; color: #cbd5e1; line-height: 1.5; }
 
+/* Collector's Glossary & Mythology Page */
+.glossary-page {
+  background:
+    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(217, 179, 82, 0.14), transparent 65%),
+    linear-gradient(180deg, #0b0f19 0%, #121726 58%, #090c14 100%);
+  padding: 28px;
+  display: flex; align-items: stretch; justify-content: center;
+}
+.glossary-frame {
+  width: 100%; height: 100%;
+  border: 1.5px solid rgba(217, 179, 82, 0.48);
+  border-radius: 16px;
+  background: rgba(13, 17, 28, 0.84);
+  padding: 26px 28px 24px;
+  display: flex; flex-direction: column; gap: 18px;
+  color: #f1f5f9;
+}
+.glossary-header { text-align: center; }
+.glossary-title {
+  font-family: 'Lalezar', cursive; font-size: 36px; line-height: 1.15;
+  background: linear-gradient(180deg, #fff8dc 0%, #f5c542 55%, #c98612 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.glossary-sub { font-size: 13.5px; color: #cbd5e1; margin-top: 6px; }
+.glossary-grid {
+  flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+  align-content: start;
+}
+.glossary-card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 179, 82, 0.03) 100%);
+  border: 1px solid rgba(217, 179, 82, 0.24);
+  border-right: 3px solid #d4af37;
+  border-radius: 12px;
+  padding: 13px 15px;
+  display: flex; flex-direction: column; gap: 7px;
+}
+.glossary-card-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  border-bottom: 1px solid rgba(217, 179, 82, 0.14);
+  padding-bottom: 6px;
+}
+.glossary-term {
+  font-family: 'Amiri', 'Vazirmatn', serif; font-size: 19px; font-weight: 800; color: #fde68a;
+  margin: 0;
+}
+.glossary-cat {
+  font-size: 10.5px; font-weight: 700; color: #c7d2fe;
+  background: rgba(99, 102, 241, 0.16); border: 1px solid rgba(129, 140, 248, 0.35);
+  border-radius: 999px; padding: 2px 9px; white-space: nowrap;
+}
+.glossary-exp {
+  font-size: 12.2px; line-height: 1.72; color: #e2e8f0; margin: 0;
+}
+
 /* Inner Comic Canvas & Panels */
 .comic-canvas { position: relative; width: 100%; height: 100%; }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
@@ -712,6 +783,40 @@ body.editor-mode .draggable { cursor: grab; }
 body.editor-mode .draggable:active { cursor: grabbing; }
 body.editor-mode .draggable:hover { outline: 1.5px dashed rgba(59, 130, 246, 0.75); outline-offset: 2px; }
 body.editor-mode .draggable.selected { outline: 2px solid #3b82f6; outline-offset: 3px; }
+body.editor-mode .draggable.locked,
+body.editor-mode .inline-editable.locked {
+  cursor: not-allowed;
+}
+body.editor-mode .draggable.locked.selected,
+body.editor-mode .inline-editable.locked.selected {
+  outline: 2px dashed #f59e0b !important; outline-offset: 3px;
+}
+.popout-el {
+  z-index: 95 !important;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45));
+}
+.panel-slot:has(.popout-el),
+.panel-slot.has-popout {
+  z-index: 60 !important;
+  overflow: visible !important;
+}
+.guided-nav {
+  display: none; position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 9998;
+  background: rgba(15, 23, 42, 0.94); border: 1px solid rgba(251, 191, 36, 0.45);
+  padding: 8px 16px; border-radius: 999px; gap: 12px; align-items: center;
+  box-shadow: 0 14px 36px rgba(0,0,0,0.75); backdrop-filter: blur(12px);
+  color: #f8fafc;
+}
+body.guided-view-active .guided-nav { display: flex; }
+body.guided-view-active .panel-slot {
+  opacity: 0.24; filter: saturate(0.45) brightness(0.75);
+  transition: opacity 0.25s ease, filter 0.25s ease, transform 0.25s ease;
+}
+body.guided-view-active .panel-slot.guided-focus {
+  opacity: 1; filter: none; z-index: 75;
+  outline: 2.5px solid #fbbf24; outline-offset: 2px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.85);
+}
 .editable[contenteditable="true"] {
   outline: 2px solid #3b82f6 !important; cursor: text !important;
   user-select: text !important; -webkit-user-select: text !important; border-radius: 4px;
@@ -845,7 +950,7 @@ ${generateSfxStylesCss()}
     padding: 0 !important;
     min-height: auto !important;
   }
-  .studio-bar, .reader-nav, .inspector-rail, .toast, .floating-text-bar, .snap-guide, .studio-modal-backdrop, .bubble-tools, .panel-add-bar, .tail-handle {
+  .studio-bar, .reader-nav, .guided-nav, .inspector-rail, .toast, .floating-text-bar, .snap-guide, .studio-modal-backdrop, .bubble-tools, .panel-add-bar, .tail-handle {
     display: none !important;
   }
   .pages-stage {
@@ -855,7 +960,8 @@ ${generateSfxStylesCss()}
   }
   .pages-stage.mode-single .comic-page { display: block !important; }
   .pages-stage.mode-single .comic-page.foreword-page,
-  .pages-stage.mode-single .comic-page.guide-page { display: flex !important; }
+  .pages-stage.mode-single .comic-page.guide-page,
+  .pages-stage.mode-single .comic-page.glossary-page { display: flex !important; }
   .comic-page {
     width: 794px !important;
     height: 1123px !important;

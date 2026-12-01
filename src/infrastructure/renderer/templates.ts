@@ -1,6 +1,6 @@
 import { BUBBLE_TYPES_META, buildBubbleShapeSvgPath } from "../../domain/comic/bubbleShapes";
 import { detectSfxStyle } from "../../domain/comic/sfxStyles";
-import { ComicPage, ComicPanel, ProjectConfig } from "../../domain/comic/types";
+import { ComicPage, ComicPanel, GlossaryEntry, ProjectConfig } from "../../domain/comic/types";
 import { ICONS } from "./icons";
 
 function renderPanelHtml(
@@ -149,6 +149,39 @@ export function renderBubbleGuidePageHtml(config: ProjectConfig): string {
       </div>
       <div class="guide-grid">
         ${cardsHtml}
+      </div>
+    </div>
+  </section>`;
+}
+
+export function renderGlossaryPageHtml(
+  config: ProjectConfig,
+  volumeTitle: string,
+  glossary: GlossaryEntry[],
+): string {
+  const entriesHtml = glossary
+    .map(
+      (entry, idx) => `
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_${idx}" contenteditable="false">${entry.term}</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_${idx}" contenteditable="false">${entry.category}</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_${idx}" contenteditable="false">${entry.explanation}</p>
+      </div>`,
+    )
+    .join("\n");
+
+  return `
+  <section class="comic-page glossary-page">
+    <div class="glossary-frame">
+      <div class="glossary-header">
+        <div class="foreword-kicker inline-editable editable" data-id="gloss_kicker" contenteditable="false">${config.seriesTitle} • پیوست کلکسیونی ${volumeTitle}</div>
+        <h2 class="glossary-title inline-editable editable" data-id="gloss_title" contenteditable="false">واژه‌نامه و اسطوره‌شناسی این جلد</h2>
+        <p class="glossary-sub inline-editable editable" data-id="gloss_sub" contenteditable="false">کلیدواژه‌ها، آیین‌ها و نام‌های کهنِ شاهنامه را برای درک ژرف‌ترِ نبردِ روشنایی و تاریکی بشناسید:</p>
+      </div>
+      <div class="glossary-grid">
+        ${entriesHtml}
       </div>
     </div>
   </section>`;

@@ -34,6 +34,9 @@ let currentMode = 'editor';
 let viewLayout = 'scroll';
 let currentPageIdx = 0;
 let zoomLevel = 1;
+let copiedElementStyle = null;
+let guidedViewActive = false;
+let guidedPanelIdx = 0;
 
 function syncHistoryStorage() {
   sessionStorage.setItem(UNDO_KEY, JSON.stringify(undoStack));
@@ -207,6 +210,9 @@ function positionFloatingToolbar(el) {
   if (ftbFont && st.fontFamily) {
     ftbFont.value = st.fontFamily;
   }
+  document.getElementById('ftb-lock-btn')?.classList.toggle('active', Boolean(st.locked));
+  document.getElementById('ftb-popout-btn')?.classList.toggle('active', Boolean(st.popout));
+  document.getElementById('ftb-paste-style')?.classList.toggle('active', Boolean(copiedElementStyle));
 }
 
 function setTextColor(color) {
@@ -341,6 +347,11 @@ function setOpacity(val) {
 
 function startEditingNode(ed) {
   if (!ed || currentMode !== 'editor') return;
+  const host = ed.closest('[data-id]') || ed;
+  if (host.classList.contains('locked')) {
+    showToast('این المان قفل است — ابتدا قفل را باز کنید');
+    return;
+  }
   ed.setAttribute('contenteditable', 'true');
   ed.focus();
   const range = document.createRange();
@@ -419,6 +430,157 @@ function changeSelectedTheme(theme) {
   state.elements[id] = { ...(state.elements[id] || {}), theme };
   renderBubbleTail(selectedEl);
   saveState();
+}
+
+function syncPopoutPanelClass(el) {
+  const slot = el?.closest?.('.panel-slot');
+  if (!slot) return;
+  slot.classList.toggle('has-popout', Boolean(slot.querySelector('.popout-el')));
+}
+
+function copySelectedStyle() {
+  if (!selectedEl || !selectedEl.dataset.id) return;
+  const st = state.elements[selectedEl.dataset.id] || {};
+  const cs = getComputedStyle(selectedEl);
+  copiedElementStyle = {
+    fontSize: st.fontSize || parseFloat(cs.fontSize) || 13,
+    fontFamily: st.fontFamily || cs.fontFamily || undefined,
+    textAlign: st.textAlign || cs.textAlign || undefined,
+    fontWeight: st.fontWeight || cs.fontWeight || undefined,
+    fontStyle: st.fontStyle || cs.fontStyle || undefined,
+    lineHeight: st.lineHeight || undefined,
+    color: st.color || undefined,
+    theme: st.theme || undefined,
+    maxWidth: st.maxWidth || undefined,
+    bubbleType: st.bubbleType || undefined,
+    bubbleShape: st.bubbleShape || undefined,
+    bubbleBorder: st.bubbleBorder || undefined,
+    sfxStyle: st.sfxStyle || undefined,
+  };
+  document.getElementById('ftb-paste-style')?.classList.add('active');
+  showToast('سبک المان کپی شد — روی المان بعدی «اعمال» را بزنید ✓');
+}
+
+function pasteSelectedStyle() {
+  if (!selectedEl || !selectedEl.dataset.id) return;
+  if (!copiedElementStyle) {
+    showToast('ابتدا سبک یک المان را کپی کنید');
+    return;
+  }
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = { ...(state.elements[id] || {}) };
+  const styleKeys = ['fontSize', 'fontFamily', 'textAlign', 'fontWeight', 'fontStyle', 'lineHeight', 'color', 'theme', 'maxWidth'];
+  styleKeys.forEach((k) => {
+    if (copiedElementStyle[k] !== undefined) cur[k] = copiedElementStyle[k];
+  });
+  if (selectedEl.classList.contains('bubble')) {
+    if (copiedElementStyle.bubbleType) {
+      cur.bubbleType = copiedElementStyle.bubbleType;
+      selectedEl.classList.remove(...ALL_BUBBLE_CLASSES);
+      selectedEl.classList.add('bubble-' + cur.bubbleType);
+    }
+    if (copiedElementStyle.bubbleShape !== undefined) cur.bubbleShape = copiedElementStyle.bubbleShape;
+    if (copiedElementStyle.bubbleBorder !== undefined) cur.bubbleBorder = copiedElementStyle.bubbleBorder;
+  }
+  if (selectedEl.classList.contains('sfx-text') && copiedElementStyle.sfxStyle) {
+    cur.sfxStyle = copiedElementStyle.sfxStyle;
+    selectedEl.classList.remove(...ALL_SFX_CLASSES);
+    selectedEl.classList.add('sfx-style-' + cur.sfxStyle);
+    selectedEl.dataset.sfxStyle = cur.sfxStyle;
+  }
+  state.elements[id] = cur;
+  if (cur.fontSize) selectedEl.style.fontSize = cur.fontSize + 'px';
+  if (cur.maxWidth) selectedEl.style.maxWidth = cur.maxWidth + 'px';
+  if (cur.fontFamily) selectedEl.style.fontFamily = cur.fontFamily;
+  if (cur.textAlign) selectedEl.style.textAlign = cur.textAlign;
+  if (cur.fontWeight) selectedEl.style.fontWeight = cur.fontWeight;
+  if (cur.fontStyle) selectedEl.style.fontStyle = cur.fontStyle;
+  if (cur.lineHeight) selectedEl.style.lineHeight = String(cur.lineHeight);
+  if (cur.theme) applyThemeToElement(selectedEl, cur.theme);
+  if (cur.color) selectedEl.style.color = cur.color;
+  renderBubbleTail(selectedEl);
+  positionFloatingToolbar(selectedEl);
+  saveState();
+  showToast('سبک با موفقیت اعمال شد ✓');
+}
+
+function toggleLockSelected() {
+  if (!selectedEl || !selectedEl.dataset.id) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = { ...(state.elements[id] || {}) };
+  const nextLocked = !cur.locked;
+  cur.locked = nextLocked || undefined;
+  state.elements[id] = cur;
+  selectedEl.classList.toggle('locked', nextLocked);
+  positionFloatingToolbar(selectedEl);
+  saveState();
+  showToast(nextLocked ? 'المان قفل شد (جابه‌جایی و حذف غیرفعال)' : 'قفل المان باز شد ✓');
+}
+
+function togglePopoutSelected() {
+  if (!selectedEl || !selectedEl.dataset.id) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = { ...(state.elements[id] || {}) };
+  const nextPop = !cur.popout;
+  cur.popout = nextPop || undefined;
+  state.elements[id] = cur;
+  selectedEl.classList.toggle('popout-el', nextPop);
+  syncPopoutPanelClass(selectedEl);
+  positionFloatingToolbar(selectedEl);
+  saveState();
+  showToast(nextPop ? 'خروج حباب از کادر پنل فعال شد ✓' : 'حباب به لایه عادی پنل بازگشت');
+}
+
+function focusGuidedPanel(idx) {
+  const slots = Array.from(document.querySelectorAll('.comic-page .panel-slot'));
+  if (!slots.length) return;
+  guidedPanelIdx = Math.max(0, Math.min(slots.length - 1, idx));
+  slots.forEach((s) => s.classList.remove('guided-focus'));
+  const target = slots[guidedPanelIdx];
+  if (!target) return;
+  const targetPage = target.closest('.comic-page');
+  const allPages = Array.from(document.querySelectorAll('.comic-page'));
+  const pIdx = targetPage ? allPages.indexOf(targetPage) : -1;
+  if (pIdx >= 0 && viewLayout === 'single' && currentPageIdx !== pIdx) {
+    currentPageIdx = pIdx;
+    updateSinglePage();
+  }
+  target.classList.add('guided-focus');
+  target.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'center' });
+  const counter = document.getElementById('guided-counter');
+  if (counter) {
+    counter.textContent =
+      'پنل ' +
+      (guidedPanelIdx + 1).toLocaleString('fa-IR') +
+      ' از ' +
+      slots.length.toLocaleString('fa-IR') +
+      (pIdx >= 0 ? ' — صفحه ' + (pIdx + 1).toLocaleString('fa-IR') : '');
+  }
+}
+
+function stepGuidedPanel(delta) {
+  if (!guidedViewActive) return;
+  focusGuidedPanel(guidedPanelIdx + delta);
+}
+
+function toggleGuidedView() {
+  guidedViewActive = !guidedViewActive;
+  document.body.classList.toggle('guided-view-active', guidedViewActive);
+  document.getElementById('btn-guided-view')?.classList.toggle('active', guidedViewActive);
+  if (guidedViewActive) {
+    setMode('reader');
+    const slots = Array.from(document.querySelectorAll('.comic-page .panel-slot'));
+    const curPage = document.querySelectorAll('.comic-page')[currentPageIdx];
+    const firstOnPage = curPage ? curPage.querySelector('.panel-slot') : null;
+    const startIdx = firstOnPage ? Math.max(0, slots.indexOf(firstOnPage)) : 0;
+    focusGuidedPanel(startIdx);
+    showToast('نمای سینمایی پنل‌به‌پنل فعال شد (کلیدهای چپ/راست)');
+  } else {
+    document.querySelectorAll('.panel-slot.guided-focus').forEach((s) => s.classList.remove('guided-focus'));
+  }
 }
 
 function adjustLayer(delta) {
@@ -903,6 +1065,11 @@ function bindDraggable(el) {
     if (st.opacity) el.style.opacity = st.opacity;
     if (st.color) el.style.color = st.color;
     if (st.zIndex) el.style.zIndex = st.zIndex;
+    if (st.locked) el.classList.add('locked');
+    if (st.popout) {
+      el.classList.add('popout-el');
+      syncPopoutPanelClass(el);
+    }
     if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
       el.classList.remove(...ALL_BUBBLE_CLASSES);
@@ -938,6 +1105,10 @@ function bindDraggable(el) {
     const activeEd = e.target.closest('.editable');
     if (activeEd && activeEd.getAttribute('contenteditable') === 'true') return;
     selectElement(el);
+    if (el.classList.contains('locked')) {
+      showToast('این المان قفل است — ابتدا قفل را از نوار ابزار باز کنید');
+      return;
+    }
     dragging = true; moved = false;
     startX = e.clientX; startY = e.clientY;
     initDx = parseFloat(el.dataset.dx || '0');
@@ -1543,6 +1714,7 @@ function bindInlineEditable(el) {
     if (st.lineHeight) el.style.lineHeight = String(st.lineHeight);
     if (st.opacity) el.style.opacity = st.opacity;
     if (st.color) el.style.color = st.color;
+    if (st.locked) el.classList.add('locked');
     if (st.html !== undefined) el.innerHTML = st.html;
   }
 
@@ -1701,9 +1873,25 @@ document.addEventListener('keydown', (e) => {
   if (e.ctrlKey && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); }
   if (e.ctrlKey && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); }
   if (e.ctrlKey && e.key.toLowerCase() === 'h') { e.preventDefault(); openFindReplace(); }
-  if (e.key === 'Escape') { closeStudioModals(); selectElement(null); selectPanel(null); return; }
+  if (e.key === 'Escape') {
+    closeStudioModals();
+    if (guidedViewActive) { toggleGuidedView(); return; }
+    selectElement(null); selectPanel(null); return;
+  }
+
+  if (guidedViewActive) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); stepGuidedPanel(1); return; }
+    if (e.key === 'ArrowRight') { e.preventDefault(); stepGuidedPanel(-1); return; }
+  }
 
   if (currentMode === 'editor' && selectedEl) {
+    if (selectedEl.classList.contains('locked')) {
+      if (e.key === 'Delete' || e.key.startsWith('Arrow')) {
+        e.preventDefault();
+        showToast('این المان قفل است');
+        return;
+      }
+    }
     if (e.key === 'Delete') { e.preventDefault(); deleteSelected(); return; }
     const step = e.shiftKey ? 10 : 2;
     let ndx = 0, ndy = 0;
@@ -1746,13 +1934,15 @@ function exportStandaloneHtml() {
   const clone = document.documentElement.cloneNode(true);
   clone.querySelector('.studio-bar')?.remove();
   clone.querySelector('.reader-nav')?.remove();
+  clone.querySelector('.guided-nav')?.remove();
   clone.querySelector('.inspector-rail')?.remove();
   clone.querySelector('.toast')?.remove();
   clone.querySelector('.floating-text-bar')?.remove();
   clone.querySelector('.floating-panel-bar')?.remove();
   clone.querySelectorAll('.snap-guide, .studio-modal-backdrop').forEach(el => el.remove());
   clone.querySelectorAll('.bubble-tools, .panel-add-bar, .tail-handle').forEach(el => el.remove());
-  clone.querySelector('body')?.classList.remove('editor-mode');
+  clone.querySelectorAll('.guided-focus').forEach(el => el.classList.remove('guided-focus'));
+  clone.querySelector('body')?.classList.remove('editor-mode', 'guided-view-active');
   const blob = new Blob(['<!DOCTYPE html>\\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);

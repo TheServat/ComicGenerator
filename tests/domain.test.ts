@@ -28,6 +28,8 @@ import {
   computeSpineWidthMm,
   computeWrapCoverSpec,
 } from "../src/domain/comic/printProduction";
+import { ComicHtmlRenderer } from "../src/infrastructure/renderer/ComicHtmlRenderer";
+import { renderGlossaryPageHtml } from "../src/infrastructure/renderer/templates";
 import { MasterPlan } from "../src/domain/comic/types";
 import { normalizeAndValidatePlan } from "../src/domain/comic/validation";
 
@@ -298,5 +300,88 @@ describe("Comic Domain - Bubble Types & 40 SVG Shapes", () => {
     const css = generateSfxStylesCss();
     assert.ok(css.includes(".sfx-text.sfx-style-fire_roar"));
     assert.ok(css.includes(".sfx-text.sfx-style-bell_chime"));
+  });
+
+  it("renders Collector's Glossary page before Back Cover and includes editor power-ups", () => {
+    const config = {
+      seriesTitle: "شاهنامه",
+      issueBadge: "جلد اول",
+      publisherBadge: "نشر اسطوره",
+      priceTag: "نسخه کلکسیونی",
+      outputHtmlName: "volume-1.html",
+      targetPages: 52,
+      masterStyle: "Vibrant comic art",
+      negativePrompt: "text",
+      qaRules: {
+        forbidText: true,
+        forbidBorders: true,
+        strictCharacterMatch: true,
+        maxAutoRetries: 2,
+      },
+    };
+    const glossary = [
+      {
+        term: "فَرّ ایزدی",
+        category: "مفهوم اسطوره‌ای",
+        explanation: "فروغ آسمانی که به فرمانروایانِ دادگر عطا می‌شود.",
+      },
+    ];
+    const glossaryHtml = renderGlossaryPageHtml(config, "جلد اول", glossary);
+    assert.ok(glossaryHtml.includes('class="comic-page glossary-page"'));
+    assert.ok(glossaryHtml.includes("فَرّ ایزدی"));
+    assert.ok(glossaryHtml.includes("مفهوم اسطوره‌ای"));
+
+    const plan = {
+      volumeTitle: "جلد اول",
+      storyGapsFixed: [],
+      characterBible: [],
+      glossary,
+      pages: [
+        {
+          sourceFile: "01-cover.md",
+          pageNumber: 1,
+          layoutType: "splash_cover" as const,
+          shahnamehPoem: { hemistich1: "الف", hemistich2: "ب" },
+          panels: [
+            {
+              panelIndex: 1,
+              fileName: "p01_1.png",
+              aspectRatio: "3:4" as const,
+              charactersToTag: [],
+              continuityNote: "cover",
+              imagePrompt: "cover",
+              speechBubbles: [],
+            },
+          ],
+        },
+        {
+          sourceFile: "99-back-cover.md",
+          pageNumber: 2,
+          layoutType: "splash_cover" as const,
+          shahnamehPoem: { hemistich1: "ج", hemistich2: "د" },
+          panels: [
+            {
+              panelIndex: 1,
+              fileName: "p02_1.png",
+              aspectRatio: "3:4" as const,
+              charactersToTag: [],
+              continuityNote: "back cover",
+              imagePrompt: "back cover",
+              speechBubbles: [],
+            },
+          ],
+        },
+      ],
+    };
+
+    const fullHtml = new ComicHtmlRenderer().render(plan, config, () => false);
+    const glossPos = fullHtml.indexOf('<section class="comic-page glossary-page"');
+    const backPos = fullHtml.indexOf('<section class="comic-page cover-page back-cover-page"');
+    assert.ok(glossPos > 0 && backPos > glossPos, "Glossary page must precede Back Cover");
+    assert.ok(fullHtml.includes("copySelectedStyle"));
+    assert.ok(fullHtml.includes("toggleLockSelected"));
+    assert.ok(fullHtml.includes("togglePopoutSelected"));
+    assert.ok(fullHtml.includes("toggleGuidedView"));
+    assert.ok(fullHtml.includes('id="guided-nav"'));
   });
 });

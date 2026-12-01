@@ -43,7 +43,7 @@ export const api = {
   exportFlow: () => request("/api/export-flow", { method: "POST" }),
   buildBook: () => request("/api/build", { method: "POST" }),
   generateImages: () => request("/api/generate-images", { method: "POST" }),
-  exportPdf: (payload: { key: string; widthMm?: number; heightMm?: number }) =>
+  exportPdf: (payload: { key: string; widthMm?: number; heightMm?: number; bleedMarks?: boolean }) =>
     request<{ ok: boolean; pdfFile: string }>("/api/pdf", {
       method: "POST",
       body: JSON.stringify(payload),
@@ -54,4 +54,16 @@ export const api = {
       method: "POST",
       body: JSON.stringify(payload),
     }),
+  syncMasterPlan: (payload?: any) =>
+    request<{ ok: boolean; updatedFields: number; htmlPath: string }>(
+      "/api/editor/sync-master-plan",
+      {
+        method: "POST",
+        body: JSON.stringify(payload || {}),
+      },
+    ),
+  getSeriesDashboard: (bookSlug?: string) =>
+    request<{ bookSlug: string; totalVolumes: number; volumes: any[] }>(
+      `/api/series/dashboard${bookSlug ? `?book=${encodeURIComponent(bookSlug)}` : ""}`,
+    ),
 };

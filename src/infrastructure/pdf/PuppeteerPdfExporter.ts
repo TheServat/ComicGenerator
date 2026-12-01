@@ -25,6 +25,7 @@ export class PuppeteerPdfExporter implements IPdfExporter {
     pdfPath: string;
     trimSize: PdfTrimSize;
     layoutStatePath?: string;
+    bleedMarks?: boolean;
   }): Promise<string> {
     const executablePath = findExecutablePath();
     const browser = await puppeteer.launch({
@@ -57,16 +58,35 @@ export class PuppeteerPdfExporter implements IPdfExporter {
       })()`);
 
       const { widthMm, heightMm } = params.trimSize;
+      const bleedMm = params.bleedMarks ? 3 : 0;
+      const sheetWidthMm = widthMm + bleedMm * 2;
+      const sheetHeightMm = heightMm + bleedMm * 2;
       const targetWidthPx = (widthMm * 96) / 25.4;
       const targetHeightPx = (heightMm * 96) / 25.4;
       const scale = Math.min(targetWidthPx / 794, targetHeightPx / 1123);
+
+      if (params.bleedMarks) {
+        await page.evaluate(`(() => {
+          const marks = document.createElement("div");
+          marks.id = "press-crop-marks";
+          marks.innerHTML =
+            '<span class="cm cm-tl"></span>' +
+            '<span class="cm cm-tr"></span>' +
+            '<span class="cm cm-bl"></span>' +
+            '<span class="cm cm-br"></span>';
+          document.body.appendChild(marks);
+        })()`);
+      }
 
       // Inject exact trim-size vector scaling without rasterizing images or text
       await page.addStyleTag({
         content: `
           @page {
-            size: ${widthMm}mm ${heightMm}mm;
+            size: ${sheetWidthMm}mm ${sheetHeightMm}mm;
             margin: 0;
+          }
+          @media screen {
+            #press-crop-marks { display: none !important; }
           }
           @media print {
             * {
@@ -74,13 +94,44 @@ export class PuppeteerPdfExporter implements IPdfExporter {
               print-color-adjust: exact !important;
             }
             html, body, body.editor-mode {
-              width: ${widthMm}mm;
+              width: ${sheetWidthMm}mm;
               margin: 0 !important;
               padding: 0 !important;
               background: #faf8f4 !important;
             }
-            .studio-bar, .reader-nav, .inspector-rail, .inspector-bar, .toast, .bubble-tools, .panel-add-bar, .tail-handle {
+            .studio-bar, .reader-nav, .guided-nav, .inspector-rail, .inspector-bar, .toast, .bubble-tools, .panel-add-bar, .tail-handle {
               display: none !important;
+            }
+            #press-crop-marks {
+              position: fixed;
+              inset: 0;
+              pointer-events: none;
+              z-index: 99999;
+            }
+            #press-crop-marks .cm {
+              position: absolute;
+              width: 3mm;
+              height: 3mm;
+            }
+            #press-crop-marks .cm-tl {
+              top: 0; left: 0;
+              border-right: 0.25mm solid #000000;
+              border-bottom: 0.25mm solid #000000;
+            }
+            #press-crop-marks .cm-tr {
+              top: 0; right: 0;
+              border-left: 0.25mm solid #000000;
+              border-bottom: 0.25mm solid #000000;
+            }
+            #press-crop-marks .cm-bl {
+              bottom: 0; left: 0;
+              border-right: 0.25mm solid #000000;
+              border-top: 0.25mm solid #000000;
+            }
+            #press-crop-marks .cm-br {
+              bottom: 0; right: 0;
+              border-left: 0.25mm solid #000000;
+              border-top: 0.25mm solid #000000;
             }
             .pages-stage {
               display: block !important;
@@ -91,14 +142,15 @@ export class PuppeteerPdfExporter implements IPdfExporter {
               width: 794px !important;
               height: 1123px !important;
               zoom: ${scale.toFixed(6)};
-              margin: 0 auto !important;
+              margin: ${bleedMm > 0 ? `${bleedMm}mm auto` : "0 auto"} !important;
               border-radius: 0 !important;
               box-shadow: none !important;
               page-break-after: always !important;
               break-after: page !important;
             }
             .comic-page.foreword-page,
-            .comic-page.guide-page {
+            .comic-page.guide-page,
+            .comic-page.glossary-page {
               display: flex !important;
             }
             .comic-page:last-child {
@@ -111,8 +163,8 @@ export class PuppeteerPdfExporter implements IPdfExporter {
 
       await page.pdf({
         path: params.pdfPath,
-        width: `${widthMm}mm`,
-        height: `${heightMm}mm`,
+        width: `${sheetWidthMm}mm`,
+        height: `${sheetHeightMm}mm`,
         printBackground: true,
         preferCSSPageSize: true,
         margin: { top: "0mm", right: "0mm", bottom: "0mm", left: "0mm" },

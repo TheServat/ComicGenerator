@@ -259,6 +259,23 @@ async function saveToVolume() {
   }
 }
 
+async function syncTextsToMasterPlan() {
+  if (dirty.value) await saveToVolume();
+  saving.value = true;
+  try {
+    const res = await api.syncMasterPlan({ state: { elements: editorState.elements } });
+    emit(
+      "notify",
+      `متون ویرایش‌شده در master-plan.json ثبت دائم شد (${res.updatedFields.toLocaleString("fa-IR")} مورد) ✓`,
+    );
+    emit("saved");
+  } catch (err: any) {
+    emit("notify", `خطا در همگام‌سازی: ${err.message}`);
+  } finally {
+    saving.value = false;
+  }
+}
+
 async function exportPdfNow() {
   if (dirty.value) await saveToVolume();
   saving.value = true;
@@ -806,6 +823,14 @@ onBeforeUnmount(() => {
         <button class="ve-btn primary" :disabled="saving" @click="saveToVolume">
           <Save :size="14" />
           {{ saving ? "در حال ذخیره..." : dirty ? "ذخیره در جلد ●" : "ذخیره در جلد" }}
+        </button>
+        <button
+          class="ve-btn"
+          :disabled="saving"
+          title="ثبت دائمی متون ویرایش‌شده در master-plan.json و flow-bundle.json"
+          @click="syncTextsToMasterPlan"
+        >
+          ثبت دائمی متون
         </button>
       </div>
     </header>

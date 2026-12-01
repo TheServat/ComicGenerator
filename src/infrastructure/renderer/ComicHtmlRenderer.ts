@@ -10,7 +10,12 @@ import { IBookRenderer } from "../../domain/ports/IBookRenderer";
 import { buildEditorScript } from "./editorScript";
 import { ICONS } from "./icons";
 import { COMIC_BOOK_CSS } from "./styles";
-import { renderBubbleGuidePageHtml, renderForewordPageHtml, renderPageHtml } from "./templates";
+import {
+  renderBubbleGuidePageHtml,
+  renderForewordPageHtml,
+  renderGlossaryPageHtml,
+  renderPageHtml,
+} from "./templates";
 
 export class ComicHtmlRenderer implements IBookRenderer {
   render(
@@ -36,6 +41,14 @@ export class ComicHtmlRenderer implements IBookRenderer {
           ? "جلد"
           : `صفحه ${storyCounter.toLocaleString("fa-IR")}`;
       const pillLabel = isBack ? "انتها" : isFront ? "جلد" : storyCounter.toLocaleString("fa-IR");
+
+      if (isBack && plan.glossary && plan.glossary.length > 0) {
+        renderedItems.push({
+          html: renderGlossaryPageHtml(config, plan.volumeTitle, plan.glossary),
+          navLabel: "واژه‌نامه و اسطوره‌ها",
+          pillLabel: "واژه‌نامه",
+        });
+      }
 
       renderedItems.push({
         html: renderPageHtml(page, plan.volumeTitle, config, panelExistsFn, storyCounter),
@@ -111,6 +124,7 @@ export class ComicHtmlRenderer implements IBookRenderer {
         <button class="seg-btn" data-view="single" onclick="setViewLayout('single', this)">تک‌صفحه</button>
         <button class="seg-btn" data-view="spread" onclick="setViewLayout('spread', this)">دوصفحه</button>
       </div>
+      <button id="btn-guided-view" class="btn" onclick="toggleGuidedView()" title="مرور سینمایی پنل‌به‌پنل">${ICONS.focus} پنل‌به‌پنل</button>
       <select class="select-input" onchange="jumpToPage(this.value)" title="پرش به صفحه">
         ${pageOptions}
       </select>
@@ -270,6 +284,13 @@ export class ComicHtmlRenderer implements IBookRenderer {
     <button class="btn" onclick="nextPage()">صفحه بعد ◀</button>
   </nav>
 
+  <nav id="guided-nav" class="guided-nav">
+    <button class="btn" onclick="stepGuidedPanel(-1)">▶ پنل قبل</button>
+    <span id="guided-counter">پنل ۱</span>
+    <button class="btn" onclick="stepGuidedPanel(1)">پنل بعد ◀</button>
+    <button class="btn danger" onclick="toggleGuidedView()">خروج</button>
+  </nav>
+
   <div id="toast" class="toast"></div>
 
   <div class="floating-text-bar" id="floating-text-bar" onpointerdown="event.stopPropagation()">
@@ -295,6 +316,11 @@ export class ComicHtmlRenderer implements IBookRenderer {
       <button class="ftb-btn" type="button" onclick="adjustLineHeight(-0.1)" title="کاهش فاصله خط">↕−</button>
       <button class="ftb-btn" type="button" onclick="adjustLineHeight(0.1)" title="افزایش فاصله خط">↕+</button>
       <input type="color" class="ftb-color" id="ftb-color" value="#111827" oninput="setTextColor(this.value)" title="رنگ متن" />
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="copySelectedStyle()" title="کپی سبک المان">${ICONS.paintbrush}</button>
+      <button class="ftb-btn" type="button" id="ftb-paste-style" onclick="pasteSelectedStyle()" title="اعمال سبک کپی‌شده">اعمال</button>
+      <button class="ftb-btn" type="button" id="ftb-popout-btn" onclick="togglePopoutSelected()" title="خروج حباب از کادر پنل (Pop-Out)">${ICONS.maximize}</button>
+      <button class="ftb-btn" type="button" id="ftb-lock-btn" onclick="toggleLockSelected()" title="قفل/باز کردن جابه‌جایی و ویرایش">${ICONS.lock}</button>
       <span class="ftb-sep"></span>
       <button class="ftb-btn ftb-danger" type="button" onclick="deleteSelected()" title="حذف">${ICONS.trash}</button>
     </div>

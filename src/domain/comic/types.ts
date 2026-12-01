@@ -101,10 +101,17 @@ export interface ComicPage {
   panels: ComicPanel[];
 }
 
+export interface GlossaryEntry {
+  term: string;
+  category: string;
+  explanation: string;
+}
+
 export interface MasterPlan {
   volumeTitle: string;
   storyGapsFixed: string[];
   characterBible: CharacterProfile[];
+  glossary?: GlossaryEntry[];
   pages: ComicPage[];
 }
 

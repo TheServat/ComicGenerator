@@ -236,12 +236,29 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
   transform-origin: top center; transition: transform 0.15s ease;
 }
 .pages-stage.mode-spread {
-  display: grid; grid-template-columns: repeat(2, 794px); gap: 24px; justify-content: center;
+  display: grid; grid-template-columns: repeat(2, 794px); gap: 6px; justify-content: center;
+}
+.pages-stage.mode-spread .comic-page:nth-child(odd) {
+  box-shadow:
+    inset 18px 0 32px -12px rgba(8, 10, 16, 0.55),
+    0 32px 80px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+.pages-stage.mode-spread .comic-page:nth-child(even) {
+  box-shadow:
+    inset -18px 0 32px -12px rgba(8, 10, 16, 0.55),
+    0 32px 80px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
 }
 .pages-stage.mode-single .comic-page { display: none; }
 .pages-stage.mode-single .comic-page.active-page {
   display: block;
   animation: pageReveal 0.34s var(--ease-spring);
+}
+.pages-stage.mode-single .comic-page.foreword-page.active-page,
+.pages-stage.mode-single .comic-page.guide-page.active-page,
+.pages-stage.mode-single .comic-page.glossary-page.active-page {
+  display: flex;
 }
 @keyframes pageReveal {
   from { opacity: 0; transform: translateY(10px) scale(0.99); }
@@ -622,6 +639,60 @@ body.editor-mode .inline-editable.selected {
 .guide-name { font-size: 12.5px; font-weight: 800; color: #fde68a; }
 .guide-desc { font-size: 11px; color: #cbd5e1; line-height: 1.5; }
 
+/* Collector's Glossary & Mythology Page */
+.glossary-page {
+  background:
+    radial-gradient(ellipse 90% 55% at 50% 0%, rgba(217, 179, 82, 0.14), transparent 65%),
+    linear-gradient(180deg, #0b0f19 0%, #121726 58%, #090c14 100%);
+  padding: 28px;
+  display: flex; align-items: stretch; justify-content: center;
+}
+.glossary-frame {
+  width: 100%; height: 100%;
+  border: 1.5px solid rgba(217, 179, 82, 0.48);
+  border-radius: 16px;
+  background: rgba(13, 17, 28, 0.84);
+  padding: 26px 28px 24px;
+  display: flex; flex-direction: column; gap: 18px;
+  color: #f1f5f9;
+}
+.glossary-header { text-align: center; }
+.glossary-title {
+  font-family: 'Lalezar', cursive; font-size: 36px; line-height: 1.15;
+  background: linear-gradient(180deg, #fff8dc 0%, #f5c542 55%, #c98612 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.glossary-sub { font-size: 13.5px; color: #cbd5e1; margin-top: 6px; }
+.glossary-grid {
+  flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px;
+  align-content: start;
+}
+.glossary-card {
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 179, 82, 0.03) 100%);
+  border: 1px solid rgba(217, 179, 82, 0.24);
+  border-right: 3px solid #d4af37;
+  border-radius: 12px;
+  padding: 13px 15px;
+  display: flex; flex-direction: column; gap: 7px;
+}
+.glossary-card-top {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  border-bottom: 1px solid rgba(217, 179, 82, 0.14);
+  padding-bottom: 6px;
+}
+.glossary-term {
+  font-family: 'Amiri', 'Vazirmatn', serif; font-size: 19px; font-weight: 800; color: #fde68a;
+  margin: 0;
+}
+.glossary-cat {
+  font-size: 10.5px; font-weight: 700; color: #c7d2fe;
+  background: rgba(99, 102, 241, 0.16); border: 1px solid rgba(129, 140, 248, 0.35);
+  border-radius: 999px; padding: 2px 9px; white-space: nowrap;
+}
+.glossary-exp {
+  font-size: 12.2px; line-height: 1.72; color: #e2e8f0; margin: 0;
+}
+
 /* Inner Comic Canvas & Panels */
 .comic-canvas { position: relative; width: 100%; height: 100%; }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
@@ -716,6 +787,40 @@ body.editor-mode .draggable { cursor: grab; }
 body.editor-mode .draggable:active { cursor: grabbing; }
 body.editor-mode .draggable:hover { outline: 1.5px dashed rgba(59, 130, 246, 0.75); outline-offset: 2px; }
 body.editor-mode .draggable.selected { outline: 2px solid #3b82f6; outline-offset: 3px; }
+body.editor-mode .draggable.locked,
+body.editor-mode .inline-editable.locked {
+  cursor: not-allowed;
+}
+body.editor-mode .draggable.locked.selected,
+body.editor-mode .inline-editable.locked.selected {
+  outline: 2px dashed #f59e0b !important; outline-offset: 3px;
+}
+.popout-el {
+  z-index: 95 !important;
+  filter: drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45));
+}
+.panel-slot:has(.popout-el),
+.panel-slot.has-popout {
+  z-index: 60 !important;
+  overflow: visible !important;
+}
+.guided-nav {
+  display: none; position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 9998;
+  background: rgba(15, 23, 42, 0.94); border: 1px solid rgba(251, 191, 36, 0.45);
+  padding: 8px 16px; border-radius: 999px; gap: 12px; align-items: center;
+  box-shadow: 0 14px 36px rgba(0,0,0,0.75); backdrop-filter: blur(12px);
+  color: #f8fafc;
+}
+body.guided-view-active .guided-nav { display: flex; }
+body.guided-view-active .panel-slot {
+  opacity: 0.24; filter: saturate(0.45) brightness(0.75);
+  transition: opacity 0.25s ease, filter 0.25s ease, transform 0.25s ease;
+}
+body.guided-view-active .panel-slot.guided-focus {
+  opacity: 1; filter: none; z-index: 75;
+  outline: 2.5px solid #fbbf24; outline-offset: 2px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.85);
+}
 .editable[contenteditable="true"] {
   outline: 2px solid #3b82f6 !important; cursor: text !important;
   user-select: text !important; -webkit-user-select: text !important; border-radius: 4px;
@@ -868,7 +973,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
     padding: 0 !important;
     min-height: auto !important;
   }
-  .studio-bar, .reader-nav, .inspector-rail, .toast, .floating-text-bar, .snap-guide, .studio-modal-backdrop, .bubble-tools, .panel-add-bar, .tail-handle {
+  .studio-bar, .reader-nav, .guided-nav, .inspector-rail, .toast, .floating-text-bar, .snap-guide, .studio-modal-backdrop, .bubble-tools, .panel-add-bar, .tail-handle {
     display: none !important;
   }
   .pages-stage {
@@ -878,7 +983,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
   }
   .pages-stage.mode-single .comic-page { display: block !important; }
   .pages-stage.mode-single .comic-page.foreword-page,
-  .pages-stage.mode-single .comic-page.guide-page { display: flex !important; }
+  .pages-stage.mode-single .comic-page.guide-page,
+  .pages-stage.mode-single .comic-page.glossary-page { display: flex !important; }
   .comic-page {
     width: 794px !important;
     height: 1123px !important;
@@ -951,8 +1057,9 @@ body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
         <button class="seg-btn" data-view="single" onclick="setViewLayout('single', this)">تک‌صفحه</button>
         <button class="seg-btn" data-view="spread" onclick="setViewLayout('spread', this)">دوصفحه</button>
       </div>
+      <button id="btn-guided-view" class="btn" onclick="toggleGuidedView()" title="مرور سینمایی پنل‌به‌پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/></svg> پنل‌به‌پنل</button>
       <select class="select-input" onchange="jumpToPage(this.value)" title="پرش به صفحه">
-        <option value="0">جلد</option><option value="1">سرآغاز</option><option value="2">راهنمای حباب‌ها</option><option value="3">صفحه ۱</option><option value="4">صفحه ۲</option><option value="5">صفحه ۳</option><option value="6">صفحه ۴</option><option value="7">صفحه ۵</option><option value="8">صفحه ۶</option><option value="9">صفحه ۷</option><option value="10">صفحه ۸</option><option value="11">صفحه ۹</option><option value="12">صفحه ۱۰</option><option value="13">صفحه ۱۱</option><option value="14">صفحه ۱۲</option><option value="15">صفحه ۱۳</option><option value="16">صفحه ۱۴</option><option value="17">صفحه ۱۵</option><option value="18">صفحه ۱۶</option><option value="19">صفحه ۱۷</option><option value="20">صفحه ۱۸</option><option value="21">صفحه ۱۹</option><option value="22">صفحه ۲۰</option><option value="23">صفحه ۲۱</option><option value="24">صفحه ۲۲</option><option value="25">صفحه ۲۳</option><option value="26">صفحه ۲۴</option><option value="27">صفحه ۲۵</option><option value="28">صفحه ۲۶</option><option value="29">صفحه ۲۷</option><option value="30">صفحه ۲۸</option><option value="31">صفحه ۲۹</option><option value="32">صفحه ۳۰</option><option value="33">صفحه ۳۱</option><option value="34">صفحه ۳۲</option><option value="35">صفحه ۳۳</option><option value="36">صفحه ۳۴</option><option value="37">صفحه ۳۵</option><option value="38">صفحه ۳۶</option><option value="39">صفحه ۳۷</option><option value="40">صفحه ۳۸</option><option value="41">صفحه ۳۹</option><option value="42">صفحه ۴۰</option><option value="43">صفحه ۴۱</option><option value="44">صفحه ۴۲</option><option value="45">صفحه ۴۳</option><option value="46">صفحه ۴۴</option><option value="47">صفحه ۴۵</option><option value="48">صفحه ۴۶</option><option value="49">صفحه ۴۷</option><option value="50">صفحه ۴۸</option><option value="51">صفحه ۴۹</option><option value="52">صفحه ۵۰</option><option value="53">صفحه ۵۱</option><option value="54">صفحه ۵۲</option><option value="55">صفحه ۵۳</option><option value="56">صفحه ۵۴</option><option value="57">صفحه ۵۵</option><option value="58">صفحه ۵۶</option><option value="59">صفحه ۵۷</option><option value="60">صفحه ۵۸</option><option value="61">صفحه ۵۹</option><option value="62">صفحه ۶۰</option><option value="63">انتها</option>
+        <option value="0">جلد</option><option value="1">سرآغاز</option><option value="2">راهنمای حباب‌ها</option><option value="3">صفحه ۱</option><option value="4">صفحه ۲</option><option value="5">صفحه ۳</option><option value="6">صفحه ۴</option><option value="7">صفحه ۵</option><option value="8">صفحه ۶</option><option value="9">صفحه ۷</option><option value="10">صفحه ۸</option><option value="11">صفحه ۹</option><option value="12">صفحه ۱۰</option><option value="13">صفحه ۱۱</option><option value="14">صفحه ۱۲</option><option value="15">صفحه ۱۳</option><option value="16">صفحه ۱۴</option><option value="17">صفحه ۱۵</option><option value="18">صفحه ۱۶</option><option value="19">صفحه ۱۷</option><option value="20">صفحه ۱۸</option><option value="21">صفحه ۱۹</option><option value="22">صفحه ۲۰</option><option value="23">صفحه ۲۱</option><option value="24">صفحه ۲۲</option><option value="25">صفحه ۲۳</option><option value="26">صفحه ۲۴</option><option value="27">صفحه ۲۵</option><option value="28">صفحه ۲۶</option><option value="29">صفحه ۲۷</option><option value="30">صفحه ۲۸</option><option value="31">صفحه ۲۹</option><option value="32">صفحه ۳۰</option><option value="33">صفحه ۳۱</option><option value="34">صفحه ۳۲</option><option value="35">صفحه ۳۳</option><option value="36">صفحه ۳۴</option><option value="37">صفحه ۳۵</option><option value="38">صفحه ۳۶</option><option value="39">صفحه ۳۷</option><option value="40">صفحه ۳۸</option><option value="41">صفحه ۳۹</option><option value="42">صفحه ۴۰</option><option value="43">صفحه ۴۱</option><option value="44">صفحه ۴۲</option><option value="45">صفحه ۴۳</option><option value="46">صفحه ۴۴</option><option value="47">صفحه ۴۵</option><option value="48">صفحه ۴۶</option><option value="49">صفحه ۴۷</option><option value="50">صفحه ۴۸</option><option value="51">صفحه ۴۹</option><option value="52">صفحه ۵۰</option><option value="53">صفحه ۵۱</option><option value="54">صفحه ۵۲</option><option value="55">صفحه ۵۳</option><option value="56">صفحه ۵۴</option><option value="57">صفحه ۵۵</option><option value="58">صفحه ۵۶</option><option value="59">صفحه ۵۷</option><option value="60">صفحه ۵۸</option><option value="61">صفحه ۵۹</option><option value="62">صفحه ۶۰</option><option value="63">واژه‌نامه و اسطوره‌ها</option><option value="64">انتها</option>
       </select>
       <select class="select-input" onchange="setZoom(this.value)" title="بزرگنمایی">
         <option value="0.75">75%</option>
@@ -985,7 +1092,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
       <div class="rail-section">
         <div class="rail-title"><span class="rail-title-label"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> ناوبری صفحات (۶۲)</span></div>
         <div class="chip-grid" style="grid-template-columns:repeat(4,1fr)">
-          <button class="chip-btn" onclick="jumpToPage(0)">جلد</button><button class="chip-btn" onclick="jumpToPage(1)">سرآغاز</button><button class="chip-btn" onclick="jumpToPage(2)">راهنما</button><button class="chip-btn" onclick="jumpToPage(3)">۱</button><button class="chip-btn" onclick="jumpToPage(4)">۲</button><button class="chip-btn" onclick="jumpToPage(5)">۳</button><button class="chip-btn" onclick="jumpToPage(6)">۴</button><button class="chip-btn" onclick="jumpToPage(7)">۵</button><button class="chip-btn" onclick="jumpToPage(8)">۶</button><button class="chip-btn" onclick="jumpToPage(9)">۷</button><button class="chip-btn" onclick="jumpToPage(10)">۸</button><button class="chip-btn" onclick="jumpToPage(11)">۹</button><button class="chip-btn" onclick="jumpToPage(12)">۱۰</button><button class="chip-btn" onclick="jumpToPage(13)">۱۱</button><button class="chip-btn" onclick="jumpToPage(14)">۱۲</button><button class="chip-btn" onclick="jumpToPage(15)">۱۳</button><button class="chip-btn" onclick="jumpToPage(16)">۱۴</button><button class="chip-btn" onclick="jumpToPage(17)">۱۵</button><button class="chip-btn" onclick="jumpToPage(18)">۱۶</button><button class="chip-btn" onclick="jumpToPage(19)">۱۷</button><button class="chip-btn" onclick="jumpToPage(20)">۱۸</button><button class="chip-btn" onclick="jumpToPage(21)">۱۹</button><button class="chip-btn" onclick="jumpToPage(22)">۲۰</button><button class="chip-btn" onclick="jumpToPage(23)">۲۱</button><button class="chip-btn" onclick="jumpToPage(24)">۲۲</button><button class="chip-btn" onclick="jumpToPage(25)">۲۳</button><button class="chip-btn" onclick="jumpToPage(26)">۲۴</button><button class="chip-btn" onclick="jumpToPage(27)">۲۵</button><button class="chip-btn" onclick="jumpToPage(28)">۲۶</button><button class="chip-btn" onclick="jumpToPage(29)">۲۷</button><button class="chip-btn" onclick="jumpToPage(30)">۲۸</button><button class="chip-btn" onclick="jumpToPage(31)">۲۹</button><button class="chip-btn" onclick="jumpToPage(32)">۳۰</button><button class="chip-btn" onclick="jumpToPage(33)">۳۱</button><button class="chip-btn" onclick="jumpToPage(34)">۳۲</button><button class="chip-btn" onclick="jumpToPage(35)">۳۳</button><button class="chip-btn" onclick="jumpToPage(36)">۳۴</button><button class="chip-btn" onclick="jumpToPage(37)">۳۵</button><button class="chip-btn" onclick="jumpToPage(38)">۳۶</button><button class="chip-btn" onclick="jumpToPage(39)">۳۷</button><button class="chip-btn" onclick="jumpToPage(40)">۳۸</button><button class="chip-btn" onclick="jumpToPage(41)">۳۹</button><button class="chip-btn" onclick="jumpToPage(42)">۴۰</button><button class="chip-btn" onclick="jumpToPage(43)">۴۱</button><button class="chip-btn" onclick="jumpToPage(44)">۴۲</button><button class="chip-btn" onclick="jumpToPage(45)">۴۳</button><button class="chip-btn" onclick="jumpToPage(46)">۴۴</button><button class="chip-btn" onclick="jumpToPage(47)">۴۵</button><button class="chip-btn" onclick="jumpToPage(48)">۴۶</button><button class="chip-btn" onclick="jumpToPage(49)">۴۷</button><button class="chip-btn" onclick="jumpToPage(50)">۴۸</button><button class="chip-btn" onclick="jumpToPage(51)">۴۹</button><button class="chip-btn" onclick="jumpToPage(52)">۵۰</button><button class="chip-btn" onclick="jumpToPage(53)">۵۱</button><button class="chip-btn" onclick="jumpToPage(54)">۵۲</button><button class="chip-btn" onclick="jumpToPage(55)">۵۳</button><button class="chip-btn" onclick="jumpToPage(56)">۵۴</button><button class="chip-btn" onclick="jumpToPage(57)">۵۵</button><button class="chip-btn" onclick="jumpToPage(58)">۵۶</button><button class="chip-btn" onclick="jumpToPage(59)">۵۷</button><button class="chip-btn" onclick="jumpToPage(60)">۵۸</button><button class="chip-btn" onclick="jumpToPage(61)">۵۹</button><button class="chip-btn" onclick="jumpToPage(62)">۶۰</button><button class="chip-btn" onclick="jumpToPage(63)">انتها</button>
+          <button class="chip-btn" onclick="jumpToPage(0)">جلد</button><button class="chip-btn" onclick="jumpToPage(1)">سرآغاز</button><button class="chip-btn" onclick="jumpToPage(2)">راهنما</button><button class="chip-btn" onclick="jumpToPage(3)">۱</button><button class="chip-btn" onclick="jumpToPage(4)">۲</button><button class="chip-btn" onclick="jumpToPage(5)">۳</button><button class="chip-btn" onclick="jumpToPage(6)">۴</button><button class="chip-btn" onclick="jumpToPage(7)">۵</button><button class="chip-btn" onclick="jumpToPage(8)">۶</button><button class="chip-btn" onclick="jumpToPage(9)">۷</button><button class="chip-btn" onclick="jumpToPage(10)">۸</button><button class="chip-btn" onclick="jumpToPage(11)">۹</button><button class="chip-btn" onclick="jumpToPage(12)">۱۰</button><button class="chip-btn" onclick="jumpToPage(13)">۱۱</button><button class="chip-btn" onclick="jumpToPage(14)">۱۲</button><button class="chip-btn" onclick="jumpToPage(15)">۱۳</button><button class="chip-btn" onclick="jumpToPage(16)">۱۴</button><button class="chip-btn" onclick="jumpToPage(17)">۱۵</button><button class="chip-btn" onclick="jumpToPage(18)">۱۶</button><button class="chip-btn" onclick="jumpToPage(19)">۱۷</button><button class="chip-btn" onclick="jumpToPage(20)">۱۸</button><button class="chip-btn" onclick="jumpToPage(21)">۱۹</button><button class="chip-btn" onclick="jumpToPage(22)">۲۰</button><button class="chip-btn" onclick="jumpToPage(23)">۲۱</button><button class="chip-btn" onclick="jumpToPage(24)">۲۲</button><button class="chip-btn" onclick="jumpToPage(25)">۲۳</button><button class="chip-btn" onclick="jumpToPage(26)">۲۴</button><button class="chip-btn" onclick="jumpToPage(27)">۲۵</button><button class="chip-btn" onclick="jumpToPage(28)">۲۶</button><button class="chip-btn" onclick="jumpToPage(29)">۲۷</button><button class="chip-btn" onclick="jumpToPage(30)">۲۸</button><button class="chip-btn" onclick="jumpToPage(31)">۲۹</button><button class="chip-btn" onclick="jumpToPage(32)">۳۰</button><button class="chip-btn" onclick="jumpToPage(33)">۳۱</button><button class="chip-btn" onclick="jumpToPage(34)">۳۲</button><button class="chip-btn" onclick="jumpToPage(35)">۳۳</button><button class="chip-btn" onclick="jumpToPage(36)">۳۴</button><button class="chip-btn" onclick="jumpToPage(37)">۳۵</button><button class="chip-btn" onclick="jumpToPage(38)">۳۶</button><button class="chip-btn" onclick="jumpToPage(39)">۳۷</button><button class="chip-btn" onclick="jumpToPage(40)">۳۸</button><button class="chip-btn" onclick="jumpToPage(41)">۳۹</button><button class="chip-btn" onclick="jumpToPage(42)">۴۰</button><button class="chip-btn" onclick="jumpToPage(43)">۴۱</button><button class="chip-btn" onclick="jumpToPage(44)">۴۲</button><button class="chip-btn" onclick="jumpToPage(45)">۴۳</button><button class="chip-btn" onclick="jumpToPage(46)">۴۴</button><button class="chip-btn" onclick="jumpToPage(47)">۴۵</button><button class="chip-btn" onclick="jumpToPage(48)">۴۶</button><button class="chip-btn" onclick="jumpToPage(49)">۴۷</button><button class="chip-btn" onclick="jumpToPage(50)">۴۸</button><button class="chip-btn" onclick="jumpToPage(51)">۴۹</button><button class="chip-btn" onclick="jumpToPage(52)">۵۰</button><button class="chip-btn" onclick="jumpToPage(53)">۵۱</button><button class="chip-btn" onclick="jumpToPage(54)">۵۲</button><button class="chip-btn" onclick="jumpToPage(55)">۵۳</button><button class="chip-btn" onclick="jumpToPage(56)">۵۴</button><button class="chip-btn" onclick="jumpToPage(57)">۵۵</button><button class="chip-btn" onclick="jumpToPage(58)">۵۶</button><button class="chip-btn" onclick="jumpToPage(59)">۵۷</button><button class="chip-btn" onclick="jumpToPage(60)">۵۸</button><button class="chip-btn" onclick="jumpToPage(61)">۵۹</button><button class="chip-btn" onclick="jumpToPage(62)">۶۰</button><button class="chip-btn" onclick="jumpToPage(63)">واژه‌نامه</button><button class="chip-btn" onclick="jumpToPage(64)">انتها</button>
         </div>
       </div>
       <div class="rail-section">
@@ -5501,6 +5608,82 @@ body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
     </main>
   </section>
 
+  <section class="comic-page glossary-page">
+    <div class="glossary-frame">
+      <div class="glossary-header">
+        <div class="foreword-kicker inline-editable editable" data-id="gloss_kicker" contenteditable="false">شاهنامه • پیوست کلکسیونی جلد اول: سپیده‌دم پادشاهی و پیدایش آتش</div>
+        <h2 class="glossary-title inline-editable editable" data-id="gloss_title" contenteditable="false">واژه‌نامه و اسطوره‌شناسی این جلد</h2>
+        <p class="glossary-sub inline-editable editable" data-id="gloss_sub" contenteditable="false">کلیدواژه‌ها، آیین‌ها و نام‌های کهنِ شاهنامه را برای درک ژرف‌ترِ نبردِ روشنایی و تاریکی بشناسید:</p>
+      </div>
+      <div class="glossary-grid">
+        
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_0" contenteditable="false">فَرّ ایزدی</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_0" contenteditable="false">مفهوم اسطوره‌ای</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_0" contenteditable="false">فروغ و شکوهِ آسمانی که تنها به پادشاهانِ دادگر، راستگو و دلسوز عطا می‌شود. هرگاه فرمانروایی به ستم یا خودخواهی روی آورد، این فرّ از او رخت برمی‌بندد.</p>
+      </div>
+
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_1" contenteditable="false">البرزکوه</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_1" contenteditable="false">جغرافیای حماسی</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_1" contenteditable="false">نخستین کوهستانِ افسانه‌ای جهان در شاهنامه و پناهگاهِ آغازینِ کیومرث و مردمانش؛ جایی که سپیده‌دمِ تمدنِ ایرانی، قانون و مهربانی با طبیعت شکل گرفت.</p>
+      </div>
+
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_2" contenteditable="false">سُروش</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_2" contenteditable="false">ایزد پیام‌آور</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_2" contenteditable="false">فرشتهٔ نگهبان و پیام‌آورِ خرد و بیداری که در پوششِ پارسیان و با نورِ الهی بر کیومرث و هوشنگ فرود آمد تا توطئهٔ تاریکی را آشکار سازد و راهِ رهایی را نشان دهد.</p>
+      </div>
+
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_3" contenteditable="false">اهریمن و دیو</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_3" contenteditable="false">نیروی تاریکی</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_3" contenteditable="false">اهریمن سرچشمهٔ کینه، رشک و ویرانگری است که تابِ دیدنِ آرامشِ کیومرث را نداشت و دیوانِ سیاه را برانگیخت تا سرزمینِ نوپای آدمیان را به آشوب بکشند.</p>
+      </div>
+
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_4" contenteditable="false">پَریان</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_4" contenteditable="false">موجوداتِ هماهنگ با خرد</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_4" contenteditable="false">در روزگارِ پیشدادیان، جانورانِ شگفت‌انگیز و پریانِ فرمان‌پذیر به فرمانِ هوشنگ و تهمورث در کنارِ یوزپلنگان و شاهین‌ها به یاریِ انسان در نبرد با دیوان شتافتند.</p>
+      </div>
+
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_5" contenteditable="false">جشنِ سَده</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_5" contenteditable="false">آیینِ باستانی</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_5" contenteditable="false">جشنِ بزرگِ کشفِ آتش که هوشنگ پس از برخوردِ سنگِ آتش‌زنه به صخره و پیدایشِ جرقه بنیان نهاد؛ آیینی به نشانهٔ پیروزیِ روشنایی، گرما و دانش بر سرمایِ شب.</p>
+      </div>
+
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_6" contenteditable="false">پلنگینه</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_6" contenteditable="false">پوشاکِ کهن</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_6" contenteditable="false">جامه‌ای که از پوستِ پلنگ می‌دوختند و در عصرِ کیومرث پیش از آموختنِ ریسندگی و بافندگی توسط تهمورث، نشانِ شکوهِ پادشاهی و دلیری به شمار می‌رفت.</p>
+      </div>
+
+      <div class="glossary-card">
+        <div class="glossary-card-top">
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_7" contenteditable="false">خاندانِ پیشدادیان</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_7" contenteditable="false">سلسلهٔ نخستین</span>
+        </div>
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_7" contenteditable="false">نخستین دودمانِ اسطوره‌ایِ ایران‌زمین با پادشاهانی چون کیومرث، هوشنگ و تهمورث که آتش، کشاورزی، آهن‌گدازی، خط و نوشتن را به جهان هدیه دادند.</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
     <section class="comic-page cover-page back-cover-page">
       <div class="cover-art">
         <div class="panel-media-wrap"><div class="panel-placeholder">
@@ -5531,6 +5714,13 @@ body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
     <button class="btn" onclick="nextPage()">صفحه بعد ◀</button>
   </nav>
 
+  <nav id="guided-nav" class="guided-nav">
+    <button class="btn" onclick="stepGuidedPanel(-1)">▶ پنل قبل</button>
+    <span id="guided-counter">پنل ۱</span>
+    <button class="btn" onclick="stepGuidedPanel(1)">پنل بعد ◀</button>
+    <button class="btn danger" onclick="toggleGuidedView()">خروج</button>
+  </nav>
+
   <div id="toast" class="toast"></div>
 
   <div class="floating-text-bar" id="floating-text-bar" onpointerdown="event.stopPropagation()">
@@ -5556,6 +5746,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
       <button class="ftb-btn" type="button" onclick="adjustLineHeight(-0.1)" title="کاهش فاصله خط">↕−</button>
       <button class="ftb-btn" type="button" onclick="adjustLineHeight(0.1)" title="افزایش فاصله خط">↕+</button>
       <input type="color" class="ftb-color" id="ftb-color" value="#111827" oninput="setTextColor(this.value)" title="رنگ متن" />
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="copySelectedStyle()" title="کپی سبک المان"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.37 2.63 14 7l-1.59-1.59a2 2 0 0 0-2.82 0L8 7l9 9 1.59-1.59a2 2 0 0 0 0-2.82L17 10l4.37-4.37a2.12 2.12 0 1 0-3-3Z"/><path d="M9 8c-2 3-4 3.5-7 4l8 10c2-1 6-5 6-7"/><path d="M14.5 17.5 4.5 15"/></svg></button>
+      <button class="ftb-btn" type="button" id="ftb-paste-style" onclick="pasteSelectedStyle()" title="اعمال سبک کپی‌شده">اعمال</button>
+      <button class="ftb-btn" type="button" id="ftb-popout-btn" onclick="togglePopoutSelected()" title="خروج حباب از کادر پنل (Pop-Out)"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" x2="14" y1="3" y2="10"/><line x1="3" x2="10" y1="21" y2="14"/></svg></button>
+      <button class="ftb-btn" type="button" id="ftb-lock-btn" onclick="toggleLockSelected()" title="قفل/باز کردن جابه‌جایی و ویرایش"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></button>
       <span class="ftb-sep"></span>
       <button class="ftb-btn ftb-danger" type="button" onclick="deleteSelected()" title="حذف"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg></button>
     </div>
@@ -5808,6 +6003,9 @@ let currentMode = 'editor';
 let viewLayout = 'scroll';
 let currentPageIdx = 0;
 let zoomLevel = 1;
+let copiedElementStyle = null;
+let guidedViewActive = false;
+let guidedPanelIdx = 0;
 
 function syncHistoryStorage() {
   sessionStorage.setItem(UNDO_KEY, JSON.stringify(undoStack));
@@ -5981,6 +6179,9 @@ function positionFloatingToolbar(el) {
   if (ftbFont && st.fontFamily) {
     ftbFont.value = st.fontFamily;
   }
+  document.getElementById('ftb-lock-btn')?.classList.toggle('active', Boolean(st.locked));
+  document.getElementById('ftb-popout-btn')?.classList.toggle('active', Boolean(st.popout));
+  document.getElementById('ftb-paste-style')?.classList.toggle('active', Boolean(copiedElementStyle));
 }
 
 function setTextColor(color) {
@@ -6115,6 +6316,11 @@ function setOpacity(val) {
 
 function startEditingNode(ed) {
   if (!ed || currentMode !== 'editor') return;
+  const host = ed.closest('[data-id]') || ed;
+  if (host.classList.contains('locked')) {
+    showToast('این المان قفل است — ابتدا قفل را باز کنید');
+    return;
+  }
   ed.setAttribute('contenteditable', 'true');
   ed.focus();
   const range = document.createRange();
@@ -6193,6 +6399,157 @@ function changeSelectedTheme(theme) {
   state.elements[id] = { ...(state.elements[id] || {}), theme };
   renderBubbleTail(selectedEl);
   saveState();
+}
+
+function syncPopoutPanelClass(el) {
+  const slot = el?.closest?.('.panel-slot');
+  if (!slot) return;
+  slot.classList.toggle('has-popout', Boolean(slot.querySelector('.popout-el')));
+}
+
+function copySelectedStyle() {
+  if (!selectedEl || !selectedEl.dataset.id) return;
+  const st = state.elements[selectedEl.dataset.id] || {};
+  const cs = getComputedStyle(selectedEl);
+  copiedElementStyle = {
+    fontSize: st.fontSize || parseFloat(cs.fontSize) || 13,
+    fontFamily: st.fontFamily || cs.fontFamily || undefined,
+    textAlign: st.textAlign || cs.textAlign || undefined,
+    fontWeight: st.fontWeight || cs.fontWeight || undefined,
+    fontStyle: st.fontStyle || cs.fontStyle || undefined,
+    lineHeight: st.lineHeight || undefined,
+    color: st.color || undefined,
+    theme: st.theme || undefined,
+    maxWidth: st.maxWidth || undefined,
+    bubbleType: st.bubbleType || undefined,
+    bubbleShape: st.bubbleShape || undefined,
+    bubbleBorder: st.bubbleBorder || undefined,
+    sfxStyle: st.sfxStyle || undefined,
+  };
+  document.getElementById('ftb-paste-style')?.classList.add('active');
+  showToast('سبک المان کپی شد — روی المان بعدی «اعمال» را بزنید ✓');
+}
+
+function pasteSelectedStyle() {
+  if (!selectedEl || !selectedEl.dataset.id) return;
+  if (!copiedElementStyle) {
+    showToast('ابتدا سبک یک المان را کپی کنید');
+    return;
+  }
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = { ...(state.elements[id] || {}) };
+  const styleKeys = ['fontSize', 'fontFamily', 'textAlign', 'fontWeight', 'fontStyle', 'lineHeight', 'color', 'theme', 'maxWidth'];
+  styleKeys.forEach((k) => {
+    if (copiedElementStyle[k] !== undefined) cur[k] = copiedElementStyle[k];
+  });
+  if (selectedEl.classList.contains('bubble')) {
+    if (copiedElementStyle.bubbleType) {
+      cur.bubbleType = copiedElementStyle.bubbleType;
+      selectedEl.classList.remove(...ALL_BUBBLE_CLASSES);
+      selectedEl.classList.add('bubble-' + cur.bubbleType);
+    }
+    if (copiedElementStyle.bubbleShape !== undefined) cur.bubbleShape = copiedElementStyle.bubbleShape;
+    if (copiedElementStyle.bubbleBorder !== undefined) cur.bubbleBorder = copiedElementStyle.bubbleBorder;
+  }
+  if (selectedEl.classList.contains('sfx-text') && copiedElementStyle.sfxStyle) {
+    cur.sfxStyle = copiedElementStyle.sfxStyle;
+    selectedEl.classList.remove(...ALL_SFX_CLASSES);
+    selectedEl.classList.add('sfx-style-' + cur.sfxStyle);
+    selectedEl.dataset.sfxStyle = cur.sfxStyle;
+  }
+  state.elements[id] = cur;
+  if (cur.fontSize) selectedEl.style.fontSize = cur.fontSize + 'px';
+  if (cur.maxWidth) selectedEl.style.maxWidth = cur.maxWidth + 'px';
+  if (cur.fontFamily) selectedEl.style.fontFamily = cur.fontFamily;
+  if (cur.textAlign) selectedEl.style.textAlign = cur.textAlign;
+  if (cur.fontWeight) selectedEl.style.fontWeight = cur.fontWeight;
+  if (cur.fontStyle) selectedEl.style.fontStyle = cur.fontStyle;
+  if (cur.lineHeight) selectedEl.style.lineHeight = String(cur.lineHeight);
+  if (cur.theme) applyThemeToElement(selectedEl, cur.theme);
+  if (cur.color) selectedEl.style.color = cur.color;
+  renderBubbleTail(selectedEl);
+  positionFloatingToolbar(selectedEl);
+  saveState();
+  showToast('سبک با موفقیت اعمال شد ✓');
+}
+
+function toggleLockSelected() {
+  if (!selectedEl || !selectedEl.dataset.id) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = { ...(state.elements[id] || {}) };
+  const nextLocked = !cur.locked;
+  cur.locked = nextLocked || undefined;
+  state.elements[id] = cur;
+  selectedEl.classList.toggle('locked', nextLocked);
+  positionFloatingToolbar(selectedEl);
+  saveState();
+  showToast(nextLocked ? 'المان قفل شد (جابه‌جایی و حذف غیرفعال)' : 'قفل المان باز شد ✓');
+}
+
+function togglePopoutSelected() {
+  if (!selectedEl || !selectedEl.dataset.id) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = { ...(state.elements[id] || {}) };
+  const nextPop = !cur.popout;
+  cur.popout = nextPop || undefined;
+  state.elements[id] = cur;
+  selectedEl.classList.toggle('popout-el', nextPop);
+  syncPopoutPanelClass(selectedEl);
+  positionFloatingToolbar(selectedEl);
+  saveState();
+  showToast(nextPop ? 'خروج حباب از کادر پنل فعال شد ✓' : 'حباب به لایه عادی پنل بازگشت');
+}
+
+function focusGuidedPanel(idx) {
+  const slots = Array.from(document.querySelectorAll('.comic-page .panel-slot'));
+  if (!slots.length) return;
+  guidedPanelIdx = Math.max(0, Math.min(slots.length - 1, idx));
+  slots.forEach((s) => s.classList.remove('guided-focus'));
+  const target = slots[guidedPanelIdx];
+  if (!target) return;
+  const targetPage = target.closest('.comic-page');
+  const allPages = Array.from(document.querySelectorAll('.comic-page'));
+  const pIdx = targetPage ? allPages.indexOf(targetPage) : -1;
+  if (pIdx >= 0 && viewLayout === 'single' && currentPageIdx !== pIdx) {
+    currentPageIdx = pIdx;
+    updateSinglePage();
+  }
+  target.classList.add('guided-focus');
+  target.scrollIntoView({ behavior: 'smooth', block: 'center', inline: 'center' });
+  const counter = document.getElementById('guided-counter');
+  if (counter) {
+    counter.textContent =
+      'پنل ' +
+      (guidedPanelIdx + 1).toLocaleString('fa-IR') +
+      ' از ' +
+      slots.length.toLocaleString('fa-IR') +
+      (pIdx >= 0 ? ' — صفحه ' + (pIdx + 1).toLocaleString('fa-IR') : '');
+  }
+}
+
+function stepGuidedPanel(delta) {
+  if (!guidedViewActive) return;
+  focusGuidedPanel(guidedPanelIdx + delta);
+}
+
+function toggleGuidedView() {
+  guidedViewActive = !guidedViewActive;
+  document.body.classList.toggle('guided-view-active', guidedViewActive);
+  document.getElementById('btn-guided-view')?.classList.toggle('active', guidedViewActive);
+  if (guidedViewActive) {
+    setMode('reader');
+    const slots = Array.from(document.querySelectorAll('.comic-page .panel-slot'));
+    const curPage = document.querySelectorAll('.comic-page')[currentPageIdx];
+    const firstOnPage = curPage ? curPage.querySelector('.panel-slot') : null;
+    const startIdx = firstOnPage ? Math.max(0, slots.indexOf(firstOnPage)) : 0;
+    focusGuidedPanel(startIdx);
+    showToast('نمای سینمایی پنل‌به‌پنل فعال شد (کلیدهای چپ/راست)');
+  } else {
+    document.querySelectorAll('.panel-slot.guided-focus').forEach((s) => s.classList.remove('guided-focus'));
+  }
 }
 
 function adjustLayer(delta) {
@@ -6677,6 +7034,11 @@ function bindDraggable(el) {
     if (st.opacity) el.style.opacity = st.opacity;
     if (st.color) el.style.color = st.color;
     if (st.zIndex) el.style.zIndex = st.zIndex;
+    if (st.locked) el.classList.add('locked');
+    if (st.popout) {
+      el.classList.add('popout-el');
+      syncPopoutPanelClass(el);
+    }
     if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
       el.classList.remove(...ALL_BUBBLE_CLASSES);
@@ -6712,6 +7074,10 @@ function bindDraggable(el) {
     const activeEd = e.target.closest('.editable');
     if (activeEd && activeEd.getAttribute('contenteditable') === 'true') return;
     selectElement(el);
+    if (el.classList.contains('locked')) {
+      showToast('این المان قفل است — ابتدا قفل را از نوار ابزار باز کنید');
+      return;
+    }
     dragging = true; moved = false;
     startX = e.clientX; startY = e.clientY;
     initDx = parseFloat(el.dataset.dx || '0');
@@ -7317,6 +7683,7 @@ function bindInlineEditable(el) {
     if (st.lineHeight) el.style.lineHeight = String(st.lineHeight);
     if (st.opacity) el.style.opacity = st.opacity;
     if (st.color) el.style.color = st.color;
+    if (st.locked) el.classList.add('locked');
     if (st.html !== undefined) el.innerHTML = st.html;
   }
 
@@ -7475,9 +7842,25 @@ document.addEventListener('keydown', (e) => {
   if (e.ctrlKey && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); }
   if (e.ctrlKey && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); }
   if (e.ctrlKey && e.key.toLowerCase() === 'h') { e.preventDefault(); openFindReplace(); }
-  if (e.key === 'Escape') { closeStudioModals(); selectElement(null); selectPanel(null); return; }
+  if (e.key === 'Escape') {
+    closeStudioModals();
+    if (guidedViewActive) { toggleGuidedView(); return; }
+    selectElement(null); selectPanel(null); return;
+  }
+
+  if (guidedViewActive) {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); stepGuidedPanel(1); return; }
+    if (e.key === 'ArrowRight') { e.preventDefault(); stepGuidedPanel(-1); return; }
+  }
 
   if (currentMode === 'editor' && selectedEl) {
+    if (selectedEl.classList.contains('locked')) {
+      if (e.key === 'Delete' || e.key.startsWith('Arrow')) {
+        e.preventDefault();
+        showToast('این المان قفل است');
+        return;
+      }
+    }
     if (e.key === 'Delete') { e.preventDefault(); deleteSelected(); return; }
     const step = e.shiftKey ? 10 : 2;
     let ndx = 0, ndy = 0;
@@ -7520,13 +7903,15 @@ function exportStandaloneHtml() {
   const clone = document.documentElement.cloneNode(true);
   clone.querySelector('.studio-bar')?.remove();
   clone.querySelector('.reader-nav')?.remove();
+  clone.querySelector('.guided-nav')?.remove();
   clone.querySelector('.inspector-rail')?.remove();
   clone.querySelector('.toast')?.remove();
   clone.querySelector('.floating-text-bar')?.remove();
   clone.querySelector('.floating-panel-bar')?.remove();
   clone.querySelectorAll('.snap-guide, .studio-modal-backdrop').forEach(el => el.remove());
   clone.querySelectorAll('.bubble-tools, .panel-add-bar, .tail-handle').forEach(el => el.remove());
-  clone.querySelector('body')?.classList.remove('editor-mode');
+  clone.querySelectorAll('.guided-focus').forEach(el => el.classList.remove('guided-focus'));
+  clone.querySelector('body')?.classList.remove('editor-mode', 'guided-view-active');
   const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);

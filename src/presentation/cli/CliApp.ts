@@ -106,10 +106,13 @@ export class CliApp {
         break;
       }
       case "--pdf": {
-        const sizeArg = (filtered[1] || "a4").toLowerCase();
+        const bleedMarks = filtered.includes("--bleed");
+        const sizeArg = (filtered.find((a, i) => i > 0 && a !== "--bleed") || "a4").toLowerCase();
         const trim = this.resolveTrimFromArg(sizeArg);
-        console.log(`Exporting headless PDF (${trim.label})...`);
-        const pdfPath = await this.deps.exportPdf.execute(trim);
+        console.log(
+          `Exporting headless PDF (${trim.label}${bleedMarks ? ", 3mm Bleed + Crop Marks" : ""})...`,
+        );
+        const pdfPath = await this.deps.exportPdf.execute(trim, { bleedMarks });
         console.log(`Exported PDF: ${pdfPath}`);
         break;
       }
