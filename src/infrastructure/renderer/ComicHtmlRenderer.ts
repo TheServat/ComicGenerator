@@ -336,6 +336,51 @@ export class ComicHtmlRenderer implements IBookRenderer {
     </div>
   </div>
 
+  <div class="floating-text-bar floating-panel-bar" id="floating-panel-bar" onpointerdown="event.stopPropagation()">
+    <div class="ftb-row">
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelZoom(-0.1)" title="کوچک‌نمایی تصویر">${ICONS.zoomIn}−</button>
+      <button class="ftb-btn" type="button" id="fpb-zoom-lbl" onclick="resetSelectedPanelImage()" title="بازنشانی زوم">۱۰۰٪</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelZoom(0.1)" title="بزرگ‌نمایی تصویر">+</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" id="fpb-flip-x" onclick="toggleSelectedPanelFlip('x')" title="قرینه افقی تصویر">⇄</button>
+      <button class="ftb-btn" type="button" id="fpb-flip-y" onclick="toggleSelectedPanelFlip('y')" title="قرینه عمودی تصویر">⇅</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelImgRotate(-2)" title="چرخش تصویر به چپ">${ICONS.rotateCcw}</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelImgRotate(2)" title="چرخش تصویر به راست">${ICONS.rotateCw}</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelTone('brightness', -0.08)" title="کاهش روشنایی">☀−</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelTone('brightness', 0.08)" title="افزایش روشنایی">☀+</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelTone('contrast', -0.08)" title="کاهش کنتراست">◐−</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelTone('contrast', 0.08)" title="افزایش کنتراست">◐+</button>
+      <span class="ftb-sep"></span>
+      <select class="ftb-select" id="fpb-filter" onchange="setSelectedPanelFilter(this.value)" title="فیلتر رنگ تصویر">
+        <option value="0">فیلتر: طبیعی</option>
+        <option value="1">کنتراست حماسی</option>
+        <option value="2">سینمایی گرم</option>
+        <option value="3">قدیمی (سپیا)</option>
+        <option value="4">سرد و شبانه</option>
+        <option value="5">سیاه‌وسفید (نوآر)</option>
+      </select>
+      <button class="ftb-btn" type="button" onclick="resetSelectedPanelImage()" title="ریست کامل تصویر">${ICONS.rotateCcw} ریست</button>
+    </div>
+
+    <div class="ftb-row ftb-bubble-row">
+      <button class="ftb-btn" type="button" onclick="addToSelectedPanel('bubble')" title="افزودن حباب">+ حباب</button>
+      <button class="ftb-btn" type="button" onclick="addToSelectedPanel('narration')" title="افزودن راوی">+ راوی</button>
+      <button class="ftb-btn" type="button" onclick="addToSelectedPanel('sfx')" title="افزودن افکت صوتی">+ افکت</button>
+      <span class="ftb-sep"></span>
+      <select class="ftb-select" id="fpb-frame" onchange="setSelectedPanelFrame(this.value)" title="حالت قاب و ادغام پنل">
+        <option value="default">قاب: استاندارد</option>
+        <option value="borderless">بدون قاب (تمام‌صفحه)</option>
+        <option value="gold">قاب طلایی کلکسیونی</option>
+        <option value="rounded">گوشه گرد نرم</option>
+        <option value="fade_bottom">محوِ پایین (ادغام نرم)</option>
+        <option value="fade_top">محوِ بالا (ادغام نرم)</option>
+        <option value="fade_vignette">محوِ چهارطرف (هاله‌ای)</option>
+      </select>
+      <button class="ftb-btn" type="button" onclick="replaceSelectedPanelImage()" title="بارگذاری تصویر جدید از سیستم">تغییر تصویر</button>
+    </div>
+  </div>
+
   <script>${buildEditorScript(storageKey)}</script>
 </body>
 </html>`;

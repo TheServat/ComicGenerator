@@ -270,6 +270,29 @@ body.show-guides .comic-page::after {
   content: ""; position: absolute; inset: 28px;
   border: 1px dashed rgba(59, 130, 246, 0.55); pointer-events: none; z-index: 90;
 }
+body.editor-mode .panel-slot.panel-selected {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+.panel-slot.frame-borderless { border: none !important; box-shadow: none !important; }
+.panel-slot.frame-gold { border: 3px solid #d97706 !important; box-shadow: 0 0 0 2px #faf8f4, 0 10px 24px rgba(180, 83, 9, 0.35) !important; }
+.panel-slot.frame-rounded { border-radius: 18px !important; }
+.panel-slot.frame-rounded .panel-media-wrap { border-radius: 16px; }
+.panel-slot.frame-fade-bottom { border: none !important; box-shadow: none !important; background: transparent !important; }
+.panel-slot.frame-fade-bottom .panel-media-wrap {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 76%, transparent 100%);
+}
+.panel-slot.frame-fade-top { border: none !important; box-shadow: none !important; background: transparent !important; }
+.panel-slot.frame-fade-top .panel-media-wrap {
+  -webkit-mask-image: linear-gradient(to top, #000 0%, #000 76%, transparent 100%);
+  mask-image: linear-gradient(to top, #000 0%, #000 76%, transparent 100%);
+}
+.panel-slot.frame-fade-vignette { border: none !important; box-shadow: none !important; background: transparent !important; }
+.panel-slot.frame-fade-vignette .panel-media-wrap {
+  -webkit-mask-image: radial-gradient(ellipse 84% 84% at 50% 50%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 84% 84% at 50% 50%, #000 62%, transparent 100%);
+}
 .panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
 .panel-media-wrap.pan-active .panel-img { pointer-events: none; }
 
@@ -764,7 +787,7 @@ ${generateSfxStylesCss()}
     break-after: auto !important;
   }
   .comic-page::after { display: none !important; }
-  .draggable, .inline-editable { outline: none !important; }
+  .draggable, .inline-editable, .panel-slot { outline: none !important; }
 
   /* RTL Persian Book Binding Gutter (حاشیه عطف برای صحافی) */
   .story-page.story-page-odd { padding: 20px 28px 20px 18px !important; }
