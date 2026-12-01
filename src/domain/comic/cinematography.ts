@@ -259,63 +259,193 @@ export function enrichPanelPrompt(
 }
 
 /**
- * Builds a 2-part seamless 20-second cinematic Book Trailer (2 x 10s linked Veo clips)
- * where Part 2 directly continues from Part 1's closing bridge frame.
+ * Builds an 8-part seamless 64-second cinematic Book Trailer (8 x 8s native Google Veo 3 / Flow SceneBuilder clips)
+ * where each clip chains smoothly from the previous clip via Extend / Jump To continuity, plus a unified 64s master prompt.
  */
 export function buildBookTrailerSpec(
   plan: MasterPlan,
   config: ProjectConfig,
   locations: FlowBundleLocation[],
 ): FlowBundleTrailer {
-  const leadChars = plan.characterBible.slice(0, 3).map((c) => c.name);
-  const antagonist = plan.characterBible.find((c) => /ahriman|demon|zahhak|div/i.test(c.name));
-  const primaryLoc = locations[0];
-  const openingPoem = plan.pages[0]?.shahnamehPoem;
-  const closingPoem = plan.pages[plan.pages.length - 1]?.shahnamehPoem || openingPoem;
+  const allChars = plan.characterBible.map((c) => c.name);
+  const hero = allChars[0] || "the Persian hero";
+  const ally = allChars[1] || hero;
+  const successor =
+    plan.characterBible.find((c) => /hushang|tahmuras|feridun|rostam|zal/i.test(c.name))?.name ||
+    allChars[2] ||
+    ally;
+  const mentor =
+    plan.characterBible.find((c) => /soroush|angel|simurgh|mobed/i.test(c.name))?.name || ally;
+  const antagonist =
+    plan.characterBible.find((c) => /ahriman|demon|zahhak|div/i.test(c.name))?.name ||
+    "the shadow force";
 
-  const part1Chars = leadChars.slice(0, 2);
-  const part2Chars = antagonist
-    ? Array.from(new Set([leadChars[0], antagonist.name].filter(Boolean)))
-    : leadChars;
+  const primaryLoc = locations[0];
+  const darkLoc = locations.find((l) => /chasm|ahriman|volcanic|dark/i.test(l.id)) || primaryLoc;
+  const courtLoc = locations.find((l) => /court|palace|hall/i.test(l.id)) || primaryLoc;
+
+  const poemAt = (ratio: number) => {
+    const idx = Math.min(plan.pages.length - 1, Math.max(0, Math.floor(plan.pages.length * ratio)));
+    const p = plan.pages[idx]?.shahnamehPoem;
+    return p ? `${p.hemistich1} — ${p.hemistich2}` : plan.volumeTitle;
+  };
+
+  const styleLead = `${config.masterStyle} animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders).`;
+
+  const clips: FlowBundleTrailer["clips"] = [
+    {
+      id: "trailer_part_1",
+      partNumber: 1,
+      durationSeconds: 8,
+      aspectRatio: "16:9",
+      title: "Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz",
+      flowTransitionMode: "initial",
+      startFramePanelId: "p01_1",
+      locationId: primaryLoc?.id,
+      charactersToUse: [hero],
+      narrationVoiceover: poemAt(0),
+      musicCue: "Solo haunting Persian ney flute over deep cosmic sub-bass swell.",
+      endFrameCue:
+        "Camera glides smoothly through golden dawn mist toward the terraced cedar ridge — hold horizon line steady for Part 2.",
+      videoPrompt: `${styleLead} Seconds 0–4: Sweeping aerial drone shot parting sapphire starlight clouds to reveal ${primaryLoc?.visualAnchor || "snow-capped ancient Persian mountain peaks at golden sunrise"}. Seconds 5–8: Smooth forward push-in through drifting amber mist as golden sunbeams illuminate the terraced cedar valleys below. Natural cinematic motion, rich atmospheric depth.`,
+    },
+    {
+      id: "trailer_part_2",
+      partNumber: 2,
+      durationSeconds: 8,
+      aspectRatio: "16:9",
+      title: "Act 2 (00:08–00:16): The Golden Age & Heroes",
+      flowTransitionMode: "extend",
+      continuesFrom: "trailer_part_1",
+      locationId: courtLoc?.id,
+      charactersToUse: Array.from(new Set([hero, ally])),
+      narrationVoiceover: poemAt(0.16),
+      musicCue: "Warm santur arpeggios and kamancheh strings join the ney with noble wonder.",
+      endFrameCue:
+        "Camera orbits slowly behind the hero looking out over the sunlit valley as a distant dark cloud creeps along the far horizon.",
+      videoPrompt: `Seamless continuation from Part 1's golden mist. ${styleLead} Seconds 0–4: Camera emerges onto a sunlit stone terrace where ${hero} and ${ally} stand in radiant harmony with villagers and gentle mountain wildlife, cloaks swaying in the warm breeze. Seconds 5–8: Slow heroic arc-shot around ${hero}'s noble profile as a faint crimson-black storm cloud gathers on the distant horizon.`,
+    },
+    {
+      id: "trailer_part_3",
+      partNumber: 3,
+      durationSeconds: 8,
+      aspectRatio: "16:9",
+      title: "Act 3 (00:16–00:24): Awakening of the Shadow",
+      flowTransitionMode: "jump_to",
+      continuesFrom: "trailer_part_2",
+      locationId: darkLoc?.id,
+      charactersToUse: [antagonist],
+      narrationVoiceover: poemAt(0.32),
+      musicCue:
+        "Sudden low brass braaam, rumbling volcanic bass, and ominous whispering percussion.",
+      endFrameCue:
+        "Extreme close-up on glowing crimson eyes piercing through swirling dark ash — hold center frame for Part 4's light flash.",
+      videoPrompt: `Dramatic match-cut from the dark horizon cloud of Part 2 into the depths of ${darkLoc?.visualAnchor || "a cavernous obsidian volcanic gorge"}. ${styleLead} Seconds 0–4: Tracking shot descending through rising violet-crimson smoke and crackling dark embers as ${antagonist} rises from shadow. Seconds 5–8: Slow menacing push-in to a tight close-up of ${antagonist}'s glowing eyes igniting with dark ambition.`,
+    },
+    {
+      id: "trailer_part_4",
+      partNumber: 4,
+      durationSeconds: 8,
+      aspectRatio: "16:9",
+      title: "Act 4 (00:24–00:32): The Celestial Warning",
+      flowTransitionMode: "jump_to",
+      continuesFrom: "trailer_part_3",
+      locationId: primaryLoc?.id,
+      charactersToUse: Array.from(new Set([mentor, ally])),
+      narrationVoiceover: poemAt(0.48),
+      musicCue:
+        "Ethereal choir shimmer breaking the dark bass, followed by tense rhythmic heartbeat drums.",
+      endFrameCue:
+        "Golden-blue feathers and starlight particles sweep across the foreground lens to bridge into Part 5.",
+      videoPrompt: `Luminous flash transition from Part 3's dark ash. ${styleLead} Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as ${mentor} appears before ${ally} on a windswept ridge, robes and luminous aura billowing. Seconds 5–8: Emotional medium close-up as ${ally} clenches their fist in resolve while glowing starlight embers whip across the lens.`,
+    },
+    {
+      id: "trailer_part_5",
+      partNumber: 5,
+      durationSeconds: 8,
+      aspectRatio: "16:9",
+      title: "Act 5 (00:32–00:40): Storm & Sacred Oath",
+      flowTransitionMode: "extend",
+      continuesFrom: "trailer_part_4",
+      locationId: primaryLoc?.id,
+      charactersToUse: Array.from(new Set([hero, successor])),
+      narrationVoiceover: poemAt(0.62),
+      musicCue:
+        "Driving Persian daf and tombak war-drums accelerate beneath soaring cello ostinato.",
+      endFrameCue:
+        "Low-angle silhouette of the hero raising their hand toward the lightning-lit sky as wind surges forward.",
+      videoPrompt: `Direct continuation as Part 4's starlight particles clear into a stormy mountain pass. ${styleLead} Seconds 0–4: Dynamic low-angle tracking shot of ${hero} and ${successor} standing firm against whipping wind and distant lightning, banners snapping heroically. Seconds 5–8: Rapid push-in as ${successor} steps forward in a solemn oath, eyes reflecting amber torchlight.`,
+    },
+    {
+      id: "trailer_part_6",
+      partNumber: 6,
+      durationSeconds: 8,
+      aspectRatio: "16:9",
+      title: "Act 6 (00:40–00:48): The Spark of Fire & Courage",
+      flowTransitionMode: "extend",
+      continuesFrom: "trailer_part_5",
+      locationId: primaryLoc?.id,
+      charactersToUse: Array.from(new Set([successor, antagonist])),
+      narrationVoiceover: poemAt(0.76),
+      musicCue:
+        "Explosive orchestral brass fanfare with blazing cymbal swell and crackling fire SFX.",
+      endFrameCue:
+        "A dazzling wave of golden-orange fire sparks explodes across the frame — bridge directly into Part 7's climax.",
+      videoPrompt: `Seamless kinetic continuation from Part 5. ${styleLead} Seconds 0–4: High-energy Dutch-angle whip-pan as ${successor} leaps into action amid rocky crags, a blinding burst of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Slow-motion spectacle of swirling ribbons of golden fire pushing back the encroaching dark mist of ${antagonist}.`,
+    },
+    {
+      id: "trailer_part_7",
+      partNumber: 7,
+      durationSeconds: 8,
+      aspectRatio: "16:9",
+      title: "Act 7 (00:48–00:56): Grand Epic Climax",
+      flowTransitionMode: "extend",
+      continuesFrom: "trailer_part_6",
+      locationId: primaryLoc?.id,
+      charactersToUse: Array.from(new Set([hero, successor, antagonist])),
+      narrationVoiceover: poemAt(0.88),
+      musicCue:
+        "Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.",
+      endFrameCue:
+        "Blazing golden sunrise pierces the storm clouds as the camera pulls up into an iconic mountain-crest silhouette.",
+      videoPrompt: `Direct continuation from Part 6's golden fire wave. ${styleLead} Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, ${successor} and ${hero} leading the charge with luminous energy trails and dramatic ink-like motion arcs (heroic adventure tone, zero gore). Seconds 5–8: Storm clouds shatter as radiant golden dawn floods the valley and ${antagonist}'s shadows dissolve into the abyss.`,
+    },
+    {
+      id: "trailer_part_8",
+      partNumber: 8,
+      durationSeconds: 8,
+      aspectRatio: "16:9",
+      title: "Act 8 (00:56–01:04): Iconic Finale & Title Reveal",
+      flowTransitionMode: "extend",
+      continuesFrom: "trailer_part_7",
+      locationId: primaryLoc?.id,
+      charactersToUse: Array.from(new Set([hero, successor])),
+      narrationVoiceover: poemAt(1),
+      musicCue: "Resonant Persian santur and solitary deep gong fading into a warm heroic chord.",
+      endTitleCard: `${config.seriesTitle} | ${plan.volumeTitle}`,
+      endFrameCue:
+        "Golden embers swirl gracefully into a clean dark obsidian backdrop (seconds 6–8) ready for the metallic-gold book title and release card.",
+      videoPrompt: `Seamless finale continuing from Part 7's triumphant dawn. ${styleLead} Seconds 0–4: Majestic slow pull-back revealing ${hero} and ${successor} standing victorious atop the sunlit twin peaks of ${primaryLoc?.name || "Mount Alborz"}, golden banners and celebration embers rising into a clear sapphire sky. Seconds 5–8: Camera tilts upward into swirling golden sparks that smoothly fade into a sleek dark obsidian finish ready for the book title overlay.`,
+    },
+  ];
+
+  const masterVideoPrompt = [
+    `64-SECOND EPIC GRAPHIC NOVEL TRAILER — ${config.seriesTitle}: ${plan.volumeTitle} (16:9, 8 x 8s seamless Google Flow Veo 3 SceneBuilder sequence).`,
+    `Style: ${config.masterStyle} Zero on-screen text, zero speech bubbles.`,
+    ...clips.map(
+      (c) =>
+        `[${c.title}] (${c.flowTransitionMode}) Characters: ${c.charactersToUse.join(", ")} | VO: "${c.narrationVoiceover}" | Music: ${c.musicCue}`,
+    ),
+    `End Title Card Overlay (added in edit at 01:01–01:04): ${config.seriesTitle} — ${plan.volumeTitle} (${config.issueBadge}).`,
+  ].join("\n");
 
   return {
-    title: `${config.seriesTitle} — ${plan.volumeTitle} (Official Book Trailer)`,
-    totalDurationSeconds: 20,
+    title: `${config.seriesTitle} — ${plan.volumeTitle} (Official 64s Cinema Trailer)`,
+    totalDurationSeconds: 64,
     aspectRatio: "16:9",
-    clips: [
-      {
-        id: "trailer_part_1",
-        partNumber: 1,
-        durationSeconds: 10,
-        aspectRatio: "16:9",
-        title: "Part 1 (0–10s): World & Rising Shadow",
-        startFramePanelId: "p1_1",
-        locationId: primaryLoc?.id,
-        charactersToUse: part1Chars,
-        narrationVoiceover: openingPoem
-          ? `${openingPoem.hemistich1} — ${openingPoem.hemistich2}`
-          : plan.volumeTitle,
-        endFrameCue:
-          "At second 9–10, camera pushes rapidly through swirling golden embers and dark storm smoke into a dramatic backlit silhouette of the hero gripping their weapon — hold this exact composition as the bridge frame for Part 2.",
-        videoPrompt: `${config.masterStyle} animated into a high-budget 2.5D graphic-novel motion trailer. Seconds 0–4: Sweeping aerial drone shot gliding over ${primaryLoc?.visualAnchor || "ancient snow-capped Persian mountain peaks at golden sunrise"}, mist parting to reveal ${part1Chars.join(" and ")}. Seconds 5–8: Smooth low-angle push-in as crimson storm clouds gather on the horizon and glowing embers drift past the lens. Seconds 9–10: Camera accelerates through swirling embers into a tense backlit silhouette of ${part1Chars[0] || "the hero"} raising their weapon. Deep orchestral Persian ney and war-drum build-up, zero on-screen text.`,
-      },
-      {
-        id: "trailer_part_2",
-        partNumber: 2,
-        durationSeconds: 10,
-        aspectRatio: "16:9",
-        title: "Part 2 (10–20s): Clash & Title Reveal",
-        continuesFrom: "trailer_part_1",
-        locationId: primaryLoc?.id,
-        charactersToUse: part2Chars,
-        narrationVoiceover: closingPoem
-          ? `${closingPoem.hemistich1} — ${closingPoem.hemistich2}`
-          : `${config.seriesTitle} — ${config.issueBadge}`,
-        endTitleCard: `${config.seriesTitle} | ${plan.volumeTitle}`,
-        endFrameCue:
-          "At second 8–10, embers clear into a rich dark obsidian backdrop for the metallic-gold book title card reveal.",
-        videoPrompt: `Seamless direct continuation from the final silhouette frame of Part 1. ${config.masterStyle} animated into a dynamic graphic-novel motion trailer. Seconds 0–3: Explosive Dutch-angle whip-pan from the silhouette into a kinetic clash of light and shadow featuring ${part2Chars.join(" facing ")}, sparks and ink-style energy trails flying across the screen. Seconds 4–7: Intense macro close-up on ${part2Chars[0] || "the hero"}'s determined eyes reflecting golden fire, pulling back into an epic hero pose atop the ridge. Seconds 8–10: Blazing embers sweep across the frame and fade into a sleek dark obsidian finish ready for the book title overlay. Thundering epic Persian percussion crescendo ending on a resonant chime.`,
-      },
-    ],
+    flowSceneBuilderGuide:
+      "In Google Flow (Veo 3 / SceneBuilder): 1) Start with Part 1 using 'Frames to Video' (upload p01_1.png or text-to-video, 16:9, 8s) and attach character Ingredients. 2) Click 'Add to Scene' → use 'Extend' for extend-mode parts (2, 5, 6, 7, 8) and 'Jump To' for dramatic cut parts (3, 4) so all 8 clips render as one seamless 64-second cinema trailer. 3) Add Persian voiceover + metallic-gold title card at 01:01–01:04 in post.",
+    masterVideoPrompt,
+    clips,
   };
 }

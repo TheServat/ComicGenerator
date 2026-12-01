@@ -126,15 +126,17 @@ export interface FlowBundleLocation {
 
 export interface FlowBundleTrailerClip {
   id: string;
-  partNumber: 1 | 2;
+  partNumber: number;
   durationSeconds: number;
   aspectRatio: AspectRatio;
   title: string;
+  flowTransitionMode?: "initial" | "extend" | "jump_to";
   startFramePanelId?: string;
   continuesFrom?: string;
   locationId?: string;
   charactersToUse: string[];
   narrationVoiceover: string;
+  musicCue?: string;
   endFrameCue: string;
   endTitleCard?: string;
   videoPrompt: string;
@@ -144,6 +146,8 @@ export interface FlowBundleTrailer {
   title: string;
   totalDurationSeconds: number;
   aspectRatio: AspectRatio;
+  flowSceneBuilderGuide?: string;
+  masterVideoPrompt?: string;
   clips: FlowBundleTrailerClip[];
 }
 

@@ -122,7 +122,7 @@ function verifyVolume(bookSlug, volumeSlug) {
     issues.push("Missing portraitPrompt/fullBodyPrompt in flow-bundle.json");
   }
   if (!bundle.locations?.length) issues.push("Missing locations[] in flow-bundle.json");
-  if (bundle.trailer?.clips?.length !== 2) issues.push("Trailer must have 2x10s clips");
+  if ((bundle.trailer?.clips?.length || 0) < 2) issues.push("Trailer must have at least 2 linked clips");
   if (!htmlExists) issues.push(`Missing built HTML: ${volMeta.outputHtmlName}`);
 
   const summary = {

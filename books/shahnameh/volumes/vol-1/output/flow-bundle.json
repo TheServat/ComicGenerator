@@ -2806,42 +2806,154 @@
     }
   ],
   "trailer": {
-    "title": "شاهنامه — جلد اول: سپیده‌دم پادشاهی و پیدایش آتش (Official Book Trailer)",
-    "totalDurationSeconds": 20,
+    "title": "شاهنامه — جلد اول: سپیده‌دم پادشاهی و پیدایش آتش (Official 64s Cinema Trailer)",
+    "totalDurationSeconds": 64,
     "aspectRatio": "16:9",
+    "flowSceneBuilderGuide": "In Google Flow (Veo 3 / SceneBuilder): 1) Start with Part 1 using 'Frames to Video' (upload p01_1.png or text-to-video, 16:9, 8s) and attach character Ingredients. 2) Click 'Add to Scene' → use 'Extend' for extend-mode parts (2, 5, 6, 7, 8) and 'Jump To' for dramatic cut parts (3, 4) so all 8 clips render as one seamless 64-second cinema trailer. 3) Add Persian voiceover + metallic-gold title card at 01:01–01:04 in post.",
+    "masterVideoPrompt": "64-SECOND EPIC GRAPHIC NOVEL TRAILER — شاهنامه: جلد اول: سپیده‌دم پادشاهی و پیدایش آتش (16:9, 8 x 8s seamless Google Flow Veo 3 SceneBuilder sequence).\nStyle: Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Zero on-screen text, zero speech bubbles.\n[Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz] (initial) Characters: King Keyumars | VO: \"به نام خداوندِ جان و خرد — کز این برتر، اندیشه، بر نگذرد\" | Music: Solo haunting Persian ney flute over deep cosmic sub-bass swell.\n[Act 2 (00:08–00:16): The Golden Age & Heroes] (extend) Characters: King Keyumars, Prince Siamak | VO: \"چو آمد به برج حَمَل آفتاب — جهان گشت با فرَ و آیین و آب\" | Music: Warm santur arpeggios and kamancheh strings join the ney with noble wonder.\n[Act 3 (00:16–00:24): Awakening of the Shadow] (jump_to) Characters: Ahriman | VO: \"بر آمد بر این کار یک روزگار — فروزنده شد دولت شهریار\" | Music: Sudden low brass braaam, rumbling volcanic bass, and ominous whispering percussion.\n[Act 4 (00:24–00:32): The Celestial Warning] (jump_to) Characters: Prince Siamak | VO: \"بپوشید تن را به چرم پلنگ — که جوشن نبود و نه آیین جنگ\" | Music: Ethereal choir shimmer breaking the dark bass, followed by tense rhythmic heartbeat drums.\n[Act 5 (00:32–00:40): Storm & Sacred Oath] (extend) Characters: King Keyumars, King Hushang | VO: \"گرانمایه را نام هوشنگ بود — تو گفتی همه هوش و فرهنگ بود\" | Music: Driving Persian daf and tombak war-drums accelerate beneath soaring cello ostinato.\n[Act 6 (00:40–00:48): The Spark of Fire & Courage] (extend) Characters: King Hushang, Ahriman | VO: \"و زان پس جهان یک‌سر آباد کرد — همه روی گیتی پر از داد کرد\" | Music: Explosive orchestral brass fanfare with blazing cymbal swell and crackling fire SFX.\n[Act 7 (00:48–00:56): Grand Epic Climax] (extend) Characters: King Keyumars, King Hushang, Ahriman | VO: \"نخستین یکی گوهر آمد به چنگ — به آتش ز آهن جدا کرد سنگ\" | Music: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.\n[Act 8 (00:56–01:04): Iconic Finale & Title Reveal] (extend) Characters: King Keyumars, King Hushang | VO: \"ز هوشنگ ماند این سده یادگار — بسی باد چون او دگر شهریار\" | Music: Resonant Persian santur and solitary deep gong fading into a warm heroic chord.\nEnd Title Card Overlay (added in edit at 01:01–01:04): شاهنامه — جلد اول: سپیده‌دم پادشاهی و پیدایش آتش (جلد اول).",
     "clips": [
       {
         "id": "trailer_part_1",
         "partNumber": 1,
-        "durationSeconds": 10,
+        "durationSeconds": 8,
         "aspectRatio": "16:9",
-        "title": "Part 1 (0–10s): World & Rising Shadow",
-        "startFramePanelId": "p1_1",
+        "title": "Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz",
+        "flowTransitionMode": "initial",
+        "startFramePanelId": "p01_1",
         "locationId": "loc_alborz",
         "charactersToUse": [
-          "King Keyumars",
-          "Prince Siamak"
+          "King Keyumars"
         ],
         "narrationVoiceover": "به نام خداوندِ جان و خرد — کز این برتر، اندیشه، بر نگذرد",
-        "endFrameCue": "At second 9–10, camera pushes rapidly through swirling golden embers and dark storm smoke into a dramatic backlit silhouette of the hero gripping their weapon — hold this exact composition as the bridge frame for Part 2.",
-        "videoPrompt": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a high-budget 2.5D graphic-novel motion trailer. Seconds 0–4: Sweeping aerial drone shot gliding over Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below., mist parting to reveal King Keyumars and Prince Siamak. Seconds 5–8: Smooth low-angle push-in as crimson storm clouds gather on the horizon and glowing embers drift past the lens. Seconds 9–10: Camera accelerates through swirling embers into a tense backlit silhouette of King Keyumars raising their weapon. Deep orchestral Persian ney and war-drum build-up, zero on-screen text."
+        "musicCue": "Solo haunting Persian ney flute over deep cosmic sub-bass swell.",
+        "endFrameCue": "Camera glides smoothly through golden dawn mist toward the terraced cedar ridge — hold horizon line steady for Part 2.",
+        "videoPrompt": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders). Seconds 0–4: Sweeping aerial drone shot parting sapphire starlight clouds to reveal Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below.. Seconds 5–8: Smooth forward push-in through drifting amber mist as golden sunbeams illuminate the terraced cedar valleys below. Natural cinematic motion, rich atmospheric depth."
       },
       {
         "id": "trailer_part_2",
         "partNumber": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 8,
         "aspectRatio": "16:9",
-        "title": "Part 2 (10–20s): Clash & Title Reveal",
+        "title": "Act 2 (00:08–00:16): The Golden Age & Heroes",
+        "flowTransitionMode": "extend",
         "continuesFrom": "trailer_part_1",
+        "locationId": "loc_persian_court",
+        "charactersToUse": [
+          "King Keyumars",
+          "Prince Siamak"
+        ],
+        "narrationVoiceover": "چو آمد به برج حَمَل آفتاب — جهان گشت با فرَ و آیین و آب",
+        "musicCue": "Warm santur arpeggios and kamancheh strings join the ney with noble wonder.",
+        "endFrameCue": "Camera orbits slowly behind the hero looking out over the sunlit valley as a distant dark cloud creeps along the far horizon.",
+        "videoPrompt": "Seamless continuation from Part 1's golden mist. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders). Seconds 0–4: Camera emerges onto a sunlit stone terrace where King Keyumars and Prince Siamak stand in radiant harmony with villagers and gentle mountain wildlife, cloaks swaying in the warm breeze. Seconds 5–8: Slow heroic arc-shot around King Keyumars's noble profile as a faint crimson-black storm cloud gathers on the distant horizon."
+      },
+      {
+        "id": "trailer_part_3",
+        "partNumber": 3,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 3 (00:16–00:24): Awakening of the Shadow",
+        "flowTransitionMode": "jump_to",
+        "continuesFrom": "trailer_part_2",
+        "locationId": "loc_ahriman_chasm",
+        "charactersToUse": [
+          "Ahriman"
+        ],
+        "narrationVoiceover": "بر آمد بر این کار یک روزگار — فروزنده شد دولت شهریار",
+        "musicCue": "Sudden low brass braaam, rumbling volcanic bass, and ominous whispering percussion.",
+        "endFrameCue": "Extreme close-up on glowing crimson eyes piercing through swirling dark ash — hold center frame for Part 4's light flash.",
+        "videoPrompt": "Dramatic match-cut from the dark horizon cloud of Part 2 into the depths of Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist.. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders). Seconds 0–4: Tracking shot descending through rising violet-crimson smoke and crackling dark embers as Ahriman rises from shadow. Seconds 5–8: Slow menacing push-in to a tight close-up of Ahriman's glowing eyes igniting with dark ambition."
+      },
+      {
+        "id": "trailer_part_4",
+        "partNumber": 4,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 4 (00:24–00:32): The Celestial Warning",
+        "flowTransitionMode": "jump_to",
+        "continuesFrom": "trailer_part_3",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Prince Siamak"
+        ],
+        "narrationVoiceover": "بپوشید تن را به چرم پلنگ — که جوشن نبود و نه آیین جنگ",
+        "musicCue": "Ethereal choir shimmer breaking the dark bass, followed by tense rhythmic heartbeat drums.",
+        "endFrameCue": "Golden-blue feathers and starlight particles sweep across the foreground lens to bridge into Part 5.",
+        "videoPrompt": "Luminous flash transition from Part 3's dark ash. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders). Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as Prince Siamak appears before Prince Siamak on a windswept ridge, robes and luminous aura billowing. Seconds 5–8: Emotional medium close-up as Prince Siamak clenches their fist in resolve while glowing starlight embers whip across the lens."
+      },
+      {
+        "id": "trailer_part_5",
+        "partNumber": 5,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 5 (00:32–00:40): Storm & Sacred Oath",
+        "flowTransitionMode": "extend",
+        "continuesFrom": "trailer_part_4",
         "locationId": "loc_alborz",
         "charactersToUse": [
           "King Keyumars",
+          "King Hushang"
+        ],
+        "narrationVoiceover": "گرانمایه را نام هوشنگ بود — تو گفتی همه هوش و فرهنگ بود",
+        "musicCue": "Driving Persian daf and tombak war-drums accelerate beneath soaring cello ostinato.",
+        "endFrameCue": "Low-angle silhouette of the hero raising their hand toward the lightning-lit sky as wind surges forward.",
+        "videoPrompt": "Direct continuation as Part 4's starlight particles clear into a stormy mountain pass. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders). Seconds 0–4: Dynamic low-angle tracking shot of King Keyumars and King Hushang standing firm against whipping wind and distant lightning, banners snapping heroically. Seconds 5–8: Rapid push-in as King Hushang steps forward in a solemn oath, eyes reflecting amber torchlight."
+      },
+      {
+        "id": "trailer_part_6",
+        "partNumber": 6,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 6 (00:40–00:48): The Spark of Fire & Courage",
+        "flowTransitionMode": "extend",
+        "continuesFrom": "trailer_part_5",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "King Hushang",
           "Ahriman"
         ],
+        "narrationVoiceover": "و زان پس جهان یک‌سر آباد کرد — همه روی گیتی پر از داد کرد",
+        "musicCue": "Explosive orchestral brass fanfare with blazing cymbal swell and crackling fire SFX.",
+        "endFrameCue": "A dazzling wave of golden-orange fire sparks explodes across the frame — bridge directly into Part 7's climax.",
+        "videoPrompt": "Seamless kinetic continuation from Part 5. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders). Seconds 0–4: High-energy Dutch-angle whip-pan as King Hushang leaps into action amid rocky crags, a blinding burst of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Slow-motion spectacle of swirling ribbons of golden fire pushing back the encroaching dark mist of Ahriman."
+      },
+      {
+        "id": "trailer_part_7",
+        "partNumber": 7,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 7 (00:48–00:56): Grand Epic Climax",
+        "flowTransitionMode": "extend",
+        "continuesFrom": "trailer_part_6",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "King Keyumars",
+          "King Hushang",
+          "Ahriman"
+        ],
+        "narrationVoiceover": "نخستین یکی گوهر آمد به چنگ — به آتش ز آهن جدا کرد سنگ",
+        "musicCue": "Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.",
+        "endFrameCue": "Blazing golden sunrise pierces the storm clouds as the camera pulls up into an iconic mountain-crest silhouette.",
+        "videoPrompt": "Direct continuation from Part 6's golden fire wave. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders). Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, King Hushang and King Keyumars leading the charge with luminous energy trails and dramatic ink-like motion arcs (heroic adventure tone, zero gore). Seconds 5–8: Storm clouds shatter as radiant golden dawn floods the valley and Ahriman's shadows dissolve into the abyss."
+      },
+      {
+        "id": "trailer_part_8",
+        "partNumber": 8,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 8 (00:56–01:04): Iconic Finale & Title Reveal",
+        "flowTransitionMode": "extend",
+        "continuesFrom": "trailer_part_7",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "King Keyumars",
+          "King Hushang"
+        ],
         "narrationVoiceover": "ز هوشنگ ماند این سده یادگار — بسی باد چون او دگر شهریار",
+        "musicCue": "Resonant Persian santur and solitary deep gong fading into a warm heroic chord.",
         "endTitleCard": "شاهنامه | جلد اول: سپیده‌دم پادشاهی و پیدایش آتش",
-        "endFrameCue": "At second 8–10, embers clear into a rich dark obsidian backdrop for the metallic-gold book title card reveal.",
-        "videoPrompt": "Seamless direct continuation from the final silhouette frame of Part 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a dynamic graphic-novel motion trailer. Seconds 0–3: Explosive Dutch-angle whip-pan from the silhouette into a kinetic clash of light and shadow featuring King Keyumars facing Ahriman, sparks and ink-style energy trails flying across the screen. Seconds 4–7: Intense macro close-up on King Keyumars's determined eyes reflecting golden fire, pulling back into an epic hero pose atop the ridge. Seconds 8–10: Blazing embers sweep across the frame and fade into a sleek dark obsidian finish ready for the book title overlay. Thundering epic Persian percussion crescendo ending on a resonant chime."
+        "endFrameCue": "Golden embers swirl gracefully into a clean dark obsidian backdrop (seconds 6–8) ready for the metallic-gold book title and release card.",
+        "videoPrompt": "Seamless finale continuing from Part 7's triumphant dawn. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a prestige 2.5D graphic-novel cinema trailer (zero on-screen text, zero speech bubbles, zero borders). Seconds 0–4: Majestic slow pull-back revealing King Keyumars and King Hushang standing victorious atop the sunlit twin peaks of Alborz Sacred Mountain Range, golden banners and celebration embers rising into a clear sapphire sky. Seconds 5–8: Camera tilts upward into swirling golden sparks that smoothly fade into a sleek dark obsidian finish ready for the book title overlay."
       }
     ]
   }

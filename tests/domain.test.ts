@@ -139,7 +139,7 @@ describe("Comic Domain - Cinematography, Locations & 2x10s Trailer", () => {
     assert.equal(loc?.id, "loc_alborz");
   });
 
-  it("generates two linked 10-second trailer clips totaling 20 seconds", () => {
+  it("generates an 8-part linked 64-second Veo cinema trailer with master prompt", () => {
     const plan: MasterPlan = {
       volumeTitle: "جلد اول: سپیده‌دم پادشاهی",
       storyGapsFixed: [],
@@ -205,11 +205,16 @@ describe("Comic Domain - Cinematography, Locations & 2x10s Trailer", () => {
       locs,
     );
 
-    assert.equal(trailer.totalDurationSeconds, 20);
-    assert.equal(trailer.clips.length, 2);
-    assert.equal(trailer.clips[0].durationSeconds, 10);
-    assert.equal(trailer.clips[1].durationSeconds, 10);
+    assert.equal(trailer.totalDurationSeconds, 64);
+    assert.equal(trailer.clips.length, 8);
+    assert.equal(trailer.clips[0].durationSeconds, 8);
+    assert.equal(trailer.clips[7].durationSeconds, 8);
     assert.equal(trailer.clips[1].continuesFrom, "trailer_part_1");
+    assert.equal(trailer.clips[7].continuesFrom, "trailer_part_7");
+    assert.ok(trailer.masterVideoPrompt && trailer.masterVideoPrompt.includes("64-SECOND"));
+    assert.ok(
+      trailer.flowSceneBuilderGuide && trailer.flowSceneBuilderGuide.includes("SceneBuilder"),
+    );
   });
 });
 
