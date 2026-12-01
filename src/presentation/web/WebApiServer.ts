@@ -3,6 +3,7 @@ import * as fs from "fs";
 import * as http from "http";
 import * as path from "path";
 import { BuildComicBookUseCase } from "../../application/usecases/BuildComicBookUseCase";
+import { BuildWrapCoverUseCase } from "../../application/usecases/BuildWrapCoverUseCase";
 import { ExportFlowBundleUseCase } from "../../application/usecases/ExportFlowBundleUseCase";
 import { ExportPdfUseCase } from "../../application/usecases/ExportPdfUseCase";
 import { GenerateComicPlanUseCase } from "../../application/usecases/GenerateComicPlanUseCase";
@@ -18,14 +19,20 @@ import {
   STANDARD_PDF_TRIMS,
   StandardTrimKey,
 } from "../../domain/comic/pdfFormats";
-import {
-  BindingKey,
-  computeWrapCoverSpec,
-  PAPER_STOCKS,
-  PaperStockKey,
-} from "../../domain/comic/printProduction";
+import { BindingKey, PaperStockKey } from "../../domain/comic/printProduction";
+import { MasterPlan, VolumeMetadata } from "../../domain/comic/types";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
+import {
+  archiveExistingPanel,
+  backupFile,
+  decodeBase64Payload,
+  readJsonSafe,
+  resolveSafePath,
+  walkFiles,
+  writeJsonPretty,
+} from "../../infrastructure/persistence/fileHelpers";
 import { renderWrapCoverHtml } from "../../infrastructure/renderer/WrapCoverRenderer";
+import { EditorElementsMap, syncElementsToCanonicalJson } from "./canonicalSync";
 
 export interface WebApiDependencies {
   repo: IComicRepository;
@@ -33,8 +40,18 @@ export interface WebApiDependencies {
   generatePlan: GenerateComicPlanUseCase;
   exportFlow: ExportFlowBundleUseCase;
   buildBook: BuildComicBookUseCase;
+  buildWrapCover?: BuildWrapCoverUseCase;
   generatePanels: GeneratePanelsUseCase;
   exportPdf: ExportPdfUseCase;
+}
+
+class HttpError extends Error {
+  constructor(
+    public readonly statusCode: number,
+    message: string,
+  ) {
+    super(message);
+  }
 }
 
 const MIME_TYPES: Record<string, string> = {
@@ -49,6 +66,9 @@ const MIME_TYPES: Record<string, string> = {
   ".svg": "image/svg+xml",
   ".pdf": "application/pdf",
 };
+
+const PANEL_FILENAME_RE = /^p\d+_\d+\.(png|jpg|jpeg|webp)$/i;
+const IMAGE_FILENAME_RE = /\.(png|jpg|jpeg|webp)$/i;
 
 function sendJson(res: http.ServerResponse, status: number, data: unknown): void {
   res.writeHead(status, {
@@ -66,72 +86,22 @@ async function readBody(req: http.IncomingMessage): Promise<any> {
     chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
   }
   const raw = Buffer.concat(chunks).toString("utf-8").trim();
-  return raw ? JSON.parse(raw) : {};
-}
-
-function backupFile(filePath: string, minIntervalMs = 60_000): void {
-  if (!fs.existsSync(filePath)) return;
-  const dir = path.dirname(filePath);
-  const base = path.basename(filePath);
-  const backupsDir = path.join(dir, ".backups");
-  fs.mkdirSync(backupsDir, { recursive: true });
-
-  const existing = fs
-    .readdirSync(backupsDir)
-    .filter((f) => f.startsWith(`${base}.`) && f.endsWith(".bak"))
-    .sort()
-    .reverse();
-
-  if (existing.length > 0 && minIntervalMs > 0) {
-    try {
-      const latestStat = fs.statSync(path.join(backupsDir, existing[0]));
-      if (Date.now() - latestStat.mtimeMs < minIntervalMs) {
-        return;
-      }
-    } catch {
-      // continue to create backup
-    }
+  if (!raw) return {};
+  try {
+    return JSON.parse(raw);
+  } catch {
+    throw new HttpError(400, "Malformed JSON request body");
   }
-
-  const stamp = new Date().toISOString().replace(/[:.]/g, "-");
-  fs.copyFileSync(filePath, path.join(backupsDir, `${base}.${stamp}.bak`));
-
-  for (const old of existing.slice(14)) {
-    fs.rmSync(path.join(backupsDir, old), { force: true });
-  }
-}
-
-function archiveExistingPanel(panelsDir: string, fileName: string): string | null {
-  const src = path.join(panelsDir, fileName);
-  if (!fs.existsSync(src)) return null;
-  const historyDir = path.join(panelsDir, ".history");
-  fs.mkdirSync(historyDir, { recursive: true });
-  const ext = path.extname(fileName);
-  const stem = path.basename(fileName, ext);
-  const versionName = `${stem}.v${Date.now()}${ext}`;
-  fs.copyFileSync(src, path.join(historyDir, versionName));
-  return versionName;
-}
-
-function decodeBase64Payload(raw: string): Buffer {
-  const cleaned = String(raw || "").replace(/^data:[^;]+;base64,/, "");
-  if (!cleaned) throw new Error("Empty base64 payload");
-  return Buffer.from(cleaned, "base64");
-}
-
-function walkFiles(dir: string, out: string[] = []): string[] {
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) walkFiles(full, out);
-    else out.push(full);
-  }
-  return out;
 }
 
 export class WebApiServer {
   private server?: http.Server;
+  private readonly wrapCoverUseCase: BuildWrapCoverUseCase;
 
-  constructor(private readonly deps: WebApiDependencies) {}
+  constructor(private readonly deps: WebApiDependencies) {
+    this.wrapCoverUseCase =
+      deps.buildWrapCover || new BuildWrapCoverUseCase(deps.repo, renderWrapCoverHtml);
+  }
 
   start(port = 4170): Promise<number> {
     const webDistDir = path.join(process.cwd(), "web", "dist");
@@ -142,8 +112,13 @@ export class WebApiServer {
         return;
       }
 
-      const reqUrl = new URL(req.url || "/", `http://localhost:${port || 4170}`);
-      const pathname = decodeURIComponent(reqUrl.pathname);
+      let pathname: string;
+      try {
+        pathname = decodeURIComponent((req.url || "/").split("?")[0]);
+      } catch {
+        sendJson(res, 400, { error: "Malformed request URL encoding" });
+        return;
+      }
 
       try {
         if (pathname.startsWith("/api/")) {
@@ -156,9 +131,14 @@ export class WebApiServer {
           return;
         }
 
-        // Serve built Vue SPA from web/dist
         if (fs.existsSync(webDistDir)) {
-          let target = path.join(webDistDir, pathname === "/" ? "index.html" : pathname);
+          const requested = pathname === "/" ? "index.html" : pathname;
+          let target = resolveSafePath(webDistDir, requested);
+          if (!target) {
+            res.writeHead(403);
+            res.end("Forbidden");
+            return;
+          }
           if (!fs.existsSync(target) || fs.statSync(target).isDirectory()) {
             target = path.join(webDistDir, "index.html");
           }
@@ -171,8 +151,18 @@ export class WebApiServer {
         sendJson(res, 200, {
           message: "Comic Studio API running. Build web/ or run Vite dev server.",
         });
-      } catch (err: any) {
-        sendJson(res, 500, { error: err?.message || "Internal server error" });
+      } catch (err: unknown) {
+        if (err instanceof HttpError) {
+          sendJson(res, err.statusCode, { error: err.message });
+          return;
+        }
+        const message = err instanceof Error ? err.message : "Internal server error";
+        const status = /not found/i.test(message)
+          ? 404
+          : /already exists/i.test(message)
+            ? 409
+            : 500;
+        sendJson(res, status, { error: message });
       }
     });
 
@@ -202,19 +192,25 @@ export class WebApiServer {
   private handleMedia(pathname: string, res: http.ServerResponse): void {
     const paths = this.deps.repo.getPaths();
     const rel = pathname.replace(/^\/media\//, "");
-    if (rel.includes("..")) {
+
+    let baseDir: string | null = null;
+    let subPath = "";
+    if (rel.startsWith("panels/")) {
+      baseDir = paths.panelsDir;
+      subPath = rel.replace(/^panels\//, "");
+    } else if (rel.startsWith("characters/")) {
+      baseDir = paths.charactersDir;
+      subPath = rel.replace(/^characters\//, "");
+    } else if (rel.startsWith("output/")) {
+      baseDir = paths.outputDir;
+      subPath = rel.replace(/^output\//, "");
+    }
+
+    const targetPath = baseDir ? resolveSafePath(baseDir, subPath) : null;
+    if (baseDir && !targetPath) {
       res.writeHead(403);
       res.end("Forbidden");
       return;
-    }
-    let targetPath: string | null = null;
-
-    if (rel.startsWith("panels/")) {
-      targetPath = path.join(paths.panelsDir, rel.replace(/^panels\//, ""));
-    } else if (rel.startsWith("characters/")) {
-      targetPath = path.join(paths.charactersDir, rel.replace(/^characters\//, ""));
-    } else if (rel.startsWith("output/")) {
-      targetPath = path.join(paths.outputDir, rel.replace(/^output\//, ""));
     }
 
     if (!targetPath || !fs.existsSync(targetPath)) {
@@ -226,234 +222,6 @@ export class WebApiServer {
     const ext = path.extname(targetPath).toLowerCase();
     res.writeHead(200, { "Content-Type": MIME_TYPES[ext] || "application/octet-stream" });
     fs.createReadStream(targetPath).pipe(res);
-  }
-
-  private syncElementsToCanonicalJson(
-    elements: Record<string, { html?: string; hidden?: boolean }>,
-    pageLayouts?: Record<string, unknown>,
-  ): { updatedFields: number; syncedFiles: string[] } {
-    const { outputDir, configPath } = this.deps.repo.getPaths();
-    const stripHtml = (raw: string) =>
-      String(raw)
-        .replace(/<br\s*\/?>/gi, " ")
-        .replace(/<[^>]+>/g, "")
-        .replace(/&nbsp;/g, " ")
-        .replace(/\s+/g, " ")
-        .trim();
-
-    const syncedFiles: string[] = [];
-    let updatedFields = 0;
-
-    // 1. Sync MasterPlan fields (layouts, poems, narration, bubbles, sfx, glossary)
-    const plan = this.deps.repo.loadMasterPlan();
-    if (plan) {
-      let planUpdated = 0;
-      if (pageLayouts && typeof pageLayouts === "object") {
-        for (const page of plan.pages) {
-          const nextLayout = pageLayouts[String(page.pageNumber)];
-          if (typeof nextLayout === "string" && nextLayout && page.layoutType !== nextLayout) {
-            page.layoutType = nextLayout as any;
-            planUpdated++;
-          }
-        }
-      }
-      for (const page of plan.pages) {
-        const poemEntry = elements[`p${page.pageNumber}_poem`];
-        if (poemEntry?.html !== undefined) {
-          const cleanPoem = stripHtml(poemEntry.html);
-          const parts = cleanPoem.split("❖").map((s) => s.trim());
-          if (
-            parts.length >= 2 &&
-            parts[0] &&
-            parts[1] &&
-            (page.shahnamehPoem.hemistich1 !== parts[0] ||
-              page.shahnamehPoem.hemistich2 !== parts[1])
-          ) {
-            page.shahnamehPoem = { hemistich1: parts[0], hemistich2: parts[1] };
-            planUpdated++;
-          }
-        }
-        for (const panel of page.panels) {
-          const narEntry = elements[`p${page.pageNumber}_n${panel.panelIndex}`];
-          if (narEntry) {
-            if (narEntry.hidden && panel.narrationBox !== "") {
-              panel.narrationBox = "";
-              planUpdated++;
-            } else if (narEntry.html !== undefined) {
-              const nextNar = stripHtml(narEntry.html);
-              if (panel.narrationBox !== nextNar) {
-                panel.narrationBox = nextNar;
-                planUpdated++;
-              }
-            }
-          }
-          panel.speechBubbles.forEach((b, bIdx) => {
-            const bEntry = elements[`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`];
-            if (bEntry?.html !== undefined) {
-              const nextText = stripHtml(bEntry.html);
-              if (b.text !== nextText) {
-                b.text = nextText;
-                planUpdated++;
-              }
-            }
-          });
-          const sfxEntry = elements[`p${page.pageNumber}_sfx${panel.panelIndex}`];
-          if (sfxEntry) {
-            if (sfxEntry.hidden && panel.sfx !== "") {
-              panel.sfx = "";
-              planUpdated++;
-            } else if (sfxEntry.html !== undefined) {
-              const nextSfx = stripHtml(sfxEntry.html);
-              if (panel.sfx !== nextSfx) {
-                panel.sfx = nextSfx;
-                planUpdated++;
-              }
-            }
-          }
-        }
-      }
-      if (Array.isArray(plan.glossary)) {
-        plan.glossary.forEach((entry, idx) => {
-          const termEl = elements[`gloss_term_${idx}`];
-          const catEl = elements[`gloss_cat_${idx}`];
-          const expEl = elements[`gloss_exp_${idx}`];
-          if (termEl?.html !== undefined) {
-            const nextTerm = stripHtml(termEl.html);
-            if (entry.term !== nextTerm) {
-              entry.term = nextTerm;
-              planUpdated++;
-            }
-          }
-          if (catEl?.html !== undefined) {
-            const nextCat = stripHtml(catEl.html);
-            if (entry.category !== nextCat) {
-              entry.category = nextCat;
-              planUpdated++;
-            }
-          }
-          if (expEl?.html !== undefined) {
-            const nextExp = stripHtml(expEl.html);
-            if (entry.explanation !== nextExp) {
-              entry.explanation = nextExp;
-              planUpdated++;
-            }
-          }
-        });
-      }
-      if (planUpdated > 0) {
-        backupFile(path.join(outputDir, "master-plan.json"));
-        this.deps.repo.saveMasterPlan(plan);
-        this.deps.exportFlow.execute(plan);
-        syncedFiles.push("master-plan.json", "flow-bundle.json");
-        updatedFields += planUpdated;
-      }
-    }
-
-    // 2. Sync Foreword, Cover Masthead & Colophon fields to book.json & volume.json
-    const config = this.deps.repo.loadProjectConfig();
-    let bookUpdated = 0;
-    let volUpdated = 0;
-
-    if (config.foreword) {
-      const fwTitle = elements.fw_title?.html;
-      const fwSub = elements.fw_subtitle?.html;
-      const fwQuote = elements.fw_quote?.html;
-      const fwAuthor = elements.fw_author_name?.html;
-      if (fwTitle !== undefined && config.foreword.title !== stripHtml(fwTitle)) {
-        config.foreword.title = stripHtml(fwTitle);
-        bookUpdated++;
-      }
-      if (fwSub !== undefined && config.foreword.subtitle !== stripHtml(fwSub)) {
-        config.foreword.subtitle = stripHtml(fwSub);
-        bookUpdated++;
-      }
-      if (fwQuote !== undefined && config.foreword.quote !== stripHtml(fwQuote)) {
-        config.foreword.quote = stripHtml(fwQuote);
-        bookUpdated++;
-      }
-      if (fwAuthor !== undefined && config.foreword.authorName !== stripHtml(fwAuthor)) {
-        config.foreword.authorName = stripHtml(fwAuthor);
-        bookUpdated++;
-      }
-      config.foreword.paragraphs.forEach((p, idx) => {
-        const pHtml = elements[`fw_p_${idx}`]?.html;
-        if (pHtml !== undefined) {
-          const nextP = stripHtml(pHtml);
-          if (p !== nextP) {
-            config.foreword!.paragraphs[idx] = nextP;
-            bookUpdated++;
-          }
-        }
-      });
-    }
-
-    const colAuthor = elements.col_author?.html;
-    const colPub = elements.col_pub?.html;
-    const colIssue = elements.col_issue?.html;
-    const colIllus = elements.col_illus?.html;
-    const colEdition = elements.col_edition?.html;
-    const colRun = elements.col_run?.html;
-    const colNotice = elements.col_notice?.html;
-    const colIsbn = elements.col_isbn?.html;
-    const colFipa = elements.col_fipa?.html;
-
-    if (colAuthor !== undefined && config.author !== stripHtml(colAuthor)) {
-      config.author = stripHtml(colAuthor);
-      bookUpdated++;
-    }
-    if (colPub !== undefined && config.publisherBadge !== stripHtml(colPub)) {
-      config.publisherBadge = stripHtml(colPub);
-      bookUpdated++;
-    }
-    if (colIssue !== undefined && config.issueBadge !== stripHtml(colIssue)) {
-      config.issueBadge = stripHtml(colIssue);
-      volUpdated++;
-    }
-
-    if (
-      colIllus !== undefined ||
-      colEdition !== undefined ||
-      colRun !== undefined ||
-      colNotice !== undefined ||
-      colIsbn !== undefined ||
-      colFipa !== undefined
-    ) {
-      config.colophon = { ...(config.colophon || {}) };
-      if (colIllus !== undefined && config.colophon.illustrator !== stripHtml(colIllus)) {
-        config.colophon.illustrator = stripHtml(colIllus);
-        bookUpdated++;
-      }
-      if (colEdition !== undefined && config.colophon.edition !== stripHtml(colEdition)) {
-        config.colophon.edition = stripHtml(colEdition);
-        bookUpdated++;
-      }
-      if (colRun !== undefined && config.colophon.printRun !== stripHtml(colRun)) {
-        config.colophon.printRun = stripHtml(colRun);
-        bookUpdated++;
-      }
-      if (colNotice !== undefined && config.colophon.copyrightNotice !== stripHtml(colNotice)) {
-        config.colophon.copyrightNotice = stripHtml(colNotice);
-        bookUpdated++;
-      }
-      if (colIsbn !== undefined && config.colophon.isbn !== stripHtml(colIsbn)) {
-        config.colophon.isbn = stripHtml(colIsbn);
-        volUpdated++;
-      }
-      if (colFipa !== undefined && config.colophon.fipa !== stripHtml(colFipa)) {
-        config.colophon.fipa = stripHtml(colFipa);
-        volUpdated++;
-      }
-    }
-
-    if (bookUpdated > 0 || volUpdated > 0) {
-      if (bookUpdated > 0) backupFile(configPath);
-      this.deps.repo.saveProjectConfig(config);
-      if (bookUpdated > 0) syncedFiles.push("book.json");
-      if (volUpdated > 0) syncedFiles.push("volume.json");
-      updatedFields += bookUpdated + volUpdated;
-    }
-
-    return { updatedFields, syncedFiles };
   }
 
   private async handleApi(
@@ -550,6 +318,9 @@ export class WebApiServer {
 
     if (method === "PUT" && pathname.startsWith("/api/prompts/")) {
       const fileName = path.basename(pathname.replace("/api/prompts/", ""));
+      if (!/^[a-z0-9._-]+\.md$/i.test(fileName)) {
+        throw new HttpError(400, "Invalid prompt filename");
+      }
       const body = await readBody(req);
       const { promptsDir } = this.deps.repo.getPaths();
       fs.mkdirSync(promptsDir, { recursive: true });
@@ -559,35 +330,28 @@ export class WebApiServer {
     }
 
     if (method === "GET" && pathname === "/api/editor/state") {
-      const { outputDir } = this.deps.repo.getPaths();
-      const layoutPath = path.join(outputDir, "comic-layout.json");
-      let editorState: unknown = null;
-      if (fs.existsSync(layoutPath)) {
-        try {
-          editorState = JSON.parse(fs.readFileSync(layoutPath, "utf-8"));
-        } catch {
-          editorState = null;
-        }
-      }
-      sendJson(res, 200, { editorState });
+      const layoutPath = path.join(this.deps.repo.getPaths().outputDir, "comic-layout.json");
+      sendJson(res, 200, { editorState: readJsonSafe<unknown>(layoutPath, null) });
       return;
     }
 
     if (method === "POST" && pathname === "/api/editor/save") {
       const body = await readBody(req);
-      const { outputDir } = this.deps.repo.getPaths();
-      fs.mkdirSync(outputDir, { recursive: true });
-      const layoutPath = path.join(outputDir, "comic-layout.json");
+      const layoutPath = path.join(this.deps.repo.getPaths().outputDir, "comic-layout.json");
       backupFile(layoutPath);
-      fs.writeFileSync(layoutPath, JSON.stringify(body, null, 2), "utf-8");
+      writeJsonPretty(layoutPath, body);
 
       const syncedFiles = ["comic-layout.json"];
       let updatedFields = 0;
 
       if (body.syncCanonical !== false) {
-        const elements: Record<string, { html?: string; hidden?: boolean }> =
-          body?.state?.elements || {};
-        const syncRes = this.syncElementsToCanonicalJson(elements, body?.pageLayouts);
+        const elements: EditorElementsMap = body?.state?.elements || {};
+        const syncRes = syncElementsToCanonicalJson({
+          repo: this.deps.repo,
+          exportFlow: this.deps.exportFlow,
+          elements,
+          pageLayouts: body?.pageLayouts,
+        });
         updatedFields = syncRes.updatedFields;
         syncedFiles.push(...syncRes.syncedFiles);
       }
@@ -634,24 +398,25 @@ export class WebApiServer {
 
     if (method === "POST" && pathname === "/api/editor/sync-master-plan") {
       const body = await readBody(req);
-      const { outputDir } = this.deps.repo.getPaths();
-      const layoutPath = path.join(outputDir, "comic-layout.json");
-      let elements: Record<string, { html?: string; hidden?: boolean }> =
-        body?.state?.elements || {};
-      if (Object.keys(elements).length === 0 && fs.existsSync(layoutPath)) {
-        const saved = JSON.parse(fs.readFileSync(layoutPath, "utf-8"));
+      const layoutPath = path.join(this.deps.repo.getPaths().outputDir, "comic-layout.json");
+      let elements: EditorElementsMap = body?.state?.elements || {};
+      if (Object.keys(elements).length === 0) {
+        const saved = readJsonSafe<{ state?: { elements?: EditorElementsMap } } | null>(
+          layoutPath,
+          null,
+        );
         elements = saved?.state?.elements || {};
       }
-      const plan = this.deps.repo.loadMasterPlan();
-      if (!plan) {
-        sendJson(res, 404, { error: "master-plan.json not found for active volume" });
-        return;
+      if (!this.deps.repo.loadMasterPlan()) {
+        throw new HttpError(404, "master-plan.json not found for active volume");
       }
 
-      const { updatedFields, syncedFiles } = this.syncElementsToCanonicalJson(
+      const { updatedFields, syncedFiles } = syncElementsToCanonicalJson({
+        repo: this.deps.repo,
+        exportFlow: this.deps.exportFlow,
         elements,
-        body?.pageLayouts,
-      );
+        pageLayouts: body?.pageLayouts,
+      });
       const htmlPath = this.deps.buildBook.execute();
       sendJson(res, 200, { ok: true, updatedFields, syncedFiles, htmlPath });
       return;
@@ -660,9 +425,8 @@ export class WebApiServer {
     if (method === "POST" && pathname === "/api/panels/upload") {
       const body = await readBody(req);
       const fileName = path.basename(String(body.fileName || ""));
-      if (!/^p\d+_\d+\.(png|jpg|jpeg|webp)$/i.test(fileName)) {
-        sendJson(res, 400, { error: "Invalid panel filename format" });
-        return;
+      if (!PANEL_FILENAME_RE.test(fileName)) {
+        throw new HttpError(400, "Invalid panel filename format");
       }
       const { panelsDir } = this.deps.repo.getPaths();
       fs.mkdirSync(panelsDir, { recursive: true });
@@ -677,12 +441,10 @@ export class WebApiServer {
       const fileName = path.basename(
         new URL(req.url || pathname, "http://localhost").searchParams.get("fileName") || "",
       );
-      if (!/^p\d+_\d+\.(png|jpg|jpeg|webp)$/i.test(fileName)) {
-        sendJson(res, 400, { error: "Invalid panel filename" });
-        return;
+      if (!PANEL_FILENAME_RE.test(fileName)) {
+        throw new HttpError(400, "Invalid panel filename");
       }
-      const { panelsDir } = this.deps.repo.getPaths();
-      const historyDir = path.join(panelsDir, ".history");
+      const historyDir = path.join(this.deps.repo.getPaths().panelsDir, ".history");
       const stem = path.basename(fileName, path.extname(fileName));
       const versions = fs.existsSync(historyDir)
         ? fs
@@ -710,9 +472,8 @@ export class WebApiServer {
       const versionFile = path.basename(String(body.versionFile || ""));
       const { panelsDir } = this.deps.repo.getPaths();
       const src = path.join(panelsDir, ".history", versionFile);
-      if (!/^p\d+_\d+\.(png|jpg|jpeg|webp)$/i.test(fileName) || !fs.existsSync(src)) {
-        sendJson(res, 404, { error: "Panel version not found" });
-        return;
+      if (!PANEL_FILENAME_RE.test(fileName) || !fs.existsSync(src)) {
+        throw new HttpError(404, "Panel version not found");
       }
       archiveExistingPanel(panelsDir, fileName);
       fs.copyFileSync(src, path.join(panelsDir, fileName));
@@ -728,6 +489,7 @@ export class WebApiServer {
       fs.mkdirSync(outputDir, { recursive: true });
       fs.mkdirSync(panelsDir, { recursive: true });
       fs.mkdirSync(charactersDir, { recursive: true });
+
       const ts = Date.now();
       const tmpZip = path.join(outputDir, `.tmp_import_${ts}.zip`);
       const tmpDir = path.join(outputDir, `.tmp_import_${ts}`);
@@ -760,11 +522,11 @@ export class WebApiServer {
         }
         for (const fullPath of walkFiles(tmpDir)) {
           const base = path.basename(fullPath);
-          if (/^p\d+_\d+\.(png|jpg|jpeg|webp)$/i.test(base)) {
+          if (PANEL_FILENAME_RE.test(base)) {
             archiveExistingPanel(panelsDir, base);
             fs.copyFileSync(fullPath, path.join(panelsDir, base));
             importedPanels++;
-          } else if (/\.(png|jpg|jpeg|webp)$/i.test(base) && charFileSet.has(base.toLowerCase())) {
+          } else if (IMAGE_FILENAME_RE.test(base) && charFileSet.has(base.toLowerCase())) {
             fs.copyFileSync(fullPath, path.join(charactersDir, base.toLowerCase()));
             importedCharacters++;
           }
@@ -773,6 +535,7 @@ export class WebApiServer {
         fs.rmSync(tmpZip, { force: true });
         fs.rmSync(tmpDir, { recursive: true, force: true });
       }
+
       this.deps.buildBook.execute();
       sendJson(res, 200, { ok: true, importedPanels, importedCharacters });
       return;
@@ -782,8 +545,7 @@ export class WebApiServer {
       const body = await readBody(req);
       const fileName = path.basename(String(body.fileName || ""));
       if (!/^[a-z0-9_-]+\.(png|jpg|jpeg|webp)$/i.test(fileName)) {
-        sendJson(res, 400, { error: "Invalid character image filename" });
-        return;
+        throw new HttpError(400, "Invalid character image filename");
       }
       const { charactersDir } = this.deps.repo.getPaths();
       fs.mkdirSync(charactersDir, { recursive: true });
@@ -796,16 +558,12 @@ export class WebApiServer {
       const body = await readBody(req);
       const { outputDir } = this.deps.repo.getPaths();
       const plan = this.deps.repo.loadMasterPlan();
-      if (!plan) {
-        sendJson(res, 404, { error: "Master plan not found" });
-        return;
-      }
+      if (!plan) throw new HttpError(404, "Master plan not found");
+
       const page = plan.pages.find((p) => p.pageNumber === Number(body.pageNumber));
       const panel = page?.panels.find((p) => p.panelIndex === Number(body.panelIndex));
-      if (!panel) {
-        sendJson(res, 404, { error: "Panel not found" });
-        return;
-      }
+      if (!panel) throw new HttpError(404, "Panel not found");
+
       backupFile(path.join(outputDir, "master-plan.json"));
       if (typeof body.imagePrompt === "string") panel.imagePrompt = body.imagePrompt.trim();
       if (Array.isArray(body.charactersToTag)) panel.charactersToTag = body.charactersToTag;
@@ -820,10 +578,8 @@ export class WebApiServer {
       const body = await readBody(req);
       const { outputDir } = this.deps.repo.getPaths();
       const plan = this.deps.repo.loadMasterPlan();
-      if (!plan) {
-        sendJson(res, 404, { error: "Master plan not found" });
-        return;
-      }
+      if (!plan) throw new HttpError(404, "Master plan not found");
+
       backupFile(path.join(outputDir, "master-plan.json"));
       const nextGlossary = Array.isArray(body.glossary) ? body.glossary : [];
       plan.glossary = nextGlossary;
@@ -835,64 +591,32 @@ export class WebApiServer {
 
     if (method === "POST" && pathname === "/api/cover-wrap") {
       const body = await readBody(req);
-      const trimKey = (body.trimKey as StandardTrimKey) || "us_comic";
-      const trim = STANDARD_PDF_TRIMS[trimKey] || STANDARD_PDF_TRIMS.us_comic;
       const paperKey = (body.paperKey as PaperStockKey) || "gloss_135";
-      if (!(paperKey in PAPER_STOCKS)) {
-        sendJson(res, 400, { error: `Unknown paper stock: ${paperKey}` });
-        return;
-      }
       const binding: BindingKey = body.binding === "hardcover" ? "hardcover" : "softcover";
-      const config = this.deps.repo.loadProjectConfig();
-      const plan = this.deps.repo.loadMasterPlan();
-      if (!plan || plan.pages.length < 2) {
-        sendJson(res, 400, { error: "Master plan required before building wrap cover" });
-        return;
+      try {
+        const result = this.wrapCoverUseCase.execute({
+          trimKey: (body.trimKey as StandardTrimKey) || "us_comic",
+          paperKey,
+          binding,
+        });
+        sendJson(res, 200, { ok: true, file: result.fileName, spec: result.spec });
+      } catch (err: unknown) {
+        const msg = err instanceof Error ? err.message : "Failed to build wrap cover";
+        throw new HttpError(400, msg);
       }
-      const spec = computeWrapCoverSpec({
-        trimWidthMm: trim.widthMm,
-        trimHeightMm: trim.heightMm,
-        pageCount: plan.pages.length,
-        paperKey,
-        binding,
-      });
-      const firstPanel = plan.pages[0]?.panels?.[0]?.fileName;
-      const lastPage = plan.pages[plan.pages.length - 1];
-      const backPanel = lastPage?.panels?.[0]?.fileName;
-      const html = renderWrapCoverHtml({
-        spec,
-        seriesTitle: config.seriesTitle,
-        volumeTitle: plan.volumeTitle,
-        issueBadge: config.issueBadge,
-        publisherBadge: config.publisherBadge,
-        frontImage:
-          firstPanel && this.deps.repo.panelExists(firstPanel)
-            ? `./panels/${firstPanel}`
-            : undefined,
-        backImage:
-          backPanel && this.deps.repo.panelExists(backPanel) ? `./panels/${backPanel}` : undefined,
-        backBlurb: config.foreword?.subtitle || config.foreword?.paragraphs?.[0] || "",
-        backPoem: lastPage?.shahnamehPoem,
-        isbn: config.colophon?.isbn,
-      });
-      const { outputDir } = this.deps.repo.getPaths();
-      fs.mkdirSync(outputDir, { recursive: true });
-      fs.writeFileSync(path.join(outputDir, "cover-wrap.html"), html, "utf-8");
-      sendJson(res, 200, { ok: true, file: "cover-wrap.html", spec });
       return;
     }
 
     if (method === "GET" && pathname === "/api/missing-panels") {
       const plan = this.deps.repo.loadMasterPlan();
-      if (!plan) {
-        sendJson(res, 404, { error: "Master plan not found" });
-        return;
-      }
+      if (!plan) throw new HttpError(404, "Master plan not found");
+
       const { bookSlug, volumeSlug } = this.deps.repo.getActiveSelection();
       const { outputDir } = this.deps.repo.getPaths();
       const missing: Record<string, unknown>[] = [];
       let total = 0;
       let generated = 0;
+
       for (const pg of plan.pages) {
         for (const pan of pg.panels) {
           total++;
@@ -910,6 +634,7 @@ export class WebApiServer {
           }
         }
       }
+
       const report = {
         volume: `${bookSlug}/${volumeSlug}`,
         total,
@@ -917,12 +642,7 @@ export class WebApiServer {
         missingCount: missing.length,
         missing,
       };
-      fs.mkdirSync(outputDir, { recursive: true });
-      fs.writeFileSync(
-        path.join(outputDir, "missing-panels.json"),
-        JSON.stringify(report, null, 2),
-        "utf-8",
-      );
+      writeJsonPretty(path.join(outputDir, "missing-panels.json"), report);
       sendJson(res, 200, report);
       return;
     }
@@ -930,55 +650,64 @@ export class WebApiServer {
     if (method === "GET" && pathname === "/api/series/dashboard") {
       const booksDir = path.join(this.deps.repo.getPaths().rootDir, "books");
       const { bookSlug } = this.deps.repo.getActiveSelection();
-      const targetBook = (
+      const requestedBook = (
         new URL(req.url || pathname, "http://localhost").searchParams.get("book") || bookSlug
       ).trim();
-      const volumesDir = path.join(booksDir, targetBook, "volumes");
+      const bookDir = resolveSafePath(booksDir, path.basename(requestedBook));
+      if (!bookDir) throw new HttpError(400, "Invalid book slug");
+
+      const targetBook = path.basename(requestedBook);
+      const volumesDir = path.join(bookDir, "volumes");
       const volumes: Record<string, unknown>[] = [];
+
       if (fs.existsSync(volumesDir)) {
         const dirs = fs
           .readdirSync(volumesDir, { withFileTypes: true })
           .filter((d) => d.isDirectory())
           .map((d) => d.name)
           .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+
         for (const volSlug of dirs) {
           const volRoot = path.join(volumesDir, volSlug);
           const volJsonPath = path.join(volRoot, "volume.json");
           const planPath = path.join(volRoot, "output", "master-plan.json");
           const bundlePath = path.join(volRoot, "output", "flow-bundle.json");
           const panelsDir = path.join(volRoot, "output", "panels");
-          const meta = fs.existsSync(volJsonPath)
-            ? JSON.parse(fs.readFileSync(volJsonPath, "utf-8"))
-            : {};
+
+          const meta = readJsonSafe<Partial<VolumeMetadata>>(volJsonPath, {});
           const htmlName = meta.outputHtmlName || `${volSlug}.html`;
           const htmlPath = path.join(volRoot, "output", htmlName);
-          let totalPages = 0;
+
+          const mp = readJsonSafe<Partial<MasterPlan> | null>(planPath, null);
+          const totalPages = Array.isArray(mp?.pages) ? mp.pages.length : 0;
           let expectedPanels = 0;
-          if (fs.existsSync(planPath)) {
-            const mp = JSON.parse(fs.readFileSync(planPath, "utf-8"));
-            totalPages = Array.isArray(mp.pages) ? mp.pages.length : 0;
-            for (const pg of mp.pages || []) {
-              expectedPanels += Array.isArray(pg.panels) ? pg.panels.length : 0;
-            }
+          for (const pg of mp?.pages || []) {
+            expectedPanels += Array.isArray(pg.panels) ? pg.panels.length : 0;
           }
+
           const existingPanels = fs.existsSync(panelsDir)
-            ? fs.readdirSync(panelsDir).filter((f) => /\.(png|jpg|jpeg|webp)$/i.test(f)).length
+            ? fs.readdirSync(panelsDir).filter((f) => IMAGE_FILENAME_RE.test(f)).length
             : 0;
+          const generatedPanels = Math.min(existingPanels, expectedPanels || existingPanels);
+
           volumes.push({
             slug: volSlug,
             issueBadge: meta.issueBadge || volSlug,
             volumeTitle: meta.volumeTitle || volSlug,
             totalPages,
             expectedPanels,
-            generatedPanels: Math.min(existingPanels, expectedPanels || existingPanels),
+            generatedPanels,
             completionPct:
-              expectedPanels > 0 ? Math.round((existingPanels / expectedPanels) * 100) : 0,
+              expectedPanels > 0
+                ? Math.min(100, Math.round((generatedPanels / expectedPanels) * 100))
+                : 0,
             hasMasterPlan: fs.existsSync(planPath),
             hasFlowBundle: fs.existsSync(bundlePath),
             hasHtml: fs.existsSync(htmlPath),
           });
         }
       }
+
       sendJson(res, 200, { bookSlug: targetBook, totalVolumes: volumes.length, volumes });
       return;
     }

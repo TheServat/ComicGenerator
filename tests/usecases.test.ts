@@ -4,10 +4,12 @@ import * as os from "node:os";
 import * as path from "node:path";
 import { afterEach, describe, it } from "node:test";
 import { BuildComicBookUseCase } from "../src/application/usecases/BuildComicBookUseCase";
+import { BuildWrapCoverUseCase } from "../src/application/usecases/BuildWrapCoverUseCase";
 import { ExportFlowBundleUseCase } from "../src/application/usecases/ExportFlowBundleUseCase";
 import { MasterPlan } from "../src/domain/comic/types";
 import { FileSystemComicRepository } from "../src/infrastructure/persistence/FileSystemComicRepository";
 import { ComicHtmlRenderer } from "../src/infrastructure/renderer/ComicHtmlRenderer";
+import { renderWrapCoverHtml } from "../src/infrastructure/renderer/WrapCoverRenderer";
 
 const tempDirs: string[] = [];
 
@@ -146,5 +148,18 @@ describe("Multi-Book Repository & Use Cases", () => {
     assert.equal(html.includes("layout-grid-quad"), true);
     assert.equal(html.includes("به پیش!"), true);
     assert.equal(html.includes("exportStandaloneHtml"), true);
+
+    // Add pages to >= 4 for BuildWrapCoverUseCase spine calculation
+    plan.pages.push({ ...plan.pages[1], pageNumber: 3 }, { ...plan.pages[1], pageNumber: 4 });
+    repo.saveMasterPlan(plan);
+    const wrapUseCase = new BuildWrapCoverUseCase(repo, renderWrapCoverHtml);
+    const wrapResult = wrapUseCase.execute({
+      trimKey: "us_comic",
+      paperKey: "gloss_135",
+      binding: "softcover",
+    });
+    assert.equal(wrapResult.fileName, "cover-wrap.html");
+    assert.equal(fs.existsSync(wrapResult.filePath), true);
+    assert.ok(fs.readFileSync(wrapResult.filePath, "utf-8").includes("SPINE"));
   });
 });

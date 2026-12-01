@@ -12,6 +12,7 @@ import {
 } from "../../domain/comic/types";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
 import { DEFAULT_PROJECT_CONFIG } from "../config/ProjectConfigLoader";
+import { readJsonSafe, writeJsonPretty } from "./fileHelpers";
 
 interface StudioState {
   activeBookSlug: string;
@@ -305,23 +306,8 @@ export class FileSystemComicRepository implements IComicRepository {
     const { configPath } = this.getPaths();
     const volPath = this.volumeJsonPath();
 
-    let book: Partial<BookMetadata> = {};
-    let vol: Partial<VolumeMetadata> = {};
-
-    if (fs.existsSync(configPath)) {
-      try {
-        book = JSON.parse(fs.readFileSync(configPath, "utf-8"));
-      } catch {
-        // ignore
-      }
-    }
-    if (fs.existsSync(volPath)) {
-      try {
-        vol = JSON.parse(fs.readFileSync(volPath, "utf-8"));
-      } catch {
-        // ignore
-      }
-    }
+    const book = readJsonSafe<Partial<BookMetadata>>(configPath, {});
+    const vol = readJsonSafe<Partial<VolumeMetadata>>(volPath, {});
 
     return {
       ...DEFAULT_PROJECT_CONFIG,
@@ -349,26 +335,9 @@ export class FileSystemComicRepository implements IComicRepository {
   saveProjectConfig(config: ProjectConfig): void {
     const { configPath } = this.getPaths();
     const volPath = this.volumeJsonPath();
-    fs.mkdirSync(path.dirname(configPath), { recursive: true });
-    fs.mkdirSync(path.dirname(volPath), { recursive: true });
 
-    let existingBook: Partial<BookMetadata> = {};
-    if (fs.existsSync(configPath)) {
-      try {
-        existingBook = JSON.parse(fs.readFileSync(configPath, "utf-8"));
-      } catch {
-        // ignore
-      }
-    }
-
-    let existingVol: Partial<VolumeMetadata> = {};
-    if (fs.existsSync(volPath)) {
-      try {
-        existingVol = JSON.parse(fs.readFileSync(volPath, "utf-8"));
-      } catch {
-        // ignore
-      }
-    }
+    const existingBook = readJsonSafe<Partial<BookMetadata>>(configPath, {});
+    const existingVol = readJsonSafe<Partial<VolumeMetadata>>(volPath, {});
 
     const bookColophon =
       config.colophon || existingBook.colophon
@@ -400,7 +369,7 @@ export class FileSystemComicRepository implements IComicRepository {
       negativePrompt: config.negativePrompt,
       qaRules: config.qaRules,
     };
-    fs.writeFileSync(configPath, JSON.stringify(bookMeta, null, 2), "utf-8");
+    writeJsonPretty(configPath, bookMeta);
 
     const volColophon =
       config.colophon?.isbn !== undefined ||
@@ -422,7 +391,7 @@ export class FileSystemComicRepository implements IComicRepository {
       outputHtmlName: config.outputHtmlName,
       ...(volColophon && Object.keys(volColophon).length > 0 ? { colophon: volColophon } : {}),
     };
-    fs.writeFileSync(volPath, JSON.stringify(volMeta, null, 2), "utf-8");
+    writeJsonPretty(volPath, volMeta);
   }
 
   loadPromptFiles(): RawPromptFile[] {
@@ -451,41 +420,28 @@ export class FileSystemComicRepository implements IComicRepository {
   }
 
   loadMasterPlan(): MasterPlan | null {
-    const p = path.join(this.getPaths().outputDir, "master-plan.json");
-    if (!fs.existsSync(p)) return null;
-    try {
-      return JSON.parse(fs.readFileSync(p, "utf-8")) as MasterPlan;
-    } catch {
-      return null;
-    }
+    return readJsonSafe<MasterPlan | null>(
+      path.join(this.getPaths().outputDir, "master-plan.json"),
+      null,
+    );
   }
 
   saveMasterPlan(plan: MasterPlan): void {
     this.ensureVolumeDirs();
-    fs.writeFileSync(
-      path.join(this.getPaths().outputDir, "master-plan.json"),
-      JSON.stringify(plan, null, 2),
-      "utf-8",
-    );
+    writeJsonPretty(path.join(this.getPaths().outputDir, "master-plan.json"), plan);
   }
 
   loadBookCharacterBible(): CharacterProfile[] {
-    const biblePath = path.join(this.booksDir, this.activeBookSlug, "character-bible.json");
-    if (!fs.existsSync(biblePath)) return [];
-    try {
-      return JSON.parse(fs.readFileSync(biblePath, "utf-8")) as CharacterProfile[];
-    } catch {
-      return [];
-    }
+    return readJsonSafe<CharacterProfile[]>(
+      path.join(this.booksDir, this.activeBookSlug, "character-bible.json"),
+      [],
+    );
   }
 
   saveBookCharacterBible(characters: CharacterProfile[]): void {
-    const bookDir = path.join(this.booksDir, this.activeBookSlug);
-    fs.mkdirSync(bookDir, { recursive: true });
-    fs.writeFileSync(
-      path.join(bookDir, "character-bible.json"),
-      JSON.stringify(characters, null, 2),
-      "utf-8",
+    writeJsonPretty(
+      path.join(this.booksDir, this.activeBookSlug, "character-bible.json"),
+      characters,
     );
   }
 
@@ -495,11 +451,7 @@ export class FileSystemComicRepository implements IComicRepository {
 
   saveFlowBundle(bundle: FlowBundle): void {
     this.ensureVolumeDirs();
-    fs.writeFileSync(
-      path.join(this.getPaths().outputDir, "flow-bundle.json"),
-      JSON.stringify(bundle, null, 2),
-      "utf-8",
-    );
+    writeJsonPretty(path.join(this.getPaths().outputDir, "flow-bundle.json"), bundle);
   }
 
   hasHtmlBook(outputHtmlName: string): boolean {

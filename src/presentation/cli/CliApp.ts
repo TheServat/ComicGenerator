@@ -1,9 +1,8 @@
-import * as fs from "fs";
-import * as path from "path";
 import { exec } from "child_process";
 import * as readline from "readline/promises";
 import { stdin as input, stdout as output } from "process";
 import { BuildComicBookUseCase } from "../../application/usecases/BuildComicBookUseCase";
+import { BuildWrapCoverUseCase } from "../../application/usecases/BuildWrapCoverUseCase";
 import { ExportFlowBundleUseCase } from "../../application/usecases/ExportFlowBundleUseCase";
 import { ExportPdfUseCase } from "../../application/usecases/ExportPdfUseCase";
 import { GenerateComicPlanUseCase } from "../../application/usecases/GenerateComicPlanUseCase";
@@ -15,14 +14,8 @@ import {
   STANDARD_PDF_TRIMS,
   StandardTrimKey,
 } from "../../domain/comic/pdfFormats";
-import {
-  BindingKey,
-  computeWrapCoverSpec,
-  PAPER_STOCKS,
-  PaperStockKey,
-} from "../../domain/comic/printProduction";
+import { BindingKey, PaperStockKey } from "../../domain/comic/printProduction";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
-import { renderWrapCoverHtml } from "../../infrastructure/renderer/WrapCoverRenderer";
 import { ANSI, badge, color, drawBox } from "./ansi";
 
 export interface CliDependencies {
@@ -31,6 +24,7 @@ export interface CliDependencies {
   generatePlan: GenerateComicPlanUseCase;
   exportFlow: ExportFlowBundleUseCase;
   buildBook: BuildComicBookUseCase;
+  buildWrapCover?: BuildWrapCoverUseCase;
   generatePanels: GeneratePanelsUseCase;
   exportPdf: ExportPdfUseCase;
 }
@@ -117,53 +111,20 @@ export class CliApp {
         break;
       }
       case "--cover-wrap": {
+        if (!this.deps.buildWrapCover) {
+          throw new Error("BuildWrapCoverUseCase is not configured.");
+        }
         const trimArg = (filtered[1] || "us_comic").toLowerCase();
         const paperArg = (filtered[2] || "gloss_135") as PaperStockKey;
         const bindingArg = (filtered[3] === "hardcover" ? "hardcover" : "softcover") as BindingKey;
-        if (!(paperArg in PAPER_STOCKS)) {
-          throw new Error(
-            `Unknown paper stock "${paperArg}". Valid: ${Object.keys(PAPER_STOCKS).join(", ")}`,
-          );
-        }
         const trim = this.resolveTrimFromArg(trimArg);
-        const config = this.deps.repo.loadProjectConfig();
-        const plan = this.deps.repo.loadMasterPlan();
-        if (!plan || plan.pages.length < 4) {
-          throw new Error("Master plan must exist with at least 4 pages. Run --plan first.");
-        }
-        const spec = computeWrapCoverSpec({
-          trimWidthMm: trim.widthMm,
-          trimHeightMm: trim.heightMm,
-          pageCount: plan.pages.length,
+        const res = this.deps.buildWrapCover.execute({
+          trim,
           paperKey: paperArg,
           binding: bindingArg,
         });
-        const firstPanel = plan.pages[0]?.panels?.[0]?.fileName;
-        const lastPage = plan.pages[plan.pages.length - 1];
-        const backPanel = lastPage?.panels?.[0]?.fileName;
-        const frontImage =
-          firstPanel && this.deps.repo.panelExists(firstPanel)
-            ? `./panels/${firstPanel}`
-            : undefined;
-        const backImage =
-          backPanel && this.deps.repo.panelExists(backPanel) ? `./panels/${backPanel}` : undefined;
-        const html = renderWrapCoverHtml({
-          spec,
-          seriesTitle: config.seriesTitle,
-          volumeTitle: plan.volumeTitle,
-          issueBadge: config.issueBadge,
-          publisherBadge: config.publisherBadge,
-          frontImage,
-          backImage,
-          backBlurb: config.foreword?.subtitle || config.foreword?.paragraphs?.[0] || "",
-          backPoem: lastPage?.shahnamehPoem,
-          isbn: config.colophon?.isbn,
-        });
-        const outPath = path.join(this.deps.repo.getPaths().outputDir, "cover-wrap.html");
-        fs.mkdirSync(path.dirname(outPath), { recursive: true });
-        fs.writeFileSync(outPath, html, "utf-8");
         console.log(
-          `Built wrap-around cover: ${outPath} (${spec.totalWidthMm}×${spec.totalHeightMm} mm, spine: ${spec.spineWidthMm} mm, ${spec.pageCount}pp ${paperArg} ${bindingArg})`,
+          `Built wrap-around cover: ${res.filePath} (${res.spec.totalWidthMm}×${res.spec.totalHeightMm} mm, spine: ${res.spec.spineWidthMm} mm, ${res.spec.pageCount}pp ${res.paperKey} ${res.binding})`,
         );
         break;
       }

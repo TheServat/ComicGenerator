@@ -1,5 +1,6 @@
 import * as dotenv from "dotenv";
 import { BuildComicBookUseCase } from "./application/usecases/BuildComicBookUseCase";
+import { BuildWrapCoverUseCase } from "./application/usecases/BuildWrapCoverUseCase";
 import { ExportFlowBundleUseCase } from "./application/usecases/ExportFlowBundleUseCase";
 import { ExportPdfUseCase } from "./application/usecases/ExportPdfUseCase";
 import { GenerateComicPlanUseCase } from "./application/usecases/GenerateComicPlanUseCase";
@@ -11,6 +12,7 @@ import { GeminiImageGenerator } from "./infrastructure/gemini/GeminiImageGenerat
 import { PuppeteerPdfExporter } from "./infrastructure/pdf/PuppeteerPdfExporter";
 import { FileSystemComicRepository } from "./infrastructure/persistence/FileSystemComicRepository";
 import { ComicHtmlRenderer } from "./infrastructure/renderer/ComicHtmlRenderer";
+import { renderWrapCoverHtml } from "./infrastructure/renderer/WrapCoverRenderer";
 import { BlessedTuiApp } from "./presentation/cli/BlessedTuiApp";
 import { CliApp } from "./presentation/cli/CliApp";
 import { WebApiServer } from "./presentation/web/WebApiServer";
@@ -40,6 +42,7 @@ async function bootstrap() {
     generatePlan: new GenerateComicPlanUseCase(repo, planner, log),
     exportFlow: new ExportFlowBundleUseCase(repo),
     buildBook,
+    buildWrapCover: new BuildWrapCoverUseCase(repo, renderWrapCoverHtml),
     generatePanels: new GeneratePanelsUseCase(repo, imageGen, log),
     exportPdf: new ExportPdfUseCase(repo, buildBook, pdfExporter),
   };

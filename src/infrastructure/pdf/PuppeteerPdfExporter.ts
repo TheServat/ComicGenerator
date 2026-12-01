@@ -6,17 +6,25 @@ import { PdfTrimSize } from "../../domain/comic/pdfFormats";
 import { IPdfExporter } from "../../domain/ports/IPdfExporter";
 
 const BROWSER_CANDIDATES = [
+  process.env.CHROME_PATH,
+  process.env.PUPPETEER_EXECUTABLE_PATH,
   "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
   "C:\\Program Files (x86)\\Google\\Chrome\\Application\\chrome.exe",
   "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
   "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe",
-];
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "/usr/bin/google-chrome",
+  "/usr/bin/chromium",
+  "/usr/bin/chromium-browser",
+].filter((p): p is string => Boolean(p));
 
 function findExecutablePath(): string {
   for (const p of BROWSER_CANDIDATES) {
     if (fs.existsSync(p)) return p;
   }
-  throw new Error("Could not find Chrome or Microsoft Edge for headless PDF export.");
+  throw new Error(
+    "Could not find Chrome or Microsoft Edge for headless PDF export. Set CHROME_PATH if installed elsewhere.",
+  );
 }
 
 export class PuppeteerPdfExporter implements IPdfExporter {

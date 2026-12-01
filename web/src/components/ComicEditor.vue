@@ -49,6 +49,28 @@ import {
   ZoomOut,
 } from "lucide-vue-next";
 import { api } from "../api";
+import {
+  THEME_PRESETS,
+  computeBoxInlineStyle,
+  computeBubbleSvgParts,
+  computeSfxInlineStyle,
+  getBubbleTypeMeta,
+} from "../editor/bubbleStyle";
+import {
+  PANEL_FILTERS,
+  clampPanelScale,
+  computePanelFrameOverlayClasses,
+  computePanelImgStyle,
+} from "../editor/panelTransform";
+import type {
+  BookEntry,
+  CustomItem,
+  ElementStyle,
+  ImageTransform,
+  PlanBubble,
+  PlanPage,
+  PlanPanel,
+} from "../editor/types";
 import type { StatusResponse } from "../types";
 import { buildEan13BarcodeSvg } from "../../../src/domain/comic/barcode";
 import {
@@ -56,18 +78,9 @@ import {
   BUBBLE_SHAPES_40,
   BUBBLE_TYPES_META,
   buildBubbleShapeSvgPath,
-  getBubbleBorderMeta,
 } from "../../../src/domain/comic/bubbleShapes";
-import {
-  SFX_STYLES_20,
-  detectSfxStyle,
-  getSfxStyleMeta,
-} from "../../../src/domain/comic/sfxStyles";
+import { SFX_STYLES_20 } from "../../../src/domain/comic/sfxStyles";
 import type { BubbleType } from "../../../src/domain/comic/types";
-
-function getBubbleTypeMeta(type: BubbleType) {
-  return BUBBLE_TYPES_META.find((m) => m.type === type) || BUBBLE_TYPES_META[0];
-}
 
 const props = defineProps<{
   statusData: StatusResponse;
@@ -77,62 +90,6 @@ const emit = defineEmits<{
   (e: "notify", msg: string): void;
   (e: "saved"): void;
 }>();
-
-interface ElementStyle {
-  dx?: number;
-  dy?: number;
-  rot?: number;
-  fontSize?: number;
-  maxWidth?: number;
-  fontFamily?: string;
-  textAlign?: "right" | "center" | "left" | "justify";
-  fontWeight?: string;
-  fontStyle?: string;
-  lineHeight?: number;
-  borderWidth?: string;
-  opacity?: string;
-  color?: string;
-  zIndex?: number;
-  theme?: string;
-  bubbleType?: BubbleType;
-  bubbleShape?: string;
-  bubbleBorder?: string;
-  scale?: number;
-  sfxStyle?: string;
-  tail?: string;
-  tailBaseX?: number;
-  tailBaseY?: number;
-  tailTipX?: number;
-  tailTipY?: number;
-  html?: string;
-  hidden?: boolean;
-  locked?: boolean;
-  popout?: boolean;
-}
-
-interface CustomItem {
-  id: string;
-  kind: "bubble" | "narration" | "sfx";
-  text: string;
-}
-
-interface ImageTransform {
-  scale?: number;
-  px?: number;
-  py?: number;
-  ox?: number;
-  oy?: number;
-  rot?: number;
-  flipX?: boolean;
-  flipY?: boolean;
-  brightness?: number;
-  contrast?: number;
-  filterIdx?: number;
-  fitMode?: "cover" | "contain";
-  frame?: string;
-  overlay?: string;
-  customSrc?: string;
-}
 
 const editorState = reactive<{
   elements: Record<string, ElementStyle>;
@@ -154,6 +111,9 @@ const autoSaveEnabled = ref(true);
 const lastSavedFiles = ref<string[]>([]);
 const bleedPdf = ref(false);
 let autoSaveTimer: ReturnType<typeof setTimeout> | null = null;
+let saveGeneration = 0;
+let activeSavePromise: Promise<void> | null = null;
+let queuedSaveOpts: { silent?: boolean } | null = null;
 
 const mode = ref<"editor" | "reader">("editor");
 const viewMode = ref<"single" | "spread" | "scroll">("single");
@@ -185,41 +145,12 @@ const preflightWarnings = ref<{ entryIdx: number; label: string; id?: string; pa
   [],
 );
 
-const PANEL_FILTERS = [
-  { name: "طبیعی", css: "none" },
-  { name: "کنتراست بالا", css: "contrast(1.22) saturate(1.15)" },
-  { name: "سینمایی گرم", css: "sepia(0.18) saturate(1.28) contrast(1.1)" },
-  { name: "سینمایی سرد", css: "saturate(0.85) hue-rotate(-8deg) contrast(1.14)" },
-  { name: "قدیمی و طلایی", css: "sepia(0.45) contrast(1.12) brightness(1.03)" },
-  { name: "سیاه و سفید نوآر", css: "grayscale(1) contrast(1.28)" },
-];
-
-const THEME_PRESETS: Record<string, { bg: string; color: string }> = {
-  white: { bg: "#ffffff", color: "#111111" },
-  parchment: { bg: "#fef3c7", color: "#111111" },
-  gold: { bg: "#fef08a", color: "#111111" },
-  dark: { bg: "#1e293b", color: "#f8fafc" },
-  crimson: { bg: "#fee2e2", color: "#991b1b" },
-};
-
 const storageKey = computed(
   () =>
     `comic_studio_v2_${props.statusData.config.seriesTitle}_${props.statusData.plan?.volumeTitle || ""}`,
 );
 
-const pages = computed(() => props.statusData.plan?.pages || []);
-
-interface BookEntry {
-  key: string;
-  kind: "cover" | "colophon" | "foreword" | "guide" | "story" | "glossary" | "back-cover";
-  navLabel: string;
-  pillLabel: string;
-  page?: any;
-  glossaryStart?: number;
-  glossaryCount?: number;
-  glossaryPage?: number;
-  glossaryTotalPages?: number;
-}
+const pages = computed<PlanPage[]>(() => props.statusData.plan?.pages || []);
 
 const bookEntries = computed<BookEntry[]>(() => {
   const list: BookEntry[] = [];
@@ -228,7 +159,7 @@ const bookEntries = computed<BookEntry[]>(() => {
   const hasForeword = Boolean(cfg.foreword && cfg.foreword.paragraphs?.length);
   let storyCounter = 0;
 
-  pages.value.forEach((p: any, idx: number) => {
+  pages.value.forEach((p: PlanPage, idx: number) => {
     const isBack = p.sourceFile === "99-back-cover.md";
     const isFront = !isBack && p.layoutType === "splash_cover";
     if (!isFront && !isBack) storyCounter++;
@@ -312,6 +243,11 @@ function snapshot(): string {
   });
 }
 
+function markDirty() {
+  saveGeneration++;
+  dirty.value = true;
+}
+
 function scheduleAutoSave() {
   if (!autoSaveEnabled.value) return;
   if (autoSaveTimer) clearTimeout(autoSaveTimer);
@@ -324,7 +260,7 @@ function pushUndo(customSnap?: string) {
   undoStack.value.push(customSnap || snapshot());
   if (undoStack.value.length > 50) undoStack.value.shift();
   redoStack.value = [];
-  dirty.value = true;
+  markDirty();
   scheduleAutoSave();
 }
 
@@ -336,7 +272,7 @@ function restoreSnapshot(raw: string) {
   editorState.pageStartNumber = parsed.pageStartNumber;
   Object.keys(pageLayouts).forEach((k) => delete pageLayouts[Number(k)]);
   if (parsed.pageLayouts) Object.assign(pageLayouts, parsed.pageLayouts);
-  dirty.value = true;
+  markDirty();
   scheduleAutoSave();
 }
 
@@ -381,11 +317,8 @@ async function loadFromServer() {
   }
 }
 
-async function saveToVolume(opts: { silent?: boolean } = {}) {
-  if (autoSaveTimer) {
-    clearTimeout(autoSaveTimer);
-    autoSaveTimer = null;
-  }
+async function performSavePass(opts: { silent?: boolean }) {
+  const genAtStart = saveGeneration;
   saving.value = true;
   try {
     const res = await api.saveEditorState({
@@ -399,7 +332,9 @@ async function saveToVolume(opts: { silent?: boolean } = {}) {
       },
       pageLayouts: { ...pageLayouts },
     });
-    dirty.value = false;
+    if (saveGeneration === genAtStart) {
+      dirty.value = false;
+    }
     lastSavedFiles.value = res.syncedFiles || ["comic-layout.json"];
     if (!opts.silent) {
       emit(
@@ -408,11 +343,38 @@ async function saveToVolume(opts: { silent?: boolean } = {}) {
       );
       emit("saved");
     }
-  } catch (err: any) {
-    emit("notify", `خطا در ذخیره: ${err.message}`);
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : String(err);
+    emit("notify", `خطا در ذخیره: ${message}`);
   } finally {
     saving.value = false;
   }
+}
+
+async function saveToVolume(opts: { silent?: boolean } = {}) {
+  if (autoSaveTimer) {
+    clearTimeout(autoSaveTimer);
+    autoSaveTimer = null;
+  }
+  if (activeSavePromise) {
+    queuedSaveOpts = {
+      silent: queuedSaveOpts ? Boolean(queuedSaveOpts.silent && opts.silent) : opts.silent,
+    };
+    return activeSavePromise;
+  }
+
+  activeSavePromise = (async () => {
+    await performSavePass(opts);
+    while (queuedSaveOpts) {
+      const nextOpts = queuedSaveOpts;
+      queuedSaveOpts = null;
+      await performSavePass(nextOpts);
+    }
+  })().finally(() => {
+    activeSavePromise = null;
+  });
+
+  return activeSavePromise;
 }
 
 async function syncTextsToMasterPlan() {
@@ -426,8 +388,9 @@ async function exportPdfNow() {
     const res = await api.exportPdf({ key: "us_comic", bleedMarks: bleedPdf.value });
     emit("notify", `PDF نهایی ساخته شد: ${res.pdfFile}`);
     emit("saved");
-  } catch (err: any) {
-    emit("notify", `خطا در PDF: ${err.message}`);
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : String(err);
+    emit("notify", `خطا در PDF: ${message}`);
   } finally {
     saving.value = false;
   }
@@ -665,141 +628,15 @@ function measureBubble(id: string, el: HTMLElement | null) {
 }
 
 function getBubbleSvgParts(id: string, defaultType: string, defaultTailDir: string) {
-  const st = getElStyle(id);
-  const bType = (st.bubbleType || defaultType || "speech") as BubbleType;
-  const meta = getBubbleTypeMeta(bType);
-  const shapeId = st.bubbleShape || meta.defaultShapeId;
-  const tailClass =
-    st.tail ||
-    (bType === "narration"
-      ? "tail-none"
-      : defaultTailDir === "left"
-        ? "tail-bottom-left"
-        : "tail-bottom-right");
-  const measured = bubbleSizes[id];
-  const w = measured?.w || st.maxWidth || 210;
-  const h = measured?.h || 74;
-  const cx = w / 2;
-  const cy = h / 2;
-
-  const fill = (st.theme && THEME_PRESETS[st.theme]?.bg) || meta.fill;
-  const isThought = Boolean(meta.thoughtDots);
-  const isDashed = Boolean(meta.dashed);
-  const borderMeta = getBubbleBorderMeta(st.bubbleBorder);
-  const baseBorderW = st.borderWidth ? parseFloat(st.borderWidth) : meta.borderWidth;
-  const borderW = borderMeta ? +(baseBorderW * (borderMeta.widthMul || 1)).toFixed(2) : baseBorderW;
-  const strokeColor = meta.stroke;
-  const dasharray = borderMeta?.dasharray || (isDashed ? "5 4" : undefined);
-  const linecap = borderMeta?.linecap || "round";
-  const borderFilter = borderMeta?.filterId ? `url(#${borderMeta.filterId})` : undefined;
-  const doubleInk = Boolean(borderMeta?.doubleInk);
-  const doubleOffsetX = borderMeta?.doubleOffsetX || 1.5;
-  const doubleOffsetY = borderMeta?.doubleOffsetY || 1.5;
-  const shapePathD = buildBubbleShapeSvgPath(shapeId, w, h);
-
-  let bx = st.tailBaseX;
-  let by = st.tailBaseY;
-  let tx = st.tailTipX;
-  let ty = st.tailTipY;
-
-  if (bx === undefined || by === undefined || tx === undefined || ty === undefined) {
-    if (tailClass.includes("left")) {
-      bx = Math.round(w * 0.28);
-      tx = Math.round(w * 0.16);
-    } else {
-      bx = Math.round(w * 0.72);
-      tx = Math.round(w * 0.84);
-    }
-    if (tailClass.includes("top")) {
-      by = -6;
-      ty = -30;
-    } else {
-      by = h + 6;
-      ty = h + 30;
-    }
-  }
-
-  const dx = tx - cx;
-  const dy = ty - cy;
-  const len = Math.hypot(dx, dy) || 1;
-  const px = (-dy / len) * 10;
-  const py = (dx / len) * 10;
-  const abx = cx + (bx - cx) * 0.76;
-  const aby = cy + (by - cy) * 0.76;
-  const mx = (abx + tx) * 0.5;
-  const my = (aby + ty) * 0.5;
-  const bend = (bx < cx ? -1 : 1) * Math.min(10, len * 0.12);
-  const cpx = mx + (-dy / len) * bend;
-  const cpy = my + (dx / len) * bend;
-  const tailPathD =
-    `M ${(abx + px).toFixed(1)},${(aby + py).toFixed(1)} ` +
-    `Q ${(cpx + px * 0.32).toFixed(1)},${(cpy + py * 0.32).toFixed(1)} ${tx.toFixed(1)},${ty.toFixed(1)} ` +
-    `Q ${(cpx - px * 0.32).toFixed(1)},${(cpy - py * 0.32).toFixed(1)} ${(abx - px).toFixed(1)},${(aby - py).toFixed(1)} Z`;
-
-  return {
-    bType,
-    shapeId,
-    shapePathD,
-    tailClass,
-    hasTail: tailClass !== "tail-none",
-    fill,
-    isThought,
-    isDashed,
-    dasharray,
-    linecap,
-    borderFilter,
-    doubleInk,
-    doubleOffsetX,
-    doubleOffsetY,
-    borderW,
-    strokeColor,
-    bx,
-    by,
-    tx,
-    ty,
-    tailPathD,
-    c1x: bx + (tx - bx) * 0.35,
-    c1y: by + (ty - by) * 0.35,
-    c2x: bx + (tx - bx) * 0.72,
-    c2y: by + (ty - by) * 0.72,
-  };
+  return computeBubbleSvgParts(getElStyle(id), defaultType, defaultTailDir, bubbleSizes[id]);
 }
 
 function getSfxInlineStyle(id: string, fallbackText?: string) {
-  const st = getElStyle(id);
-  const sfxMeta = st.sfxStyle ? getSfxStyleMeta(st.sfxStyle) : detectSfxStyle(st.html || fallbackText);
-  return {
-    ...getBoxInlineStyle(id),
-    background: sfxMeta.gradient,
-    WebkitBackgroundClip: "text",
-    backgroundClip: "text",
-    WebkitTextFillColor: "transparent",
-    WebkitTextStroke: `${sfxMeta.strokeWidth} ${sfxMeta.strokeColor}`,
-    filter: sfxMeta.filterShadow,
-    transform: sfxMeta.transform,
-  };
+  return computeSfxInlineStyle(getElStyle(id), fallbackText);
 }
 
 function getBoxInlineStyle(id: string) {
-  const st = getElStyle(id);
-  const theme = st.theme ? THEME_PRESETS[st.theme] : undefined;
-  return {
-    display: st.hidden ? "none" : undefined,
-    translate: `${st.dx || 0}px ${st.dy || 0}px`,
-    rotate: st.rot ? `${st.rot}deg` : undefined,
-    scale: st.scale && st.scale !== 1 ? String(st.scale) : undefined,
-    fontSize: st.fontSize ? `${st.fontSize}px` : undefined,
-    maxWidth: st.maxWidth ? `${st.maxWidth}px` : undefined,
-    fontFamily: st.fontFamily || undefined,
-    textAlign: st.textAlign || undefined,
-    fontWeight: st.fontWeight || undefined,
-    fontStyle: st.fontStyle || undefined,
-    lineHeight: st.lineHeight ? String(st.lineHeight) : undefined,
-    opacity: st.opacity || undefined,
-    zIndex: st.popout ? 95 : st.zIndex || undefined,
-    color: st.color || theme?.color || undefined,
-    filter: st.popout ? "drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45))" : undefined,
-  };
+  return computeBoxInlineStyle(getElStyle(id));
 }
 
 function copySelectedStyle() {
@@ -866,12 +703,13 @@ function togglePopoutSelected() {
 const guidedPanelsList = computed(() => {
   const res: { entryIdx: number; panelKey: string; pageNumber: number; panelIndex: number }[] = [];
   bookEntries.value.forEach((entry, entryIdx) => {
-    if (!entry.page?.panels) return;
-    entry.page.panels.forEach((pan: any) => {
+    const pg = entry.page;
+    if (!pg?.panels) return;
+    pg.panels.forEach((pan: PlanPanel) => {
       res.push({
         entryIdx,
-        panelKey: `p${entry.page.pageNumber}_${pan.panelIndex}`,
-        pageNumber: entry.page.pageNumber,
+        panelKey: `p${pg.pageNumber}_${pan.panelIndex}`,
+        pageNumber: pg.pageNumber,
         panelIndex: pan.panelIndex,
       });
     });
@@ -985,15 +823,14 @@ function updatePanelTransform(panelId: string, patch: Partial<ImageTransform>, r
   if (recordUndo) pushUndo();
   editorState.images[panelId] = { ...(editorState.images[panelId] || {}), ...patch };
   if (!recordUndo) {
-    dirty.value = true;
+    markDirty();
     scheduleAutoSave();
   }
 }
 
 function adjustPanelZoom(panelId: string, delta: number) {
   const cur = editorState.images[panelId]?.scale || 1;
-  const next = Math.max(0.4, Math.min(3.0, +(cur + delta).toFixed(2)));
-  updatePanelTransform(panelId, { scale: next });
+  updatePanelTransform(panelId, { scale: clampPanelScale(cur + delta) });
 }
 
 function nudgeSelectedPanelImage(panelId: string, dx: number, dy: number) {
@@ -1019,11 +856,7 @@ function resetPanelImage(panelId: string) {
 }
 
 function getPanelFrameOverlayClasses(panelId: string): string[] {
-  const cfg = editorState.images[panelId] || {};
-  const cls: string[] = [];
-  if (cfg.frame && cfg.frame !== "default") cls.push(`frame-${cfg.frame.replace(/_/g, "-")}`);
-  if (cfg.overlay && cfg.overlay !== "none") cls.push(`overlay-${cfg.overlay.replace(/_/g, "-")}`);
-  return cls;
+  return computePanelFrameOverlayClasses(editorState.images[panelId]);
 }
 
 function getPanelImageSrc(fileName: string, panelKey: string): string {
@@ -1045,8 +878,9 @@ async function uploadPanelArtFile(fileName: string, file: File) {
     panelCacheBust[fileName] = Date.now();
     emit("notify", `تصویر پنل ${fileName} جایگزین و در سرور ذخیره شد ✓`);
     emit("saved");
-  } catch (err: any) {
-    emit("notify", `خطا در آپلود تصویر: ${err.message}`);
+  } catch (err: unknown) {
+    const message = err instanceof Error ? err.message : String(err);
+    emit("notify", `خطا در آپلود تصویر: ${message}`);
   }
 }
 
@@ -1104,32 +938,15 @@ function wheelZoomPanel(panelId: string, e: WheelEvent) {
   e.preventDefault();
   e.stopPropagation();
   const cur = editorState.images[panelId] || {};
-  const next = Math.max(0.4, Math.min(3.0, +((cur.scale || 1) + (e.deltaY < 0 ? 0.08 : -0.08)).toFixed(2)));
+  const next = clampPanelScale((cur.scale || 1) + (e.deltaY < 0 ? 0.08 : -0.08));
   updatePanelTransform(panelId, { scale: next }, false);
 }
 
 function getPanelImgStyle(panelId: string) {
-  const cfg = editorState.images[panelId] || {};
-  const fitMode: "cover" | "contain" = cfg.fitMode === "contain" ? "contain" : "cover";
-  const ox = cfg.ox !== undefined ? cfg.ox : 50;
-  const oy = cfg.oy !== undefined ? cfg.oy : fitMode === "contain" ? 50 : 18;
-  const scale = cfg.scale || 1;
-  const sx = cfg.flipX ? -scale : scale;
-  const sy = cfg.flipY ? -scale : scale;
-  const filterParts: string[] = [];
-  const fCss = PANEL_FILTERS[cfg.filterIdx || 0]?.css;
-  if (fCss && fCss !== "none") filterParts.push(fCss);
-  if (cfg.brightness && cfg.brightness !== 1) filterParts.push(`brightness(${cfg.brightness})`);
-  if (cfg.contrast && cfg.contrast !== 1) filterParts.push(`contrast(${cfg.contrast})`);
-  return {
-    objectFit: fitMode,
-    objectPosition: `${ox}% ${oy}%`,
-    transform: `translate(${cfg.px || 0}px, ${cfg.py || 0}px) rotate(${cfg.rot || 0}deg) scale(${sx}, ${sy})`,
-    filter: filterParts.length ? filterParts.join(" ") : "none",
-  };
+  return computePanelImgStyle(editorState.images[panelId]);
 }
 
-function getPageLayout(page: any): string {
+function getPageLayout(page: PlanPage): string {
   return pageLayouts[page.pageNumber] || page.layoutType;
 }
 
@@ -1561,8 +1378,8 @@ onBeforeUnmount(() => {
             <div class="ve-card-title"><BookOpen :size="14" /> چیدمان صفحه فعال</div>
             <select
               class="ve-select"
-              :value="getPageLayout(bookEntries[activePageIdx].page)"
-              @change="setPageLayout(bookEntries[activePageIdx].page.pageNumber, ($event.target as HTMLSelectElement).value)"
+              :value="getPageLayout(bookEntries[activePageIdx]!.page!)"
+              @change="setPageLayout(bookEntries[activePageIdx]!.page!.pageNumber, ($event.target as HTMLSelectElement).value)"
             >
               <option value="cinematic_inset">cinematic_inset (۳ پنل)</option>
               <option value="asymmetric_story">asymmetric_story (۳ پنل)</option>

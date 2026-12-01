@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import * as fs from "node:fs";
+import * as http from "node:http";
 import * as os from "node:os";
 import * as path from "node:path";
 import { after, before, describe, it } from "node:test";
@@ -352,5 +353,31 @@ describe("WebApiServer Integration", () => {
     const missingData = (await missingRes.json()) as any;
     assert.equal(missingData.generated, 1);
     assert.equal(missingData.missingCount, 5);
+
+    // 6. Security & HTTP error guards: path traversal rejected (403) and malformed JSON rejected (400)
+    const parsedUrl = new URL(baseUrl);
+    const traversalStatus = await new Promise<number>((resolve, reject) => {
+      http
+        .get(
+          {
+            hostname: parsedUrl.hostname,
+            port: parsedUrl.port,
+            path: "/media/panels/%2e%2e/%2e%2e/%2e%2e/%2e%2e/book.json",
+          },
+          (resp) => {
+            resp.resume();
+            resolve(resp.statusCode || 0);
+          },
+        )
+        .on("error", reject);
+    });
+    assert.equal(traversalStatus, 403);
+
+    const badJsonRes = await fetch(`${baseUrl}/api/config`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: "{not-valid-json",
+    });
+    assert.equal(badJsonRes.status, 400);
   });
 });
