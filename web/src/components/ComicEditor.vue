@@ -215,6 +215,10 @@ interface BookEntry {
   navLabel: string;
   pillLabel: string;
   page?: any;
+  glossaryStart?: number;
+  glossaryCount?: number;
+  glossaryPage?: number;
+  glossaryTotalPages?: number;
 }
 
 const bookEntries = computed<BookEntry[]>(() => {
@@ -230,12 +234,23 @@ const bookEntries = computed<BookEntry[]>(() => {
     if (!isFront && !isBack) storyCounter++;
 
     if (isBack && plan?.glossary?.length) {
-      list.push({
-        key: "special_glossary",
-        kind: "glossary",
-        navLabel: "واژه‌نامه و اسطوره‌ها",
-        pillLabel: "واژه‌نامه",
-      });
+      const chunkSize = 8;
+      const totalGlossPages = Math.ceil(plan.glossary.length / chunkSize);
+      for (let gp = 0; gp < totalGlossPages; gp++) {
+        const start = gp * chunkSize;
+        const count = Math.min(chunkSize, plan.glossary.length - start);
+        const suffix = totalGlossPages > 1 ? ` (${(gp + 1).toLocaleString("fa-IR")})` : "";
+        list.push({
+          key: `special_glossary_${gp}`,
+          kind: "glossary",
+          navLabel: `واژه‌نامه و اسطوره‌ها${suffix}`,
+          pillLabel: `واژه‌نامه${suffix}`,
+          glossaryStart: start,
+          glossaryCount: count,
+          glossaryPage: gp,
+          glossaryTotalPages: totalGlossPages,
+        });
+      }
     }
 
     list.push({
@@ -1995,34 +2010,43 @@ onBeforeUnmount(() => {
             <template v-else-if="entry.kind === 'glossary' && statusData.plan?.glossary">
               <div class="glossary-frame">
                 <div class="glossary-header">
-                  <div class="foreword-kicker">{{ statusData.config.seriesTitle }} • پیوست کلکسیونی {{ statusData.plan.volumeTitle }}</div>
+                  <div class="foreword-kicker">
+                    {{ statusData.config.seriesTitle }} • پیوست کلکسیونی {{ statusData.plan.volumeTitle }}
+                    <template v-if="(entry.glossaryTotalPages || 1) > 1">
+                      • بخش {{ ((entry.glossaryPage || 0) + 1).toLocaleString("fa-IR") }} از {{ (entry.glossaryTotalPages || 1).toLocaleString("fa-IR") }}
+                    </template>
+                  </div>
                   <h2 class="glossary-title">واژه‌نامه و اسطوره‌شناسی این جلد</h2>
                   <p class="glossary-sub">کلیدواژه‌ها، آیین‌ها و نام‌های کهنِ شاهنامه را بشناسید (روی هر کارت برای ویرایش کلیک کنید):</p>
                 </div>
                 <div class="glossary-grid">
-                  <div v-for="(_, gIdx) in statusData.plan.glossary" :key="gIdx" class="glossary-card">
+                  <div
+                    v-for="offset in entry.glossaryCount || statusData.plan.glossary.length"
+                    :key="(entry.glossaryStart || 0) + offset - 1"
+                    class="glossary-card"
+                  >
                     <div class="glossary-card-top">
                       <h3
                         class="glossary-term inline-editable editable"
-                        :class="{ selected: selectedId === `gloss_term_${gIdx}` }"
-                        @click.stop="selectElement(`gloss_term_${gIdx}`, 'special')"
+                        :class="{ selected: selectedId === `gloss_term_${(entry.glossaryStart || 0) + offset - 1}` }"
+                        @click.stop="selectElement(`gloss_term_${(entry.glossaryStart || 0) + offset - 1}`, 'special')"
                       >
-                        {{ getSelectedDefaultText(`gloss_term_${gIdx}`) }}
+                        {{ getSelectedDefaultText(`gloss_term_${(entry.glossaryStart || 0) + offset - 1}`) }}
                       </h3>
                       <span
                         class="glossary-cat inline-editable editable"
-                        :class="{ selected: selectedId === `gloss_cat_${gIdx}` }"
-                        @click.stop="selectElement(`gloss_cat_${gIdx}`, 'special')"
+                        :class="{ selected: selectedId === `gloss_cat_${(entry.glossaryStart || 0) + offset - 1}` }"
+                        @click.stop="selectElement(`gloss_cat_${(entry.glossaryStart || 0) + offset - 1}`, 'special')"
                       >
-                        {{ getSelectedDefaultText(`gloss_cat_${gIdx}`) }}
+                        {{ getSelectedDefaultText(`gloss_cat_${(entry.glossaryStart || 0) + offset - 1}`) }}
                       </span>
                     </div>
                     <p
                       class="glossary-exp inline-editable editable"
-                      :class="{ selected: selectedId === `gloss_exp_${gIdx}` }"
-                      @click.stop="selectElement(`gloss_exp_${gIdx}`, 'special')"
+                      :class="{ selected: selectedId === `gloss_exp_${(entry.glossaryStart || 0) + offset - 1}` }"
+                      @click.stop="selectElement(`gloss_exp_${(entry.glossaryStart || 0) + offset - 1}`, 'special')"
                     >
-                      {{ getSelectedDefaultText(`gloss_exp_${gIdx}`) }}
+                      {{ getSelectedDefaultText(`gloss_exp_${(entry.glossaryStart || 0) + offset - 1}`) }}
                     </p>
                   </div>
                 </div>

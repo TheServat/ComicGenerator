@@ -388,6 +388,21 @@ describe("Comic Domain - Bubble Types & 40 SVG Shapes", () => {
     assert.ok(fullHtml.includes("togglePopoutSelected"));
     assert.ok(fullHtml.includes("toggleGuidedView"));
     assert.ok(fullHtml.includes('id="guided-nav"'));
+
+    const multiGlossary = Array.from({ length: 10 }, (_, idx) => ({
+      term: `اصطلاح ${idx + 1}`,
+      category: "اسطوره‌شناسی",
+      explanation: `توضیح کامل شماره ${idx + 1}.`,
+    }));
+    const pagedHtml = new ComicHtmlRenderer().render(
+      { ...plan, glossary: multiGlossary },
+      config,
+      () => false,
+    );
+    const glossMatches = pagedHtml.match(/<section class="comic-page glossary-page"/g) || [];
+    assert.equal(glossMatches.length, 2);
+    assert.ok(pagedHtml.includes('data-id="gloss_term_9"'));
+    assert.ok(pagedHtml.includes("بخش ۱ از ۲") && pagedHtml.includes("بخش ۲ از ۲"));
   });
 
   it("generates valid EAN-13 ISBN barcodes, Colophon pages, and offline/online font styles", () => {

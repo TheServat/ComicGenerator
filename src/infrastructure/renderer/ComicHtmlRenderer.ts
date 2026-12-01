@@ -45,11 +45,25 @@ export class ComicHtmlRenderer implements IBookRenderer {
       const pillLabel = isBack ? "انتها" : isFront ? "جلد" : storyCounter.toLocaleString("fa-IR");
 
       if (isBack && plan.glossary && plan.glossary.length > 0) {
-        renderedItems.push({
-          html: renderGlossaryPageHtml(config, plan.volumeTitle, plan.glossary),
-          navLabel: "واژه‌نامه و اسطوره‌ها",
-          pillLabel: "واژه‌نامه",
-        });
+        const chunkSize = 8;
+        const totalGlossPages = Math.ceil(plan.glossary.length / chunkSize);
+        for (let gp = 0; gp < totalGlossPages; gp++) {
+          const start = gp * chunkSize;
+          const slice = plan.glossary.slice(start, start + chunkSize);
+          const suffix = totalGlossPages > 1 ? ` (${(gp + 1).toLocaleString("fa-IR")})` : "";
+          renderedItems.push({
+            html: renderGlossaryPageHtml(
+              config,
+              plan.volumeTitle,
+              slice,
+              start,
+              gp,
+              totalGlossPages,
+            ),
+            navLabel: `واژه‌نامه و اسطوره‌ها${suffix}`,
+            pillLabel: `واژه‌نامه${suffix}`,
+          });
+        }
       }
 
       renderedItems.push({

@@ -217,25 +217,34 @@ export function renderGlossaryPageHtml(
   config: ProjectConfig,
   volumeTitle: string,
   glossary: GlossaryEntry[],
+  startIndex = 0,
+  pageIdx = 0,
+  totalPages = 1,
 ): string {
   const entriesHtml = glossary
-    .map(
-      (entry, idx) => `
+    .map((entry, idx) => {
+      const globalIdx = startIndex + idx;
+      return `
       <div class="glossary-card">
         <div class="glossary-card-top">
-          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_${idx}" contenteditable="false">${entry.term}</h3>
-          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_${idx}" contenteditable="false">${entry.category}</span>
+          <h3 class="glossary-term inline-editable editable" data-id="gloss_term_${globalIdx}" contenteditable="false">${entry.term}</h3>
+          <span class="glossary-cat inline-editable editable" data-id="gloss_cat_${globalIdx}" contenteditable="false">${entry.category}</span>
         </div>
-        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_${idx}" contenteditable="false">${entry.explanation}</p>
-      </div>`,
-    )
+        <p class="glossary-exp inline-editable editable" data-id="gloss_exp_${globalIdx}" contenteditable="false">${entry.explanation}</p>
+      </div>`;
+    })
     .join("\n");
+
+  const partLabel =
+    totalPages > 1
+      ? ` • بخش ${(pageIdx + 1).toLocaleString("fa-IR")} از ${totalPages.toLocaleString("fa-IR")}`
+      : "";
 
   return `
   <section class="comic-page glossary-page">
     <div class="glossary-frame">
       <div class="glossary-header">
-        <div class="foreword-kicker inline-editable editable" data-id="gloss_kicker" contenteditable="false">${config.seriesTitle} • پیوست کلکسیونی ${volumeTitle}</div>
+        <div class="foreword-kicker inline-editable editable" data-id="gloss_kicker" contenteditable="false">${config.seriesTitle} • پیوست کلکسیونی ${volumeTitle}${partLabel}</div>
         <h2 class="glossary-title inline-editable editable" data-id="gloss_title" contenteditable="false">واژه‌نامه و اسطوره‌شناسی این جلد</h2>
         <p class="glossary-sub inline-editable editable" data-id="gloss_sub" contenteditable="false">کلیدواژه‌ها، آیین‌ها و نام‌های کهنِ شاهنامه را برای درک ژرف‌ترِ نبردِ روشنایی و تاریکی بشناسید:</p>
       </div>
