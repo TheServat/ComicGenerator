@@ -187,10 +187,20 @@ When asked to create a **new Shahnameh volume** (e.g. `vol-6`) or a **new book**
    - Write `output/master-plan.json` (52 pages, valid `layoutType`, exact panel counts & aspect ratios, zero text in `imagePrompt`, ages 10–16 engaging Persian dialogue).
 4. **Build Outputs**:
    - Run `npx tsx src/main.ts --book <bookSlug> --volume <volumeSlug> --build`.
-5. **Verify Everything**:
-   - Verify `master-plan.json` has 52 pages, 50/50 unique couplets, valid `fileName` (`p01_1.png`..`p52_1.png`), and matching `aspectRatio`s.
-   - Verify `flow-bundle.json` has `characters[].portraitPrompt`, `characters[].fullBodyPrompt`, `locations[]`, `panels[].cameraAngle`, and `trailer.clips.length === 2`.
-   - If any TypeScript or Vue code was modified, run:
+5. **Verify Everything (Strict Volume QA Gate)**:
+   Every volume MUST pass 100% of these checks before being considered ready for Google Flow image generation:
+   - **52 Pages Exact**: Page 1 (`01-cover.md`) and Page 52 (`99-back-cover.md`) MUST both use `layoutType: "splash_cover"` (1 panel, `3:4`, empty `speechBubbles`, empty `narrationBox`, empty `sfx`).
+   - **52/52 Chronological Unique Couplets**: Every page carries a unique, authentic Ferdowsi couplet matching the exact story beat of that page in chronological order (0 duplicates).
+   - **100% Unique Visual Prompts**: Every single panel across the volume MUST have a genuinely unique `imagePrompt` describing a distinct moment (NEVER recycle templates with `"Visual beat X.Y"` suffixes!).
+   - **100% Unique Persian Texts**: Zero duplicate `narrationBox`es and zero duplicate `speechBubbles` across the entire volume; natural, energetic modern Persian for ages 10–16 with proper ZWNJ (`نیم‌فاصله`).
+   - **Zero Consecutive Identical Layouts**: Never place the same `layoutType` on two adjacent story pages.
+   - **Zero Negative-Word Leakage**: Never write forbidden words (`blood`, `gore`, `gory`, `corpse`, `severed`, `decapitate`, `nude`, `nudity`) inside positive `imagePrompt`s — even with `"no"` or `"zero"` in front of them. Keep those strictly in `book.json` `negativePrompt`.
+   - **Valid Character Tags**: Every name in `charactersToTag` MUST exist verbatim in `characterBible`.
+   - **Automated Verification Command**: Run:
+     ```bash
+     node scripts/verify-volume.mjs shahnameh <volumeSlug>
+     ```
+   - If any TypeScript or Vue code was modified, also run:
      ```bash
      npm run format:check && npm run lint && npm run typecheck && npm test
      cd web && npm run build
