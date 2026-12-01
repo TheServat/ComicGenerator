@@ -52,6 +52,9 @@ function verifyVolume(bookSlug, volumeSlug) {
   }
 
   const lastPageNum = plan.pages.length;
+  const chronoRules = Array.isArray(volMeta.chronologyRules) ? volMeta.chronologyRules : [];
+  const bundleByFile = new Map((bundle.panels || []).map((bp) => [bp.fileName, bp]));
+
   for (let i = 0; i < plan.pages.length; i++) {
     const pg = plan.pages[i];
     const expectedNum = i + 1;
@@ -87,6 +90,20 @@ function verifyVolume(bookSlug, volumeSlug) {
       }
       if ((expectedNum === 1 || expectedNum === lastPageNum) && (pan.narrationBox || pan.speechBubbles?.length || pan.sfx)) {
         issues.push(`Cover/Back-cover Page ${expectedNum} must have empty narration/bubbles/sfx`);
+      }
+
+      if (expectedNum > 3 && expectedNum < lastPageNum && chronoRules.length > 0) {
+        const bpPrompt = bundleByFile.get(pan.fileName)?.prompt || "";
+        const combinedPrompt = `${pan.imagePrompt} ${pan.continuityNote || ""} ${bpPrompt}`;
+        for (const rule of chronoRules) {
+          if (expectedNum >= rule.beforePage) continue;
+          const excludeRe = rule.excludePattern ? new RegExp(rule.excludePattern, "i") : null;
+          const sanitized = excludeRe ? combinedPrompt.replace(excludeRe, "") : combinedPrompt;
+          const m = sanitized.match(new RegExp(rule.pattern, "i"));
+          if (m) {
+            issues.push(`Chronology violation Pg ${expectedNum} (${pan.fileName}): "${m[0]}" — ${rule.reason}`);
+          }
+        }
       }
 
       prompts.add(pan.imagePrompt);

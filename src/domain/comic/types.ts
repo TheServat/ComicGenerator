@@ -251,6 +251,13 @@ export interface BookMetadata {
   qaRules: QARules;
 }
 
+export interface VolumeChronologyRule {
+  beforePage: number;
+  pattern: string;
+  reason: string;
+  excludePattern?: string;
+}
+
 export interface VolumeMetadata {
   slug: string;
   issueBadge: string;
@@ -258,6 +265,7 @@ export interface VolumeMetadata {
   targetPages?: number;
   outputHtmlName: string;
   colophon?: BookColophon;
+  chronologyRules?: VolumeChronologyRule[];
 }
 
 export interface BookSummary {

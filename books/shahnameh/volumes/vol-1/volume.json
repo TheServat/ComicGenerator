@@ -7,5 +7,28 @@
   "colophon": {
     "isbn": "978-600-8450-01-6",
     "fipa": "۳۱۲۴-۹۹م"
-  }
+  },
+  "chronologyRules": [
+    {
+      "beforePage": 11,
+      "pattern": "\\b(woven|homespun|linen|cotton|silk|embroidered|archways?|brick|terracotta)\\b",
+      "excludePattern": "woven reed",
+      "reason": "Tailored shelters and stitched pelts are introduced on Page 11 by King Keyumars."
+    },
+    {
+      "beforePage": 52,
+      "pattern": "\\b(hearth|lantern|torch|bonfire|firelight|campfire)\\b",
+      "reason": "Fire is not discovered until Page 52 (King Hushang striking flint)."
+    },
+    {
+      "beforePage": 55,
+      "pattern": "\\b(bronze|iron|steel|scale-mail|metal|blade|brick|terracotta|colonnade|archways?|carved|courtyard|saw)\\b",
+      "reason": "Iron smelting, carpentry tools, baked-brick architecture, and metal armor begin on Pages 55-56."
+    },
+    {
+      "beforePage": 999,
+      "pattern": "\\b(linen|silk|cotton|embroidered|homespun|trousers)\\b",
+      "reason": "Fine woven silk, linen, and cotton fabrics are introduced later by King Jamshid (Volume 2)."
+    }
+  ]
 }

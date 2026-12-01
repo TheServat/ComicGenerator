@@ -97,6 +97,7 @@ const volJson = {
   volumeTitle,
   targetPages: 52,
   outputHtmlName: `${volumeSlug}.html`,
+  chronologyRules: [],
 };
 fs.writeFileSync(path.join(volDir, "volume.json"), JSON.stringify(volJson, null, 2) + "\n", "utf8");
 
@@ -107,7 +108,7 @@ fs.writeFileSync(
 );
 fs.writeFileSync(
   path.join(volDir, "prompts", "02-story-arc.md"),
-  `# Pages 2-51: ${volumeTitle}\n- Source Ganjoor Categories: ${catIds.join(", ")}\n- Summarize 50 chronological beats before generating final panels.\n`,
+  `# Pages 2-51: ${volumeTitle}\n- Source Ganjoor Categories: ${catIds.join(", ")}\n- Chronological Production Checklist (Mandatory):\n  1. Track every invention, garment, weapon, and architectural milestone page-by-page (never show post-discovery items on earlier pages).\n  2. Specify 4-part scene staging in every prompt: season/atmosphere, era-accurate canonical clothing, spatial positioning, and facing direction.\n  3. Add volume-specific \`chronologyRules\` in \`volume.json\` if any new era cutoff applies (verified by \`scripts/verify-volume.mjs\`).\n- Summarize 50 chronological beats before generating final panels.\n`,
   "utf8",
 );
 fs.writeFileSync(

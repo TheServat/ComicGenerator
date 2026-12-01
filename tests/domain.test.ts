@@ -29,6 +29,12 @@ import {
   computeWrapCoverSpec,
 } from "../src/domain/comic/printProduction";
 import { buildEan13BarcodeSvg, normalizeIsbn13 } from "../src/domain/comic/barcode";
+import {
+  DEFAULT_VOLUME_CHRONOLOGY_RULES,
+  SHAHNAMEH_ERAS,
+  auditPlanChronology,
+  buildPlannerChronologyDirective,
+} from "../src/domain/comic/chronology";
 import { ComicHtmlRenderer } from "../src/infrastructure/renderer/ComicHtmlRenderer";
 import { getComicFontStyles, GOOGLE_FONTS_LINK } from "../src/infrastructure/renderer/fonts";
 import {
@@ -438,5 +444,142 @@ describe("Comic Domain - Bubble Types & 40 SVG Shapes", () => {
 
     const fallbackFonts = getComicFontStyles("nonexistent-font-dir");
     assert.equal(fallbackFonts, GOOGLE_FONTS_LINK);
+  });
+});
+
+describe("Comic Domain - Chronological Era Continuity", () => {
+  it("builds primordial and general planner directives from canonical Shahnameh eras", () => {
+    assert.equal(SHAHNAMEH_ERAS.length, 5);
+
+    const primordialDirective = buildPlannerChronologyDirective("شاهنامه", "جلد اول", "کیومرث");
+    assert.ok(primordialDirective.includes("CHRONOLOGICAL TECH & ERA CONTINUITY"));
+    assert.ok(primordialDirective.includes("دوره نخست"));
+
+    const laterDirective = buildPlannerChronologyDirective("شاهنامه", "جلد دهم", "نبرد رستم");
+    assert.ok(laterDirective.includes("CHRONOLOGICAL TECH & ERA CONTINUITY"));
+    assert.ok(!laterDirective.includes("دوره نخست"));
+  });
+
+  it("audits anachronisms against rules, honors excludePattern, and skips cover/cast spreads", () => {
+    const plan = {
+      volumeTitle: "تست تسلسل تاریخی",
+      storyGapsFixed: [],
+      characterBible: [],
+      pages: [
+        {
+          sourceFile: "01-cover.md",
+          pageNumber: 1,
+          layoutType: "splash_cover" as const,
+          shahnamehPoem: { hemistich1: "مصرع یک", hemistich2: "مصرع دو" },
+          panels: [
+            {
+              panelIndex: 1,
+              fileName: "p01_1.png",
+              aspectRatio: "3:4" as const,
+              charactersToTag: [],
+              continuityNote: "Front cover",
+              imagePrompt: "Hero standing beside a bright hearth in silk.",
+              speechBubbles: [],
+            },
+          ],
+        },
+        {
+          sourceFile: "02-meet-the-cast.md",
+          pageNumber: 2,
+          layoutType: "grid_quad" as const,
+          shahnamehPoem: { hemistich1: "مصرع سه", hemistich2: "مصرع چهار" },
+          panels: [
+            {
+              panelIndex: 1,
+              fileName: "p02_1.png",
+              aspectRatio: "3:4" as const,
+              charactersToTag: [],
+              continuityNote: "Meet the cast",
+              imagePrompt: "Signature look beside a warm hearth.",
+              speechBubbles: [],
+            },
+          ],
+        },
+        {
+          sourceFile: "03-primordial.md",
+          pageNumber: 6,
+          layoutType: "bleed_merge" as const,
+          shahnamehPoem: { hemistich1: "مصرع پنج", hemistich2: "مصرع شش" },
+          panels: [
+            {
+              panelIndex: 1,
+              fileName: "p06_1.png",
+              aspectRatio: "16:9" as const,
+              charactersToTag: [],
+              continuityNote: "Natural rock cave before shelter",
+              imagePrompt: "Early humans sitting around a glowing hearth in moonlight.",
+              speechBubbles: [],
+            },
+            {
+              panelIndex: 2,
+              fileName: "p06_2.png",
+              aspectRatio: "16:9" as const,
+              charactersToTag: [],
+              continuityNote: "Simple riverbank gathering",
+              imagePrompt: "Carrying berries in a simple woven reed basket.",
+              speechBubbles: [],
+            },
+          ],
+        },
+        {
+          sourceFile: "04-settlement.md",
+          pageNumber: 20,
+          layoutType: "bleed_merge" as const,
+          shahnamehPoem: { hemistich1: "مصرع هفت", hemistich2: "مصرع هشت" },
+          panels: [
+            {
+              panelIndex: 1,
+              fileName: "p20_1.png",
+              aspectRatio: "16:9" as const,
+              charactersToTag: [],
+              continuityNote: "Rough stacked-stone hut",
+              imagePrompt: "Keyumars in leopard pelts under cypress timber.",
+              speechBubbles: [],
+            },
+          ],
+        },
+        {
+          sourceFile: "99-back-cover.md",
+          pageNumber: 5,
+          layoutType: "splash_cover" as const,
+          shahnamehPoem: { hemistich1: "مصرع نه", hemistich2: "مصرع ده" },
+          panels: [
+            {
+              panelIndex: 1,
+              fileName: "p99_1.png",
+              aspectRatio: "3:4" as const,
+              charactersToTag: [],
+              continuityNote: "Back cover",
+              imagePrompt: "Collector back cover glowing hearth.",
+              speechBubbles: [],
+            },
+          ],
+        },
+      ],
+    };
+
+    const bundlePrompts = new Map<string, string>([
+      ["p20_1.png", "Ancient stone colonnade behind the hut."],
+    ]);
+
+    const violations = auditPlanChronology(
+      plan,
+      DEFAULT_VOLUME_CHRONOLOGY_RULES["shahnameh/vol-1"],
+      bundlePrompts,
+    );
+
+    assert.equal(violations.length, 2);
+    assert.deepEqual(
+      violations.map((v) => ({ fileName: v.fileName, term: v.matchedTerm.toLowerCase() })),
+      [
+        { fileName: "p06_1.png", term: "hearth" },
+        { fileName: "p20_1.png", term: "colonnade" },
+      ],
+    );
   });
 });

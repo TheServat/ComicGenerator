@@ -154,6 +154,7 @@ For the **Shahnameh** series (and any young-reader graphic novel):
      2. **Canonical Clothing**: exact attire, crown, cape, armor, and signature weapon matching `character-bible.json` for every character present (plus seasonal garments for villagers/warriors).
      3. **Spatial Arrangement & Positioning**: explicit frame placement (`left foreground`, `center midground`, `right background`, `flanked in a semicircle`, etc.).
      4. **Facing Direction & Gaze**: explicit orientation (`facing three-quarter right`, `profile left`, `facing each other across the center`, `viewed from behind facing the dawn`, etc.) matching speaker-to-listener staging.
+   - **Chronological Era & Tech Continuity (Mandatory Across All Volumes)**: Never depict clothing, weapons, architecture, tools, or fire/lighting BEFORE the page or volume where they are introduced in the story (e.g., pre-shelter raw hides vs Keyumars's first huts & pelts, pre-fire moonlit nights vs Hushang's flint fire, pre-smelting stone weapons vs iron tools & brick architecture, pre-weaving hides vs Jamshid silk/linen & limestone palaces). Follow Section 5 of `books/shahnameh/PRODUCTION_STANDARD.md` (`SHAHNAMEH_ERAS` in `src/domain/comic/chronology.ts`) and declare any volume-specific `chronologyRules` in `volume.json` (`verified automatically by scripts/verify-volume.mjs`).
    - **Never** write text, captions, watermarks, or speech bubbles inside `imagePrompt`.
 
 ---

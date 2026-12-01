@@ -1,4 +1,5 @@
 import { Schema, Type } from "@google/genai";
+import { buildPlannerChronologyDirective } from "../../domain/comic/chronology";
 import { ALL_LAYOUT_TYPES, LAYOUT_SPECS } from "../../domain/comic/layouts";
 import {
   CharacterProfile,
@@ -56,7 +57,8 @@ const pageSchema: Schema = {
           },
           narrationBox: {
             type: Type.STRING,
-            description: "Optional short Persian narrator caption (max 12 words).",
+            description:
+              "Optional vivid Persian narrator caption (18 to 34 words, proper ZWNJ نیم‌فاصله).",
           },
           speechBubbles: {
             type: Type.ARRAY,
@@ -66,11 +68,22 @@ const pageSchema: Schema = {
                 speaker: { type: Type.STRING },
                 text: {
                   type: Type.STRING,
-                  description: "Punchy Persian comic dialogue (4 to 12 words max).",
+                  description:
+                    "Engaging full-sentence Persian comic dialogue for ages 10-16 (14 to 30 words, proper ZWNJ).",
                 },
                 type: {
                   type: Type.STRING,
-                  enum: ["speech", "shout", "thought", "whisper"],
+                  enum: [
+                    "speech",
+                    "shout",
+                    "thought",
+                    "whisper",
+                    "royal",
+                    "magic",
+                    "villain",
+                    "fear",
+                    "telepathy",
+                  ],
                 },
                 position: {
                   type: Type.STRING,
@@ -165,6 +178,11 @@ export class GeminiComicPlanner implements ILLMPlannerPort {
         : "";
 
     const firstEnd = Math.min(batchSize, targetPages);
+    const chronologyDirective = buildPlannerChronologyDirective(
+      config.seriesTitle,
+      config.issueBadge,
+      compiledInput,
+    );
     this.onLog?.(`Planning Pages 1–${firstEnd} of ${targetPages} (plus Character Bible)...`);
 
     const firstPrompt = `You are an elite graphic novel writer, comic letterer, storyboard artist, and Shahnameh scholar.
@@ -179,9 +197,9 @@ TASK: Generate "volumeTitle" (in natural Persian), "storyGapsFixed", "characterB
 - Pace the story naturally across ${targetPages} total pages so Pages 1–${firstEnd} cover the opening ~${Math.round((firstEnd / targetPages) * 100)}% of the volume.
 - Use varied layouts across pages:
 ${layoutRules}
-- TARGET AUDIENCE (AGES 10–16): Write energetic, vivid, heroic, easy-to-follow modern Persian dialogue in speechBubbles and narrationBox that excites young readers (avoid overly archaic or heavy phrasing in bubbles, zero graphic violence/gore in imagePrompts, while preserving ONE authentic Ferdowsi Shahnameh couplet per page).
-- Vary camera angles across consecutive panels (low-angle hero shot, high-angle aerial, over-the-shoulder, Dutch-angle action, macro close-up, silhouetted profile) — never repeat the same camera angle back-to-back.
-- Strictly NO text or speech bubbles inside "imagePrompt".`;
+- TARGET AUDIENCE (AGES 10–16): Write energetic, vivid, heroic, easy-to-follow full-sentence Persian dialogue (14–30 words) in speechBubbles and literary narrationBox (18–34 words) with proper ZWNJ (نیم‌فاصله) that excites young readers, while preserving ONE authentic Ferdowsi Shahnameh couplet per page.
+- Vary camera angles across consecutive panels — never repeat the same camera angle back-to-back.
+${chronologyDirective}`;
 
     const firstResult = await this.client.generateJsonWithFallback<MasterPlan>({
       contents: firstPrompt,
@@ -217,7 +235,8 @@ ${prevSummary}
 TASK: Generate ONLY Pages ${start} through ${end} (out of ${targetPages} total pages), pacing the remaining story cleanly to reach a dramatic climax/ending at Page ${targetPages}.
 Layout rules (CRITICAL - match exact panel count and aspect ratios):
 ${layoutRules}
-Write punchy Persian speechBubbles, brief narrationBox, bold SFX, and ONE authentic Shahnameh couplet per page.`;
+${chronologyDirective}
+Write rich multi-turn Persian speechBubbles (14–30 words), vivid narrationBox (18–34 words), bold SFX, and ONE authentic Shahnameh couplet per page.`;
 
       const batchRes = await this.client.generateJsonWithFallback<{ pages: ComicPage[] }>({
         contents: nextPrompt,
@@ -243,6 +262,11 @@ Write punchy Persian speechBubbles, brief narrationBox, bold SFX, and ONE authen
         (spec) => `- ${spec.type}: ${spec.panelCount} panel(s) (${spec.aspectRatios.join(", ")})`,
       )
       .join("\n");
+    const chronologyDirective = buildPlannerChronologyDirective(
+      draft.volumeTitle,
+      "",
+      draft.storyGapsFixed.join(" "),
+    );
 
     const verifiedPages: ComicPage[] = [];
     const batchSize = 4;
@@ -256,11 +280,13 @@ Write punchy Persian speechBubbles, brief narrationBox, bold SFX, and ONE authen
       const prompt = `You are a strict Persian literary editor, comic letterer, and Shahnameh scholar.
 Verify and fix the pages below, returning JSON with the exact same schema:
 1. Verify every "shahnamehPoem" is an authentic, un-mixed couplet from Ferdowsi's Shahnameh with zero spelling errors.
-2. Proofread all Persian "speechBubbles", "narrationBox", and "sfx" for natural dramatic tone, zero typos, and proper ZWNJ (نیم‌فاصله).
+2. Proofread all Persian "speechBubbles" (14–30 words), "narrationBox" (18–34 words), and "sfx" for natural dramatic tone, zero typos, zero duplicated boilerplate tails, and proper ZWNJ (نیم‌فاصله).
 3. Ensure Page 1 ("splash_cover") has empty speechBubbles and empty narrationBox.
 4. Verify panel counts and aspect ratios strictly match each page's "layoutType":
 ${layoutRules}
 5. Ensure filenames follow p01_1.png, p02_1.png, etc.
+6. Remove any chronological anachronism in imagePrompts (e.g. clothing, fire, metal, or architecture before the page where they are invented) and remove any negative-word leakage or "border"/"no text" inside positive imagePrompts:
+${chronologyDirective}
 
 Pages JSON:
 ${JSON.stringify({ pages: slice }, null, 2)}`;
