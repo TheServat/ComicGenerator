@@ -149,6 +149,11 @@ For the **Shahnameh** series (and any young-reader graphic novel):
 3. **Visual Storytelling & Continuity**:
    - Vary `layoutType` across consecutive pages so pages feel dynamic and never monotonous.
    - Include specific landmark keywords in `imagePrompt` / `continuityNote` (e.g., `Alborz`, `Damavand`, `Royal Court`, `Ahriman chasm`) so the cinematography engine automatically attaches the canonical environment anchor (`locationId`).
+   - **Mandatory Prompt Staging Details (Season, Clothing, Arrangement, Facing)**: Every `imagePrompt` MUST explicitly specify (when applicable to the scene):
+     1. **Season & Atmosphere**: explicit seasonal weather matching chronological timeline (`crisp early spring`, `warm golden summer`, `crisp amber autumn`, `deep snowy winter`; omit Earth season only for pure outer-space cosmic frames, and specify subterranean volcanic ash environment for Ahriman's chasm).
+     2. **Canonical Clothing**: exact attire, crown, cape, armor, and signature weapon matching `character-bible.json` for every character present (plus seasonal garments for villagers/warriors).
+     3. **Spatial Arrangement & Positioning**: explicit frame placement (`left foreground`, `center midground`, `right background`, `flanked in a semicircle`, etc.).
+     4. **Facing Direction & Gaze**: explicit orientation (`facing three-quarter right`, `profile left`, `facing each other across the center`, `viewed from behind facing the dawn`, etc.) matching speaker-to-listener staging.
    - **Never** write text, captions, watermarks, or speech bubbles inside `imagePrompt`.
 
 ---
@@ -168,9 +173,9 @@ The pipeline (`ExportFlowBundleUseCase` + `BuildComicBookUseCase`) automatically
    - **Two-part character prompts** (`portraitPrompt` 1:1 + `fullBodyPrompt` 3:4 + `referencePrompt`) via `src/domain/comic/characterPrompts.ts`.
    - **Canonical `locations`** (`id`, `name`, `visualAnchor`, `referencePrompt`) and `locationId` per panel via `src/domain/comic/cinematography.ts`.
    - **Non-repeating cinematic `cameraAngle`** per panel (10 aspect-ratio-aware camera shots) enriched directly into `panel.prompt`.
-   - **Seamless 2×10s Book Trailer (`trailer`)**: `trailer_part_1` (0–10s) and `trailer_part_2` (10–20s, `continuesFrom: "trailer_part_1"`) ready for Google Flow Veo.
+   - **Seamless 64s Book Trailer (`trailer`)**: `8 × 8s` Frames-to-Video Veo sequence locked to real panel keyframes + unified continuous 64s `masterMusicPrompt`, `masterVoiceoverScript`, and `ffmpegAssemblyTemplate`.
 2. **`output/<outputHtmlName>`**:
-   - Standalone Prestige Modern Graphic Novel HTML with built-in Reader, Editor, RTL pagination, and cross-volume navigator.
+   - Standalone Prestige Modern Graphic Novel HTML with built-in Reader, Editor (floating context toolbars, 40 bubble shapes, 20 artistic borders, 20 SFX styles, smart snap guides, Find & Replace, Print Preflight), RTL pagination, and cross-volume navigator.
 
 ---
 
@@ -193,7 +198,7 @@ When asked to create a **new Shahnameh volume** (e.g. `vol-6`) or a **new book**
    Every volume MUST pass 100% of these checks before being considered ready for Google Flow image generation:
    - **Minimum 52 Pages (`>= 52` pages)**: Page 1 (`01-cover.md`) and the final page (`99-back-cover.md`) MUST both use `layoutType: "splash_cover"` (1 panel, `3:4`, empty `speechBubbles`, empty `narrationBox`, empty `sfx`). A volume MUST have **at least 50 story pages** (52+ total pages) and MAY expand to 56–64+ pages whenever the story arc needs more breathing room.
    - **100% Chronological Unique Couplets**: Every page carries a unique, authentic Ferdowsi couplet matching the exact story beat of that page in chronological order (0 duplicates).
-   - **100% Unique Visual Prompts (Zero Fallbacks)**: Every single panel across the volume MUST have a genuinely unique `imagePrompt` describing a distinct moment (NEVER recycle templates with `"Visual beat X.Y"` or `"Scene focus:"` suffixes!).
+   - **100% Unique Visual Prompts (Zero Fallbacks)**: Every single panel across the volume MUST have a genuinely unique `imagePrompt` describing a distinct moment (NEVER recycle templates with `"Visual beat X.Y"` or `"Scene focus:"` suffixes!), and MUST specify **season/atmosphere**, **canonical clothing**, **spatial arrangement/positioning**, and **facing direction** wherever applicable.
    - **Rich Literary Persian & Multi-Turn Dialogue**: Zero duplicate `narrationBox`es and zero duplicate `speechBubbles`; use vivid, poetic-yet-accessible epic Persian for ages 10–16 (show, don't summarize like a textbook), proper ZWNJ (`نیم‌فاصله`), and real multi-panel character conversations (`>= 2` bubbles per story page on average).
    - **Zero Consecutive Identical Layouts**: Never place the same `layoutType` on two adjacent story pages.
    - **Zero Negative-Word Leakage**: Never write forbidden words (`blood`, `gore`, `gory`, `corpse`, `severed`, `decapitate`, `nude`, `nudity`) inside positive `imagePrompt`s — even with `"no"` or `"zero"` in front of them. Keep those strictly in `book.json` `negativePrompt`.

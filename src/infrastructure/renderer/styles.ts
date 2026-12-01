@@ -642,6 +642,7 @@ body.editor-mode .panel-media-wrap:active { cursor: grabbing; }
   border-radius: 7px; padding: 3px 5px; gap: 3px; backdrop-filter: blur(8px);
 }
 body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
+body.editor-mode .panel-slot.panel-selected .panel-add-bar { display: none !important; }
 .mini-add-btn {
   background: transparent; color: #e2e8f0; border: none; border-radius: 4px;
   padding: 3px 6px; font-size: 10.5px; font-family: inherit; font-weight: 600; cursor: pointer;
@@ -787,8 +788,8 @@ body.editor-mode .bubble.selected .tail-handle { display: block; }
   background: rgba(15,17,24,0.92); border: 1px solid rgba(255,255,255,0.16);
   border-radius: 6px; padding: 2px 4px; gap: 3px; z-index: 60; white-space: nowrap;
 }
-body.editor-mode .draggable:hover .bubble-tools,
-body.editor-mode .draggable.selected .bubble-tools { display: flex; }
+body.editor-mode .draggable:hover .bubble-tools { display: flex; }
+body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
 .tool-btn {
   background: transparent; color: #e2e8f0; border: none; border-radius: 4px;
   min-width: 20px; height: 18px; padding: 0 4px; font-size: 11px; cursor: pointer;

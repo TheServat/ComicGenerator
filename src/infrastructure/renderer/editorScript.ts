@@ -132,6 +132,25 @@ function jumpToPage(idx) {
   }
 }
 
+function clampFloatingBarPos(bar, rect, preferInsideTop) {
+  const rail = document.getElementById('inspector-rail');
+  const railVisible = rail && getComputedStyle(rail).display !== 'none';
+  const minLeft = railVisible ? Math.round(rail.getBoundingClientRect().right + 14) : 12;
+  const maxWidth = Math.max(260, window.innerWidth - minLeft - 14);
+  bar.style.maxWidth = maxWidth + 'px';
+  const bw = bar.offsetWidth || 440;
+  const bh = bar.offsetHeight || 72;
+  let left = rect.left + rect.width / 2 - bw / 2;
+  left = Math.max(minLeft, Math.min(window.innerWidth - bw - 12, left));
+  let top = rect.top - bh - 14;
+  if (top < 64) {
+    top = preferInsideTop ? Math.max(64, rect.top + 10) : rect.bottom + 14;
+  }
+  top = Math.max(64, Math.min(window.innerHeight - bh - 12, top));
+  bar.style.left = Math.round(left) + 'px';
+  bar.style.top = Math.round(top) + 'px';
+}
+
 function positionFloatingToolbar(el) {
   const bar = document.getElementById('floating-text-bar');
   if (!bar) return;
@@ -139,6 +158,7 @@ function positionFloatingToolbar(el) {
     bar.classList.remove('visible');
     return;
   }
+  document.getElementById('floating-panel-bar')?.classList.remove('visible');
   bar.classList.add('visible');
   const bubbleRow = document.getElementById('ftb-bubble-row');
   const sfxRow = document.getElementById('ftb-sfx-row');
@@ -176,14 +196,7 @@ function positionFloatingToolbar(el) {
   }
 
   const rect = el.getBoundingClientRect();
-  const bw = bar.offsetWidth || 440;
-  const bh = bar.offsetHeight || 72;
-  let left = rect.left + rect.width / 2 - bw / 2;
-  left = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
-  let top = rect.top - bh - 12;
-  if (top < 62) top = rect.bottom + 10;
-  bar.style.left = Math.round(left) + 'px';
-  bar.style.top = Math.round(top) + 'px';
+  clampFloatingBarPos(bar, rect, false);
 
   const cs = getComputedStyle(el);
   const align = cs.textAlign || 'right';
@@ -1161,6 +1174,7 @@ function positionFloatingPanelBar(panelId) {
   }
   const slot = document.querySelector('[data-panel-id="' + panelId + '"]');
   if (!slot) { bar.classList.remove('visible'); return; }
+  document.getElementById('floating-text-bar')?.classList.remove('visible');
   bar.classList.add('visible');
 
   const cfg = state.images[panelId] || {};
@@ -1178,14 +1192,7 @@ function positionFloatingPanelBar(panelId) {
   if (laySel) laySel.value = '';
 
   const rect = slot.getBoundingClientRect();
-  const bw = bar.offsetWidth || 480;
-  const bh = bar.offsetHeight || 72;
-  let left = rect.left + rect.width / 2 - bw / 2;
-  left = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
-  let top = rect.top - bh - 10;
-  if (top < 62) top = rect.top + 10;
-  bar.style.left = Math.round(left) + 'px';
-  bar.style.top = Math.round(top) + 'px';
+  clampFloatingBarPos(bar, rect, true);
 }
 
 function selectPanel(panelId) {

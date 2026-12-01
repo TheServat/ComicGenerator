@@ -646,6 +646,7 @@ body.editor-mode .panel-media-wrap:active { cursor: grabbing; }
   border-radius: 7px; padding: 3px 5px; gap: 3px; backdrop-filter: blur(8px);
 }
 body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
+body.editor-mode .panel-slot.panel-selected .panel-add-bar { display: none !important; }
 .mini-add-btn {
   background: transparent; color: #e2e8f0; border: none; border-radius: 4px;
   padding: 3px 6px; font-size: 10.5px; font-family: inherit; font-weight: 600; cursor: pointer;
@@ -791,8 +792,8 @@ body.editor-mode .bubble.selected .tail-handle { display: block; }
   background: rgba(15,17,24,0.92); border: 1px solid rgba(255,255,255,0.16);
   border-radius: 6px; padding: 2px 4px; gap: 3px; z-index: 60; white-space: nowrap;
 }
-body.editor-mode .draggable:hover .bubble-tools,
-body.editor-mode .draggable.selected .bubble-tools { display: flex; }
+body.editor-mode .draggable:hover .bubble-tools { display: flex; }
+body.editor-mode .draggable.selected .bubble-tools { display: none !important; }
 .tool-btn {
   background: transparent; color: #e2e8f0; border: none; border-radius: 4px;
   min-width: 20px; height: 18px; padding: 0 4px; font-size: 11px; cursor: pointer;
@@ -1188,11 +1189,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     
     <section class="comic-page cover-page">
       <div class="cover-art">
-        <div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p01_1.png</code>
-         <small>Ratio: 3:4</small>
-       </div></div>
+        <div class="panel-media-wrap"><img src="./panels/p01_1.png" alt="p01_1.png" class="panel-img" draggable="false" /></div>
       </div>
       <div class="draggable cover-corner-box" data-id="cover_corner">
         <div class="pub editable" contenteditable="false">نشر اسطوره</div>
@@ -1388,11 +1385,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-odd">
     <main class="comic-canvas">
       <div class="layout-asymmetric">
-        <div class="panel-slot asym-tall" data-panel-id="p2_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p02_1.png</code>
-         <small>Ratio: 9:16</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-tall" data-panel-id="p2_1"><div class="panel-media-wrap"><img src="./panels/p02_1.png" alt="p02_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p2_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_1', 'sfx')">+ افکت</button>
@@ -1414,11 +1407,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">من «کیومرث» هستم، نخستین پادشاهِ جهان در شاهنامه. در روزگاری که آدمیان پراکنده و بی‌پناه در کوه‌ها می‌زیستند، جامهٔ پلنگینه بر تن کردم، بر قلهٔ البرز پناهگاه ساختم و راهِ دوستی، خرد و دادگری را به مردمان و حتی جانورانِ وحشی آموختم.</div>
       </div></div>
-        <div class="panel-slot asym-top" data-panel-id="p2_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p02_2.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-top" data-panel-id="p2_2"><div class="panel-media-wrap"><img src="./panels/p02_2.png" alt="p02_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p2_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_2', 'sfx')">+ افکت</button>
@@ -1435,11 +1424,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">من «سیامک» هستم، فرزندِ دلیرِ کیومرث و پدرِ هوشنگ. همیشه شانه به شانهٔ پدرم از کوهسارِ البرز نگهبانی می‌کردم. وقتی فرشتهٔ سروش از توطئهٔ اهریمن خبر داد، بی‌زره و با دلی بی‌باک به جنگِ دیوِ سیاه رفتم تا سرزمینم را حفظ کنم.</div>
       </div></div>
-        <div class="panel-slot asym-bottom" data-panel-id="p2_3"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p02_3.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-bottom" data-panel-id="p2_3"><div class="panel-media-wrap"><img src="./panels/p02_3.png" alt="p02_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p2_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p2_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p2_3', 'sfx')">+ افکت</button>
@@ -1467,11 +1452,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-even">
     <main class="comic-canvas">
       <div class="layout-cinematic-inset">
-        <div class="panel-slot inset-bg" data-panel-id="p3_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p03_1.png</code>
-         <small>Ratio: 3:4</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-bg" data-panel-id="p3_1"><div class="panel-media-wrap"><img src="./panels/p03_1.png" alt="p03_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p3_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_1', 'sfx')">+ افکت</button>
@@ -1493,11 +1474,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">من «اهریمن» هستم، روحِ تاریکی، حسد و بداندیشی در ژرفای دره‌های سیاه. هرگاه آدمیان در صلح و روشنایی زندگی کنند، تاب نمی‌آورم و سایه‌هایم را برای شکستنِ آرامشِ جهان به سوی کوهسارِ البرز می‌فرستم.</div>
       </div></div>
-        <div class="panel-slot inset-overlay" data-panel-id="p3_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p03_2.png</code>
-         <small>Ratio: 1:1</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-overlay" data-panel-id="p3_2"><div class="panel-media-wrap"><img src="./panels/p03_2.png" alt="p03_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p3_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_2', 'sfx')">+ افکت</button>
@@ -1514,11 +1491,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">من «دیوِ سیاه» هستم، فرزندِ غول‌پیکر و جنگجوی اهریمن. با سپاهِ سایه‌ها به دستورِ پدرم به البرز تاختم تا تاجِ کیومرث را در هم بکوبم، اما سرانجام در برابرِ اتحادِ هوشنگ و جانوران شکست خوردم.</div>
       </div></div>
-        <div class="panel-slot inset-bottom" data-panel-id="p3_3"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p03_3.png</code>
-         <small>Ratio: 16:9</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-bottom" data-panel-id="p3_3"><div class="panel-media-wrap"><img src="./panels/p03_3.png" alt="p03_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p3_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p3_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p3_3', 'sfx')">+ افکت</button>
@@ -1546,11 +1519,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-odd">
     <main class="comic-canvas">
       <div class="layout-bleed-merge">
-        <div class="panel-slot bleed-top" data-panel-id="p4_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p04_1.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot bleed-top" data-panel-id="p4_1"><div class="panel-media-wrap"><img src="./panels/p04_1.png" alt="p04_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p4_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p4_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p4_1', 'sfx')">+ افکت</button>
@@ -1569,11 +1538,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">درخشش!</div>
        </div></div>
-        <div class="panel-slot bleed-bottom" data-panel-id="p4_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p04_2.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot bleed-bottom" data-panel-id="p4_2"><div class="panel-media-wrap"><img src="./panels/p04_2.png" alt="p04_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p4_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p4_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p4_2', 'sfx')">+ افکت</button>
@@ -1593,11 +1558,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-even">
     <main class="comic-canvas">
       <div class="layout-asymmetric">
-        <div class="panel-slot asym-tall" data-panel-id="p5_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p05_1.png</code>
-         <small>Ratio: 9:16</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-tall" data-panel-id="p5_1"><div class="panel-media-wrap"><img src="./panels/p05_1.png" alt="p05_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p5_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p5_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p5_1', 'sfx')">+ افکت</button>
@@ -1611,11 +1572,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">نخستین گوهرِ هستی «خرد» بود؛ فروغی که بازویِ انسان را توانا و دلِ پیر را همواره جوان نگه می‌داشت.</div>
        </div></div>
-        <div class="panel-slot asym-top" data-panel-id="p5_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p05_2.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-top" data-panel-id="p5_2"><div class="panel-media-wrap"><img src="./panels/p05_2.png" alt="p05_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p5_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p5_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p5_2', 'sfx')">+ افکت</button>
@@ -1632,11 +1589,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">چقدر این جهانِ تازه و گسترده شگفت‌انگیز است… هر کوه و چشمه و ستاره در برابرِ چشمانم مانندِ نشانه‌ای از خرد و زیبایی می‌درخشد.</div>
       </div></div>
-        <div class="panel-slot asym-bottom" data-panel-id="p5_3"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p05_3.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-bottom" data-panel-id="p5_3"><div class="panel-media-wrap"><img src="./panels/p05_3.png" alt="p05_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p5_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p5_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p5_3', 'sfx')">+ افکت</button>
@@ -1664,11 +1617,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-odd">
     <main class="comic-canvas">
       <div class="layout-cinematic-inset">
-        <div class="panel-slot inset-bg" data-panel-id="p6_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p06_1.png</code>
-         <small>Ratio: 3:4</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-bg" data-panel-id="p6_1"><div class="panel-media-wrap"><img src="./panels/p06_1.png" alt="p06_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p6_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p6_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p6_1', 'sfx')">+ افکت</button>
@@ -1690,11 +1639,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">بادِ سردِ کوهستان امشب تا مغزِ استخوان را می‌سوزاند… بچه‌ها از سرما می‌لرزند، کاش در این دره پناهگاهی گرم‌تر و امن‌تر داشتیم!</div>
       </div></div>
-        <div class="panel-slot inset-overlay" data-panel-id="p6_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p06_2.png</code>
-         <small>Ratio: 1:1</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-overlay" data-panel-id="p6_2"><div class="panel-media-wrap"><img src="./panels/p06_2.png" alt="p06_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p6_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p6_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p6_2', 'sfx')">+ افکت</button>
@@ -1703,11 +1648,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p6_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p6_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div></div>
-        <div class="panel-slot inset-bottom" data-panel-id="p6_3"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p06_3.png</code>
-         <small>Ratio: 16:9</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-bottom" data-panel-id="p6_3"><div class="panel-media-wrap"><img src="./panels/p06_3.png" alt="p06_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p6_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p6_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p6_3', 'sfx')">+ افکت</button>
@@ -1735,11 +1676,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-even">
     <main class="comic-canvas">
       <div class="layout-grid-quad">
-        <div class="panel-slot quad-cell" data-panel-id="p7_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p07_1.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot quad-cell" data-panel-id="p7_1"><div class="panel-media-wrap"><img src="./panels/p07_1.png" alt="p07_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p7_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p7_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p7_1', 'sfx')">+ افکت</button>
@@ -1761,11 +1698,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">راستی ای مردِ مهربان، آیا آن بالای کوه جایی هست که خانواده‌های ما در زمستان از سرما، توفان و تاریکیِ شب در امان بمانند؟</div>
       </div></div>
-        <div class="panel-slot quad-cell" data-panel-id="p7_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p07_2.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot quad-cell" data-panel-id="p7_2"><div class="panel-media-wrap"><img src="./panels/p07_2.png" alt="p07_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p7_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p7_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p7_2', 'sfx')">+ افکت</button>
@@ -1782,11 +1715,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">آری پسرِ شجاعم! آن بالا روی دامنهٔ آفتابی و سرسبزِ البرز، با سنگ و چوبِ سرو خانه‌هایی گرم می‌سازیم که برای همهٔ ما جا و آرامش داشته باشد.</div>
       </div></div>
-        <div class="panel-slot quad-cell" data-panel-id="p7_3"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p07_3.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot quad-cell" data-panel-id="p7_3"><div class="panel-media-wrap"><img src="./panels/p07_3.png" alt="p07_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p7_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p7_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p7_3', 'sfx')">+ افکت</button>
@@ -1795,11 +1724,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p7_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p7_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div></div>
-        <div class="panel-slot quad-cell" data-panel-id="p7_4"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p07_4.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot quad-cell" data-panel-id="p7_4"><div class="panel-media-wrap"><img src="./panels/p07_4.png" alt="p07_4.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p7_4', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p7_4', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p7_4', 'sfx')">+ افکت</button>
@@ -1819,11 +1744,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-odd">
     <main class="comic-canvas">
       <div class="layout-bleed-merge">
-        <div class="panel-slot bleed-top" data-panel-id="p8_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p08_1.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot bleed-top" data-panel-id="p8_1"><div class="panel-media-wrap"><img src="./panels/p08_1.png" alt="p08_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p8_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p8_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p8_1', 'sfx')">+ افکت</button>
@@ -1845,11 +1766,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">نگاه کنید ای همسفران! از این بلندی تمامِ دشت‌ها، رودها و جنگل‌های جهان زیرِ نورِ طلاییِ خورشید می‌درخشد؛ اینجا واقعاً شبیه بهشت است!</div>
       </div></div>
-        <div class="panel-slot bleed-bottom" data-panel-id="p8_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p08_2.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot bleed-bottom" data-panel-id="p8_2"><div class="panel-media-wrap"><img src="./panels/p08_2.png" alt="p08_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p8_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p8_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p8_2', 'sfx')">+ افکت</button>
@@ -1877,11 +1794,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-even">
     <main class="comic-canvas">
       <div class="layout-asymmetric">
-        <div class="panel-slot asym-tall" data-panel-id="p9_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p09_1.png</code>
-         <small>Ratio: 9:16</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-tall" data-panel-id="p9_1"><div class="panel-media-wrap"><img src="./panels/p09_1.png" alt="p09_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p9_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p9_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p9_1', 'sfx')">+ افکت</button>
@@ -1895,11 +1808,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">نخستین کسی که آیینِ تاج و تخت را نه بر پایهٔ زور، که بر بنیادِ داد و پناه دادن بنا نهاد، کیومرث بود.</div>
        </div></div>
-        <div class="panel-slot asym-top" data-panel-id="p9_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p09_2.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-top" data-panel-id="p9_2"><div class="panel-media-wrap"><img src="./panels/p09_2.png" alt="p09_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p9_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p9_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p9_2', 'sfx')">+ افکت</button>
@@ -1916,11 +1825,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </div>
         <div class="editable" contenteditable="false">درود بر کیومرثِ دادگر! تو نخستین شاه، راهنما و نگهبانِ مهربانِ همهٔ مردمانِ کوهسارِ البرز هستی!</div>
       </div></div>
-        <div class="panel-slot asym-bottom" data-panel-id="p9_3"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p09_3.png</code>
-         <small>Ratio: 4:3</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot asym-bottom" data-panel-id="p9_3"><div class="panel-media-wrap"><img src="./panels/p09_3.png" alt="p09_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p9_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p9_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p9_3', 'sfx')">+ افکت</button>
@@ -1953,11 +1858,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page story-page story-page-odd">
     <main class="comic-canvas">
       <div class="layout-cinematic-inset">
-        <div class="panel-slot inset-bg" data-panel-id="p10_1"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p10_1.png</code>
-         <small>Ratio: 3:4</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-bg" data-panel-id="p10_1"><div class="panel-media-wrap"><img src="./panels/p10_1.png" alt="p10_1.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p10_1', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p10_1', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p10_1', 'sfx')">+ افکت</button>
@@ -1971,11 +1872,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">خورشید به برجِ بره آمد؛ برف‌ها در چشمه‌های زلال جاری شدند و زمین جامهٔ سبزِ جوانی بر تن کرد.</div>
        </div></div>
-        <div class="panel-slot inset-overlay" data-panel-id="p10_2"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p10_2.png</code>
-         <small>Ratio: 1:1</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-overlay" data-panel-id="p10_2"><div class="panel-media-wrap"><img src="./panels/p10_2.png" alt="p10_2.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p10_2', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p10_2', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p10_2', 'sfx')">+ افکت</button>
@@ -1984,11 +1881,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p10_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p10_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div></div>
-        <div class="panel-slot inset-bottom" data-panel-id="p10_3"><div class="panel-media-wrap"><div class="panel-placeholder">
-         <span>Waiting for panel image:</span>
-         <code>output/panels/p10_3.png</code>
-         <small>Ratio: 16:9</small>
-       </div></div><div class="panel-add-bar">
+        <div class="panel-slot inset-bottom" data-panel-id="p10_3"><div class="panel-media-wrap"><img src="./panels/p10_3.png" alt="p10_3.png" class="panel-img" draggable="false" /></div><div class="panel-add-bar">
     <button class="mini-add-btn" type="button" onclick="addToPanel('p10_3', 'bubble')">+ حباب</button>
     <button class="mini-add-btn nar" type="button" onclick="addToPanel('p10_3', 'narration')">+ راوی</button>
     <button class="mini-add-btn sfx" type="button" onclick="addToPanel('p10_3', 'sfx')">+ افکت</button>
@@ -6005,6 +5898,25 @@ function jumpToPage(idx) {
   }
 }
 
+function clampFloatingBarPos(bar, rect, preferInsideTop) {
+  const rail = document.getElementById('inspector-rail');
+  const railVisible = rail && getComputedStyle(rail).display !== 'none';
+  const minLeft = railVisible ? Math.round(rail.getBoundingClientRect().right + 14) : 12;
+  const maxWidth = Math.max(260, window.innerWidth - minLeft - 14);
+  bar.style.maxWidth = maxWidth + 'px';
+  const bw = bar.offsetWidth || 440;
+  const bh = bar.offsetHeight || 72;
+  let left = rect.left + rect.width / 2 - bw / 2;
+  left = Math.max(minLeft, Math.min(window.innerWidth - bw - 12, left));
+  let top = rect.top - bh - 14;
+  if (top < 64) {
+    top = preferInsideTop ? Math.max(64, rect.top + 10) : rect.bottom + 14;
+  }
+  top = Math.max(64, Math.min(window.innerHeight - bh - 12, top));
+  bar.style.left = Math.round(left) + 'px';
+  bar.style.top = Math.round(top) + 'px';
+}
+
 function positionFloatingToolbar(el) {
   const bar = document.getElementById('floating-text-bar');
   if (!bar) return;
@@ -6012,6 +5924,7 @@ function positionFloatingToolbar(el) {
     bar.classList.remove('visible');
     return;
   }
+  document.getElementById('floating-panel-bar')?.classList.remove('visible');
   bar.classList.add('visible');
   const bubbleRow = document.getElementById('ftb-bubble-row');
   const sfxRow = document.getElementById('ftb-sfx-row');
@@ -6049,14 +5962,7 @@ function positionFloatingToolbar(el) {
   }
 
   const rect = el.getBoundingClientRect();
-  const bw = bar.offsetWidth || 440;
-  const bh = bar.offsetHeight || 72;
-  let left = rect.left + rect.width / 2 - bw / 2;
-  left = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
-  let top = rect.top - bh - 12;
-  if (top < 62) top = rect.bottom + 10;
-  bar.style.left = Math.round(left) + 'px';
-  bar.style.top = Math.round(top) + 'px';
+  clampFloatingBarPos(bar, rect, false);
 
   const cs = getComputedStyle(el);
   const align = cs.textAlign || 'right';
@@ -7034,6 +6940,7 @@ function positionFloatingPanelBar(panelId) {
   }
   const slot = document.querySelector('[data-panel-id="' + panelId + '"]');
   if (!slot) { bar.classList.remove('visible'); return; }
+  document.getElementById('floating-text-bar')?.classList.remove('visible');
   bar.classList.add('visible');
 
   const cfg = state.images[panelId] || {};
@@ -7051,14 +6958,7 @@ function positionFloatingPanelBar(panelId) {
   if (laySel) laySel.value = '';
 
   const rect = slot.getBoundingClientRect();
-  const bw = bar.offsetWidth || 480;
-  const bh = bar.offsetHeight || 72;
-  let left = rect.left + rect.width / 2 - bw / 2;
-  left = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
-  let top = rect.top - bh - 10;
-  if (top < 62) top = rect.top + 10;
-  bar.style.left = Math.round(left) + 'px';
-  bar.style.top = Math.round(top) + 'px';
+  clampFloatingBarPos(bar, rect, true);
 }
 
 function selectPanel(panelId) {

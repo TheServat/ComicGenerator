@@ -57,12 +57,18 @@
    - کلمات ممنوع (`blood`, `gore`, `gory`, `corpse`, `severed`, `decapitate`, `nude`, `nudity`) **هرگز** در پرامپت مثبت نوشته نمی‌شوند (حتی با `no` یا `zero`) و صرفاً در `book.json -> negativePrompt` قرار دارند.
 6. **انسجام کاراکترها**:
    - هر کاراکتر با دو مرجع مجزا تولید می‌شود: پرتره چهره (`1:1` — `portraitPrompt`) و تمام‌قد (`3:4` — `fullBodyPrompt`).
+7. **قواعد صحنه‌پردازی سینمایی (فصل، پوشش، چیدمان و جهت نگاه) — الزامی برای همه جلدها و کتاب‌های آینده**:
+   هر پرامپت تصویری (`imagePrompt`) در صورت اقتضای صحنه باید به‌طور صریح ۴ رکن زیر را مشخص کند تا تصویر تولیدشده کاملاً دقیق، یکدست و هماهنگ با دیالوگ‌ها باشد:
+   - **فصل و اقلیم (`Season & Atmosphere`)**: ذکر دقیق فصل و حال‌وهوای اقلیمی متناسب با سیر زمانی داستان (مثلاً `crisp early spring`, `golden summer`, `chilly amber autumn`, `deep snowy winter`؛ فقط در صحنه‌های تماماً فضایی/کیهانی ذکر فصل زمینی حذف می‌شود و برای قلمرو اهریمن فضا به‌صراحت `subterranean ash-choked volcanic chasm` قید می‌گردد).
+   - **پوشش دقیق کاراکترها (`Canonical Character Clothing`)**: هر جا کاراکتری حضور دارد، لباس، زره، شنل، تاج و سلاحِ مطابق `character-bible.json` دقیقاً ذکر شود (مثلاً برای کیومرث ردای پوست پلنگ و تاج طلایی-برگ، برای سیامک لباس پوست پلنگ رزمنده بدون زره فلزی، برای هوشنگ تاج حلقه‌ای طلایی و تبر برنزی، برای تهمورث زره پولکی برنزی و شنل سرخ و کمند طلایی). برای جمعیت و سپاهیان نیز پوشش متناسب با فصل (مثل تن‌پوش پشمی یا پوستین در زمستان) قید شود.
+   - **چیدمان و موقعیت مکانی (`Spatial Arrangement & Positioning`)**: تعیین دقیق جایگاه عناصر و شخصیت‌ها در کادر (`left foreground`, `center midground`, `right background`, `arranged in a wide semicircle across the lower midground`, `standing side by side on the right ledge` و...).
+   - **جهت چهره و نگاه (`Facing Direction & Gaze`)**: تعیین دقیق زاویه رو و جهت نگاه هر شخصیت (`facing three-quarter right`, `in crisp left-facing profile`, `facing each other across the center`, `viewed from behind facing the peaks`, `looking straight at the listener`) به‌ویژه طوری که گوینده رو به شنونده خود باشد.
 
 ---
 
 ## ۴. استاندارد چیدمان، چاپ و کنترل کیفیت خودکار
 
-- **عرض حباب‌ها**: `.bubble { max-width: 295px }` و `.narration-box { max-width: 310px }` برای خوانایی عالیِ دیالوگ‌های کامل ۳ تا ۵ خطی.
+- **عرض حباب‌ها**: `.bubble { max-width: 245px }` و `.narration-box { max-width: 315px }` با حاشیه امن متعادل SVG (و ۴۰ شکل حباب، ۲۰ خط دور نامنظم هنری و ۱۰ لحن حباب) برای خوانایی عالیِ دیالوگ‌های کامل بدون پوشاندن تصویر.
 - **حاشیه عطف چاپی (RTL Binding Gutter)**: `28px` در لبه عطف (راست برای صفحات فرد، چپ برای صفحات زوج) + `print-color-adjust: exact` + حذف صفحه خالی انتها.
 - **تایید خودکار پیش از تولید تصویر**:
   ```bash

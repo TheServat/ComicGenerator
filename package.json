@@ -6,6 +6,7 @@
   "scripts": {
     "start": "tsx src/main.ts",
     "web": "tsx src/main.ts --web",
+    "web:watch": "tsx watch src/main.ts --web",
     "web:build": "cd web && npm run build",
     "web:dev": "cd web && npm run dev",
     "build": "tsx src/main.ts --build",
@@ -13,6 +14,10 @@
     "plan": "tsx src/main.ts --plan",
     "generate": "tsx src/main.ts --generate-images",
     "pdf": "tsx src/main.ts --pdf",
+    "cover-wrap": "tsx src/main.ts --cover-wrap",
+    "panels:status": "node scripts/missing-panels.mjs",
+    "trailer": "node scripts/assemble-trailer.mjs",
+    "export:digital": "node scripts/export-digital.mjs",
     "lint": "eslint \"src/**/*.ts\" \"tests/**/*.ts\"",
     "lint:fix": "eslint \"src/**/*.ts\" \"tests/**/*.ts\" --fix",
     "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\"",

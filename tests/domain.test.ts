@@ -23,6 +23,11 @@ import {
   formatPanelFileName,
 } from "../src/domain/comic/layouts";
 import { STANDARD_PDF_TRIMS, createCustomTrim } from "../src/domain/comic/pdfFormats";
+import {
+  PAPER_STOCKS,
+  computeSpineWidthMm,
+  computeWrapCoverSpec,
+} from "../src/domain/comic/printProduction";
 import { MasterPlan } from "../src/domain/comic/types";
 import { normalizeAndValidatePlan } from "../src/domain/comic/validation";
 
@@ -125,6 +130,25 @@ describe("Comic Domain - PDF Trim Formats", () => {
     assert.equal(custom.heightMm, 245);
 
     assert.throws(() => createCustomTrim(20, 100));
+  });
+
+  it("computes wrap-around cover spine width and RTL zone offsets accurately", () => {
+    const spineSoft = computeSpineWidthMm(62, PAPER_STOCKS.gloss_135, "softcover");
+    const spineHard = computeSpineWidthMm(62, PAPER_STOCKS.gloss_170, "hardcover");
+    assert.ok(spineSoft > 3 && spineSoft < 6);
+    assert.ok(spineHard > spineSoft);
+
+    const spec = computeWrapCoverSpec({
+      trimWidthMm: 168.28,
+      trimHeightMm: 260.35,
+      pageCount: 62,
+      paperKey: "gloss_135",
+      binding: "softcover",
+    });
+    assert.ok(spec.zones.backStartMm < spec.zones.spineStartMm);
+    assert.ok(spec.zones.spineStartMm < spec.zones.spineEndMm);
+    assert.ok(spec.zones.spineEndMm < spec.zones.frontEndMm);
+    assert.ok(spec.zones.frontEndMm < spec.totalWidthMm);
   });
 });
 

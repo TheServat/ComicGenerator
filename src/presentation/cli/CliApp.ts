@@ -1,3 +1,5 @@
+import * as fs from "fs";
+import * as path from "path";
 import { exec } from "child_process";
 import * as readline from "readline/promises";
 import { stdin as input, stdout as output } from "process";
@@ -13,7 +15,14 @@ import {
   STANDARD_PDF_TRIMS,
   StandardTrimKey,
 } from "../../domain/comic/pdfFormats";
+import {
+  BindingKey,
+  computeWrapCoverSpec,
+  PAPER_STOCKS,
+  PaperStockKey,
+} from "../../domain/comic/printProduction";
 import { IComicRepository } from "../../domain/ports/IComicRepository";
+import { renderWrapCoverHtml } from "../../infrastructure/renderer/WrapCoverRenderer";
 import { ANSI, badge, color, drawBox } from "./ansi";
 
 export interface CliDependencies {
@@ -104,9 +113,59 @@ export class CliApp {
         console.log(`Exported PDF: ${pdfPath}`);
         break;
       }
+      case "--cover-wrap": {
+        const trimArg = (filtered[1] || "us_comic").toLowerCase();
+        const paperArg = (filtered[2] || "gloss_135") as PaperStockKey;
+        const bindingArg = (filtered[3] === "hardcover" ? "hardcover" : "softcover") as BindingKey;
+        if (!(paperArg in PAPER_STOCKS)) {
+          throw new Error(
+            `Unknown paper stock "${paperArg}". Valid: ${Object.keys(PAPER_STOCKS).join(", ")}`,
+          );
+        }
+        const trim = this.resolveTrimFromArg(trimArg);
+        const config = this.deps.repo.loadProjectConfig();
+        const plan = this.deps.repo.loadMasterPlan();
+        if (!plan || plan.pages.length < 4) {
+          throw new Error("Master plan must exist with at least 4 pages. Run --plan first.");
+        }
+        const spec = computeWrapCoverSpec({
+          trimWidthMm: trim.widthMm,
+          trimHeightMm: trim.heightMm,
+          pageCount: plan.pages.length,
+          paperKey: paperArg,
+          binding: bindingArg,
+        });
+        const firstPanel = plan.pages[0]?.panels?.[0]?.fileName;
+        const lastPage = plan.pages[plan.pages.length - 1];
+        const backPanel = lastPage?.panels?.[0]?.fileName;
+        const frontImage =
+          firstPanel && this.deps.repo.panelExists(firstPanel)
+            ? `./panels/${firstPanel}`
+            : undefined;
+        const backImage =
+          backPanel && this.deps.repo.panelExists(backPanel) ? `./panels/${backPanel}` : undefined;
+        const html = renderWrapCoverHtml({
+          spec,
+          seriesTitle: config.seriesTitle,
+          volumeTitle: plan.volumeTitle,
+          issueBadge: config.issueBadge,
+          publisherBadge: config.publisherBadge,
+          frontImage,
+          backImage,
+          backBlurb: config.foreword?.subtitle || config.foreword?.paragraphs?.[0] || "",
+          backPoem: lastPage?.shahnamehPoem,
+        });
+        const outPath = path.join(this.deps.repo.getPaths().outputDir, "cover-wrap.html");
+        fs.mkdirSync(path.dirname(outPath), { recursive: true });
+        fs.writeFileSync(outPath, html, "utf-8");
+        console.log(
+          `Built wrap-around cover: ${outPath} (${spec.totalWidthMm}×${spec.totalHeightMm} mm, spine: ${spec.spineWidthMm} mm, ${spec.pageCount}pp ${paperArg} ${bindingArg})`,
+        );
+        break;
+      }
       default:
         console.log(
-          "Usage: tsx src/main.ts [--status | --plan | --force-plan | --export-flow | --generate-images | --build | --pdf [a4|a5|b5|us_comic|roghi|vaziri|rahli|WxH]]",
+          "Usage: tsx src/main.ts [--status | --plan | --force-plan | --export-flow | --generate-images | --build | --pdf [a4|a5|b5|us_comic|roghi|vaziri|rahli|WxH] | --cover-wrap [trim] [paper] [softcover|hardcover]]",
         );
     }
   }
