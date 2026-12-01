@@ -219,11 +219,16 @@ export function matchPanelLocation(
 
   const isIndoorOrMacro = INDOOR_OR_MACRO_RE.test(imagePrompt);
   const isForeignRegion = FOREIGN_REGION_RE.test(haystack) && !/\balborz\b/i.test(continuityNote);
+  const isPrimitiveSettlement =
+    /\b(hut|huts|lodge|lodges|cabin|stacked-stone|rough-stone|primitive|boulder seat|unhewn|pioneer)\b/i.test(
+      haystack,
+    );
 
   for (const loc of LOCATION_CATALOG) {
     if (!loc.keywords.test(haystack)) continue;
     if ((loc.id === "loc_alborz" || loc.id === "loc_damavand") && isIndoorOrMacro) continue;
     if (loc.id === "loc_alborz" && isForeignRegion) continue;
+    if (loc.id === "loc_persian_court" && isPrimitiveSettlement) continue;
     return loc;
   }
   return undefined;

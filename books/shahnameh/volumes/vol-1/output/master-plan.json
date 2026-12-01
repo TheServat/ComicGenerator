@@ -16,8 +16,8 @@
     {
       "id": "char_2",
       "name": "Prince Siamak",
-      "visualDescription": "Keyumars's noble athletic son: handsome, muscular, long dark wavy hair, short dark beard, fierce determined eyes. Wears fitted warrior leopard-skin pelts and leather forearm/shin wraps with zero metal armor, wielding a bronze-tipped wooden spear.",
-      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Prince Siamak, athletic young Persian warrior prince with long dark wavy hair, short dark beard, fitted spotted leopard-skin warrior pelts, leather wraps, bronze-tipped wooden spear. Left: front portrait. Right: full-body heroic pose. Neutral light-gray background, crisp ink linework, no text."
+      "visualDescription": "Keyumars's noble athletic son: handsome, muscular, long dark wavy hair, short dark beard, fierce determined eyes. Wears unarmored fitted warrior spotted leopard-skin pelts and braided rawhide forearm/shin wraps, wielding a flint-tipped sharpened hardwood spear.",
+      "flowIngredientPrompt": "Modern epic comic book character reference sheet of Prince Siamak, athletic young Persian warrior prince with long dark wavy hair, short dark beard, unarmored fitted spotted leopard-skin warrior pelts, rawhide leather wraps, flint-tipped sharpened hardwood spear. Left: front portrait. Right: full-body heroic pose. Neutral light-gray background, crisp ink linework, no text."
     },
     {
       "id": "char_3",
@@ -191,7 +191,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Meet Prince Siamak character intro portrait",
-          "imagePrompt": "Heroic full-body storybook introduction portrait in lush warm spring: athletic Prince Siamak stands center-left foreground in a sunlit cedar clearing of Alborz, facing three-quarter left toward the viewer with a bright confident smile, wearing unarmored fitted spotted leopard-skin warrior pelts and braided leather forearm wraps, holding his bronze-tipped wooden spear planted vertically in his left hand.",
+          "imagePrompt": "Heroic full-body storybook introduction portrait in lush warm spring: athletic Prince Siamak stands center-left foreground in a sunlit cedar clearing of Alborz, facing three-quarter left toward the viewer with a bright confident smile, wearing unarmored fitted spotted leopard-skin warrior pelts and braided rawhide leather forearm wraps, holding his flint-tipped sharpened hardwood spear planted vertically in his left hand.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -394,13 +394,13 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars looking down toward valley [Page 5/62, Panel 3]",
-          "imagePrompt": "Dynamic medium-wide spring morning shot: King Keyumars steps forward into the right cliffside foreground wearing his layered spotted leopard-skin robes and gold-and-leaf crown, turned three-quarter left as he peers down toward tiny distant families in coarse woven cloaks clustered near dark valley boulders far below on the left.",
+          "imagePrompt": "Dynamic medium-wide spring morning shot: King Keyumars steps forward into the right cliffside foreground wearing his layered spotted leopard-skin robes and gold-and-leaf crown, turned three-quarter left as he peers down toward tiny distant primordial families wrapped only in crude untanned animal hides and rough bark coverings clustered beside bare cave boulders far below on the left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "تواناییِ واقعی هرگز از تنهایی و زور به دست نمی‌آید؛ بلکه از دانایی، خردِ روشن و همراهیِ انسان‌ها در کنارِ یکدیگر زاده می‌شود!",
+              "text": "تواناییِ واقعی هرگز از تنهایی و زور به دست نمی‌آید؛ بلکه از دانایی، خرد و همراهیِ انسان‌ها در کنارِ یکدیگر زاده می‌شود!",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -425,7 +425,7 @@
           "aspectRatio": "3:4",
           "charactersToTag": [],
           "continuityNote": "Early humans sheltering under Alborz cliff [Page 6/62, Panel 1]",
-          "imagePrompt": "Moody chilly late-winter dawn scene fading into early spring thaw: three small families of early humans wrapped in ragged undyed wool and stitched hides huddle together along the damp dark cavern ledge on the left midground, heads bowed and turned inward toward a flickering small hearth as frosty blue mountain mist curls across the right opening.",
+          "imagePrompt": "Moody chilly late-winter dawn scene fading into early spring thaw, fireless primordial cave shelter: three small families of early humans wrapped loosely in crude tattered untanned hides and shaggy pelts huddle closely together for body warmth along the bare damp dark cavern ledge on the left midground, shivering beneath cold pale blue mountain mist curling across the dark opening on the right.",
           "chainPreviousPanel": false,
           "narrationBox": "آدمیانِ آغازین، پراکنده و بی‌پناه در پناهِ صخره‌ها می‌لرزیدند؛ نه سقفِ استواری داشتند و نه جامه‌ای برای زمستان.",
           "speechBubbles": [
@@ -494,13 +494,13 @@
             "King Keyumars"
           ],
           "continuityNote": "Child stepping toward Keyumars [Page 7/62, Panel 1]",
-          "imagePrompt": "Gentle early-spring morning encounter: on the right midground, a wide-eyed young mountain boy in a simple homespun wool tunic steps cautiously half a pace ahead of his anxious parents standing behind him, facing left and tilting his head straight up toward tall King Keyumars framed in the left foreground in spotted leopard-skin robes.",
+          "imagePrompt": "Gentle early-spring morning encounter: on the right midground, a wide-eyed young mountain boy wrapped loosely in an undyed shaggy sheepskin hide tied with sinew steps cautiously half a pace ahead of his anxious hide-clad parents standing behind him, facing left and tilting his head straight up toward tall King Keyumars framed in the left foreground in spotted leopard-skin robes.",
           "chainPreviousPanel": false,
           "narrationBox": "خرد چون دستی مهربان، آدمیان را از هراسِ شب بیرون کشید و به سوی دامنهٔ آفتابیِ البرز فراخواند.",
           "speechBubbles": [
             {
               "speaker": "Child",
-              "text": "راستی ای مردِ مهربان، آیا آن بالای کوه جایی هست که خانواده‌های ما در زمستان از سرما، توفان و تاریکیِ شب در امان بمانند؟",
+              "text": "راستی ای مردِ مهربان، آیا جایی هست که خانواده‌های ما در زمستان از سرما، توفان و تاریکیِ شب در امان بمانند؟",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -522,7 +522,7 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "آری پسرِ شجاعم! آن بالا روی دامنهٔ آفتابی و سرسبزِ البرز، با سنگ و چوبِ سرو خانه‌هایی گرم می‌سازیم که برای همهٔ ما جا و آرامش داشته باشد.",
+              "text": "آری پسرِ شجاعم! آن بالا روی دامنهٔ آفتابی و سرسبزِ البرز، با سنگ و چوبِ سرو خانه‌هایی گرم می‌سازیم که برای همهٔ ما آرامش داشته باشد.",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -538,7 +538,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Families rising with hope [Page 7/62, Panel 3]",
-          "imagePrompt": "Joyful early-spring departure scene: along the center-midground rocky path beneath clearing azure skies, parents in stitched wool-and-hide tunics pack woven reed bundles side by side looking right toward elder King Keyumars standing on the upper-right sunlit trail in his spotted leopard-skin robes and gold-and-leaf crown facing left to beckon them upward.",
+          "imagePrompt": "Joyful early-spring departure scene: along the center-midground rocky path beneath clearing azure skies, early families in crude draped animal hides tie simple skin-and-bark bundles side by side looking right toward elder King Keyumars standing on the upper-right sunlit trail in his spotted leopard-skin robes and gold-and-leaf crown facing left to beckon them upward.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -552,7 +552,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Climbing the Alborz path together [Page 7/62, Panel 4]",
-          "imagePrompt": "Inspiring early-spring upward march: King Keyumars leads at the top left foreground in royal leopard-skin robes and gold crown, looking back three-quarter right over his shoulder with his gnarled staff raised warmly, while a winding caravan of smiling families in earthy homespun cloaks climbs diagonally upward from lower right behind him.",
+          "imagePrompt": "Inspiring early-spring upward march: King Keyumars leads at the top left foreground in royal leopard-skin robes and gold crown, looking back three-quarter right over his shoulder with his gnarled wooden staff raised warmly, while a winding caravan of smiling families dressed in crude draped hides and shaggy pelts climbs diagonally upward from lower right behind him.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -577,7 +577,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Reaching the grand sunlit Alborz plateau [Page 8/62, Panel 1]",
-          "imagePrompt": "Sweeping early-spring arrival vista: arranged across the sunny foreground ledge on the right, several villagers in simple wool tunics stand beside towering King Keyumars (center-left in leopard-skin robes and gold-and-leaf crown), all viewed in three-quarter rear profile facing across the broad sunlit emerald Alborz plateau and winding turquoise rivers toward snow-rimmed peaks.",
+          "imagePrompt": "Sweeping early-spring arrival vista: arranged across the sunny foreground ledge on the right, several early villagers dressed in rough-draped shaggy pelts and rawhide wraps stand beside towering King Keyumars (center-left in leopard-skin robes and gold-and-leaf crown), all viewed in three-quarter rear profile facing across the broad untamed sunlit emerald Alborz plateau and winding turquoise rivers toward snow-rimmed peaks.",
           "chainPreviousPanel": false,
           "narrationBox": "و چنین است که سخن‌گویِ دهقان، دفترِ کهنِ ایران را می‌گشاید و داستانِ نخستین شهریارِ جهان را آغاز می‌کند…",
           "speechBubbles": [
@@ -599,13 +599,13 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars raising arms in welcome [Page 8/62, Panel 2]",
-          "imagePrompt": "Joyful late-spring morning gathering: King Keyumars stands centered on a flat limestone slab in layered royal spotted leopard-skin robes and hammered gold-and-leaf crown, facing front-three-quarter right toward the cheering villagers arranged in a curved foreground semicircle on both sides in earthy woven tunics, opening both arms wide beneath bright clouds where golden mountain eagles soar from left to right.",
+          "imagePrompt": "Joyful late-spring morning gathering: King Keyumars stands centered on a natural flat limestone boulder in layered royal spotted leopard-skin robes and hammered gold-and-leaf crown, facing front-three-quarter right toward cheering early folk arranged in a curved foreground semicircle on both sides dressed in rough-draped animal skins and sinew-tied pelts, opening both arms wide beneath bright clouds where golden eagles soar from left to right.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "اینجا سپیده‌دمِ روزگارِ تازهٔ ماست! از امروز پیمان می‌بندیم که این کوهسارِ بلند، سرزمینِ داد، مهربانی، دوستی و خردِ روشن باشد!",
+              "text": "اینجا جایی برای شروع تازهٔ ماست! از امروز پیمان می‌بندیم که این کوهسارِ بلند، سرزمینِ داد، مهربانی، دوستی و خردِ روشن باشد!",
               "type": "shout",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -644,7 +644,7 @@
           "aspectRatio": "4:3",
           "charactersToTag": [],
           "continuityNote": "Crowd cheering with cedar boughs [Page 9/62, Panel 2]",
-          "imagePrompt": "Jubilant mid-spring festival shot: a lively crowd of mountain elders, youths, and mothers in colorful saffron and indigo homespun tunics stands packed across the left-to-right midground, turned three-quarter left toward the royal dais while lifting fragrant green cedar boughs and crimson wild mountain tulips skyward.",
+          "imagePrompt": "Jubilant mid-spring festival shot: a lively crowd of early mountain elders, youths, and mothers clad in draped wild-deer hides, braided grass belts, and simple undyed fur mantles stands packed across the left-to-right midground, turned three-quarter left toward the natural stone dais while lifting fragrant green cedar boughs and crimson wild mountain tulips skyward.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -723,7 +723,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars teaching harvest of fruits [Page 10/62, Panel 3]",
-          "imagePrompt": "Gentle educational late-spring scene: King Keyumars stands center-left beneath a leafy wild fig tree facing three-quarter right, dressed in his royal spotted leopard-skin robes and hammered gold-and-leaf crown, demonstrating how to gently pluck ripe figs to three attentive youths in linen tunics gathered on the right side.",
+          "imagePrompt": "Gentle educational late-spring scene: King Keyumars stands center-left beneath a leafy wild fig tree facing three-quarter right, dressed in his royal spotted leopard-skin robes and hammered gold-and-leaf crown, demonstrating how to gently pluck ripe figs to three attentive youths dressed in crude sinew-tied deerskin wraps gathered on the right side.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -756,7 +756,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Stacking flat stones for hillside homes [Page 11/62, Panel 1]",
-          "imagePrompt": "Lively sunlit late-spring construction scene: four cheerful mountain builders in sturdy leather aprons and rolled linen sleeves stand across the midground facing inward lifting smooth cedar roof beams onto fitted gray granite walls, while King Keyumars oversees from the left foreground in spotted leopard-skin robes and gold crown facing right.",
+          "imagePrompt": "Lively sunlit late-spring primitive construction scene: four cheerful mountain builders wearing newly stitched rawhide leather tunics and hide aprons stand across the center midground facing inward lifting rough unhewn cedar roof logs onto early stacked fieldstone shelter walls, while King Keyumars oversees from the left foreground in spotted leopard-skin robes and gold crown facing right.",
           "chainPreviousPanel": false,
           "narrationBox": "کیومرث از سنگ و سرو، نخستین خانه‌های گرم را در دامنهٔ کوه ساخت و دوختنِ جامهٔ پلنگینه را به مردم آموخت.",
           "speechBubbles": [
@@ -798,7 +798,7 @@
           "aspectRatio": "3:4",
           "charactersToTag": [],
           "continuityNote": "Children trying on warm cloaks [Page 11/62, Panel 3]",
-          "imagePrompt": "Delightful late-spring terrace scene: three laughing mountain children in cozy fur-trimmed wool tunics spin joyfully in a loose center-foreground circle on warm flagstones, glancing excitedly toward their proud mothers smiling from stone archways in the left background.",
+          "imagePrompt": "Delightful late-spring village clearing scene: three laughing mountain children wearing cozy newly stitched spotted-pelt and sheepskin tunics spin joyfully in a loose center-foreground circle on sunlit flat earth stones, glancing excitedly toward their proud mothers smiling from simple low stacked-stone and cedar-beam hut doorways in the left background.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -812,7 +812,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Sunset glow over first mountain village [Page 11/62, Panel 4]",
-          "imagePrompt": "Serene golden late-spring dusk view: the newly built stone-and-cedar Alborz village sits nestled neatly along center-midground terraces beneath tall snow peaks, tiny warm hearth lanterns glowing from windows as King Keyumars walks peacefully in the lower-left foreground wearing his royal leopard-skin robes and gold-and-leaf crown facing right along the village path.",
+          "imagePrompt": "Serene pale-gold late-spring twilight view (cold primordial twilight before fire): the newly built primitive stacked-fieldstone and unhewn cedar-log mountain huts sit nestled along center-midground slopes beneath tall snow peaks under cool silvery early stars, while King Keyumars walks peacefully in the lower-left foreground wearing his royal leopard-skin robes and gold-and-leaf crown facing right along the stony dirt path.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -837,7 +837,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars radiant with golden Farr [Page 12/62, Panel 1]",
-          "imagePrompt": "Majestic high-summer morning court scene: King Keyumars sits centered atop his open-air carved stone throne facing forward with calm regal posture in royal spotted leopard-skin robes and gold-and-leaf crown, holding his staff across his lap as a luminous golden halo of Farr shimmers behind his head and seated villagers listen from left and right stone steps.",
+          "imagePrompt": "Majestic high-summer morning court scene: King Keyumars sits centered atop an open-air natural flat granite boulder seat facing forward with calm regal posture in royal spotted leopard-skin robes and gold-and-leaf crown, holding his staff across his lap as a luminous golden halo of Farr shimmers behind his head and seated villagers in stitched deerskin pelts listen from left and right grassy stone steps.",
           "chainPreviousPanel": false,
           "narrationBox": "سی سالِ پرشکوه، کیومرث چون خورشید بر فرازِ البرز درخشید و هالهٔ فرّ ایزدی بر شانه‌هایش می‌تابید.",
           "speechBubbles": [
@@ -858,8 +858,8 @@
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Community feast under woven banners [Page 12/62, Panel 2]",
-          "imagePrompt": "Abundant early-summer community feast: colorful woven rugs cover sun-warmed Alborz stone steps across the center midground where smiling families in light linen tunics share carved wooden bowls of honeycombs and figs, while King Keyumars in layered spotted leopard-skin robes and hammered gold-and-leaf crown walks fondly on the far left facing three-quarter right toward the laughing guests.",
+          "continuityNote": "Community feast under cedar-and-pelt banners [Page 12/62, Panel 2]",
+          "imagePrompt": "Abundant early-summer community feast: soft tanned deerskin mats cover sun-warmed Alborz stone steps across the center midground where smiling families in light stitched deerskin vests and spotted-pelt wraps share hollowed cedar-wood bowls of honeycombs and figs, while King Keyumars in layered spotted leopard-skin robes and gold-and-leaf crown walks fondly on the far left facing three-quarter right toward the laughing guests.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -892,7 +892,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Lion and leopard stepping calmly out of forest [Page 13/62, Panel 1]",
-          "imagePrompt": "Dramatic high-summer afternoon scene: on the left foreground, startled villagers in colorful summer tunics step backward beside serene King Keyumars (center-left in spotted leopard-skin robes and gold crown, facing right with calming open palm), while a golden-maned Persian lion and a spotted leopard stride gently out of sun-dappled cedar woods on the upper right facing center-left.",
+          "imagePrompt": "Dramatic high-summer afternoon scene: on the left foreground, startled villagers wearing light stitched deerskin and spotted-pelt tunics step backward beside serene King Keyumars (center-left in spotted leopard-skin robes and gold crown, facing right with calming open palm), while a golden-maned Persian lion and a spotted leopard stride gently out of sun-dappled cedar woods on the upper right facing center-left.",
           "chainPreviousPanel": false,
           "narrationBox": "روزگارِ کیومرث شگفتیِ دیگری هم داشت: شیران، پلنگان و آهوانِ وحشی از مهرِ او رام شدند و به پیشگاهش آمدند!",
           "speechBubbles": [
@@ -934,7 +934,7 @@
           "aspectRatio": "4:3",
           "charactersToTag": [],
           "continuityNote": "Lion purring beside deer and children [Page 13/62, Panel 3]",
-          "imagePrompt": "Peaceful mid-summer harmony scene: the great golden lion rests calmly stretched across the sunlit left foreground stones facing right, as two mountain deer step curiously from the cedar shadows on the right and smiling children in summer tunics lean gently closer from center midground.",
+          "imagePrompt": "Peaceful mid-summer harmony scene: the great golden lion rests calmly stretched across the sunlit left foreground stones facing right, as two mountain deer step curiously from the cedar shadows on the right and smiling children wearing light stitched fawn-skin pelts lean gently closer from center midground.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -958,8 +958,8 @@
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Grand council of humans and beasts [Page 14/62, Panel 1]",
-          "imagePrompt": "Sweeping high-summer royal court panorama: King Keyumars stands elevated in the center-left background on his granite terrace wearing leopard-skin robes and his gold-and-leaf crown facing forward, while rows of seated humans in summer tunics on the left and calm lions, wolves, spotted deer, and perched eagles on the right surround the open stone plaza in golden harmony.",
+          "continuityNote": "Outdoor gathering at Keyumars's rustic mountain clearing [Page 14/62, Panel 1]",
+          "imagePrompt": "Sweeping high-summer rustic mountain clearing panorama: King Keyumars stands elevated in the center-left background on a rough-stone natural granite ledge overlooking Alborz wearing leopard-skin robes and his gold-and-leaf crown facing forward, while rows of seated humans in stitched deerskin summer pelts on the left and calm lions, wolves, spotted deer, and perched eagles on the right surround the grassy clearing in golden harmony.",
           "chainPreviousPanel": false,
           "narrationBox": "در پیشگاهِ کیومرث، جانورانِ درنده و آهوانِ رمنده در کنارِ آدمیان می‌نشستند و پیمانِ صلح می‌بستند.",
           "speechBubbles": [],
@@ -971,7 +971,7 @@
           "aspectRatio": "1:1",
           "charactersToTag": [],
           "continuityNote": "Fawn nuzzling child's hand [Page 14/62, Panel 2]",
-          "imagePrompt": "Tender square close-up in warm mid-summer shade: on the left foreground, a smiling little girl in an embroidered summer linen dress extends sweet red berries from cupped hands facing right toward a gentle spotted fawn standing on the right midground looking eagerly into her eyes.",
+          "imagePrompt": "Tender square close-up in warm mid-summer shade: on the left foreground, a smiling little girl wearing a soft stitched fawn-skin tunic trimmed with wildflower garlands extends sweet red berries from cupped hands facing right toward a gentle spotted fawn standing on the right midground looking eagerly into her eyes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1018,7 +1018,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Mountain craftspeople weaving and carving [Page 15/62, Panel 1]",
-          "imagePrompt": "Bustling warm late-summer workshop terrace: artisans in light leather aprons work side by side at carved cedar benches across the foreground and midground—one on the left turning a smooth wooden bowl facing right, two in the center weaving yellow reed baskets—while King Keyumars strolls calmly along the far-right colonnade in layered leopard-skin robes and gold crown watching left with a proud nod.",
+          "imagePrompt": "Bustling warm late-summer craft yard: artisans in stitched leather aprons work side by side on rough-hewn split-cedar log benches across the foreground and midground—one on the left hollowing a smooth wooden bowl with a sharp flint tool facing right, two in the center weaving yellow reed baskets by hand—while King Keyumars strolls calmly along the rustic timber-and-stone lodge porch on the far right in layered leopard-skin robes and gold crown watching left with a proud nod.",
           "chainPreviousPanel": false,
           "narrationBox": "هر فصل هنری تازه در کوهسار می‌شکفت؛ از بافتنِ سبدهای نی تا شناختنِ گیاهانِ شفابخش و رازِ ستارگان.",
           "speechBubbles": [
@@ -1073,7 +1073,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars welcoming travelers at mountain pass [Page 16/62, Panel 1]",
-          "imagePrompt": "Warm welcoming late-summer entrance shot: King Keyumars stands centered beneath a tall cedar-framed mountain archway wearing his layered spotted leopard-skin robes and hammered gold-and-leaf crown, facing three-quarter right toward arriving dusty traveler families climbing up the foreground trail from bottom right.",
+          "imagePrompt": "Warm welcoming late-summer entrance shot: King Keyumars stands centered beneath a simple stacked-stone and lashed cedar-log village gateway wearing his layered spotted leopard-skin robes and hammered gold-and-leaf crown, facing three-quarter right toward arriving dusty traveler families dressed in worn raw hides climbing up the foreground trail from bottom right.",
           "chainPreviousPanel": false,
           "narrationBox": "آوازهٔ آرامشِ البرز از دره‌ای به درهٔ دیگر پیچید و کاروان‌های تازه از سرزمین‌های دور به پناهِ کیومرث شتافتند.",
           "speechBubbles": [],
@@ -1087,7 +1087,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Offering fresh spring water to traveler [Page 16/62, Panel 2]",
-          "imagePrompt": "Hospitable late-summer moment: in the right midground beside a cool mossy spring, King Keyumars (in spotted leopard-skin cloak and gold-and-leaf crown) faces left holding out a carved wooden cup of crystal mountain water with both hands to a weary bearded traveler in a dusty travel cloak standing on the left facing right in grateful bow.",
+          "imagePrompt": "Hospitable late-summer moment: in the right midground beside a cool mossy spring, King Keyumars (in spotted leopard-skin cloak and gold-and-leaf crown) faces left holding out a roughly hollowed cedar cup of crystal mountain water with both hands to a weary bearded traveler wrapped in a shaggy dusty wild-hide travel wrap standing on the left facing right in grateful bow.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1109,7 +1109,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars welcoming everyone [Page 16/62, Panel 3]",
-          "imagePrompt": "Cheerful late-summer twilight scene: King Keyumars stands at center-left foreground in his gold-and-leaf crown and royal leopard-skin robes facing three-quarter right with a warm smile, while welcoming villagers on the right lead the newly arrived travelers carrying woven packs toward cozy stone cottages in the background.",
+          "imagePrompt": "Cheerful late-summer twilight scene: King Keyumars stands at center-left foreground in his gold-and-leaf crown and royal leopard-skin robes facing three-quarter right with a warm smile, while welcoming villagers on the right lead newly arrived travelers carrying sinew-tied hide packs toward humble stacked fieldstone-and-cedar mountain huts in the background.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1142,7 +1142,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Heroic introduction of Prince Siamak [Page 17/62, Panel 1]",
-          "imagePrompt": "Dynamic early-autumn athletic reveal: Prince Siamak leaps mid-air diagonally from upper-left to center-right foreground across sunlit mossy Alborz boulders edged with amber autumn ferns, body angled three-quarter right with long dark wavy hair and beard streaming, clad in unarmored fitted warrior spotted leopard-skin pelts and leather forearm/shin wraps, gripping his bronze-tipped wooden spear cleanly.",
+          "imagePrompt": "Dynamic early-autumn athletic reveal: Prince Siamak leaps mid-air diagonally from upper-left to center-right foreground across sunlit mossy Alborz boulders edged with amber autumn ferns, body angled three-quarter right with long dark wavy hair and beard streaming, clad in unarmored fitted warrior spotted leopard-skin pelts and rawhide forearm/shin wraps, gripping his flint-tipped sharpened hardwood spear cleanly.",
           "chainPreviousPanel": false,
           "narrationBox": "در دامانِ کیومرث، پسری خوش‌چهره، تیزچنگ و پاک‌دل می‌بالید که همه او را امیدِ فردای البرز می‌دانستند: «سیامک»!",
           "speechBubbles": [],
@@ -1211,7 +1211,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak demonstrating spear agility to youths [Page 18/62, Panel 1]",
-          "imagePrompt": "Energetic crisp early-autumn training scene: in the center clearing framed by golden-leafed mountain birches, Prince Siamak (fitted leopard-skin warrior pelts, leather wraps, long dark hair) stands in a low athletic stance angled three-quarter right, spinning his bronze-tipped wooden spear in crisp golden arcs while three admiring mountain youths in leather vests watch intently from the left edge.",
+          "imagePrompt": "Energetic crisp early-autumn training scene: in the center clearing framed by golden-leafed mountain birches, Prince Siamak (fitted leopard-skin warrior pelts, rawhide wraps, long dark hair) stands in a low athletic stance angled three-quarter right, spinning his flint-tipped sharpened hardwood spear in crisp golden arcs while three admiring mountain youths in stitched leather vests watch intently from the left edge.",
           "chainPreviousPanel": false,
           "narrationBox": "دلِ کیومرث به دیدارِ سیامک زنده بود؛ هر بامداد پدر و پسر از رازِ پهلوانی و نگهبانی از مردمان گفتگو می‌کردند.",
           "speechBubbles": [],
@@ -1305,7 +1305,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Golden sunset silhouette of father and son [Page 19/62, Panel 1]",
-          "imagePrompt": "Poetic crisp mid-autumn golden-hour panorama: on the left cliffside midground, elder King Keyumars (royal leopard-skin robes and gold-and-leaf crown) and young Prince Siamak (fitted leopard pelts and leather wraps) sit side by side facing three-quarter right over glowing amber valley clouds, watching toddler grandson Hushang in a small woven wool tunic chasing golden falling autumn leaves on the right sunlit terrace.",
+          "imagePrompt": "Poetic crisp mid-autumn golden-hour panorama: on the left cliffside midground, elder King Keyumars (royal leopard-skin robes and gold-and-leaf crown) and young Prince Siamak (fitted leopard pelts and rawhide wraps) sit side by side facing three-quarter right over glowing amber valley clouds, watching toddler grandson Hushang in a soft stitched spotted-fawn pelt tunic chasing golden falling autumn leaves on the right sunlit plateau.",
           "chainPreviousPanel": false,
           "narrationBox": "مهرِ کیومرث به سیامک آن‌چنان ژرف بود که حتی اندیشهٔ یک دم جدایی، لرزه‌ای پنهان بر دلِ پدر می‌انداخت.",
           "speechBubbles": [
@@ -1508,7 +1508,7 @@
             "Ahriman"
           ],
           "continuityNote": "Ahriman summoning his giant son [Page 22/62, Panel 3]",
-          "imagePrompt": "Commanding wide cavern staging inside the dark subterranean volcanic Shadow Chasm: towering Ahriman clad in cracked obsidian plates and swirling dark-smoke mantle stands on the right foreground obsidian ledge facing three-quarter left, pointing his sharp obsidian-plated arm straight toward a colossal basalt archway on the left background where glowing ember dust trembles.",
+          "imagePrompt": "Commanding wide cavern staging inside the dark subterranean volcanic Shadow Chasm: towering Ahriman clad in cracked obsidian plates and swirling dark-smoke mantle stands on the right foreground obsidian ledge facing three-quarter left, pointing his sharp obsidian-plated arm straight toward a jagged dark-basalt cavern mouth on the left background where glowing ember dust trembles.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1541,7 +1541,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon stepping out of obsidian gate [Page 23/62, Panel 1]",
-          "imagePrompt": "Colossal dramatic entrance inside the glowing ash-filled subterranean volcanic chasm: the towering charcoal-black Black Demon (Div) strides diagonally forward from center-left archway facing straight toward the viewer, massive muscular shoulders gleaming beside spiked obsidian armlets and heavy tattered volcanic-stone waist wraps, curved obsidian ram horns shining as floor tiles crack beneath his feet.",
+          "imagePrompt": "Colossal dramatic entrance inside the glowing ash-filled subterranean volcanic chasm: the towering charcoal-black Black Demon (Div) strides diagonally forward from a jagged basalt canyon portal in center-left midground facing straight toward the viewer, massive muscular shoulders gleaming beside spiked obsidian armlets and heavy tattered volcanic-stone waist wraps, curved obsidian ram horns shining as floor tiles crack beneath his feet.",
           "chainPreviousPanel": false,
           "narrationBox": "فرزندِ اهریمن، «دیوِ سیاه»، غولی گرگ‌صفت و کوه‌پیکر بود که با سپاهی انبوه از دلِ دود بیرون آمد!",
           "speechBubbles": [],
@@ -1633,7 +1633,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon lifting colossal basalt club [Page 24/62, Panel 2]",
-          "imagePrompt": "Mighty heroic-villain pose beneath cold overcast late-autumn storm clouds: the Black Demon clad in spiked dark-obsidian bracers and jagged volcanic waist wraps stands center-right foreground on a bleak obsidian crag facing three-quarter left, hoisting a massive carved basalt war-club high above his horned head with both clawed hands against crimson-violet lightning.",
+          "imagePrompt": "Mighty heroic-villain pose beneath cold overcast late-autumn storm clouds: the Black Demon clad in spiked dark-obsidian bracers and jagged volcanic waist wraps stands center-right foreground on a bleak obsidian crag facing three-quarter left, hoisting a massive rough-hewn black basalt war-club high above his horned head with both clawed hands against crimson-violet lightning.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1692,7 +1692,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon reaching Alborz rocky pass [Page 25/62, Panel 3]",
-          "imagePrompt": "Foreboding wide canyon shot in cold early-winter mist: the giant Black Demon in charcoal skin, spiked obsidian armlets, and heavy dark waist wraps halts in center-left midground at the frozen mouth of the steep Alborz pass, facing up-right with a sneering profile toward the peaceful snow-topped royal sunlit terraces high above.",
+          "imagePrompt": "Foreboding wide canyon shot in cold early-winter mist: the giant Black Demon in charcoal skin, spiked obsidian armlets, and heavy dark waist wraps halts in center-left midground at the frozen mouth of the steep Alborz pass, facing up-right with a sneering profile toward Keyumars's humble snow-topped stacked-stone highland lodges and cedar huts glistening quietly high above.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1724,8 +1724,8 @@
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Peaceful twilight at Keyumars's stone court [Page 26/62, Panel 1]",
-          "imagePrompt": "Tranquil early-winter night vertical shot: elder King Keyumars rests peacefully wrapped in warm layered spotted leopard-skin robes and thick woven blankets inside his lantern-lit cedar shelter on the right midground, angled sideways in calm left profile as crisp early-winter frost sparkles across dark pine boughs outside the left window.",
+          "continuityNote": "Peaceful moonlight inside Keyumars's timber mountain hut [Page 26/62, Panel 1]",
+          "imagePrompt": "Tranquil early-winter night vertical shot (pre-fire moonlight): elder King Keyumars rests peacefully wrapped in warm layered spotted leopard-skin robes and thick stitched sheepskin pelts inside his rough-hewn cedar-and-stone mountain hut on the right midground, angled sideways in calm left profile beneath pale cool winter moonlight slanting through the frost-rimmed left timber opening.",
           "chainPreviousPanel": false,
           "narrationBox": "در بلندایِ کوهسار، کیومرث هنوز از نزدیک‌شدنِ دشمنِ پنهان بی‌خبر بود… اما دلِ سیامک ناآرامیِ طبیعت را حس کرد!",
           "speechBubbles": [],
@@ -1739,7 +1739,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak noticing restless lions and deer [Page 26/62, Panel 2]",
-          "imagePrompt": "Suspenseful frosty early-winter moonlit terrace scene: Prince Siamak steps into the left foreground clad in fitted warrior leopard-skin pelts, warm fur-lined shoulder wrap, and leather arm guards, facing three-quarter right as he watches his loyal golden lion and spotted leopard pace restlessly along the frosted stone parapet on the right peering north.",
+          "imagePrompt": "Suspenseful frosty early-winter moonlit clearing scene: Prince Siamak steps into the left foreground clad in fitted warrior leopard-skin pelts, warm fur-lined shoulder wrap, and rawhide arm guards, facing three-quarter right as he watches his loyal golden lion and spotted leopard pace restlessly along a frosted natural boulder ledge on the right peering north.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1794,7 +1794,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Soroush descending before Prince Siamak [Page 27/62, Panel 1]",
-          "imagePrompt": "Awe-inspiring frosty early-winter night encounter: descending onto the center-right moonlit granite terrace draped in luminous silver-and-sapphire flowing celestial robes with wide radiant white-gold wings, winged Angel Soroush faces left with serene majesty toward surprised Prince Siamak standing in the lower-left foreground in fitted spotted leopard-skin pelts and leather wraps, turned upward facing three-quarter right.",
+          "imagePrompt": "Awe-inspiring frosty early-winter night encounter: descending onto the center-right moonlit flat granite clearing draped in a luminous silvery-white celestial mantle accented with pale spotted-pelt trim and wide radiant wings, winged Angel Soroush faces left with serene majesty toward surprised Prince Siamak standing in the lower-left foreground in fitted spotted leopard-skin pelts and rawhide wraps, turned upward facing three-quarter right.",
           "chainPreviousPanel": false,
           "narrationBox": "ناگهان فرشتهٔ خجسته «سروش» در جامه‌ای سپید و پلنگینه، چون پریِ روشنایی در برابرِ سیامک فرود آمد!",
           "speechBubbles": [],
@@ -1822,7 +1822,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Soroush greeting Siamak urgently [Page 27/62, Panel 3]",
-          "imagePrompt": "Urgent early-winter nocturnal dialogue: floating lightly on the right midground with luminous golden-white wings folded and flowing silver-sapphire robes glowing, Angel Soroush points urgently back-left toward the dark northern mountain pass, while Prince Siamak stands firmly on the left foreground in warrior leopard pelts leaning forward facing right with spear in hand.",
+          "imagePrompt": "Urgent early-winter nocturnal dialogue: floating lightly on the right midground with luminous golden-white wings folded and shimmering silvery-white spotted-pelt celestial mantle glowing, Angel Soroush points urgently back-left toward the dark northern mountain pass, while Prince Siamak stands firmly on the left foreground in warrior leopard pelts leaning forward facing right gripping his hardwood spear.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1863,7 +1863,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Celestial light vision of Black Demon army [Page 28/62, Panel 1]",
-          "imagePrompt": "Mystic early-winter night vision scene: on the frosted Alborz cliff, luminous Angel Soroush (right midground in glowing silver-sapphire robes, facing left) and Prince Siamak (left foreground in fitted warrior leopard pelts, facing right) flank a floating ribbon of golden starlight in center midground revealing the Black Demon in spiked obsidian armlets marching his shadow legion up the icy canyon.",
+          "imagePrompt": "Mystic early-winter night vision scene: on the frosted Alborz cliff, luminous Angel Soroush (right midground in glowing silvery-white spotted-pelt mantle, facing left) and Prince Siamak (left foreground in fitted warrior leopard pelts, facing right) flank a floating ribbon of golden starlight in center midground revealing the Black Demon in spiked obsidian armlets marching his shadow legion up the icy canyon.",
           "chainPreviousPanel": false,
           "narrationBox": "سروش تمامِ توطئهٔ اهریمن و تاختنِ دیوِ سیاه به سوی تختِ کیومرث را یک‌به‌یک برای شاهزاده فاش کرد.",
           "speechBubbles": [
@@ -1885,7 +1885,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak resolute vow as Soroush ascends [Page 28/62, Panel 2]",
-          "imagePrompt": "Resolute early-winter dawn oath: Prince Siamak stands steadfast in the lower-left foreground wearing fitted spotted leopard-skin warrior pelts, leather wraps, and holding his bronze-tipped wooden spear angled forward, facing three-quarter right with a clenched fist while radiant winged Soroush ascends diagonally into the upper-right starry sky in swirls of golden motes.",
+          "imagePrompt": "Resolute early-winter dawn oath: Prince Siamak stands steadfast in the lower-left foreground wearing fitted spotted leopard-skin warrior pelts, rawhide wraps, and holding his flint-tipped sharpened hardwood spear angled forward, facing three-quarter right with a clenched fist while radiant winged Soroush ascends diagonally into the upper-right starry sky in swirls of golden motes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1918,7 +1918,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak blowing curved ibex horn [Page 29/62, Panel 1]",
-          "imagePrompt": "Dramatic frigid early-winter dawn call: standing tall atop a snow-dusted granite crag in the center-left foreground, Prince Siamak in fitted spotted leopard-skin warrior pelts and fur shoulder mantle faces three-quarter right, raising a curved carved ibex horn to his lips as visible sonic shockwave rings shimmer outward across the misty valley.",
+          "imagePrompt": "Dramatic frigid early-winter dawn call: standing tall atop a snow-dusted granite crag in the center-left foreground, Prince Siamak in fitted spotted leopard-skin warrior pelts and fur shoulder mantle faces three-quarter right, raising a natural hollowed wild ibex horn to his lips as visible sonic shockwave rings shimmer outward across the misty valley.",
           "chainPreviousPanel": false,
           "narrationBox": "خونِ غیرت در رگ‌های شاهزادهٔ جوان به جوش آمد؛ بی‌درنگ شاخِ کوهی را دمید و یارانِ دلیرش را گرد آورد.",
           "speechBubbles": [],
@@ -1932,7 +1932,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Mountain defenders rushing to Siamak [Page 29/62, Panel 2]",
-          "imagePrompt": "Stirring frosty early-winter muster: emerging rapidly from stone village doorways across the left-to-right midground facing forward toward Prince Siamak standing in the lower-left foreground (in warrior leopard-skin pelt facing back-right), brave mountain warriors wearing warm sheepskin vests, thick wool cloaks, and leather boots hurry forward gripping hardwood spears.",
+          "imagePrompt": "Stirring frosty early-winter muster: emerging rapidly from low stacked-stone-and-log hut doorways across the left-to-right midground facing forward toward Prince Siamak standing in the lower-left foreground (in warrior leopard-skin pelt facing back-right), brave mountain warriors wearing warm sheepskin vests, heavy spotted-fur mantles, and rawhide boots hurry forward gripping sharpened hardwood spears.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1954,7 +1954,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak lacing leather wrist wraps [Page 29/62, Panel 3]",
-          "imagePrompt": "Focused preparation close medium shot in crisp winter dawn air: Prince Siamak stands center foreground facing three-quarter right against frosty gray rocks, tightly cinching thick braided leather forearm wraps over his spotted leopard-skin warrior sleeve while resting his bronze-tipped wooden spear against his left shoulder.",
+          "imagePrompt": "Focused preparation close medium shot in crisp winter dawn air: Prince Siamak stands center foreground facing three-quarter right against frosty gray rocks, tightly cinching thick braided rawhide leather forearm wraps over his spotted leopard-skin warrior sleeve while resting his flint-tipped hardwood spear against his left shoulder.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2001,7 +2001,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak standing firm in narrow rocky pass [Page 30/62, Panel 1]",
-          "imagePrompt": "Heroic vertical confrontation in biting snowy winter wind: Prince Siamak stands planted squarely in the lower-center foreground of the narrow snow-streaked canyon mouth, facing forward-left away from the viewer with wind tossing his dark wavy hair and fitted spotted leopard-skin warrior tunic, holding his bronze spear across his chest as dark winter storm fog rolls in ahead.",
+          "imagePrompt": "Heroic vertical confrontation in biting snowy winter wind: Prince Siamak stands planted squarely in the lower-center foreground of the narrow snow-streaked canyon mouth, facing forward-left away from the viewer with wind tossing his dark wavy hair and unarmored fitted spotted leopard-skin warrior tunic, holding his sharpened hardwood spear across his chest as dark winter storm fog rolls in ahead.",
           "chainPreviousPanel": false,
           "narrationBox": "در آن روزگارِ آغازین، هنوز نه زرهی از آهن ساخته شده بود و نه سپری؛ سیامک تنها با جامهٔ پلنگینه به پیشوازِ دیو رفت!",
           "speechBubbles": [],
@@ -2037,7 +2037,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak leveling spear fearlessly [Page 30/62, Panel 3]",
-          "imagePrompt": "Fearless close-up counter-stance in blowing winter snow: Prince Siamak in fitted spotted leopard-skin warrior pelt and leather forearm wraps fills the left foreground facing three-quarter right toward the unseen giant, aiming the gleaming bronze tip of his wooden spear cleanly across the center with unshaken radiant courage.",
+          "imagePrompt": "Fearless close-up counter-stance in blowing winter snow: Prince Siamak in fitted spotted leopard-skin warrior pelt and rawhide forearm wraps fills the left foreground facing three-quarter right toward the unseen giant, aiming the sharp stone-bound point of his hardwood spear cleanly across the center with unshaken radiant courage.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2071,7 +2071,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Siamak vaulting off rock ledge into duel [Page 31/62, Panel 1]",
-          "imagePrompt": "High-energy snowy winter diagonal action: Prince Siamak (fitted warrior leopard-skin pelts, leather wraps, dark wavy hair) springs diagonally upward from a snow-dusted left boulder facing up-right mid-air, thrusting his bronze-tipped spear straight at the towering Black Demon (spiked obsidian armlets, basalt club) facing left on the right ledge amid flying snow dust.",
+          "imagePrompt": "High-energy snowy winter diagonal action: Prince Siamak (fitted warrior leopard-skin pelts, rawhide wraps, dark wavy hair) springs diagonally upward from a snow-dusted left boulder facing up-right mid-air, thrusting his sharpened hardwood spear straight at the towering Black Demon (spiked obsidian armlets, basalt club) facing left on the right ledge amid flying snow dust.",
           "chainPreviousPanel": false,
           "narrationBox": "دو صف در تنگهٔ سنگی به هم رسیدند و سیامک بی‌هراس، چون پلنگِ البرز به سوی دیوِ سیاه جهید!",
           "speechBubbles": [],
@@ -2086,7 +2086,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Spear colliding with demon forearm [Page 31/62, Panel 2]",
-          "imagePrompt": "Explosive close clash in blowing early-winter snow: in tight horizontal balance across center midground, Prince Siamak (clad in fitted spotted leopard-skin pelts and leather forearm wraps) on the left facing right drives his gleaming bronze spearhead against the raised heavy spiked-obsidian gauntlet of the Black Demon (curved ram horns, dark waist wraps) on the right facing left, spraying bright golden sparks.",
+          "imagePrompt": "Explosive close clash in blowing early-winter snow: in tight horizontal balance across center midground, Prince Siamak (clad in fitted spotted leopard-skin pelts and rawhide forearm wraps) on the left facing right drives his hardwood spearhead violently against the raised spiked-obsidian gauntlet of the Black Demon (curved ram horns, dark waist wraps) on the right facing left, scattering frozen sparks of winter dust.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2260,7 +2260,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Scout bringing Siamak's broken spear to Keyumars [Page 34/62, Panel 1]",
-          "imagePrompt": "Heartbreaking freezing winter twilight courtyard scene: on the frost-covered stone terrace, a breathless young mountain defender wrapped in a thick wool winter cloak kneels in the left midground facing right holding the broken bronze-tipped wooden spear upward, while tall elder King Keyumars stands on the right foreground in layered leopard-skin robes and gold crown facing left with stunned sorrow.",
+          "imagePrompt": "Heartbreaking freezing winter twilight mountain yard scene: inside the frost-covered rough-stone lodge yard, a breathless young mountain defender wrapped in a thick stitched sheepskin winter pelt cloak kneels in the left midground facing right holding the snapped flint-tipped hardwood spear upward, while tall elder King Keyumars stands on the right foreground in layered leopard-skin robes and gold crown facing left with stunned sorrow.",
           "chainPreviousPanel": false,
           "narrationBox": "چون خبرِ جان‌باختنِ سیامک به گوشِ کیومرث رسید، گویی خورشیدِ البرز خاموش شد و جهان در چشمِ پدر سیاه گشت.",
           "speechBubbles": [
@@ -2295,8 +2295,8 @@
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars stepping down from stone throne [Page 34/62, Panel 3]",
-          "imagePrompt": "Solemn winter twilight abdication beat: viewed from center midground beneath falling snow, King Keyumars in heavy spotted leopard-skin cloak steps slowly left-to-right down from his carved stone throne facing three-quarter right, bowing softly to set his hammered gold-and-leaf crown down upon the cold frosted stone slab.",
+          "continuityNote": "Keyumars stepping down from natural boulder seat [Page 34/62, Panel 3]",
+          "imagePrompt": "Solemn winter twilight abdication beat: viewed from center midground beneath falling snow, King Keyumars in heavy spotted leopard-skin cloak steps slowly left-to-right down from his rugged natural granite boulder throne facing three-quarter right, bowing softly to set his hammered gold-and-leaf crown down upon the cold frosted stone slab.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2329,7 +2329,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Villagers in turquoise mourning robes [Page 35/62, Panel 1]",
-          "imagePrompt": "Grand solemn mid-winter panorama: hundreds of Alborz villagers and warriors dressed in heavy muted turquoise-blue wool winter cloaks stand silently in a wide semicircular crowd across the misty stone courtyard facing center-right, where tall King Keyumars in layered spotted leopard-skin robes and gold-and-leaf crown stands beside gentle lions and deer looking warmly left over his gathered realm.",
+          "imagePrompt": "Grand solemn mid-winter panorama: hundreds of Alborz villagers and warriors dressed in heavy muted turquoise-dyed felt and sheepskin-lined winter mantles stand silently in a wide semicircular crowd across the misty stone lodge yard facing center-right, where tall King Keyumars in layered spotted leopard-skin robes and gold-and-leaf crown stands beside gentle lions and deer looking warmly left over his gathered realm.",
           "chainPreviousPanel": false,
           "narrationBox": "مردمانِ البرز همه جامه‌های فیروزه‌ایِ سوگواری بر تن کردند و در سکوتی پرشکوه بر درگاهِ شهریار صف کشیدند.",
           "speechBubbles": [
@@ -2407,8 +2407,8 @@
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars holding Siamak's spear by hearth [Page 36/62, Panel 3]",
-          "imagePrompt": "Quiet deep-winter vigil inside the stone sanctuary: elder King Keyumars sits alone in calm left profile on a low cedar bench at center-right midground, draped in heavy spotted leopard-skin robes for winter warmth and cradling his fallen son's broken wooden spear gently across his knees while snowflakes swirl past the open archway behind left.",
+          "continuityNote": "Keyumars holding Siamak's broken spear inside cold timber hut [Page 36/62, Panel 3]",
+          "imagePrompt": "Quiet deep-winter vigil inside the rough timber-and-stone mountain hut: elder King Keyumars sits alone in calm left profile on a low split-cedar log bench at center-right midground, draped in heavy spotted leopard-skin robes for winter warmth and cradling his fallen son's broken hardwood spear gently across his knees while snowflakes swirl past the unhewn cedar-beam doorway behind left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2445,7 +2445,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Golden celestial light returning to Keyumars [Page 37/62, Panel 2]",
-          "imagePrompt": "Luminous early-spring visitation wide shot: standing on the left midground of his warming stone terrace in royal leopard-skin robes and gold crown, elder King Keyumars turned three-quarter right shields his eyes in awe as a brilliant warm golden pillar of celestial light descends onto the right terrace revealing winged Angel Soroush facing left.",
+          "imagePrompt": "Luminous early-spring visitation wide shot: standing on the left midground of his warming rough-stone lodge clearing in royal leopard-skin robes and gold crown, elder King Keyumars turned three-quarter right shields his eyes in awe as a brilliant warm golden pillar of celestial light descends onto the right clearing revealing winged Angel Soroush in a silvery-white spotted-pelt celestial mantle facing left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2470,7 +2470,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Soroush inspiring Keyumars to rise [Page 38/62, Panel 1]",
-          "imagePrompt": "Radiant early-spring cliffside dialogue: winged Angel Soroush in flowing luminous silver-and-sapphire celestial robes stands tall on the right midground surrounded by golden spring sunbeams facing left, pointing briskly upward with radiant authority toward elder King Keyumars standing attentively in the left foreground in layered leopard-skin robes.",
+          "imagePrompt": "Radiant early-spring cliffside dialogue: winged Angel Soroush in a flowing luminous silvery-white spotted-pelt celestial mantle stands tall on the right midground surrounded by golden spring sunbeams facing left, pointing briskly upward with radiant authority toward elder King Keyumars standing attentively in the left foreground in layered leopard-skin robes.",
           "chainPreviousPanel": false,
           "narrationBox": "سروشِ خجسته درود فرستاد و گفت: «دیگر بس است اندوه! هوش بازآور، سپاه بساز و زمین را از ستمِ دیو پاک کن!»",
           "speechBubbles": [
@@ -2539,7 +2539,7 @@
             "King Hushang"
           ],
           "continuityNote": "Heroic reveal of young Hushang on Alborz crag [Page 39/62, Panel 1]",
-          "imagePrompt": "Heroic vertical reveal in brisk mid-spring mountain wind: young Prince Hushang stands boldly centered atop a sunlit wildflower-dotted Alborz crag facing three-quarter right with fierce bright eyes, wearing his golden circlet crown over dark shoulder-length hair, spotted leopard-skin mantle over bronze-trimmed leather tunic, and gripping his gleaming bronze battle-axe across his chest.",
+          "imagePrompt": "Heroic vertical reveal in brisk mid-spring mountain wind: young Prince Hushang stands boldly centered atop a sunlit wildflower-dotted Alborz crag facing three-quarter right with fierce bright eyes, wearing his golden circlet crown over dark shoulder-length hair, spotted leopard-skin mantle over stitched thick rawhide leather tunic, and gripping a heavy rawhide-lashed crescent stone war-axe across his chest.",
           "chainPreviousPanel": false,
           "narrationBox": "یادگارِ سیامک، پسری تیزهوش، فرهیخته و دلیر بود که در آغوشِ کیومرث بالیده بود؛ نامش «هوشنگ» بود!",
           "speechBubbles": [],
@@ -2553,7 +2553,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang sharp intelligent eyes [Page 39/62, Panel 2]",
-          "imagePrompt": "Expressive mid-spring close-up portrait: young King Hushang's confident face above the collar of his spotted leopard-skin mantle and bronze-trimmed leather tunic fills the center-right foreground turned three-quarter left toward the rising dawn sun, golden circlet crown gleaming against dark hair stirred by spring wind.",
+          "imagePrompt": "Expressive mid-spring close-up portrait: young King Hushang's confident face above the collar of his spotted leopard-skin mantle and stitched rawhide leather tunic fills the center-right foreground turned three-quarter left toward the rising dawn sun, golden circlet crown gleaming against dark hair stirred by spring wind.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2576,7 +2576,7 @@
             "King Hushang"
           ],
           "continuityNote": "Keyumars greeting Hushang warmly [Page 39/62, Panel 3]",
-          "imagePrompt": "Heartwarming mid-spring stone court reunion: elder King Keyumars stands on the left midground in royal leopard-skin robes and gold-and-leaf crown facing right with a radiant proud smile, placing both hands fondly onto young Hushang's shoulders while Hushang stands facing left in his leopard-skin mantle and bronze-trimmed leather tunic.",
+          "imagePrompt": "Heartwarming mid-spring rustic lodge court reunion: elder King Keyumars stands on the left midground in royal leopard-skin robes and gold-and-leaf crown facing right with a radiant proud smile, placing both hands fondly onto young Hushang's shoulders while Hushang stands facing left in his leopard-skin mantle and stitched dark-rawhide leather tunic.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2617,7 +2617,7 @@
             "King Hushang"
           ],
           "continuityNote": "Studying mountain passes on carved stone map [Page 40/62, Panel 1]",
-          "imagePrompt": "Focused late-spring war council on the sunlit Alborz terrace: framed across a flat sandstone table in center midground, King Keyumars on the left (in leopard-skin robes and gold crown facing right) and young Hushang on the right (in leopard mantle, leather armor, and circlet crown facing left) lean inward together studying charcoal lines sketching the northern mountain gorges.",
+          "imagePrompt": "Focused late-spring war council outside the rustic stacked-stone mountain lodge: framed across a rough flat mountain slab boulder in center midground, King Keyumars on the left (in leopard-skin robes and gold crown facing right) and young Hushang on the right (in leopard mantle, rawhide warrior tunic, and circlet crown facing left) lean inward together studying charcoal lines sketching the northern mountain gorges.",
           "chainPreviousPanel": false,
           "narrationBox": "کیومرث تمامِ رازها و نقشهٔ نبردِ بزرگ را برای هوشنگِ جوان گشود تا با خرد و همدلی بر تاریکی چیره شوند.",
           "speechBubbles": [
@@ -2640,7 +2640,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Hushang pointing decisively to canyon pincer [Page 40/62, Panel 2]",
-          "imagePrompt": "Confident medium close-up in clear late-spring sunlight: sharp-eyed young King Hushang stands behind the sandstone map table on the left midground facing three-quarter right toward elder King Keyumars (standing on the right in spotted leopard-skin robes and gold-and-leaf crown looking left) and scout elders, jabbing his finger firmly onto the northern gorge pass.",
+          "imagePrompt": "Confident medium close-up in clear late-spring sunlight: sharp-eyed young King Hushang stands behind the rough flat mountain boulder table on the left midground facing three-quarter right toward elder King Keyumars (standing on the right in spotted leopard-skin robes and gold-and-leaf crown looking left) and scout elders, jabbing his finger firmly onto the northern gorge pass.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2674,7 +2674,7 @@
             "King Hushang"
           ],
           "continuityNote": "Keyumars naming Hushang commander before crowd [Page 41/62, Panel 1]",
-          "imagePrompt": "Grand sunny late-spring rally on the emerald Alborz plateau: standing center foreground on a broad stone overlook facing forward, King Keyumars (left, gold crown and leopard robes) grasps and lifts young Hushang's hand (right, leopard mantle, bronze-trimmed tunic, circlet crown) high aloft before hundreds of cheering mountain warriors in leather vests and calm lions arranged across the lower valley.",
+          "imagePrompt": "Grand sunny late-spring rally on the emerald Alborz plateau: standing center foreground on a broad natural stone overlook facing forward, King Keyumars (left, gold crown and leopard robes) grasps and lifts young Hushang's hand (right, leopard mantle, stitched rawhide tunic, circlet crown) high aloft before hundreds of cheering mountain warriors in heavy rawhide vests and calm lions arranged across the lower valley.",
           "chainPreviousPanel": false,
           "narrationBox": "کیومرث در برابرِ همهٔ مردمان دستِ هوشنگ را بالا برد و گفت: «من رفتنی‌ام و تو سالارِ نو و پیشروِ سپاهِ نوری!»",
           "speechBubbles": [
@@ -2695,8 +2695,8 @@
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang lifting bronze battle-axe into sunburst [Page 41/62, Panel 2]",
-          "imagePrompt": "Iconic square detail shot against bright late-spring clouds: angled three-quarter right across center foreground beside the edge of his spotted leopard-skin shoulder mantle and bronze-trimmed leather tunic sleeve, young Hushang raises his gleaming crescent-headed bronze battle-axe skyward, looking up at its sunburst-lit blade.",
+          "continuityNote": "Hushang lifting lashed stone battle-axe into sunburst [Page 41/62, Panel 2]",
+          "imagePrompt": "Iconic square detail shot against bright late-spring clouds: angled three-quarter right across center foreground beside the edge of his spotted leopard-skin shoulder mantle and stitched rawhide tunic sleeve, young Hushang raises his heavy rawhide-lashed flint crescent mountain war-axe skyward, looking up at its sunburst-lit polished stone edge.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2710,7 +2710,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang rallying the united alliance [Page 41/62, Panel 3]",
-          "imagePrompt": "Roaring late-spring cliffside address: standing fearless on the rocky overhang at upper-left foreground wearing his golden circlet, leopard-skin mantle, and leather tunic facing three-quarter right, Hushang points his bronze axe diagonally toward the horizon above a jubilant crowd of armed villagers and golden lions roaring eagerly in the lower-right foreground.",
+          "imagePrompt": "Roaring late-spring cliffside address: standing fearless on the rocky overhang at upper-left foreground wearing his golden circlet, leopard-skin mantle, and stitched rawhide tunic facing three-quarter right, Hushang points his lashed stone battle-axe diagonally toward the horizon above a jubilant crowd of hardwood-spear villagers and golden lions roaring eagerly in the lower-right foreground.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2743,7 +2743,7 @@
             "King Hushang"
           ],
           "continuityNote": "Grand alliance assembling across Alborz ridges [Page 42/62, Panel 1]",
-          "imagePrompt": "Breathtaking wide late-spring panoramic march across Alborz: Hushang (center foreground in leopard-skin mantle, bronze-trimmed tunic, circlet crown, bronze axe) marches forward facing left at the head of an inspiring alliance moving right-to-left along emerald ridges—warriors in leather vests behind him, roaring lions flanking left, and glowing azure Peris gliding above snowy peaks.",
+          "imagePrompt": "Breathtaking wide late-spring panoramic march across Alborz: Hushang (center foreground in leopard-skin mantle, stitched rawhide tunic, circlet crown, lashed flint war-axe) marches forward facing left at the head of an inspiring alliance moving right-to-left along emerald ridges—warriors in heavy hide vests behind him, roaring lions flanking left, and glowing azure Peris gliding above snowy peaks.",
           "chainPreviousPanel": false,
           "narrationBox": "شگفت‌انگیزترین سپاهِ تاریخ بر دامنه‌های البرز گرد آمد: آدمیان، پریانِ نورانی، شیران، ببرها، گرگ‌ها و عقاب‌ها!",
           "speechBubbles": [],
@@ -2767,7 +2767,7 @@
           "aspectRatio": "1:1",
           "charactersToTag": [],
           "continuityNote": "Luminous winged Peris soaring overhead [Page 42/62, Panel 3]",
-          "imagePrompt": "Radiant square sky vista in bright late-spring blue: three luminous winged Peris (benevolent light spirits) clad in billowing iridescent azure-and-gold silk robes glide gracefully left-to-right high above snow-topped granite ridges trailing sparkles of golden starlight.",
+          "imagePrompt": "Radiant square sky vista in bright late-spring blue: three luminous winged Peris (benevolent light spirits) draped in iridescent azure-and-gold gossamer mist mantles glide gracefully left-to-right high above snow-topped granite ridges trailing sparkles of golden starlight.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2803,7 +2803,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang leading vanguard downhill charge [Page 42/62, Panel 5]",
-          "imagePrompt": "Tall kinetic late-spring downhill charge: young King Hushang charges energetically toward the lower-left foreground facing three-quarter left in flowing leopard-skin mantle, bronze-trimmed leather tunic, golden circlet, and swinging bronze battle-axe, flanked stride-for-stride on the left by a sprinting golden lion and on the right by a fierce spotted leopard.",
+          "imagePrompt": "Tall kinetic late-spring downhill charge: young King Hushang charges energetically toward the lower-left foreground facing three-quarter left in flowing leopard-skin mantle, stitched rawhide leather tunic, golden circlet, and swinging lashed stone war-axe, flanked stride-for-stride on the left by a sprinting golden lion and on the right by a fierce spotted leopard.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2859,7 +2859,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Clash of golden alliance and dark ranks [Page 43/62, Panel 2]",
-          "imagePrompt": "Sweeping wide battle collision under dramatic late-spring clouds: across the center boulder valley, the brilliant golden-lit tide of Hushang's warriors (headed by King Hushang on the right in leopard-skin mantle and circlet crown facing left) alongside roaring lions and winged Peris crashes squarely into the Black Demon's retreating dark-armored shadow legion on the left, sparking bright golden dust.",
+          "imagePrompt": "Sweeping wide battle collision under dramatic late-spring clouds: across the center boulder valley, the brilliant golden-lit tide of Hushang's warriors (headed by King Hushang on the right in leopard-skin mantle and circlet crown facing left) alongside roaring lions and winged Peris crashes squarely into the Black Demon's retreating basalt-armored shadow legion on the left, sparking bright golden dust.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2873,7 +2873,7 @@
             "King Hushang"
           ],
           "continuityNote": "Peris and eagles scattering dark storm clouds [Page 43/62, Panel 3]",
-          "imagePrompt": "High-altitude late-spring sky triumph: sweeping diagonally downward from upper-right to lower-left across dark violet storm clouds, fierce golden eagles and luminous winged Peris in silver-blue silk shred the haze with shafts of clean sunlight, while below in the center canyon Hushang (leopard-skin mantle, bronze axe) charges forward facing left.",
+          "imagePrompt": "High-altitude late-spring sky triumph: sweeping diagonally downward from upper-right to lower-left across dark violet storm clouds, fierce golden eagles and luminous winged Peris draped in silver-blue celestial light mantles shred the haze with shafts of clean sunlight, while below in the center canyon Hushang (leopard-skin mantle, lashed stone war-axe) charges forward facing left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2911,7 +2911,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Hushang confronting Black Demon face to face [Page 44/62, Panel 2]",
-          "imagePrompt": "Heroic showdown standoff in crisp late-spring storm light: young King Hushang lands centered in the lower-left foreground on a flat granite stone facing up-right in athletic readiness, wearing his spotted leopard-skin mantle, bronze-trimmed leather tunic, circlet crown, and gripping his bronze axe, while the towering Black Demon in spiked dark-iron bracers looms tall on the upper right.",
+          "imagePrompt": "Heroic showdown standoff in crisp late-spring storm light: young King Hushang lands centered in the lower-left foreground on a flat granite stone facing up-right in athletic readiness, wearing his spotted leopard-skin mantle, stitched rawhide leather tunic, circlet crown, and gripping his lashed flint battle-axe, while the towering Black Demon in spiked dark-obsidian bracers looms tall on the upper right.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2934,7 +2934,7 @@
             "King Hushang"
           ],
           "continuityNote": "Black Demon swinging basalt club furiously [Page 44/62, Panel 3]",
-          "imagePrompt": "Explosive vertical duel action in stormy late-spring gusts: on the right midground, the huge Black Demon in spiked dark-obsidian armlets and heavy basalt waist wraps faces left roaring furiously as he swings his massive war-club horizontally across the rocks, while agile young Hushang (leopard-skin mantle, bronze-trimmed leather armor, golden circlet, bronze axe) vaults cleanly high above through upper-center mid-air facing down-right.",
+          "imagePrompt": "Explosive vertical duel action in stormy late-spring gusts: on the right midground, the huge Black Demon in spiked dark-obsidian armlets and heavy basalt waist wraps faces left roaring furiously as he swings his massive war-club horizontally across the rocks, while agile young Hushang (leopard-skin mantle, thick rawhide leather armor, golden circlet, lashed stone axe) vaults cleanly high above through upper-center mid-air facing down-right.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2957,7 +2957,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Hushang deflecting dark shockwave [Page 44/62, Panel 4]",
-          "imagePrompt": "Dazzling mid-air counter-maneuver under breaking late-spring sunbeams: Hushang spins gracefully across the upper-left midground facing three-quarter right in his fluttering leopard-skin mantle and bronze-trimmed tunic, slicing his gleaming bronze battle-axe across an arcing wave of the Black Demon's violet shadow energy surging up from the right demon below.",
+          "imagePrompt": "Dazzling mid-air counter-maneuver under breaking late-spring sunbeams: Hushang spins gracefully across the upper-left midground facing three-quarter right in his fluttering leopard-skin mantle and stitched rawhide tunic, smashing his lashed stone battle-axe across an arcing wave of the Black Demon's violet shadow energy surging up from the right demon below.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2983,7 +2983,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Hushang final golden strike dissolving shadow [Page 45/62, Panel 1]",
-          "imagePrompt": "Climactic mythic-adventure victory in clearing late-spring sunlight: leaping down from upper-left to center frame facing three-quarter right, King Hushang (leopard-skin mantle, circlet crown, leather tunic) drives a blazing golden-lit downward arc with his bronze battle-axe against the Black Demon on the right facing left, shattering the demon's obsidian chestplate and dissolving his shadowy form cleanly into harmless swirling mist and vanishing sparks.",
+          "imagePrompt": "Climactic mythic-adventure victory in clearing late-spring sunlight: leaping down from upper-left to center frame facing three-quarter right, King Hushang (leopard-skin mantle, circlet crown, stitched rawhide tunic) drives a blazing golden-lit downward arc with his lashed flint battle-axe against the Black Demon on the right facing left, shattering the demon's obsidian chestplate and dissolving his shadowy form cleanly into harmless swirling mist and vanishing sparks.",
           "chainPreviousPanel": false,
           "narrationBox": "هوشنگ چون شیر چنگ انداخت و جهان را بر دیوِ نستوه تنگ کرد؛ با ضربه‌ای درخشان، سایهٔ اهریمنی در هم شکست!",
           "speechBubbles": [
@@ -3020,7 +3020,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Grand celebration as sky clears [Page 45/62, Panel 3]",
-          "imagePrompt": "Jubilant wide late-spring valley celebration: every storm cloud vanished beneath clear blue skies, smiling warriors in leather tunics cheer with raised spears across the distant center valley while peaceful lions roar joyfully beside them, and in the center-right foreground elder King Keyumars (leopard robes, gold crown, facing left) tightly embraces victorious young Hushang (leopard mantle, bronze axe, facing right).",
+          "imagePrompt": "Jubilant wide late-spring valley celebration: every storm cloud vanished beneath clear blue skies, smiling warriors in stitched hide tunics cheer with raised hardwood spears across the distant center valley while peaceful lions roar joyfully beside them, and in the center-right foreground elder King Keyumars (leopard robes, gold crown, facing left) tightly embraces victorious young Hushang (leopard mantle, lashed stone war-axe, facing right).",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3061,7 +3061,7 @@
             "King Hushang"
           ],
           "continuityNote": "Keyumars placing crown on kneeling Hushang [Page 46/62, Panel 1]",
-          "imagePrompt": "Tender majestic early-summer golden sunset coronation on the Alborz terrace: standing on the right midground facing left in his royal spotted leopard-skin robes, elder King Keyumars gently lifts his hammered gold-and-green-leaf crown with both trembling hands to lower it onto the brow of kneeling young King Hushang (facing right in leopard mantle and bronze-trimmed leather tunic) at center left.",
+          "imagePrompt": "Tender majestic early-summer golden sunset coronation beside Keyumars's humble mountain lodge: standing on the right midground facing left in his royal spotted leopard-skin robes, elder King Keyumars gently lifts his hammered gold-and-green-leaf crown with both trembling hands to lower it onto the brow of kneeling young King Hushang (facing right in leopard mantle and stitched rawhide leather tunic) at center left.",
           "chainPreviousPanel": false,
           "narrationBox": "چون دادِ سیامک ستانده شد و آرامش به کوهسار بازگشت، روزگارِ کیومرثِ پیر با افتخار به پایان رسید.",
           "speechBubbles": [
@@ -3115,8 +3115,8 @@
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "King Hushang enthroned on sunlit Alborz court [Page 47/62, Panel 1]",
-          "imagePrompt": "Majestic vertical portrait in clear early-summer morning light: King Hushang sits proudly in center midground upon his newly carved limestone throne overlooking Mount Alborz facing forward with regal poise, dressed in his royal spotted leopard-skin mantle over bronze-trimmed leather tunic and hammered gold circlet crown while crimson-and-gold banners snap brightly in clear mountain air.",
+          "continuityNote": "King Hushang seated at rustic timber-and-stone Alborz lodge [Page 47/62, Panel 1]",
+          "imagePrompt": "Majestic vertical portrait in clear early-summer morning light (rustic timber-and-fieldstone lodge era): King Hushang sits proudly in center midground upon a broad natural stacked-granite seat inside Keyumars's humble timber-and-fieldstone highland lodge court facing forward with regal poise, dressed in his royal spotted leopard-skin mantle over stitched dark-rawhide leather tunic and hammered gold circlet crown while painted animal-hide banners stir brightly in clear mountain air.",
           "chainPreviousPanel": false,
           "narrationBox": "جهاندار هوشنگِ باهوش و دادگر به جای نیا تاج بر سر نهاد و چهل سالِ شگفت‌انگیزِ کشف و سازندگی آغاز شد!",
           "speechBubbles": [],
@@ -3130,7 +3130,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang speaking to builders and scouts [Page 47/62, Panel 2]",
-          "imagePrompt": "Engaged high-summer royal audience on the sunlit terrace: seated comfortably on the left midground throne steps facing right in leopard mantle and gold circlet, King Hushang gestures warmly toward a lively semicircle of curious mountain craftspeople, smith scouts, and eager young learners dressed in summer linen tunics gathered on the right.",
+          "imagePrompt": "Engaged high-summer royal audience in the rough-stone rough-stone lodge yard: seated comfortably on the left midground stacked-boulder steps facing right in leopard mantle and gold circlet, King Hushang gestures warmly toward a lively semicircle of curious mountain craftspeople, flint scouts, and eager young learners dressed in light stitched deerskin vests and rawhide aprons gathered on the right.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3153,7 +3153,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Young Prince Tahmuras admiring his father [Page 47/62, Panel 3]",
-          "imagePrompt": "Proud early-summer royal observer shot: young Prince Tahmuras stands quietly beside tall carved limestone terrace columns on the right foreground facing three-quarter left toward King Hushang standing in the sunlit left background in leopard-skin mantle and golden crown, Tahmuras dressed in a bright crimson-and-bronze embroidered summer princely cloak and bronze-trimmed tunic with neatly braided dark hair.",
+          "imagePrompt": "Proud early-summer royal observer shot: young Prince Tahmuras stands quietly beside thick unhewn cedar log pillars and rough stacked-stone lodge walls on the right foreground facing three-quarter left toward King Hushang standing in the sunlit left background in leopard-skin mantle and golden crown, young Tahmuras dressed in a simple stitched fox-red dyed hide cloak over a heavy dark-rawhide tunic with neatly braided dark hair.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3186,8 +3186,8 @@
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Inspecting dark metallic iron-rich stones [Page 48/62, Panel 1]",
-          "imagePrompt": "Curious crisp early-autumn afternoon discovery: along a sun-baked rocky Alborz cliff face on the right, King Hushang (center foreground in leopard-skin mantle, leather tunic, circlet crown, facing right) and young Prince Tahmuras (crouched directly beside his left knee in crimson cloak and bronze scale vest, facing right) peer closely at heavy dark-gray iron-bearing stones gleaming faintly in low autumn rays.",
+          "continuityNote": "Inspecting heavy dark-gray ore stones on cliffside [Page 48/62, Panel 1]",
+          "imagePrompt": "Curious crisp early-autumn afternoon discovery: along a sun-baked rocky Alborz cliff face on the right, King Hushang (center foreground in leopard-skin mantle, stitched rawhide tunic, circlet crown, facing right) and young Prince Tahmuras (crouched directly beside his left knee in fox-red hide cloak and thick leather vest, facing right) peer closely at heavy dark-gray ore stones gleaming faintly in low autumn rays.",
           "chainPreviousPanel": false,
           "narrationBox": "هوشنگ تنها بر تخت نمی‌نشست؛ او با فرزندش طهمورث و یارانش به دلِ کوه و دره می‌رفت تا رازهای پنهانِ طبیعت را بیابد.",
           "speechBubbles": [
@@ -3217,7 +3217,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Hiking deeper into sunlit granite gorge [Page 48/62, Panel 2]",
-          "imagePrompt": "Adventurous crisp early-autumn canyon trek: led by King Hushang on the right midground (leopard mantle, bronze axe, facing right) and eager young Tahmuras walking closely beside him in his crimson cloak, a small team of four mountain scouts in warm wool tunics and leather packs strides steadily right-to-left deeper into a towering golden-toned granite gorge framed by yellow autumn bushes.",
+          "imagePrompt": "Adventurous crisp early-autumn canyon trek: led by King Hushang on the right midground (leopard mantle, lashed stone battle-axe, facing right) and eager young Tahmuras walking closely beside him in his fox-red hide cloak, a small team of four mountain scouts in stitched sheepskin-and-rawhide mountain vests and leather packs strides steadily right-to-left deeper into a towering golden granite gorge.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3243,7 +3243,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Expedition halting in shadowed rocky ravine [Page 49/62, Panel 1]",
-          "imagePrompt": "Suspenseful crisp mid-autumn twilight halt: standing in the center-left foreground inside a boulder-strewn Alborz gorge tinged with amber autumn brush, King Hushang (leopard-skin mantle, bronze axe, gold circlet) turns half-back facing three-quarter left and lifts his left hand abruptly to halt young Tahmuras (in crimson cloak behind him) and three wide-eyed scouts as long violet dusk shadows stretch across the stone floor.",
+          "imagePrompt": "Suspenseful crisp mid-autumn twilight halt: standing in the center-left foreground inside a boulder-strewn Alborz gorge tinged with amber autumn brush, King Hushang (leopard-skin mantle, lashed stone axe, gold circlet) turns half-back facing three-quarter left and lifts his left hand abruptly to halt young Tahmuras (in fox-red hide cloak behind him) and three wide-eyed leather-clad scouts as long violet dusk shadows stretch across the stone floor.",
           "chainPreviousPanel": false,
           "narrationBox": "یک روز که شاهِ جهان با گروهی از همراهان به سوی کوه می‌گذشت، ناگهان سکوتی سنگین بر دره نشست…",
           "speechBubbles": [],
@@ -3257,7 +3257,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang keen alert eyes [Page 49/62, Panel 2]",
-          "imagePrompt": "Tense square close-up in fading mid-autumn twilight: King Hushang's sharp face above his spotted leopard-skin mantle shoulder and bronze-trimmed tunic fills the center foreground angled three-quarter right toward shadowy boulders off-camera, golden circlet crown catching faint sunset glow while his eyes narrow intently toward sudden scraping sounds.",
+          "imagePrompt": "Tense square close-up in fading mid-autumn twilight: King Hushang's sharp face above his spotted leopard-skin mantle shoulder and stitched dark-rawhide tunic fills the center foreground angled three-quarter right toward shadowy boulders off-camera, golden circlet crown catching faint sunset glow while his eyes narrow intently toward sudden scraping sounds.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3272,7 +3272,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Pebbles tumbling and dark mist curling from rocks [Page 49/62, Panel 3]",
-          "imagePrompt": "Eerie low-angle canyon suspense in chilly autumn dusk: in the lower-left corner foreground, King Hushang (leopard-skin mantle, bronze-trimmed tunic) and young Tahmuras (crimson cloak) crouch closely behind an amber-bushed granite ledge facing right, watching loose gray pebbles rattle down from a dark rocky crevice across the right midground where slate-gray mist slips out.",
+          "imagePrompt": "Eerie low-angle canyon suspense in chilly autumn dusk: in the lower-left corner foreground, King Hushang (leopard-skin mantle, stitched rawhide tunic) and young Tahmuras (fox-red hide cloak and dark leather vest) crouch closely behind an amber-bushed granite ledge facing right, watching loose gray pebbles rattle down from a dark rocky crevice across the right midground where slate-gray mist slips out.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3324,7 +3324,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Tahmuras and scouts stepping back in awe [Page 50/62, Panel 2]",
-          "imagePrompt": "Startled reaction beat in autumn dusk gorge: standing behind a waist-high mossy granite boulder on the left midground facing three-quarter right, young Prince Tahmuras (crimson cloak, small bronze tunic) and two breathless scouts brace both palms on the rock, gazing right in stunned amazement at the giant shadow-coil off-panel.",
+          "imagePrompt": "Startled reaction beat in autumn dusk gorge: standing behind a waist-high mossy granite boulder on the left midground facing three-quarter right, young Prince Tahmuras (fox-red hide cloak, stitched dark-rawhide vest) and two breathless hide-clad scouts brace both palms on the rock, gazing right in stunned amazement at the giant shadow-coil off-panel.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3346,7 +3346,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang stepping forward calmly to grab stone [Page 50/62, Panel 3]",
-          "imagePrompt": "Fearless royal protection in chilly mid-autumn twilight: King Hushang strides forward into the center foreground facing three-quarter right straight toward the colossal serpent off-frame, draped in his spotted leopard-skin mantle over leather tunic with bronze axe slung back, eyeing a heavy dark jagged flint stone sitting cleanly on the stones right before his boots.",
+          "imagePrompt": "Fearless royal protection in chilly mid-autumn twilight: King Hushang strides forward into the center foreground facing three-quarter right straight toward the colossal serpent off-frame, draped in his spotted leopard-skin mantle over stitched rawhide leather tunic with lashed stone axe slung back, eyeing a heavy dark jagged flint stone sitting cleanly on the stones right before his boots.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3393,7 +3393,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang hurling flint with kinetic force [Page 51/62, Panel 2]",
-          "imagePrompt": "Explosive wide throw in crisp autumn dusk: anchored cleanly on the left foreground rocks in his swirling leopard-skin mantle and bronze-trimmed leather tunic, King Hushang unleashes a full-torso forward whip-throw facing straight right, sending the dark flint stone hurtling horizontally toward the far-right rockface trailed by sweeping bright motion lines.",
+          "imagePrompt": "Explosive wide throw in crisp autumn dusk: anchored cleanly on the left foreground rocks in his swirling leopard-skin mantle and stitched rawhide leather tunic, King Hushang unleashes a full-torso forward whip-throw facing straight right, sending the dark flint stone hurtling horizontally toward the far-right rockface trailed by sweeping bright motion lines.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3464,7 +3464,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang face lit by warm firelight for first time [Page 52/62, Panel 3]",
-          "imagePrompt": "Breathtaking square portrait in cool autumn dusk air: King Hushang's amazed noble face above his spotted leopard-skin mantle and bronze-trimmed tunic fills the center-right foreground turned three-quarter left, golden circlet crown gleaming as soft warm orange firelight glows across his stunned smiling features for the very first time.",
+          "imagePrompt": "Breathtaking square portrait in cool autumn dusk air: King Hushang's amazed noble face above his spotted leopard-skin mantle and stitched dark-rawhide leather tunic fills the center-right foreground turned three-quarter left, golden circlet crown gleaming as soft warm orange firelight glows across his stunned smiling features for the very first time.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3478,7 +3478,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Tahmuras feeling magical warmth of flame [Page 52/62, Panel 4]",
-          "imagePrompt": "Touching tall discovery scene on the chilly autumn night canyon floor: arranged around the glowing orange center campfire from left to right facing inward, young Prince Tahmuras (left, crimson cloak and bronze vest) and three awe-struck mountain scouts stretch out chilled palms in breathless wonder toward the radiant golden warmth.",
+          "imagePrompt": "Touching tall discovery scene on the chilly autumn night canyon floor: arranged around the glowing orange center campfire from left to right facing inward, young Prince Tahmuras (left, fox-red hide cloak and stitched dark leather vest) and three awe-struck hide-clad mountain scouts stretch out chilled palms in breathless wonder toward the radiant golden warmth.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3534,7 +3534,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Carrying first glowing torch back to Alborz village [Page 53/62, Panel 1]",
-          "imagePrompt": "Heroic crisp late-autumn night procession: striding swiftly up the winding Alborz mountain trail from bottom-left toward center-right, King Hushang (leopard-skin mantle, leather tunic, circlet crown) holds the world's very first blazing pine torch high in his right hand looking forward-right, while Tahmuras in crimson cloak walks close behind casting warm amber light on waiting villagers perched above on the right terrace.",
+          "imagePrompt": "Heroic crisp late-autumn night procession: striding swiftly up the winding Alborz mountain trail from bottom-left toward center-right, King Hushang (leopard-skin mantle, stitched rawhide tunic, circlet crown) holds the world's very first blazing pine torch high in his right hand looking forward-right, while young Tahmuras in his fox-red hide cloak walks close behind casting warm amber firelight onto Keyumars's rustic stacked-stone huts and waiting hide-clad villagers on the right.",
           "chainPreviousPanel": false,
           "narrationBox": "هوشنگ در برابرِ آفریدگار نیایش کرد و آن نورِ پاک را هدیه‌ای آسمانی خواند که شب و زمستان را شکست می‌داد.",
           "speechBubbles": [
@@ -3556,7 +3556,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang sharing flame with amazed crowd [Page 53/62, Panel 2]",
-          "imagePrompt": "Magical late-autumn evening moment in the village plaza: crouching warmly in the center midground facing left wearing his leopard mantle and gold circlet, King Hushang touches his blazing pine torch to a stacked pyramid of dry cedar logs while rows of bundled-up smiling children and elders in autumn wool shawls gasp in delighted wonder from the left and right edges.",
+          "imagePrompt": "Magical late-autumn evening moment in the rustic stone-and-cedar village clearing: crouching warmly in the center midground facing left wearing his leopard mantle and gold circlet, King Hushang touches his blazing pine torch to a stacked pyramid of dry cedar logs while rows of bundled-up smiling children and elders in shaggy sheepskin and spotted-pelt wraps gasp in delighted wonder from the left and right edges.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3590,7 +3590,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "First Festival of Sadeh towering bonfire [Page 54/62, Panel 1]",
-          "imagePrompt": "Spectacular crisp late-autumn night festival panorama on the Alborz plateau: a colossal golden Sadeh bonfire roars skyward in center midground sending glowing amber embers into starry indigo skies, surrounded by cheering families in warm autumn cloaks while King Hushang (leopard mantle, gold crown) and Prince Tahmuras (crimson cloak, bronze vest) stand prominently in center foreground facing inward toward the blaze.",
+          "imagePrompt": "Spectacular crisp late-autumn night festival panorama on the Alborz plateau: a colossal golden Sadeh bonfire roars skyward in center midground sending glowing amber embers into starry indigo skies, surrounded by cheering families in heavy fur-and-pelt wraps outside rough stacked-stone huts while King Hushang (leopard mantle, gold crown) and young Prince Tahmuras (fox-red hide cloak, rawhide vest) stand prominently in center foreground facing inward toward the blaze.",
           "chainPreviousPanel": false,
           "narrationBox": "آن شب هوشنگ آتشی به بلندیِ کوه برافروخت و نخستین «جشنِ سده» را با شادی، سرود و امید برپا کرد!",
           "speechBubbles": [],
@@ -3602,7 +3602,7 @@
           "aspectRatio": "1:1",
           "charactersToTag": [],
           "continuityNote": "Children laughing around warm golden glow [Page 54/62, Panel 2]",
-          "imagePrompt": "Heartwarming square close-up in cozy late-autumn night warmth: three joyful mountain children bundled in colorful autumn wool shawls fill the center frame turned three-quarter right, smiling and clapping happily in rhythm as golden Sadeh firelight dances warmly across their cheeks.",
+          "imagePrompt": "Heartwarming square close-up in cozy late-autumn night warmth: three joyful mountain children bundled in stitched shaggy sheepskin and soft spotted-pelt winter wraps fill the center frame turned three-quarter right, smiling and clapping happily in rhythm as golden Sadeh firelight dances warmly across their cheeks.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3617,7 +3617,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Hushang naming the Festival of Sadeh [Page 54/62, Panel 3]",
-          "imagePrompt": "Jubilant wide late-autumn celebration beat: standing side by side across the center foreground illuminated from behind by towering roaring Sadeh flames—King Hushang on the right in leopard mantle and circlet crown facing three-quarter left, and young Prince Tahmuras on the left in crimson cloak facing three-quarter right—raising both arms high toward the starry cheers of the villagers.",
+          "imagePrompt": "Jubilant wide late-autumn celebration beat: standing side by side across the center foreground illuminated from behind by towering roaring Sadeh flames—King Hushang on the right in leopard mantle and circlet crown facing three-quarter left, and young Prince Tahmuras on the left in fox-red hide cloak and leather vest facing three-quarter right—raising both arms high toward the starry cheers of the hide-clad villagers.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3658,7 +3658,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Building first stone furnace in Alborz [Page 55/62, Panel 1]",
-          "imagePrompt": "Energetic warm early-summer workshop scene: inside an open-sided mountain stone smithy lit by golden rays, King Hushang (center-left in bronze-trimmed leather apron, golden circlet, and leopard-skin belt facing right) points excitedly toward glowing molten iron beside young King Tahmuras (left in crimson cloak and bronze scale vest facing right) as burly smiths pump dual bellows at the furnace on the right.",
+          "imagePrompt": "Energetic warm early-summer workshop scene: inside an open-sided rough-stone mountain smithy lit by golden rays, King Hushang (center-left in stitched rawhide apron, golden circlet, and leopard-skin belt facing right) points excitedly toward glowing molten iron beside young Prince Tahmuras (left in fox-red hide cloak and rawhide leather vest facing right) as burly smiths pump dual leather bellows at the stone furnace on the right.",
           "chainPreviousPanel": false,
           "narrationBox": "به یاریِ آتش، رازِ سنگ‌های تیره گشوده شد! هوشنگ نخستین کوره را ساخت و آهنِ آبگون را از دلِ سنگِ خارا بیرون کشید.",
           "speechBubbles": [
@@ -3680,7 +3680,7 @@
             "King Hushang"
           ],
           "continuityNote": "Molten iron pouring into stone mold [Page 55/62, Panel 2]",
-          "imagePrompt": "Crisp vertical craft close-up in warm mid-summer forge light: standing on the right beside the glowing stone furnace facing left wearing a leather smith apron and rolled tunic sleeves, King Hushang tilts a white-hot clay crucible diagonally across center foreground, pouring a bright orange-gold ribbon of liquid molten iron cleanly into a carved gray sandstone axe mold.",
+          "imagePrompt": "Crisp vertical craft close-up in warm mid-summer forge light: standing on the right beside the glowing stone furnace facing left wearing a scarred leather smith apron over his stitched rawhide tunic, King Hushang tilts a white-hot clay crucible diagonally across center foreground, pouring a bright orange-gold ribbon of liquid molten iron cleanly into an open gray sandstone axe mold.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3708,7 +3708,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Tahmuras admiring gleaming iron ingot [Page 55/62, Panel 4]",
-          "imagePrompt": "Proud clear summer morning close-up: young Prince Tahmuras stands center foreground in his bronze scale-vest and crimson cloak facing three-quarter left, holding up a newly forged, razor-straight steel-gray iron blade vertically before his wide amazed eyes as morning sunbeams glint along the polished metal.",
+          "imagePrompt": "Proud clear summer morning close-up: young Prince Tahmuras stands center foreground in his stitched dark-rawhide vest and fox-red hide cloak facing three-quarter left, holding up the world's very first newly forged, razor-straight gleaming iron blade vertically before his wide amazed eyes as morning sunbeams glint along the dark metal.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3742,7 +3742,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Craftspeople using first saws and chisels [Page 56/62, Panel 1]",
-          "imagePrompt": "Bustling sunny mid-summer timber yard panorama: arranged across freshly hewn cedar logs from left to right midground, smiling bearded carpenters in light linen tunics saw thick fragrant cedar beams using Hushang's bright new iron saws and chisels, while King Hushang (leopard mantle, gold crown) and tall young King Tahmuras (crimson cloak, bronze tunic) walk side by side across the far-left yard facing right.",
+          "imagePrompt": "Bustling sunny mid-summer timber yard panorama: arranged across freshly felled cedar logs from left to right midground, smiling bearded carpenters in stitched rawhide work tunics and leather aprons use Hushang's bright brand-new iron saws, axes, and chisels to square cedar beams cleanly for the first time, while King Hushang (leopard mantle, gold crown) and growing Tahmuras (crimson cloak, early forged metal-plate chestguard) walk side by side across the far-left yard facing right.",
           "chainPreviousPanel": false,
           "narrationBox": "چون آهنگری پدید آمد، اره، تبر و تیشه ساخته شد و نجاران و بنایان شهرهای استوار و زیبا بنا کردند!",
           "speechBubbles": [
@@ -3764,7 +3764,7 @@
             "King Hushang"
           ],
           "continuityNote": "Rise of first sunlit stone-and-timber town [Page 56/62, Panel 2]",
-          "imagePrompt": "Thriving golden late-summer Persian highland town panorama: stretching cleanly across the sunlit foothills below towering Mount Alborz from left to right, graceful baked-brick houses with warm terracotta roofs, carved limestone archways, and welcoming plazas glow proudly while King Hushang stands on a lower-right overlook in his bronze-trimmed tunic and leopard mantle facing down-left.",
+          "imagePrompt": "Thriving golden late-summer Persian highland town upgrade panorama: rising proudly across the sunlit foothills below towering Mount Alborz from left to right where old rough huts once stood, grand newly built plastered baked-brick houses with warm terracotta roofs, carved limestone archways, and fitted timber-beam halls gleam cleanly while King Hushang stands on a newly dressed stone overlook on the lower right in leopard mantle and rawhide tunic facing down-left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3797,7 +3797,7 @@
             "King Hushang"
           ],
           "continuityNote": "Opening stone sluice gate into irrigation canals [Page 57/62, Panel 1]",
-          "imagePrompt": "Sweeping bright late-summer engineering triumph: stationed along a stone river channel on the left midground, King Hushang (in summer bronze-trimmed tunic and gold circlet facing right) pulls alongside three strong villagers in linen tunics hoisting a heavy cedar sluice gate, unleashing sparkling turquoise Alborz meltwater rushing diagonally from left to right down newly dug canals across thirsty golden valleys.",
+          "imagePrompt": "Sweeping bright late-summer engineering triumph: stationed along a newly built stone river sluice gate on the left midground, King Hushang (in summer stitched deerskin tunic and gold circlet facing right) pulls alongside three strong villagers wearing coarse felted-wool vests and rawhide aprons hoisting a squared timber sluice gate, unleashing sparkling turquoise Alborz meltwater rushing diagonally from left to right down newly dug canals across thirsty golden valleys.",
           "chainPreviousPanel": false,
           "narrationBox": "سپس هوشنگ چارهٔ آب ساخت؛ از رودهای خروشان جوی‌ها و نهرها کشید تا دشت‌های تشنه جان بگیرند!",
           "speechBubbles": [],
@@ -3823,7 +3823,7 @@
             "King Hushang"
           ],
           "continuityNote": "Farmers celebrating flowing canals [Page 57/62, Panel 3]",
-          "imagePrompt": "Joyful high-summer harvest celebration shot: ankle-deep along the shimmering water canal running diagonally across the center midground, smiling Persian farmers in rolled-up linen trousers splash cool crystal water playfully toward each other while King Hushang (in spotted leopard-skin mantle and golden circlet crown) rides along the upper-right bank looking warmly left.",
+          "imagePrompt": "Joyful high-summer harvest celebration shot: ankle-deep along the shimmering water canal running diagonally across the center midground, smiling Persian farmers wearing knee-rolled coarse felted wool-and-hide breeches splash cool crystal water playfully toward each other while King Hushang (in spotted leopard-skin mantle and golden circlet crown) rides along the upper-right earthen bank looking warmly left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3866,7 +3866,7 @@
           "aspectRatio": "4:3",
           "charactersToTag": [],
           "continuityNote": "Baking first warm bread over hearth [Page 58/62, Panel 2]",
-          "imagePrompt": "Warm welcoming early-autumn hearth scene: inside a sunlit stone bakery veranda facing center frame, two smiling mothers and a young apprentice in tidy linen aprons pull fragrant crisp golden flatbreads from a glowing clay tanoor oven on the right, turning warmly left to offer bread to playful children.",
+          "imagePrompt": "Warm welcoming early-autumn hearth scene inside the upgraded brick town: beneath a sunlit arched limestone-and-brick bakery veranda facing center frame, two smiling mothers and a young apprentice wearing clean tanned-deerskin aprons over coarse felt tunics pull fragrant crisp golden flatbreads from a newly built domed clay tanoor oven on the right, turning warmly left to offer bread to playful children.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3889,7 +3889,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Hushang and Tahmuras watching grazing herds [Page 58/62, Panel 3]",
-          "imagePrompt": "Peaceful golden early-autumn afternoon ride: mounted calmly side by side on dark-bay mountain horses moving right-to-left along a dusty orchard lane, King Hushang (left in leopard mantle and circlet crown) and tall grown Prince Tahmuras (right in bronze scale armor and crimson cloak) are turned three-quarter left looking warmly across grazing white sheep and cattle beneath fruiting autumn apple trees.",
+          "imagePrompt": "Peaceful golden early-autumn afternoon ride: mounted calmly side by side on dark-bay mountain horses moving right-to-left along a dusty orchard lane outside the upgraded brick town, King Hushang (left in leopard mantle and circlet crown) and tall grown Prince Tahmuras (right in newly forged bronze-and-iron scale-mail armor and crimson felt cloak) are turned three-quarter left looking warmly across grazing white sheep and cattle beneath fruiting autumn apple trees.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3922,7 +3922,7 @@
             "King Hushang"
           ],
           "continuityNote": "Silver-streaked King Hushang overlooking thriving kingdom [Page 59/62, Panel 1]",
-          "imagePrompt": "Dignified mid-autumn sunset balcony vista: standing at the carved limestone balustrade on the right foreground facing three-quarter left across the valley, older silver-streaked King Hushang in his royal spotted leopard-skin mantle and hammered crown gazes softly over glowing amber autumn forests and cozy twinkling village hearths below.",
+          "imagePrompt": "Dignified mid-autumn sunset balcony vista: standing at the newly built dressed limestone balustrade of his highland court on the right foreground facing three-quarter left across the valley, older silver-streaked King Hushang in his royal spotted leopard-skin mantle and hammered crown gazes softly over glowing amber autumn forests and cozy twinkling hearth chimneys across the upgraded brick town below.",
           "chainPreviousPanel": false,
           "narrationBox": "چهل سالِ پرشکوه با هوش، تلاش و دادگری گذشت و جهانی به نیکی و سپاس از شاه هوشنگ یاد می‌کرد.",
           "speechBubbles": [
@@ -3945,7 +3945,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Grown Prince Tahmuras joining his father [Page 59/62, Panel 2]",
-          "imagePrompt": "Noble twilight terrace encounter in crisp mid-autumn air: stepping respectfully from the left archway toward older King Hushang waiting on the right balustrade facing left, broad-shouldered grown Prince Tahmuras faces right wearing his gleaming bronze scale-mail armor, flowing crimson royal cloak, neat braided dark beard, and coiled golden lasso at his hip as the first evening stars emerge.",
+          "imagePrompt": "Noble twilight limestone court terrace encounter in crisp mid-autumn air: stepping respectfully through a newly built limestone courtyard archway on the left toward older King Hushang waiting on the right balustrade facing left, broad-shouldered grown Prince Tahmuras faces right wearing his newly forged gleaming bronze-and-iron scale-mail armor, flowing crimson cloak, neat braided dark beard, and coiled golden lasso at his hip as the first evening stars emerge.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
