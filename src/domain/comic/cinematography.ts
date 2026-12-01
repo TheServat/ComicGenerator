@@ -109,7 +109,7 @@ const LOCATION_CATALOG: LocationTemplate[] = [
     name: "Shadow Chasm of Ahriman",
     keywords: /ahriman|demon|div|shadow|volcanic|obsidian|dark|abyss|smoke|ember|infernal/i,
     visualAnchor:
-      "Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist (mythic fantasy adventure tone, no horror or gore).",
+      "Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting.",
     referencePrompt:
       "Master environment concept art reference sheet (no characters, no text, no borders): Mythic shadow volcanic canyon of Ahriman — cracked dark-basalt gorge with dramatic jagged obsidian spires, glowing amber-crimson magma streams, swirling purple-dark mist and embers, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
   },
