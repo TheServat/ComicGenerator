@@ -1,3 +1,5 @@
+import { generateSfxStylesCss } from "../../domain/comic/sfxStyles";
+
 export const COMIC_BOOK_CSS = `
 :root {
   --bg-app: #07080d;
@@ -444,15 +446,16 @@ body.show-guides .comic-page::after {
   display: flex; flex-direction: column; gap: 6px;
 }
 .guide-preview {
-  position: relative; height: 76px; display: flex; align-items: center; justify-content: center;
+  position: relative; height: 82px; display: flex; align-items: center; justify-content: center;
 }
 .guide-svg {
   position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible;
   filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.35));
 }
 .guide-sample {
-  position: relative; z-index: 2; font-size: 11px; font-weight: 700;
-  text-align: center; max-width: 78%; line-height: 1.45;
+  position: relative; z-index: 2; font-size: 10px; font-weight: 700;
+  text-align: center; max-width: 66%; padding: 0 10px; line-height: 1.45;
+  transform: translateY(-3px);
 }
 .guide-name { font-size: 12.5px; font-weight: 800; color: #fde68a; }
 .guide-desc { font-size: 11px; color: #cbd5e1; line-height: 1.5; }
@@ -619,6 +622,7 @@ body.editor-mode .bubble.selected .tail-handle { display: block; }
 .pos-top-left { top: 14px; left: 16px; }
 .pos-bottom-right { bottom: 24px; right: 16px; }
 .pos-bottom-left { bottom: 24px; left: 16px; }
+.narration-box ~ .bubble.pos-top-right { top: 92px; }
 
 .bubble-tools {
   display: none; position: absolute; top: -26px; left: 50%; transform: translateX(-50%);
@@ -637,11 +641,12 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   position: absolute; bottom: 28px; left: 26px;
   font-family: 'Lalezar', cursive; font-size: 48px; line-height: 1;
   background: linear-gradient(180deg, #fff3b0 0%, #f97316 52%, #dc2626 100%);
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 1.8px #0e1015;
   filter: drop-shadow(3px 3px 0 #0e1015) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.48));
   transform: skewX(-8deg) rotate(-7deg); letter-spacing: 1px;
 }
+${generateSfxStylesCss()}
 
 .poem-scroll {
   position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);

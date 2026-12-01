@@ -450,15 +450,16 @@ body.show-guides .comic-page::after {
   display: flex; flex-direction: column; gap: 6px;
 }
 .guide-preview {
-  position: relative; height: 76px; display: flex; align-items: center; justify-content: center;
+  position: relative; height: 82px; display: flex; align-items: center; justify-content: center;
 }
 .guide-svg {
   position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible;
   filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.35));
 }
 .guide-sample {
-  position: relative; z-index: 2; font-size: 11px; font-weight: 700;
-  text-align: center; max-width: 78%; line-height: 1.45;
+  position: relative; z-index: 2; font-size: 10px; font-weight: 700;
+  text-align: center; max-width: 66%; padding: 0 10px; line-height: 1.45;
+  transform: translateY(-3px);
 }
 .guide-name { font-size: 12.5px; font-weight: 800; color: #fde68a; }
 .guide-desc { font-size: 11px; color: #cbd5e1; line-height: 1.5; }
@@ -625,6 +626,7 @@ body.editor-mode .bubble.selected .tail-handle { display: block; }
 .pos-top-left { top: 14px; left: 16px; }
 .pos-bottom-right { bottom: 24px; right: 16px; }
 .pos-bottom-left { bottom: 24px; left: 16px; }
+.narration-box ~ .bubble.pos-top-right { top: 92px; }
 
 .bubble-tools {
   display: none; position: absolute; top: -26px; left: 50%; transform: translateX(-50%);
@@ -643,11 +645,31 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   position: absolute; bottom: 28px; left: 26px;
   font-family: 'Lalezar', cursive; font-size: 48px; line-height: 1;
   background: linear-gradient(180deg, #fff3b0 0%, #f97316 52%, #dc2626 100%);
-  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 1.8px #0e1015;
   filter: drop-shadow(3px 3px 0 #0e1015) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.48));
   transform: skewX(-8deg) rotate(-7deg); letter-spacing: 1px;
 }
+.sfx-text.sfx-style-fire_roar { background: linear-gradient(180deg, #fff9c4 0%, #fb923c 44%, #dc2626 82%, #7f1d1d 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2px #1a0704; filter: drop-shadow(0 3px 0 #450a0a) drop-shadow(3px 6px 0 #0e1015) drop-shadow(0 0 14px rgba(249,115,22,0.75)); transform: skewX(-9deg) rotate(-6deg); }
+.sfx-text.sfx-style-epic_boom { background: linear-gradient(180deg, #fef08a 0%, #f59e0b 45%, #b91c1c 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2.4px #09090b; filter: drop-shadow(2px 2px 0 #7f1d1d) drop-shadow(4px 5px 0 #09090b) drop-shadow(0 12px 22px rgba(0,0,0,0.68)); transform: scale(1.06) skewX(-6deg) rotate(-4deg); }
+.sfx-text.sfx-style-dragon_flame { background: linear-gradient(180deg, #ffffff 0%, #fde047 30%, #ea580c 68%, #9a3412 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2px #290d04; filter: drop-shadow(0 4px 0 #7c2d12) drop-shadow(0 0 18px rgba(251,146,60,0.88)) drop-shadow(0 10px 16px rgba(0,0,0,0.55)); transform: skewX(-11deg) rotate(-5deg); }
+.sfx-text.sfx-style-golden_flash { background: linear-gradient(180deg, #ffffff 0%, #fef9c3 38%, #facc15 72%, #ca8a04 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.8px #422006; filter: drop-shadow(0 2px 0 #713f12) drop-shadow(0 0 16px rgba(250,204,21,0.92)) drop-shadow(0 8px 14px rgba(0,0,0,0.45)); transform: rotate(-8deg) scale(1.02); }
+.sfx-text.sfx-style-thunder_crack { background: linear-gradient(180deg, #ffffff 0%, #bae6fd 35%, #38bdf8 68%, #1d4ed8 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2px #0c1e3e; filter: drop-shadow(2px 3px 0 #0f172a) drop-shadow(0 0 18px rgba(56,189,248,0.9)) drop-shadow(0 8px 16px rgba(0,0,0,0.55)); transform: skewX(-14deg) rotate(-7deg); }
+.sfx-text.sfx-style-sword_clash { background: linear-gradient(180deg, #ffffff 0%, #e2e8f0 32%, #94a3b8 54%, #f8fafc 74%, #475569 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2px #0f172a; filter: drop-shadow(2px 3px 0 #1e293b) drop-shadow(0 0 12px rgba(226,232,240,0.85)) drop-shadow(0 10px 18px rgba(0,0,0,0.6)); transform: skewX(-12deg) rotate(-5deg); }
+.sfx-text.sfx-style-iron_forge { background: linear-gradient(180deg, #fed7aa 0%, #fb923c 38%, #64748b 70%, #1e293b 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2.2px #09090b; filter: drop-shadow(3px 4px 0 #09090b) drop-shadow(0 0 12px rgba(251,146,60,0.65)) drop-shadow(0 10px 18px rgba(0,0,0,0.65)); transform: skewX(-5deg) rotate(-3deg); }
+.sfx-text.sfx-style-earth_quake { background: linear-gradient(180deg, #e7e5e4 0%, #a8a29e 42%, #78716c 74%, #44403c 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2.4px #1c1917; filter: drop-shadow(3px 4px 0 #292524) drop-shadow(5px 7px 0 #0c0a09) drop-shadow(0 12px 20px rgba(0,0,0,0.7)); transform: rotate(2deg) scale(1.04); }
+.sfx-text.sfx-style-stone_smash { background: linear-gradient(180deg, #fef3c7 0%, #d6d3d1 40%, #78716c 76%, #292524 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2.2px #0c0a09; filter: drop-shadow(2px 4px 0 #44403c) drop-shadow(4px 6px 0 #0c0a09) drop-shadow(0 10px 18px rgba(0,0,0,0.62)); transform: skewX(8deg) rotate(-6deg); }
+.sfx-text.sfx-style-magic_sparkle { background: linear-gradient(180deg, #ffffff 0%, #f5d0fe 36%, #c084fc 70%, #7e22ce 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.6px #3b0764; filter: drop-shadow(0 2px 0 #581c87) drop-shadow(0 0 18px rgba(192,132,252,0.95)) drop-shadow(0 8px 16px rgba(59,7,100,0.5)); transform: rotate(-4deg); }
+.sfx-text.sfx-style-mystic_echo { background: linear-gradient(180deg, #ecfeff 0%, #67e8f9 42%, #06b6d4 76%, #0e7490 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.5px #083344; filter: drop-shadow(0 2px 0 #155e75) drop-shadow(0 0 16px rgba(34,211,238,0.88)) drop-shadow(0 8px 14px rgba(0,0,0,0.45)); transform: skewX(-6deg) rotate(-3deg); }
+.sfx-text.sfx-style-dark_void { background: linear-gradient(180deg, #fda4af 0%, #e11d48 42%, #4c0519 78%, #09090b 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2.2px #09090b; filter: drop-shadow(3px 4px 0 #09090b) drop-shadow(0 0 16px rgba(225,29,72,0.85)) drop-shadow(0 12px 22px rgba(0,0,0,0.85)); transform: skewX(10deg) rotate(4deg); }
+.sfx-text.sfx-style-shadow_hiss { background: linear-gradient(180deg, #d9f99d 0%, #84cc16 42%, #3f6212 78%, #14532d 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.8px #052e16; filter: drop-shadow(2px 3px 0 #052e16) drop-shadow(0 0 14px rgba(132,204,22,0.75)) drop-shadow(0 8px 16px rgba(0,0,0,0.65)); transform: skewX(-15deg) rotate(-4deg); }
+.sfx-text.sfx-style-wind_whoosh { background: linear-gradient(90deg, #ffffff 0%, #e0f2fe 35%, #7dd3fc 72%, #0284c7 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.5px #0c4a6e; filter: drop-shadow(-4px 2px 0 rgba(12,74,110,0.45)) drop-shadow(0 0 14px rgba(125,211,252,0.8)); transform: skewX(-18deg) rotate(-5deg); }
+.sfx-text.sfx-style-water_splash { background: linear-gradient(180deg, #ffffff 0%, #7dd3fc 38%, #0ea5e9 72%, #0369a1 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.7px #082f49; filter: drop-shadow(0 3px 0 #0c4a6e) drop-shadow(0 0 14px rgba(56,189,248,0.78)) drop-shadow(0 8px 14px rgba(0,0,0,0.45)); transform: rotate(-6deg); }
+.sfx-text.sfx-style-ice_shatter { background: linear-gradient(180deg, #ffffff 0%, #e0f2fe 30%, #a5f3fc 60%, #0284c7 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.7px #164e63; filter: drop-shadow(2px 3px 0 #0e7490) drop-shadow(0 0 16px rgba(165,243,252,0.95)) drop-shadow(0 8px 14px rgba(0,0,0,0.42)); transform: skewX(10deg) rotate(-7deg); }
+.sfx-text.sfx-style-arrow_zip { background: linear-gradient(90deg, #fef08a 0%, #fde047 35%, #f97316 75%, #dc2626 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.8px #18181b; filter: drop-shadow(-5px 2px 0 #18181b) drop-shadow(0 6px 12px rgba(0,0,0,0.5)); transform: skewX(-20deg) rotate(-8deg); }
+.sfx-text.sfx-style-hoof_gallop { background: linear-gradient(180deg, #fde68a 0%, #d97706 46%, #92400e 82%, #451a03 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 2px #1c1917; filter: drop-shadow(3px 4px 0 #292524) drop-shadow(0 10px 18px rgba(0,0,0,0.62)); transform: skewX(-10deg) rotate(-3deg); }
+.sfx-text.sfx-style-royal_trumpet { background: linear-gradient(180deg, #fffbeb 0%, #fde68a 34%, #f59e0b 68%, #b45309 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.9px #451a03; filter: drop-shadow(0 3px 0 #78350f) drop-shadow(0 0 18px rgba(245,158,11,0.85)) drop-shadow(0 10px 18px rgba(0,0,0,0.55)); transform: rotate(-4deg) scale(1.03); }
+.sfx-text.sfx-style-bell_chime { background: linear-gradient(180deg, #ffffff 0%, #fce7f3 36%, #f472b6 72%, #be185d 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.5px #500724; filter: drop-shadow(0 2px 0 #831843) drop-shadow(0 0 16px rgba(244,114,182,0.85)) drop-shadow(0 8px 14px rgba(0,0,0,0.42)); transform: rotate(-5deg); }
 
 .poem-scroll {
   position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
@@ -906,6 +928,32 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         </select>
       </div>
 
+      <div class="rail-section" id="rail-sfx-section" style="display:none">
+        <div class="rail-title"><span class="rail-title-label"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg> سبک افکت صوتی (۲۰ مدل)</span></div>
+        <select id="insp-sfx-style" class="select-input" onchange="changeSelectedSfxStyle(this.value)" title="انتخاب از میان ۲۰ سبک افکت صوتی">
+          <option value="fire_roar">1. شعلهٔ خشمگین — آتش و انفجار</option>
+          <option value="epic_boom">2. انفجار سهمگین سه‌بعدی — آتش و انفجار</option>
+          <option value="dragon_flame">3. گدازهٔ اژدها — آتش و انفجار</option>
+          <option value="golden_flash">4. جرقهٔ طلایی — آتش و انفجار</option>
+          <option value="thunder_crack">5. صاعقهٔ الکتریکی — رعد و ضربه</option>
+          <option value="sword_clash">6. چکاچک فولاد — حماسه و فلز</option>
+          <option value="iron_forge">7. پتک و سندان آهنگر — حماسه و فلز</option>
+          <option value="earth_quake">8. لرزشِ صخره و کوه — رعد و ضربه</option>
+          <option value="stone_smash">9. خُردشدنِ سنگ — رعد و ضربه</option>
+          <option value="magic_sparkle">10. هالهٔ سروش و نور — جادو و نور</option>
+          <option value="mystic_echo">11. پژواکِ فیروزه‌ای — جادو و نور</option>
+          <option value="dark_void">12. غُرّشِ اهریمنی — تاریکی و دیو</option>
+          <option value="shadow_hiss">13. فِس‌فِسِ مار و سایه — تاریکی و دیو</option>
+          <option value="wind_whoosh">14. هوهوی تندباد — طبیعت و باد</option>
+          <option value="water_splash">15. شُرشُر و موجِ آب — طبیعت و باد</option>
+          <option value="ice_shatter">16. شکستِ یخ و بلور — طبیعت و باد</option>
+          <option value="arrow_zip">17. سوتِ تیر و سرعت — رعد و ضربه</option>
+          <option value="hoof_gallop">18. تاخت و کوبشِ سُم — حماسه و فلز</option>
+          <option value="royal_trumpet">19. شیپورِ شاهانه و پیروزی — حماسه و فلز</option>
+          <option value="bell_chime">20. زنگِ سپیده‌دم و آرامش — جادو و نور</option>
+        </select>
+      </div>
+
       <div class="rail-section">
         <div class="rail-title"><span class="rail-title-label"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg> ظاهر، کادر و لایه</span></div>
         <div class="swatch-row">
@@ -1007,8 +1055,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 254.0,28.0 L 253.3,39.5 L 251.3,45.2 L 247.9,49.6 L 243.1,53.3 L 236.9,56.4 L 229.3,59.0 L 220.1,61.2 L 209.1,62.9 L 196.2,64.3 L 180.5,65.2 L 160.5,65.8 L 120.0,66.0 L 79.5,65.8 L 59.5,65.2 L 43.8,64.3 L 30.9,62.9 L 19.9,61.2 L 10.7,59.0 L 3.1,56.4 L -3.1,53.3 L -7.9,49.6 L -11.3,45.2 L -13.3,39.5 L -14.0,28.0 L -13.3,16.5 L -11.3,10.8 L -7.9,6.4 L -3.1,2.7 L 3.1,-0.4 L 10.7,-3.0 L 19.9,-5.2 L 30.9,-6.9 L 43.8,-8.3 L 59.5,-9.2 L 79.5,-9.8 L 120.0,-10.0 L 160.5,-9.8 L 180.5,-9.2 L 196.2,-8.3 L 209.1,-6.9 L 220.1,-5.2 L 229.3,-3.0 L 236.9,-0.4 L 243.1,2.7 L 247.9,6.4 L 251.3,10.8 L 253.3,16.5 Z" fill="rgba(255,255,255,0.96)" stroke="rgba(15,23,42,0.22)" stroke-width="1.2" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 282.0,24.0 L 281.3,34.3 L 279.0,39.4 L 275.3,43.3 L 270.0,46.6 L 263.2,49.4 L 254.7,51.7 L 244.5,53.7 L 232.4,55.2 L 218.1,56.5 L 200.8,57.3 L 178.7,57.8 L 134.0,58.0 L 89.3,57.8 L 67.2,57.3 L 49.9,56.5 L 35.6,55.2 L 23.5,53.7 L 13.3,51.7 L 4.8,49.4 L -2.0,46.6 L -7.3,43.3 L -11.0,39.4 L -13.3,34.3 L -14.0,24.0 L -13.3,13.7 L -11.0,8.6 L -7.3,4.7 L -2.0,1.4 L 4.8,-1.4 L 13.3,-3.7 L 23.5,-5.7 L 35.6,-7.2 L 49.9,-8.5 L 67.2,-9.3 L 89.3,-9.8 L 134.0,-10.0 L 178.7,-9.8 L 200.8,-9.3 L 218.1,-8.5 L 232.4,-7.2 L 244.5,-5.7 L 254.7,-3.7 L 263.2,-1.4 L 270.0,1.4 L 275.3,4.7 L 279.0,8.6 L 281.3,13.7 Z" fill="rgba(255,255,255,0.96)" stroke="rgba(15,23,42,0.22)" stroke-width="1.2" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#111827">بیایید با هم راهِ روشنایی را بسازیم!</span>
@@ -1021,8 +1069,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 275.4,28.0 L 244.6,42.8 L 266.2,55.0 L 229.4,55.2 L 237.7,66.1 L 197.4,61.7 L 184.2,71.4 L 120.0,63.9 L 55.8,71.4 L 42.6,61.7 L 2.3,66.1 L 10.6,55.2 L -26.2,55.0 L -4.6,42.8 L -35.4,28.0 L -4.6,13.2 L -26.2,1.0 L 10.6,0.8 L 2.3,-10.1 L 42.6,-5.7 L 55.8,-15.4 L 120.0,-7.9 L 184.2,-15.4 L 197.4,-5.7 L 237.7,-10.1 L 229.4,0.8 L 266.2,1.0 L 244.6,13.2 Z" fill="#fffbeb" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 305.7,24.0 L 271.6,37.3 L 295.5,48.1 L 254.9,48.3 L 264.0,58.1 L 219.5,54.2 L 204.9,62.9 L 134.0,56.1 L 63.1,62.9 L 48.5,54.2 L 4.0,58.1 L 13.1,48.3 L -27.5,48.1 L -3.6,37.3 L -37.7,24.0 L -3.6,10.7 L -27.5,-0.1 L 13.1,-0.3 L 4.0,-10.1 L 48.5,-6.2 L 63.1,-14.9 L 134.0,-8.1 L 204.9,-14.9 L 219.5,-6.2 L 264.0,-10.1 L 254.9,-0.3 L 295.5,-0.1 L 271.6,10.7 Z" fill="#fffbeb" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#7f1d1d">ای دیوِ تاریکی، یک گام جلوتر نخواهی آمد!</span>
@@ -1035,9 +1083,9 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 254.0,28.0 L 261.0,36.7 L 265.4,41.9 L 265.6,46.1 L 261.2,49.3 L 252.9,51.4 L 242.5,52.6 L 244.8,56.3 L 244.2,59.6 L 239.8,62.0 L 231.3,63.2 L 219.9,63.4 L 206.9,62.7 L 202.5,65.7 L 195.1,68.0 L 183.9,69.3 L 169.1,69.2 L 150.8,68.0 L 120.0,66.0 L 89.2,68.0 L 70.9,69.2 L 56.1,69.3 L 44.9,68.0 L 37.5,65.7 L 33.1,62.7 L 20.1,63.4 L 8.7,63.2 L 0.2,62.0 L -4.2,59.6 L -4.8,56.3 L -2.5,52.6 L -12.9,51.4 L -21.2,49.3 L -25.6,46.1 L -25.4,41.9 L -21.0,36.7 L -14.0,28.0 L -21.0,19.3 L -25.4,14.1 L -25.6,9.9 L -21.2,6.7 L -12.9,4.6 L -2.5,3.4 L -4.8,-0.3 L -4.2,-3.6 L 0.2,-6.0 L 8.7,-7.2 L 20.1,-7.4 L 33.1,-6.7 L 37.5,-9.7 L 44.9,-12.0 L 56.1,-13.3 L 70.9,-13.2 L 89.2,-12.0 L 120.0,-10.0 L 150.8,-12.0 L 169.1,-13.2 L 183.9,-13.3 L 195.1,-12.0 L 202.5,-9.7 L 206.9,-6.7 L 219.9,-7.4 L 231.3,-7.2 L 239.8,-6.0 L 244.2,-3.6 L 244.8,-0.3 L 242.5,3.4 L 252.9,4.6 L 261.2,6.7 L 265.6,9.9 L 265.4,14.1 L 261.0,19.3 Z" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.3" stroke-linejoin="round" />
-            <circle cx="196" cy="74" r="5" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.3" /><circle cx="208" cy="83" r="3.2" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.2" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 282.0,24.0 L 289.8,31.8 L 294.6,36.5 L 294.8,40.2 L 289.9,43.0 L 280.8,44.9 L 269.3,46.0 L 271.8,49.3 L 271.2,52.3 L 266.3,54.4 L 257.0,55.5 L 244.3,55.7 L 230.0,55.1 L 225.1,57.7 L 216.9,59.8 L 204.6,60.9 L 188.3,60.9 L 168.0,59.8 L 134.0,58.0 L 100.0,59.8 L 79.7,60.9 L 63.4,60.9 L 51.1,59.8 L 42.9,57.7 L 38.0,55.1 L 23.7,55.7 L 11.0,55.5 L 1.7,54.4 L -3.2,52.3 L -3.8,49.3 L -1.3,46.0 L -12.8,44.9 L -21.9,43.0 L -26.8,40.2 L -26.6,36.5 L -21.8,31.8 L -14.0,24.0 L -21.8,16.2 L -26.6,11.5 L -26.8,7.8 L -21.9,5.0 L -12.8,3.1 L -1.3,2.0 L -3.8,-1.3 L -3.2,-4.3 L 1.7,-6.4 L 11.0,-7.5 L 23.7,-7.7 L 38.0,-7.1 L 42.9,-9.7 L 51.1,-11.8 L 63.4,-12.9 L 79.7,-12.9 L 100.0,-11.8 L 134.0,-10.0 L 168.0,-11.8 L 188.3,-12.9 L 204.6,-12.9 L 216.9,-11.8 L 225.1,-9.7 L 230.0,-7.1 L 244.3,-7.7 L 257.0,-7.5 L 266.3,-6.4 L 271.2,-4.3 L 271.8,-1.3 L 269.3,2.0 L 280.8,3.1 L 289.9,5.0 L 294.8,7.8 L 294.6,11.5 L 289.8,16.2 Z" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.3" stroke-linejoin="round" />
+            <circle cx="222" cy="64" r="4.5" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.3" /><circle cx="234" cy="72" r="3" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.2" />
           </svg>
           <span class="guide-sample" style="color:#1e293b">آیا این آرامش برای همیشه پایدار خواهد ماند؟</span>
         </div>
@@ -1049,8 +1097,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 20,-10 L 220,-10 Q 254,-10 254,24 L 254,32 Q 254,66 220,66 L 20,66 Q -14,66 -14,32 L -14,24 Q -14,-10 20,-10 Z" fill="rgba(241,245,249,0.94)" stroke="rgba(100,116,139,0.55)" stroke-width="1.4" stroke-dasharray="5 4" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 20,-10 L 248,-10 Q 282,-10 282,24 L 282,24 Q 282,58 248,58 L 20,58 Q -14,58 -14,24 L -14,24 Q -14,-10 20,-10 Z" fill="rgba(241,245,249,0.94)" stroke="rgba(100,116,139,0.55)" stroke-width="1.4" stroke-dasharray="5 4" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#334155">آرام‌تر… سایه‌ای در تنگهٔ شمال کمین کرده است…</span>
@@ -1063,8 +1111,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 6,-10 L 234,-10 Q 254,9 260,28 Q 254,47 234,66 L 6,66 Q -14,47 -20,28 Q -14,9 6,-10 Z" fill="rgba(255,251,235,0.97)" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 6,-10 L 262,-10 Q 282,7 288,24 Q 282,41 262,58 L 6,58 Q -14,41 -20,24 Q -14,7 6,-10 Z" fill="rgba(255,251,235,0.97)" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#451a03">از امروز داد و مهربانی قانونِ این سرزمین است!</span>
@@ -1077,8 +1125,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 254.0,28.0 L 257.8,35.9 L 260.3,40.1 L 260.4,43.4 L 258.1,46.1 L 253.7,48.1 L 247.9,49.6 L 249.5,52.2 L 249.5,54.6 L 247.4,56.5 L 243.0,57.9 L 236.7,58.6 L 229.3,59.0 L 228.0,61.1 L 225.3,62.9 L 220.5,64.1 L 213.8,64.7 L 205.4,64.7 L 196.2,64.3 L 190.8,65.9 L 183.7,67.2 L 174.3,67.8 L 162.6,67.8 L 147.7,67.1 L 120.0,66.0 L 92.3,67.1 L 77.4,67.8 L 65.7,67.8 L 56.3,67.2 L 49.2,65.9 L 43.8,64.3 L 34.6,64.7 L 26.2,64.7 L 19.5,64.1 L 14.7,62.9 L 12.0,61.1 L 10.7,59.0 L 3.3,58.6 L -3.0,57.9 L -7.4,56.5 L -9.5,54.6 L -9.5,52.2 L -7.9,49.6 L -13.7,48.1 L -18.1,46.1 L -20.4,43.4 L -20.3,40.1 L -17.8,35.9 L -14.0,28.0 L -17.8,20.1 L -20.3,15.9 L -20.4,12.6 L -18.1,9.9 L -13.7,7.9 L -7.9,6.4 L -9.5,3.8 L -9.5,1.4 L -7.4,-0.5 L -3.0,-1.9 L 3.3,-2.6 L 10.7,-3.0 L 12.0,-5.1 L 14.7,-6.9 L 19.5,-8.1 L 26.2,-8.7 L 34.6,-8.7 L 43.8,-8.3 L 49.2,-9.9 L 56.3,-11.2 L 65.7,-11.8 L 77.4,-11.8 L 92.3,-11.1 L 120.0,-10.0 L 147.7,-11.1 L 162.6,-11.8 L 174.3,-11.8 L 183.7,-11.2 L 190.8,-9.9 L 196.2,-8.3 L 205.4,-8.7 L 213.8,-8.7 L 220.5,-8.1 L 225.3,-6.9 L 228.0,-5.1 L 229.3,-3.0 L 236.7,-2.6 L 243.0,-1.9 L 247.4,-0.5 L 249.5,1.4 L 249.5,3.8 L 247.9,6.4 L 253.7,7.9 L 258.1,9.9 L 260.4,12.6 L 260.3,15.9 L 257.8,20.1 Z" fill="rgba(239,246,255,0.96)" stroke="#2563eb" stroke-width="1.7" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 282.0,24.0 L 286.2,31.0 L 288.9,34.8 L 289.1,37.8 L 286.5,40.2 L 281.6,42.0 L 275.3,43.3 L 277.0,45.7 L 277.1,47.8 L 274.7,49.5 L 269.9,50.7 L 262.9,51.4 L 254.7,51.7 L 253.3,53.6 L 250.3,55.2 L 245.0,56.3 L 237.6,56.9 L 228.3,56.8 L 218.1,56.5 L 212.2,57.9 L 204.3,59.0 L 194.0,59.6 L 181.0,59.6 L 164.6,59.0 L 134.0,58.0 L 103.4,59.0 L 87.0,59.6 L 74.0,59.6 L 63.7,59.0 L 55.8,57.9 L 49.9,56.5 L 39.7,56.8 L 30.4,56.9 L 23.0,56.3 L 17.7,55.2 L 14.7,53.6 L 13.3,51.7 L 5.1,51.4 L -1.9,50.7 L -6.7,49.5 L -9.1,47.8 L -9.0,45.7 L -7.3,43.3 L -13.6,42.0 L -18.5,40.2 L -21.1,37.8 L -20.9,34.8 L -18.2,31.0 L -14.0,24.0 L -18.2,17.0 L -20.9,13.2 L -21.1,10.2 L -18.5,7.8 L -13.6,6.0 L -7.3,4.7 L -9.0,2.3 L -9.1,0.2 L -6.7,-1.5 L -1.9,-2.7 L 5.1,-3.4 L 13.3,-3.7 L 14.7,-5.6 L 17.7,-7.2 L 23.0,-8.3 L 30.4,-8.9 L 39.7,-8.8 L 49.9,-8.5 L 55.8,-9.9 L 63.7,-11.0 L 74.0,-11.6 L 87.0,-11.6 L 103.4,-11.0 L 134.0,-10.0 L 164.6,-11.0 L 181.0,-11.6 L 194.0,-11.6 L 204.3,-11.0 L 212.2,-9.9 L 218.1,-8.5 L 228.3,-8.8 L 237.6,-8.9 L 245.0,-8.3 L 250.3,-7.2 L 253.3,-5.6 L 254.7,-3.7 L 262.9,-3.4 L 269.9,-2.7 L 274.7,-1.5 L 277.1,0.2 L 277.0,2.3 L 275.3,4.7 L 281.6,6.0 L 286.5,7.8 L 289.1,10.2 L 288.9,13.2 L 286.2,17.0 Z" fill="rgba(239,246,255,0.96)" stroke="#2563eb" stroke-width="1.7" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#1e3a8a">برخیز ای شاه! نورِ یزدان پشتیبانِ توست!</span>
@@ -1091,8 +1139,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 272.8,28.0 L 246.3,41.3 L 267.4,51.5 L 237.4,52.3 L 251.2,61.7 L 219.0,59.0 L 222.8,67.9 L 189.0,62.9 L 176.2,70.9 L 120.0,64.1 L 63.8,70.9 L 51.0,62.9 L 17.2,67.9 L 21.0,59.0 L -11.2,61.7 L 2.6,52.3 L -27.4,51.5 L -6.3,41.3 L -32.8,28.0 L -6.3,14.7 L -27.4,4.5 L 2.6,3.7 L -11.2,-5.7 L 21.0,-3.0 L 17.2,-11.9 L 51.0,-6.9 L 63.8,-14.9 L 120.0,-8.1 L 176.2,-14.9 L 189.0,-6.9 L 222.8,-11.9 L 219.0,-3.0 L 251.2,-5.7 L 237.4,3.7 L 267.4,4.5 L 246.3,14.7 Z" fill="rgba(24,18,36,0.95)" stroke="#a855f7" stroke-width="1.8" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 302.7,24.0 L 273.5,35.9 L 296.8,45.0 L 263.6,45.8 L 278.9,54.1 L 243.3,51.8 L 247.5,59.7 L 210.2,55.2 L 196.0,62.4 L 134.0,56.3 L 72.0,62.4 L 57.8,55.2 L 20.5,59.7 L 24.7,51.8 L -10.9,54.1 L 4.4,45.8 L -28.8,45.0 L -5.5,35.9 L -34.7,24.0 L -5.5,12.1 L -28.8,3.0 L 4.4,2.2 L -10.9,-6.1 L 24.7,-3.8 L 20.5,-11.7 L 57.8,-7.2 L 72.0,-14.4 L 134.0,-8.3 L 196.0,-14.4 L 210.2,-7.2 L 247.5,-11.7 L 243.3,-3.8 L 278.9,-6.1 L 263.6,2.2 L 296.8,3.0 L 273.5,12.1 Z" fill="rgba(24,18,36,0.95)" stroke="#a855f7" stroke-width="1.8" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#f3e8ff">این آرامش و نور را به خاکستر تبدیل خواهم کرد!</span>
@@ -1105,8 +1153,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 254.0,28.0 L 257.9,35.2 L 260.6,38.8 L 261.2,41.6 L 259.5,43.9 L 255.8,45.5 L 251.0,46.8 L 253.7,49.0 L 255.3,51.1 L 254.8,52.7 L 252.0,53.9 L 247.4,54.6 L 241.7,55.0 L 243.2,56.9 L 243.3,58.6 L 241.6,59.8 L 237.8,60.5 L 232.3,60.7 L 225.9,60.5 L 225.7,62.2 L 224.2,63.7 L 220.9,64.6 L 215.9,64.9 L 209.5,64.7 L 202.3,64.1 L 199.6,65.6 L 195.8,66.7 L 190.3,67.4 L 183.2,67.3 L 174.7,66.7 L 165.4,65.8 L 157.3,67.0 L 146.0,67.9 L 120.0,68.3 L 94.0,67.9 L 82.7,67.0 L 74.6,65.8 L 65.3,66.7 L 56.8,67.3 L 49.7,67.4 L 44.2,66.7 L 40.4,65.6 L 37.7,64.1 L 30.5,64.7 L 24.1,64.9 L 19.1,64.6 L 15.8,63.7 L 14.3,62.2 L 14.1,60.5 L 7.7,60.7 L 2.2,60.5 L -1.6,59.8 L -3.3,58.6 L -3.2,56.9 L -1.7,55.0 L -7.4,54.6 L -12.0,53.9 L -14.8,52.7 L -15.3,51.1 L -13.7,49.0 L -11.0,46.8 L -15.8,45.5 L -19.5,43.9 L -21.2,41.6 L -20.6,38.8 L -17.9,35.2 L -14.0,28.0 L -17.9,20.8 L -20.6,17.2 L -21.2,14.4 L -19.5,12.1 L -15.8,10.5 L -11.0,9.2 L -13.7,7.0 L -15.3,4.9 L -14.8,3.3 L -12.0,2.1 L -7.4,1.4 L -1.7,1.0 L -3.2,-0.9 L -3.3,-2.6 L -1.6,-3.8 L 2.2,-4.5 L 7.7,-4.7 L 14.1,-4.5 L 14.3,-6.2 L 15.8,-7.7 L 19.1,-8.6 L 24.1,-8.9 L 30.5,-8.7 L 37.7,-8.1 L 40.4,-9.6 L 44.2,-10.7 L 49.7,-11.4 L 56.8,-11.3 L 65.3,-10.7 L 74.6,-9.8 L 82.7,-11.0 L 94.0,-11.9 L 120.0,-12.3 L 146.0,-11.9 L 157.3,-11.0 L 165.4,-9.8 L 174.7,-10.7 L 183.2,-11.3 L 190.3,-11.4 L 195.8,-10.7 L 199.6,-9.6 L 202.3,-8.1 L 209.5,-8.7 L 215.9,-8.9 L 220.9,-8.6 L 224.2,-7.7 L 225.7,-6.2 L 225.9,-4.5 L 232.3,-4.7 L 237.8,-4.5 L 241.6,-3.8 L 243.3,-2.6 L 243.2,-0.9 L 241.7,1.0 L 247.4,1.4 L 252.0,2.1 L 254.8,3.3 L 255.3,4.9 L 253.7,7.0 L 251.0,9.2 L 255.8,10.5 L 259.5,12.1 L 261.2,14.4 L 260.6,17.2 L 257.9,20.8 Z" fill="rgba(236,254,255,0.96)" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 282.0,24.0 L 286.3,30.5 L 289.3,33.7 L 290.0,36.2 L 288.1,38.2 L 284.0,39.7 L 278.6,40.8 L 281.7,42.8 L 283.4,44.6 L 282.8,46.1 L 279.8,47.2 L 274.7,47.8 L 268.4,48.2 L 270.0,49.9 L 270.2,51.4 L 268.3,52.5 L 264.1,53.1 L 258.1,53.3 L 251.0,53.1 L 250.7,54.6 L 249.0,55.9 L 245.5,56.7 L 239.9,57.0 L 232.8,56.8 L 224.8,56.3 L 222.0,57.6 L 217.7,58.7 L 211.6,59.2 L 203.8,59.2 L 194.5,58.7 L 184.1,57.8 L 175.2,58.9 L 162.7,59.7 L 134.0,60.0 L 105.3,59.7 L 92.8,58.9 L 83.9,57.8 L 73.5,58.7 L 64.2,59.2 L 56.4,59.2 L 50.3,58.7 L 46.0,57.6 L 43.2,56.3 L 35.2,56.8 L 28.1,57.0 L 22.5,56.7 L 19.0,55.9 L 17.3,54.6 L 17.0,53.1 L 9.9,53.3 L 3.9,53.1 L -0.3,52.5 L -2.2,51.4 L -2.0,49.9 L -0.4,48.2 L -6.7,47.8 L -11.8,47.2 L -14.8,46.1 L -15.4,44.6 L -13.7,42.8 L -10.6,40.8 L -16.0,39.7 L -20.1,38.2 L -22.0,36.2 L -21.3,33.7 L -18.3,30.5 L -14.0,24.0 L -18.3,17.5 L -21.3,14.3 L -22.0,11.8 L -20.1,9.8 L -16.0,8.3 L -10.6,7.2 L -13.7,5.2 L -15.4,3.4 L -14.8,1.9 L -11.8,0.8 L -6.7,0.2 L -0.4,-0.2 L -2.0,-1.9 L -2.2,-3.4 L -0.3,-4.5 L 3.9,-5.1 L 9.9,-5.3 L 17.0,-5.1 L 17.3,-6.6 L 19.0,-7.9 L 22.5,-8.7 L 28.1,-9.0 L 35.2,-8.8 L 43.2,-8.3 L 46.0,-9.6 L 50.3,-10.7 L 56.4,-11.2 L 64.2,-11.2 L 73.5,-10.7 L 83.9,-9.8 L 92.8,-10.9 L 105.3,-11.7 L 134.0,-12.0 L 162.7,-11.7 L 175.2,-10.9 L 184.1,-9.8 L 194.5,-10.7 L 203.8,-11.2 L 211.6,-11.2 L 217.7,-10.7 L 222.0,-9.6 L 224.8,-8.3 L 232.8,-8.8 L 239.9,-9.0 L 245.5,-8.7 L 249.0,-7.9 L 250.7,-6.6 L 251.0,-5.1 L 258.1,-5.3 L 264.1,-5.1 L 268.3,-4.5 L 270.2,-3.4 L 270.0,-1.9 L 268.4,-0.2 L 274.7,0.2 L 279.8,0.8 L 282.8,1.9 L 283.4,3.4 L 281.7,5.2 L 278.6,7.2 L 284.0,8.3 L 288.1,9.8 L 290.0,11.8 L 289.3,14.3 L 286.3,17.5 Z" fill="rgba(236,254,255,0.96)" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#164e63">وای… آن دو چشمِ سرخ میانِ صخره‌ها چیست؟!</span>
@@ -1119,8 +1167,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M 4,-10 L 236,-10 Q 254,-10 254,8 L 254,48 Q 254,66 236,66 L 4,66 Q -14,66 -14,48 L -14,8 Q -14,-10 4,-10 Z" fill="rgba(245,243,255,0.96)" stroke="#6d28d9" stroke-width="1.5" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 4,-10 L 264,-10 Q 282,-10 282,8 L 282,40 Q 282,58 264,58 L 4,58 Q -14,58 -14,40 L -14,8 Q -14,-10 4,-10 Z" fill="rgba(245,243,255,0.96)" stroke="#6d28d9" stroke-width="1.5" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#3b0764">ای فرزندِ البرز… سرنوشت تو را فرا می‌خواند…</span>
@@ -1133,8 +1181,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
-            <path d="M -2,-10 L 242,-10 Q 242,2 254,2 L 254,54 Q 242,54 242,66 L -2,66 Q -2,54 -14,54 L -14,2 Q -2,2 -2,-10 Z" fill="rgba(255,253,248,0.97)" stroke="#d97706" stroke-width="1.6" stroke-linejoin="round" />
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M -2,-10 L 270,-10 Q 270,2 282,2 L 282,46 Q 270,46 270,58 L -2,58 Q -2,46 -14,46 L -14,2 Q -2,2 -2,-10 Z" fill="rgba(255,253,248,0.97)" stroke="#d97706" stroke-width="1.6" stroke-linejoin="round" />
             
           </svg>
           <span class="guide-sample" style="color:#18181b">در سپیده‌دمِ آفرینش، نورِ خرد جهان را روشن کرد.</span>
@@ -1326,7 +1374,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">پیش از آن‌که تاجی بر سرِ شاهی بدرخشد و نامی بر سنگ‌ها بماند، نوری از بی‌کرانِ هستی تاریکیِ خاموش را شکافت.</div>
-       </div><div class="draggable sfx-text" data-id="p4_sfx1">
+       </div><div class="draggable sfx-text sfx-style-golden_flash" data-sfx-style="golden_flash" data-id="p4_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -1699,7 +1747,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">در برابرِ آسمان و همهٔ شما پیمان می‌بندم که این تاج را برای برتری‌جویی نخواهم؛ بلکه تا نفس دارم پناهِ بی‌پناهان و یاورِ راستی و آرامش باشم!</div>
-      </div><div class="draggable sfx-text" data-id="p9_sfx3">
+      </div><div class="draggable sfx-text sfx-style-royal_trumpet" data-sfx-style="royal_trumpet" data-id="p9_sfx3">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -2201,7 +2249,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">در دامانِ کیومرث، پسری خوش‌چهره، تیزچنگ و پاک‌دل می‌بالید که همه او را امیدِ فردای البرز می‌دانستند: «سیامک»!</div>
-       </div><div class="draggable sfx-text" data-id="p17_sfx1">
+       </div><div class="draggable sfx-text sfx-style-arrow_zip" data-sfx-style="arrow_zip" data-id="p17_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -2278,7 +2326,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">دلِ کیومرث به دیدارِ سیامک زنده بود؛ هر بامداد پدر و پسر از رازِ پهلوانی و نگهبانی از مردمان گفتگو می‌کردند.</div>
-       </div><div class="draggable sfx-text" data-id="p18_sfx1">
+       </div><div class="draggable sfx-text sfx-style-wind_whoosh" data-sfx-style="wind_whoosh" data-id="p18_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -2446,7 +2494,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p20_2')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p20_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p20_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p20_sfx2">
+  </div><div class="draggable sfx-text sfx-style-wind_whoosh" data-sfx-style="wind_whoosh" data-id="p20_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -2501,7 +2549,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">کیومرث را در همهٔ گیتی دشمنی نبود… جز اهریمنِ بداندیش که از دیدنِ شادیِ آدمیان به رشک می‌سوخت!</div>
-       </div><div class="draggable sfx-text" data-id="p21_sfx1">
+       </div><div class="draggable sfx-text sfx-style-arrow_zip" data-sfx-style="arrow_zip" data-id="p21_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -2582,7 +2630,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p22_2')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p22_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p22_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p22_sfx2">
+  </div><div class="draggable sfx-text sfx-style-wind_whoosh" data-sfx-style="wind_whoosh" data-id="p22_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -2637,7 +2685,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">فرزندِ اهریمن، «دیوِ سیاه»، غولی گرگ‌صفت و کوه‌پیکر بود که با سپاهی انبوه از دلِ دود بیرون آمد!</div>
-       </div><div class="draggable sfx-text" data-id="p23_sfx1">
+       </div><div class="draggable sfx-text sfx-style-epic_boom" data-sfx-style="epic_boom" data-id="p23_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -2785,7 +2833,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p25_2')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p25_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p25_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p25_sfx2">
+  </div><div class="draggable sfx-text sfx-style-wind_whoosh" data-sfx-style="wind_whoosh" data-id="p25_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -2882,7 +2930,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">وای… آن نورِ درخشان در دلِ شب چیست؟!</div>
-      </div><div class="draggable sfx-text" data-id="p26_sfx3">
+      </div><div class="draggable sfx-text sfx-style-magic_sparkle" data-sfx-style="magic_sparkle" data-id="p26_sfx3">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -3046,7 +3094,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">خونِ غیرت در رگ‌های شاهزادهٔ جوان به جوش آمد؛ بی‌درنگ شاخِ کوهی را دمید و یارانِ دلیرش را گرد آورد.</div>
-       </div><div class="draggable sfx-text" data-id="p29_sfx1">
+       </div><div class="draggable sfx-text sfx-style-epic_boom" data-sfx-style="epic_boom" data-id="p29_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -3206,7 +3254,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">دو صف در تنگهٔ سنگی به هم رسیدند و سیامک بی‌هراس، چون پلنگِ البرز به سوی دیوِ سیاه جهید!</div>
-       </div><div class="draggable sfx-text" data-id="p31_sfx1">
+       </div><div class="draggable sfx-text sfx-style-sword_clash" data-sfx-style="sword_clash" data-id="p31_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -3232,7 +3280,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">چه سرعت و جسارتی! اما نیرویِ من چون کوه است!</div>
-      </div><div class="draggable sfx-text" data-id="p31_sfx2">
+      </div><div class="draggable sfx-text sfx-style-stone_smash" data-sfx-style="stone_smash" data-id="p31_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -3321,7 +3369,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p32_3')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p32_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p32_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p32_sfx3">
+  </div><div class="draggable sfx-text sfx-style-fire_roar" data-sfx-style="fire_roar" data-id="p32_sfx3">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -3384,7 +3432,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">کارِ ما اینجا تمام شد… بگذار کیومرث در اندوه بسوزد!</div>
-      </div><div class="draggable sfx-text" data-id="p33_sfx2">
+      </div><div class="draggable sfx-text sfx-style-royal_trumpet" data-sfx-style="royal_trumpet" data-id="p33_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -3615,7 +3663,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p37_2')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p37_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p37_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p37_sfx2">
+  </div><div class="draggable sfx-text sfx-style-golden_flash" data-sfx-style="golden_flash" data-id="p37_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -3929,7 +3977,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">شگفت‌انگیزترین سپاهِ تاریخ بر دامنه‌های البرز گرد آمد: آدمیان، پریانِ نورانی، شیران، ببرها، گرگ‌ها و عقاب‌ها!</div>
-       </div><div class="draggable sfx-text" data-id="p42_sfx1">
+       </div><div class="draggable sfx-text sfx-style-iron_forge" data-sfx-style="iron_forge" data-id="p42_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4052,7 +4100,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p43_2')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p43_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p43_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p43_sfx2">
+  </div><div class="draggable sfx-text sfx-style-fire_roar" data-sfx-style="fire_roar" data-id="p43_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4141,7 +4189,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">چگونه این‌همه سریع می‌جهی، پسرک؟!</div>
-      </div><div class="draggable sfx-text" data-id="p44_sfx3">
+      </div><div class="draggable sfx-text sfx-style-sword_clash" data-sfx-style="sword_clash" data-id="p44_sfx3">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4196,7 +4244,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">این ضربه برایِ پدرم سیامک و آزادیِ تمامِ البرز است!</div>
-      </div><div class="draggable sfx-text" data-id="p45_sfx1">
+      </div><div class="draggable sfx-text sfx-style-epic_boom" data-sfx-style="epic_boom" data-id="p45_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4505,7 +4553,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
           <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
         </div>
         <div class="editable" contenteditable="false">ایست! چیزی بسیار بزرگ در تاریکی پنهان شده است!</div>
-      </div><div class="draggable sfx-text" data-id="p49_sfx3">
+      </div><div class="draggable sfx-text sfx-style-shadow_hiss" data-sfx-style="shadow_hiss" data-id="p49_sfx3">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4539,7 +4587,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">از دور پیکری دراز، سیاه‌رنگ و تیزتاز پدیدار شد؛ دو چشمِ سرخش در سایه می‌درخشید و از دهانش دود برمی‌خاست!</div>
-       </div><div class="draggable sfx-text" data-id="p50_sfx1">
+       </div><div class="draggable sfx-text sfx-style-water_splash" data-sfx-style="water_splash" data-id="p50_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4628,7 +4676,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p51_2')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p51_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p51_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p51_sfx2">
+  </div><div class="draggable sfx-text sfx-style-sword_clash" data-sfx-style="sword_clash" data-id="p51_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4683,7 +4731,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">سنگِ خرد بر سنگِ گران کوبیده شد… و ناگهان از دلِ سنگِ سرد، نخستین فروغِ آتش در تاریخِ بشر زبانه کشید!</div>
-       </div><div class="draggable sfx-text" data-id="p52_sfx1">
+       </div><div class="draggable sfx-text sfx-style-golden_flash" data-sfx-style="golden_flash" data-id="p52_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4843,7 +4891,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">آن شب هوشنگ آتشی به بلندیِ کوه برافروخت و نخستین «جشنِ سده» را با شادی، سرود و امید برپا کرد!</div>
-       </div><div class="draggable sfx-text" data-id="p54_sfx1">
+       </div><div class="draggable sfx-text sfx-style-royal_trumpet" data-sfx-style="royal_trumpet" data-id="p54_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4941,7 +4989,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p55_2')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p55_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p55_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p55_sfx2">
+  </div><div class="draggable sfx-text sfx-style-sword_clash" data-sfx-style="sword_clash" data-id="p55_sfx2">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -4959,7 +5007,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelZoom('p55_3')" title="زوم تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p55_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p55_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
-  </div><div class="draggable sfx-text" data-id="p55_sfx3">
+  </div><div class="draggable sfx-text sfx-style-thunder_crack" data-sfx-style="thunder_crack" data-id="p55_sfx3">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -5072,7 +5120,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">سپس هوشنگ چارهٔ آب ساخت؛ از رودهای خروشان جوی‌ها و نهرها کشید تا دشت‌های تشنه جان بگیرند!</div>
-       </div><div class="draggable sfx-text" data-id="p57_sfx1">
+       </div><div class="draggable sfx-text sfx-style-water_splash" data-sfx-style="water_splash" data-id="p57_sfx1">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
@@ -5406,7 +5454,9 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 const STORAGE_KEY = "comic_studio_v2_شاهنامه_جلد اول: سپیده‌دم پادشاهی و پیدایش آتش";
 const BUBBLE_TYPES_MAP = {"speech":{"type":"speech","labelFa":"گفتار (دیالوگ عادی)","descriptionFa":"سخنِ روزمره و گفتگوی آرام میان شخصیت‌ها در جریان داستان.","sampleTextFa":"بیایید با هم راهِ روشنایی را بسازیم!","defaultShapeId":"squircle_soft","fill":"rgba(255,255,255,0.96)","stroke":"rgba(15,23,42,0.22)","textColor":"#111827","borderWidth":1.2},"shout":{"type":"shout","labelFa":"فریاد و نبرد","descriptionFa":"فریادهای حماسی، هشدارهای فوری و لحظه‌های اوجِ نبرد.","sampleTextFa":"ای دیوِ تاریکی، یک گام جلوتر نخواهی آمد!","defaultShapeId":"burst_14","fill":"#fffbeb","stroke":"#dc2626","textColor":"#7f1d1d","borderWidth":2},"thought":{"type":"thought","labelFa":"اندیشه و فکر","descriptionFa":"گفتگوی درونیِ شخصیت با خودش که دیگران آن را نمی‌شنوند.","sampleTextFa":"آیا این آرامش برای همیشه پایدار خواهد ماند؟","defaultShapeId":"cloud_fluffy_12","fill":"rgba(248,250,252,0.96)","stroke":"rgba(71,85,105,0.38)","textColor":"#1e293b","borderWidth":1.3,"thoughtDots":true},"whisper":{"type":"whisper","labelFa":"نجوا و راز","descriptionFa":"سخنِ آهسته، پچ‌پچِ محرمانه یا آخرین کلماتِ آرام و احساسی.","sampleTextFa":"آرام‌تر… سایه‌ای در تنگهٔ شمال کمین کرده است…","defaultShapeId":"pill_dashed","fill":"rgba(241,245,249,0.94)","stroke":"rgba(100,116,139,0.55)","textColor":"#334155","borderWidth":1.4,"dashed":true},"royal":{"type":"royal","labelFa":"فرمانِ شاهانه و پندِ خرد","descriptionFa":"سخنانِ رسمی پادشاهان، پیمان‌های بزرگ و پندهای ماندگارِ خرد.","sampleTextFa":"از امروز داد و مهربانی قانونِ این سرزمین است!","defaultShapeId":"persian_cartouche","fill":"rgba(255,251,235,0.97)","stroke":"#b45309","textColor":"#451a03","borderWidth":1.8},"magic":{"type":"magic","labelFa":"پیامِ سروش و جادوی نور","descriptionFa":"سخنِ فرشته سروش، سیمرغ و الهام‌های آسمانی و شگفت‌انگیز.","sampleTextFa":"برخیز ای شاه! نورِ یزدان پشتیبانِ توست!","defaultShapeId":"celestial_aura","fill":"rgba(239,246,255,0.96)","stroke":"#2563eb","textColor":"#1e3a8a","borderWidth":1.7},"villain":{"type":"villain","labelFa":"سخنِ اهریمن و تاریکی","descriptionFa":"توطئه، تهدید و خروشِ اهریمن، دیوِ سیاه و ضحاک.","sampleTextFa":"این آرامش و نور را به خاکستر تبدیل خواهم کرد!","defaultShapeId":"jagged_dark","fill":"rgba(24,18,36,0.95)","stroke":"#a855f7","textColor":"#f3e8ff","borderWidth":1.8},"fear":{"type":"fear","labelFa":"هراس و شگفتی","descriptionFa":"لحظه‌های ترس، غافلگیری ناگهانی و بهتِ شخصیت‌ها.","sampleTextFa":"وای… آن دو چشمِ سرخ میانِ صخره‌ها چیست؟!","defaultShapeId":"tremble_wave","fill":"rgba(236,254,255,0.96)","stroke":"#0891b2","textColor":"#164e63","borderWidth":1.6},"telepathy":{"type":"telepathy","labelFa":"پژواک و ندای دوردست","descriptionFa":"صدایی که از دوردست، کوهستان یا درونِ خواب به گوش می‌رسد.","sampleTextFa":"ای فرزندِ البرز… سرنوشت تو را فرا می‌خواند…","defaultShapeId":"echo_double","fill":"rgba(245,243,255,0.96)","stroke":"#6d28d9","textColor":"#3b0764","borderWidth":1.5},"narration":{"type":"narration","labelFa":"راوی و معرفی شخصیت","descriptionFa":"توضیحِ راوی برای پیوند صحنه‌ها و معرفی کاملِ قهرمانانِ داستان.","sampleTextFa":"در سپیده‌دمِ آفرینش، نورِ خرد جهان را روشن کرد.","defaultShapeId":"plaque_notched","fill":"rgba(255,253,248,0.97)","stroke":"#d97706","textColor":"#18181b","borderWidth":1.6}};
 const ALL_BUBBLE_CLASSES = ["bubble-speech","bubble-shout","bubble-thought","bubble-whisper","bubble-royal","bubble-magic","bubble-villain","bubble-fear","bubble-telepathy","bubble-narration"];
-function buildBubbleShapeSvgPath(shapeId,w,h){const padX=14;const padY=10;const x0=-padX;const y0=-padY;const bw=w+padX*2;const bh=h+padY*2;const cx=w/2;const cy=h/2;const rx=bw/2;const ry=bh/2;const polyPath=__name(pts=>"M "+pts.map(([x,y])=>`${x.toFixed(1)},${y.toFixed(1)}`).join(" L ")+" Z","polyPath");const roundedRect=__name((x,y,rw,rh,r)=>{const cr=Math.min(r,rw/2,rh/2);return`M ${x+cr},${y} L ${x+rw-cr},${y} Q ${x+rw},${y} ${x+rw},${y+cr} L ${x+rw},${y+rh-cr} Q ${x+rw},${y+rh} ${x+rw-cr},${y+rh} L ${x+cr},${y+rh} Q ${x},${y+rh} ${x},${y+rh-cr} L ${x},${y+cr} Q ${x},${y} ${x+cr},${y} Z`},"roundedRect");const superEllipse=__name((exp,steps=48,rxMul=1,ryMul=1)=>{const pts=[];for(let i=0;i<steps;i++){const a=i/steps*Math.PI*2;const ca=Math.cos(a);const sa=Math.sin(a);const px=cx+Math.sign(ca)*Math.pow(Math.abs(ca),2/exp)*rx*rxMul;const py=cy+Math.sign(sa)*Math.pow(Math.abs(sa),2/exp)*ry*ryMul;pts.push([px,py])}return polyPath(pts)},"superEllipse");const radialWave=__name((lobes,amp,sharp=false,exp=2.8)=>{const steps=lobes*(sharp?2:6);const pts=[];for(let i=0;i<steps;i++){const a=i/steps*Math.PI*2;const ca=Math.cos(a);const sa=Math.sin(a);const baseX=Math.sign(ca)*Math.pow(Math.abs(ca),2/exp)*rx;const baseY=Math.sign(sa)*Math.pow(Math.abs(sa),2/exp)*ry;const wave=sharp?i%2===0?1+amp:1-amp*.35:1+Math.abs(Math.sin(a*lobes/2))*amp;pts.push([cx+baseX*wave,cy+baseY*wave])}return polyPath(pts)},"radialWave");switch(shapeId){case"squircle_soft":return superEllipse(3.4);case"pill_smooth":case"pill_dashed":case"dotted_soft":return roundedRect(x0,y0,bw,bh,Math.min(34,bh/2));case"oval_generous":return superEllipse(2.5,48,1.08,1.1);case"pebble_organic":return superEllipse(3,48,1.04,1.03);case"cushion_pillow":return superEllipse(4.2,48,1.02,1.02);case"rounded_rect_clean":case"double_soft":case"echo_double":return roundedRect(x0,y0,bw,bh,18);case"arch_dome":return`M ${x0},${y0+bh-14} L ${x0},${y0+26} Q ${x0},${y0-4} ${cx},${y0-4} Q ${x0+bw},${y0-4} ${x0+bw},${y0+26} L ${x0+bw},${y0+bh-14} Q ${x0+bw},${y0+bh} ${x0+bw-14},${y0+bh} L ${x0+14},${y0+bh} Q ${x0},${y0+bh} ${x0},${y0+bh-14} Z`;case"cloud_fluffy_12":return radialWave(12,.11,false,3.2);case"cloud_fluffy_16":return radialWave(16,.09,false,3.4);case"cloud_gentle_8":return radialWave(8,.1,false,3);case"petal_scallop":return radialWave(14,.08,false,3.6);case"mist_wavy":return radialWave(10,.07,false,2.8);case"starlight_cloud":return radialWave(18,.1,false,3.3);case"burst_14":return radialWave(14,.16,true,3.4);case"burst_20":return radialWave(20,.15,true,3.6);case"jagged_flash":return radialWave(16,.18,true,3);case"thunder_spike":return radialWave(12,.19,true,3.2);case"impact_asym":return radialWave(15,.17,true,3.1);case"star_roar":return radialWave(10,.18,true,2.9);case"shockwave_box":return radialWave(24,.11,true,4);case"zigzag_shout":return radialWave(22,.13,true,3.8);case"persian_cartouche":return`M ${x0+20},${y0} L ${x0+bw-20},${y0} Q ${x0+bw},${y0+bh*.25} ${x0+bw+6},${cy} Q ${x0+bw},${y0+bh*.75} ${x0+bw-20},${y0+bh} L ${x0+20},${y0+bh} Q ${x0},${y0+bh*.75} ${x0-6},${cy} Q ${x0},${y0+bh*.25} ${x0+20},${y0} Z`;case"plaque_notched":{const n=12;return`M ${x0+n},${y0} L ${x0+bw-n},${y0} Q ${x0+bw-n},${y0+n} ${x0+bw},${y0+n} L ${x0+bw},${y0+bh-n} Q ${x0+bw-n},${y0+bh-n} ${x0+bw-n},${y0+bh} L ${x0+n},${y0+bh} Q ${x0+n},${y0+bh-n} ${x0},${y0+bh-n} L ${x0},${y0+n} Q ${x0+n},${y0+n} ${x0+n},${y0} Z`}case"royal_scroll":return roundedRect(x0-4,y0,bw+8,bh,12);case"chamfer_octagon":{const c=16;return polyPath([[x0+c,y0],[x0+bw-c,y0],[x0+bw,y0+c],[x0+bw,y0+bh-c],[x0+bw-c,y0+bh],[x0+c,y0+bh],[x0,y0+bh-c],[x0,y0+c]])}case"diamond_frame":{const c=22;return polyPath([[cx,y0-6],[x0+bw-c,y0+4],[x0+bw+4,cy],[x0+bw-c,y0+bh-4],[cx,y0+bh+6],[x0+c,y0+bh-4],[x0-4,cy],[x0+c,y0+4]])}case"crest_shield":return`M ${x0+16},${y0} L ${x0+bw-16},${y0} Q ${x0+bw},${y0} ${x0+bw},${y0+18} L ${x0+bw},${y0+bh-22} Q ${x0+bw},${y0+bh} ${cx},${y0+bh+8} Q ${x0},${y0+bh} ${x0},${y0+bh-22} L ${x0},${y0+18} Q ${x0},${y0} ${x0+16},${y0} Z`;case"tremble_wave":return radialWave(22,.06,false,3.6);case"ghost_ripple":return radialWave(14,.07,false,3);case"jagged_dark":return radialWave(18,.14,true,3.5);case"shadow_drip":return radialWave(12,.09,false,3.5);case"celestial_aura":return radialWave(16,.06,false,3.4);case"sunburst_soft":return radialWave(24,.08,false,3.2);case"magic_rune":return polyPath([[x0+14,y0],[cx,y0-5],[x0+bw-14,y0],[x0+bw,y0+14],[x0+bw+5,cy],[x0+bw,y0+bh-14],[x0+bw-14,y0+bh],[cx,y0+bh+5],[x0+14,y0+bh],[x0,y0+bh-14],[x0-5,cy],[x0,y0+14]]);case"electric_pill":return radialWave(26,.09,true,3.9);case"cosmic_crest":return radialWave(8,.09,false,3.3);default:return superEllipse(3.4)}}
+const ALL_SFX_CLASSES = ["sfx-style-fire_roar","sfx-style-epic_boom","sfx-style-dragon_flame","sfx-style-golden_flash","sfx-style-thunder_crack","sfx-style-sword_clash","sfx-style-iron_forge","sfx-style-earth_quake","sfx-style-stone_smash","sfx-style-magic_sparkle","sfx-style-mystic_echo","sfx-style-dark_void","sfx-style-shadow_hiss","sfx-style-wind_whoosh","sfx-style-water_splash","sfx-style-ice_shatter","sfx-style-arrow_zip","sfx-style-hoof_gallop","sfx-style-royal_trumpet","sfx-style-bell_chime"];
+const __name = (fn) => fn;
+function buildBubbleShapeSvgPath(shapeId,w,h){const padX=14;const padY=10;const x0=-padX;const y0=-padY;const bw=w+padX*2;const bh=h+padY*2;const cx=w/2;const cy=h/2;const rx=bw/2;const ry=bh/2;function polyPath(pts){return"M "+pts.map(([x,y])=>`${x.toFixed(1)},${y.toFixed(1)}`).join(" L ")+" Z"}__name(polyPath,"polyPath");function roundedRect(x,y,rw,rh,r){const cr=Math.min(r,rw/2,rh/2);return`M ${x+cr},${y} L ${x+rw-cr},${y} Q ${x+rw},${y} ${x+rw},${y+cr} L ${x+rw},${y+rh-cr} Q ${x+rw},${y+rh} ${x+rw-cr},${y+rh} L ${x+cr},${y+rh} Q ${x},${y+rh} ${x},${y+rh-cr} L ${x},${y+cr} Q ${x},${y} ${x+cr},${y} Z`}__name(roundedRect,"roundedRect");function superEllipse(exp,steps=48,rxMul=1,ryMul=1){const pts=[];for(let i=0;i<steps;i++){const a=i/steps*Math.PI*2;const ca=Math.cos(a);const sa=Math.sin(a);const px=cx+Math.sign(ca)*Math.pow(Math.abs(ca),2/exp)*rx*rxMul;const py=cy+Math.sign(sa)*Math.pow(Math.abs(sa),2/exp)*ry*ryMul;pts.push([px,py])}return polyPath(pts)}__name(superEllipse,"superEllipse");function radialWave(lobes,amp,sharp=false,exp=2.8){const steps=lobes*(sharp?2:6);const pts=[];for(let i=0;i<steps;i++){const a=i/steps*Math.PI*2;const ca=Math.cos(a);const sa=Math.sin(a);const baseX=Math.sign(ca)*Math.pow(Math.abs(ca),2/exp)*rx;const baseY=Math.sign(sa)*Math.pow(Math.abs(sa),2/exp)*ry;const wave=sharp?i%2===0?1+amp:1-amp*.35:1+Math.abs(Math.sin(a*lobes/2))*amp;pts.push([cx+baseX*wave,cy+baseY*wave])}return polyPath(pts)}__name(radialWave,"radialWave");switch(shapeId){case"squircle_soft":return superEllipse(3.4);case"pill_smooth":case"pill_dashed":case"dotted_soft":return roundedRect(x0,y0,bw,bh,Math.min(34,bh/2));case"oval_generous":return superEllipse(2.5,48,1.08,1.1);case"pebble_organic":return superEllipse(3,48,1.04,1.03);case"cushion_pillow":return superEllipse(4.2,48,1.02,1.02);case"rounded_rect_clean":case"double_soft":case"echo_double":return roundedRect(x0,y0,bw,bh,18);case"arch_dome":return`M ${x0},${y0+bh-14} L ${x0},${y0+26} Q ${x0},${y0-4} ${cx},${y0-4} Q ${x0+bw},${y0-4} ${x0+bw},${y0+26} L ${x0+bw},${y0+bh-14} Q ${x0+bw},${y0+bh} ${x0+bw-14},${y0+bh} L ${x0+14},${y0+bh} Q ${x0},${y0+bh} ${x0},${y0+bh-14} Z`;case"cloud_fluffy_12":return radialWave(12,.11,false,3.2);case"cloud_fluffy_16":return radialWave(16,.09,false,3.4);case"cloud_gentle_8":return radialWave(8,.1,false,3);case"petal_scallop":return radialWave(14,.08,false,3.6);case"mist_wavy":return radialWave(10,.07,false,2.8);case"starlight_cloud":return radialWave(18,.1,false,3.3);case"burst_14":return radialWave(14,.16,true,3.4);case"burst_20":return radialWave(20,.15,true,3.6);case"jagged_flash":return radialWave(16,.18,true,3);case"thunder_spike":return radialWave(12,.19,true,3.2);case"impact_asym":return radialWave(15,.17,true,3.1);case"star_roar":return radialWave(10,.18,true,2.9);case"shockwave_box":return radialWave(24,.11,true,4);case"zigzag_shout":return radialWave(22,.13,true,3.8);case"persian_cartouche":return`M ${x0+20},${y0} L ${x0+bw-20},${y0} Q ${x0+bw},${y0+bh*.25} ${x0+bw+6},${cy} Q ${x0+bw},${y0+bh*.75} ${x0+bw-20},${y0+bh} L ${x0+20},${y0+bh} Q ${x0},${y0+bh*.75} ${x0-6},${cy} Q ${x0},${y0+bh*.25} ${x0+20},${y0} Z`;case"plaque_notched":{const n=12;return`M ${x0+n},${y0} L ${x0+bw-n},${y0} Q ${x0+bw-n},${y0+n} ${x0+bw},${y0+n} L ${x0+bw},${y0+bh-n} Q ${x0+bw-n},${y0+bh-n} ${x0+bw-n},${y0+bh} L ${x0+n},${y0+bh} Q ${x0+n},${y0+bh-n} ${x0},${y0+bh-n} L ${x0},${y0+n} Q ${x0+n},${y0+n} ${x0+n},${y0} Z`}case"royal_scroll":return roundedRect(x0-4,y0,bw+8,bh,12);case"chamfer_octagon":{const c=16;return polyPath([[x0+c,y0],[x0+bw-c,y0],[x0+bw,y0+c],[x0+bw,y0+bh-c],[x0+bw-c,y0+bh],[x0+c,y0+bh],[x0,y0+bh-c],[x0,y0+c]])}case"diamond_frame":{const c=22;return polyPath([[cx,y0-6],[x0+bw-c,y0+4],[x0+bw+4,cy],[x0+bw-c,y0+bh-4],[cx,y0+bh+6],[x0+c,y0+bh-4],[x0-4,cy],[x0+c,y0+4]])}case"crest_shield":return`M ${x0+16},${y0} L ${x0+bw-16},${y0} Q ${x0+bw},${y0} ${x0+bw},${y0+18} L ${x0+bw},${y0+bh-22} Q ${x0+bw},${y0+bh} ${cx},${y0+bh+8} Q ${x0},${y0+bh} ${x0},${y0+bh-22} L ${x0},${y0+18} Q ${x0},${y0} ${x0+16},${y0} Z`;case"tremble_wave":return radialWave(22,.06,false,3.6);case"ghost_ripple":return radialWave(14,.07,false,3);case"jagged_dark":return radialWave(18,.14,true,3.5);case"shadow_drip":return radialWave(12,.09,false,3.5);case"celestial_aura":return radialWave(16,.06,false,3.4);case"sunburst_soft":return radialWave(24,.08,false,3.2);case"magic_rune":return polyPath([[x0+14,y0],[cx,y0-5],[x0+bw-14,y0],[x0+bw,y0+14],[x0+bw+5,cy],[x0+bw,y0+bh-14],[x0+bw-14,y0+bh],[cx,y0+bh+5],[x0+14,y0+bh],[x0,y0+bh-14],[x0-5,cy],[x0,y0+14]]);case"electric_pill":return radialWave(26,.09,true,3.9);case"cosmic_crest":return radialWave(8,.09,false,3.3);default:return superEllipse(3.4)}}
 const UNDO_KEY = STORAGE_KEY + '_undo';
 const REDO_KEY = STORAGE_KEY + '_redo';
 let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"elements":{},"added":{},"images":{}}');
@@ -5525,24 +5575,40 @@ function selectElement(el) {
   const emptyRail = document.getElementById('rail-empty');
   const selRail = document.getElementById('rail-selected');
   const bubbleSec = document.getElementById('rail-bubble-section');
+  const sfxSec = document.getElementById('rail-sfx-section');
   if (el && currentMode === 'editor') {
     el.classList.add('selected');
     if (emptyRail) emptyRail.style.display = 'none';
     if (selRail) selRail.style.display = 'flex';
     const tailSelect = document.getElementById('insp-tail-dir');
+    const shapeSelect = document.getElementById('insp-bubble-shape');
+    const sfxSelect = document.getElementById('insp-sfx-style');
     if (el.classList.contains('bubble')) {
       if (bubbleSec) bubbleSec.style.display = 'flex';
-      const types = ['speech', 'shout', 'thought', 'whisper'];
-      const found = types.find(t => el.classList.contains('bubble-' + t)) || 'speech';
+      if (sfxSec) sfxSec.style.display = 'none';
+      const found = ALL_BUBBLE_CLASSES.find(c => el.classList.contains(c))?.replace('bubble-', '') || 'speech';
       document.querySelectorAll('#insp-bubble-chips .chip-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.type === found);
       });
+      if (shapeSelect) {
+        shapeSelect.value = (state.elements[el.dataset.id] && state.elements[el.dataset.id].bubbleShape) || '';
+      }
       const tails = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none'];
       const foundTail = tails.find(t => el.classList.contains(t))
         || (el.classList.contains('tail-left') ? 'tail-bottom-left' : 'tail-bottom-right');
       if (tailSelect) tailSelect.value = foundTail;
+    } else if (el.classList.contains('sfx-text')) {
+      if (bubbleSec) bubbleSec.style.display = 'none';
+      if (sfxSec) sfxSec.style.display = 'flex';
+      const foundSfx =
+        (state.elements[el.dataset.id] && state.elements[el.dataset.id].sfxStyle) ||
+        el.dataset.sfxStyle ||
+        ALL_SFX_CLASSES.find(c => el.classList.contains(c))?.replace('sfx-style-', '') ||
+        'fire_roar';
+      if (sfxSelect) sfxSelect.value = foundSfx;
     } else {
       if (bubbleSec) bubbleSec.style.display = 'none';
+      if (sfxSec) sfxSec.style.display = 'none';
     }
   } else {
     if (emptyRail) emptyRail.style.display = 'flex';
@@ -5982,6 +6048,18 @@ function changeSelectedShape(shapeId) {
   showToast('شکل حباب تغییر یافت');
 }
 
+function changeSelectedSfxStyle(styleId) {
+  if (!selectedEl || !selectedEl.classList.contains('sfx-text')) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.classList.remove(...ALL_SFX_CLASSES);
+  selectedEl.classList.add('sfx-style-' + styleId);
+  selectedEl.dataset.sfxStyle = styleId;
+  state.elements[id] = { ...(state.elements[id] || {}), sfxStyle: styleId };
+  saveState();
+  showToast('سبک افکت صوتی تغییر یافت');
+}
+
 function changeSelectedTail(newTail) {
   if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
   pushUndo();
@@ -6109,8 +6187,13 @@ function bindDraggable(el) {
     if (st.zIndex) el.style.zIndex = st.zIndex;
     if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
-      el.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
+      el.classList.remove(...ALL_BUBBLE_CLASSES);
       el.classList.add('bubble-' + st.bubbleType);
+    }
+    if (st.sfxStyle && el.classList.contains('sfx-text')) {
+      el.classList.remove(...ALL_SFX_CLASSES);
+      el.classList.add('sfx-style-' + st.sfxStyle);
+      el.dataset.sfxStyle = st.sfxStyle;
     }
     if (st.tail) {
       el.classList.remove('tail-left', 'tail-right', 'tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none');

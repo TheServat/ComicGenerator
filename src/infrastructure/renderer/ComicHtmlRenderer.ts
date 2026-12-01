@@ -1,4 +1,5 @@
 import { BUBBLE_SHAPES_40, BUBBLE_TYPES_META } from "../../domain/comic/bubbleShapes";
+import { SFX_STYLES_20 } from "../../domain/comic/sfxStyles";
 import { MasterPlan, ProjectConfig, VolumeMetadata } from "../../domain/comic/types";
 import { IBookRenderer } from "../../domain/ports/IBookRenderer";
 import { buildEditorScript } from "./editorScript";
@@ -191,6 +192,13 @@ export class ComicHtmlRenderer implements IBookRenderer {
           <option value="tail-top-right">فلش بالا-راست</option>
           <option value="tail-top-left">فلش بالا-چپ</option>
           <option value="tail-none">بدون فلش</option>
+        </select>
+      </div>
+
+      <div class="rail-section" id="rail-sfx-section" style="display:none">
+        <div class="rail-title"><span class="rail-title-label">${ICONS.sparkles} سبک افکت صوتی (۲۰ مدل)</span></div>
+        <select id="insp-sfx-style" class="select-input" onchange="changeSelectedSfxStyle(this.value)" title="انتخاب از میان ۲۰ سبک افکت صوتی">
+          ${SFX_STYLES_20.map((s) => `<option value="${s.id}">${s.index}. ${s.nameFa} — ${s.category}</option>`).join("\n          ")}
         </select>
       </div>
 

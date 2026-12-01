@@ -39,6 +39,11 @@ import {
   BUBBLE_TYPES_META,
   buildBubbleShapeSvgPath,
 } from "../../../src/domain/comic/bubbleShapes";
+import {
+  SFX_STYLES_20,
+  detectSfxStyle,
+  getSfxStyleMeta,
+} from "../../../src/domain/comic/sfxStyles";
 import type { BubbleType } from "../../../src/domain/comic/types";
 
 function getBubbleTypeMeta(type: BubbleType) {
@@ -71,6 +76,7 @@ interface ElementStyle {
   theme?: string;
   bubbleType?: BubbleType;
   bubbleShape?: string;
+  sfxStyle?: string;
   tail?: string;
   tailBaseX?: number;
   tailBaseY?: number;
@@ -503,6 +509,21 @@ function getBubbleSvgParts(id: string, defaultType: string, defaultTailDir: stri
   };
 }
 
+function getSfxInlineStyle(id: string, fallbackText?: string) {
+  const st = getElStyle(id);
+  const sfxMeta = st.sfxStyle ? getSfxStyleMeta(st.sfxStyle) : detectSfxStyle(st.html || fallbackText);
+  return {
+    ...getBoxInlineStyle(id),
+    background: sfxMeta.gradient,
+    WebkitBackgroundClip: "text",
+    backgroundClip: "text",
+    WebkitTextFillColor: "transparent",
+    WebkitTextStroke: `${sfxMeta.strokeWidth} ${sfxMeta.strokeColor}`,
+    filter: sfxMeta.filterShadow,
+    transform: sfxMeta.transform,
+  };
+}
+
 function getBoxInlineStyle(id: string) {
   const st = getElStyle(id);
   const theme = st.theme ? THEME_PRESETS[st.theme] : undefined;
@@ -871,6 +892,19 @@ onBeforeUnmount(() => {
             </select>
           </div>
 
+          <div v-if="selectedKind === 'sfx'" class="ve-card">
+            <div class="ve-card-title"><Sparkles :size="14" /> سبک افکت صوتی (۲۰ مدل)</div>
+            <select
+              class="ve-select"
+              :value="getElStyle(selectedId).sfxStyle || 'fire_roar'"
+              @change="updateElStyle(selectedId, { sfxStyle: ($event.target as HTMLSelectElement).value })"
+            >
+              <option v-for="sf in SFX_STYLES_20" :key="sf.id" :value="sf.id">
+                {{ sf.index }}. {{ sf.nameFa }} ({{ sf.category }})
+              </option>
+            </select>
+          </div>
+
           <div class="ve-card">
             <div class="ve-card-title"><Palette :size="14" /> رنگ، ابعاد و لایه</div>
             <div class="ve-swatches">
@@ -1107,7 +1141,7 @@ onBeforeUnmount(() => {
                         item.kind === 'bubble' ? `bubble bubble-${getElStyle(item.id).bubbleType || 'speech'} pos-top-right` : item.kind === 'narration' ? 'narration-box' : 'sfx-text',
                         { selected: selectedId === item.id },
                       ]"
-                      :style="getBoxInlineStyle(item.id)"
+                      :style="item.kind === 'sfx' ? getSfxInlineStyle(item.id, item.text) : getBoxInlineStyle(item.id)"
                       @pointerdown="startDragElement(item.id, item.kind, `p${page.pageNumber}_${panel.panelIndex}`, $event)"
                       @dblclick.stop="editingId = item.id"
                     >
@@ -1163,7 +1197,7 @@ onBeforeUnmount(() => {
                       v-if="panel.sfx"
                       class="draggable sfx-text"
                       :class="{ selected: selectedId === `p${page.pageNumber}_sfx${panel.panelIndex}` }"
-                      :style="getBoxInlineStyle(`p${page.pageNumber}_sfx${panel.panelIndex}`)"
+                      :style="getSfxInlineStyle(`p${page.pageNumber}_sfx${panel.panelIndex}`, panel.sfx)"
                       @pointerdown="startDragElement(`p${page.pageNumber}_sfx${panel.panelIndex}`, 'sfx', `p${page.pageNumber}_${panel.panelIndex}`, $event)"
                       @dblclick.stop="editingId = `p${page.pageNumber}_sfx${panel.panelIndex}`"
                     >
@@ -1369,6 +1403,7 @@ onBeforeUnmount(() => {
 .pos-top-left { top: 14px; left: 16px; }
 .pos-bottom-right { bottom: 24px; right: 16px; }
 .pos-bottom-left { bottom: 24px; left: 16px; }
+.narration-box ~ .bubble.pos-top-right { top: 92px; }
 
 .sfx-text { position: absolute; bottom: 28px; left: 26px; font-family: 'Lalezar', cursive; font-size: 48px; line-height: 1; background: linear-gradient(180deg, #fff3b0 0%, #f97316 52%, #dc2626 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1.8px #0e1015; filter: drop-shadow(3px 3px 0 #0e1015) drop-shadow(0 8px 14px rgba(0,0,0,0.48)); transform: skewX(-8deg) rotate(-7deg); }
 .poem-scroll { position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%); background: rgba(11,13,20,0.9); border: 1px solid rgba(217,179,82,0.58); border-radius: 999px; box-shadow: 0 8px 24px rgba(0,0,0,0.55); backdrop-filter: blur(10px); padding: 6px 22px; color: #fde68a; font-family: 'Amiri', serif; font-size: 17.5px; white-space: nowrap; z-index: 40; }

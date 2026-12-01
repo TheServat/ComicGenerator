@@ -201,15 +201,16 @@ export function buildBubbleShapeSvgPath(shapeId: string, w: number, h: number): 
   const rx = bw / 2;
   const ry = bh / 2;
 
-  const polyPath = (pts: [number, number][]) =>
-    "M " + pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" L ") + " Z";
+  function polyPath(pts: [number, number][]) {
+    return "M " + pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" L ") + " Z";
+  }
 
-  const roundedRect = (x: number, y: number, rw: number, rh: number, r: number) => {
+  function roundedRect(x: number, y: number, rw: number, rh: number, r: number) {
     const cr = Math.min(r, rw / 2, rh / 2);
     return `M ${x + cr},${y} L ${x + rw - cr},${y} Q ${x + rw},${y} ${x + rw},${y + cr} L ${x + rw},${y + rh - cr} Q ${x + rw},${y + rh} ${x + rw - cr},${y + rh} L ${x + cr},${y + rh} Q ${x},${y + rh} ${x},${y + rh - cr} L ${x},${y + cr} Q ${x},${y} ${x + cr},${y} Z`;
-  };
+  }
 
-  const superEllipse = (exp: number, steps = 48, rxMul = 1, ryMul = 1) => {
+  function superEllipse(exp: number, steps = 48, rxMul = 1, ryMul = 1) {
     const pts: [number, number][] = [];
     for (let i = 0; i < steps; i++) {
       const a = (i / steps) * Math.PI * 2;
@@ -220,9 +221,9 @@ export function buildBubbleShapeSvgPath(shapeId: string, w: number, h: number): 
       pts.push([px, py]);
     }
     return polyPath(pts);
-  };
+  }
 
-  const radialWave = (lobes: number, amp: number, sharp = false, exp = 2.8) => {
+  function radialWave(lobes: number, amp: number, sharp = false, exp = 2.8) {
     const steps = lobes * (sharp ? 2 : 6);
     const pts: [number, number][] = [];
     for (let i = 0; i < steps; i++) {
@@ -239,7 +240,7 @@ export function buildBubbleShapeSvgPath(shapeId: string, w: number, h: number): 
       pts.push([cx + baseX * wave, cy + baseY * wave]);
     }
     return polyPath(pts);
-  };
+  }
 
   switch (shapeId) {
     case "squircle_soft":

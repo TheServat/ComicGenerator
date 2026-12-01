@@ -5,6 +5,7 @@ import {
   BUBBLE_TYPES_META,
   buildBubbleShapeSvgPath,
 } from "../src/domain/comic/bubbleShapes";
+import { SFX_STYLES_20, detectSfxStyle, generateSfxStylesCss } from "../src/domain/comic/sfxStyles";
 import { buildCharacterPrompts } from "../src/domain/comic/characterPrompts";
 import {
   buildBookTrailerSpec,
@@ -233,5 +234,27 @@ describe("Comic Domain - Bubble Types & 40 SVG Shapes", () => {
       assert.ok(pathD.endsWith("Z"), `Shape ${shape.id} must close SVG path`);
       assert.ok(!pathD.includes("NaN"), `Shape ${shape.id} must not contain NaN`);
     }
+
+    // Ensure serialized browser function runs cleanly without external esbuild helpers
+    const browserFn = new Function(
+      "shapeId",
+      "w",
+      "h",
+      `const __name = (fn) => fn;\n${buildBubbleShapeSvgPath.toString()}\nreturn buildBubbleShapeSvgPath(shapeId, w, h);`,
+    );
+    const runtimePath = browserFn("squircle_soft", 260, 120);
+    assert.ok(typeof runtimePath === "string" && runtimePath.startsWith("M "));
+  });
+
+  it("provides 20 expressive SFX styles with smart Persian detection and CSS generation", () => {
+    assert.equal(SFX_STYLES_20.length, 20);
+    const uniqueIds = new Set(SFX_STYLES_20.map((s) => s.id));
+    assert.equal(uniqueIds.size, 20);
+    assert.equal(detectSfxStyle("غُرّش!").id, "fire_roar");
+    assert.equal(detectSfxStyle("چکاچک!").id, "sword_clash");
+    assert.equal(detectSfxStyle("فِس‌فِس!").id, "shadow_hiss");
+    const css = generateSfxStylesCss();
+    assert.ok(css.includes(".sfx-text.sfx-style-fire_roar"));
+    assert.ok(css.includes(".sfx-text.sfx-style-bell_chime"));
   });
 });

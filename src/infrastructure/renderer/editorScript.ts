@@ -1,4 +1,5 @@
 import { BUBBLE_TYPES_META, buildBubbleShapeSvgPath } from "../../domain/comic/bubbleShapes";
+import { SFX_STYLES_20 } from "../../domain/comic/sfxStyles";
 
 export function buildEditorScript(storageKey: string): string {
   const bubbleTypesMap: Record<string, (typeof BUBBLE_TYPES_META)[number]> = {};
@@ -8,6 +9,8 @@ export function buildEditorScript(storageKey: string): string {
 const STORAGE_KEY = ${JSON.stringify(storageKey)};
 const BUBBLE_TYPES_MAP = ${JSON.stringify(bubbleTypesMap)};
 const ALL_BUBBLE_CLASSES = ${JSON.stringify(BUBBLE_TYPES_META.map((b) => `bubble-${b.type}`))};
+const ALL_SFX_CLASSES = ${JSON.stringify(SFX_STYLES_20.map((s) => `sfx-style-${s.id}`))};
+const __name = (fn) => fn;
 ${buildBubbleShapeSvgPath.toString()}
 const UNDO_KEY = STORAGE_KEY + '_undo';
 const REDO_KEY = STORAGE_KEY + '_redo';
@@ -127,24 +130,40 @@ function selectElement(el) {
   const emptyRail = document.getElementById('rail-empty');
   const selRail = document.getElementById('rail-selected');
   const bubbleSec = document.getElementById('rail-bubble-section');
+  const sfxSec = document.getElementById('rail-sfx-section');
   if (el && currentMode === 'editor') {
     el.classList.add('selected');
     if (emptyRail) emptyRail.style.display = 'none';
     if (selRail) selRail.style.display = 'flex';
     const tailSelect = document.getElementById('insp-tail-dir');
+    const shapeSelect = document.getElementById('insp-bubble-shape');
+    const sfxSelect = document.getElementById('insp-sfx-style');
     if (el.classList.contains('bubble')) {
       if (bubbleSec) bubbleSec.style.display = 'flex';
-      const types = ['speech', 'shout', 'thought', 'whisper'];
-      const found = types.find(t => el.classList.contains('bubble-' + t)) || 'speech';
+      if (sfxSec) sfxSec.style.display = 'none';
+      const found = ALL_BUBBLE_CLASSES.find(c => el.classList.contains(c))?.replace('bubble-', '') || 'speech';
       document.querySelectorAll('#insp-bubble-chips .chip-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.type === found);
       });
+      if (shapeSelect) {
+        shapeSelect.value = (state.elements[el.dataset.id] && state.elements[el.dataset.id].bubbleShape) || '';
+      }
       const tails = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none'];
       const foundTail = tails.find(t => el.classList.contains(t))
         || (el.classList.contains('tail-left') ? 'tail-bottom-left' : 'tail-bottom-right');
       if (tailSelect) tailSelect.value = foundTail;
+    } else if (el.classList.contains('sfx-text')) {
+      if (bubbleSec) bubbleSec.style.display = 'none';
+      if (sfxSec) sfxSec.style.display = 'flex';
+      const foundSfx =
+        (state.elements[el.dataset.id] && state.elements[el.dataset.id].sfxStyle) ||
+        el.dataset.sfxStyle ||
+        ALL_SFX_CLASSES.find(c => el.classList.contains(c))?.replace('sfx-style-', '') ||
+        'fire_roar';
+      if (sfxSelect) sfxSelect.value = foundSfx;
     } else {
       if (bubbleSec) bubbleSec.style.display = 'none';
+      if (sfxSec) sfxSec.style.display = 'none';
     }
   } else {
     if (emptyRail) emptyRail.style.display = 'flex';
@@ -584,6 +603,18 @@ function changeSelectedShape(shapeId) {
   showToast('شکل حباب تغییر یافت');
 }
 
+function changeSelectedSfxStyle(styleId) {
+  if (!selectedEl || !selectedEl.classList.contains('sfx-text')) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.classList.remove(...ALL_SFX_CLASSES);
+  selectedEl.classList.add('sfx-style-' + styleId);
+  selectedEl.dataset.sfxStyle = styleId;
+  state.elements[id] = { ...(state.elements[id] || {}), sfxStyle: styleId };
+  saveState();
+  showToast('سبک افکت صوتی تغییر یافت');
+}
+
 function changeSelectedTail(newTail) {
   if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
   pushUndo();
@@ -711,8 +742,13 @@ function bindDraggable(el) {
     if (st.zIndex) el.style.zIndex = st.zIndex;
     if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
-      el.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
+      el.classList.remove(...ALL_BUBBLE_CLASSES);
       el.classList.add('bubble-' + st.bubbleType);
+    }
+    if (st.sfxStyle && el.classList.contains('sfx-text')) {
+      el.classList.remove(...ALL_SFX_CLASSES);
+      el.classList.add('sfx-style-' + st.sfxStyle);
+      el.dataset.sfxStyle = st.sfxStyle;
     }
     if (st.tail) {
       el.classList.remove('tail-left', 'tail-right', 'tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none');

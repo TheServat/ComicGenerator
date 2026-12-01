@@ -1,4 +1,5 @@
 import { BUBBLE_TYPES_META, buildBubbleShapeSvgPath } from "../../domain/comic/bubbleShapes";
+import { detectSfxStyle } from "../../domain/comic/sfxStyles";
 import { ComicPage, ComicPanel, ProjectConfig } from "../../domain/comic/types";
 import { ICONS } from "./icons";
 
@@ -58,14 +59,16 @@ function renderPanelHtml(
     })
     .join("\n");
 
-  const sfxHtml = panel.sfx?.trim()
-    ? `<div class="draggable sfx-text" data-id="p${pageNumber}_sfx${panel.panelIndex}">
+  const sfxStyle = panel.sfx?.trim() ? detectSfxStyle(panel.sfx) : undefined;
+  const sfxHtml =
+    panel.sfx?.trim() && sfxStyle
+      ? `<div class="draggable sfx-text sfx-style-${sfxStyle.id}" data-sfx-style="${sfxStyle.id}" data-id="p${pageNumber}_sfx${panel.panelIndex}">
          <div class="bubble-tools">
            <button class="tool-btn hide-btn" type="button" title="حذف">×</button>
          </div>
          <div class="editable" contenteditable="false">${panel.sfx}</div>
        </div>`
-    : "";
+      : "";
 
   return `<div class="panel-media-wrap">${mediaHtml}</div>${addBar}${narrationHtml}${bubblesHtml}${sfxHtml}`;
 }
@@ -112,15 +115,15 @@ export function renderForewordPageHtml(config: ProjectConfig, volumeTitle: strin
 
 export function renderBubbleGuidePageHtml(config: ProjectConfig): string {
   const cardsHtml = BUBBLE_TYPES_META.map((item) => {
-    const pathD = buildBubbleShapeSvgPath(item.defaultShapeId, 240, 56);
+    const pathD = buildBubbleShapeSvgPath(item.defaultShapeId, 268, 48);
     const dash = item.dashed ? ' stroke-dasharray="5 4"' : "";
     const dots = item.thoughtDots
-      ? `<circle cx="196" cy="74" r="5" fill="${item.fill}" stroke="${item.stroke}" stroke-width="1.3" /><circle cx="208" cy="83" r="3.2" fill="${item.fill}" stroke="${item.stroke}" stroke-width="1.2" />`
+      ? `<circle cx="222" cy="64" r="4.5" fill="${item.fill}" stroke="${item.stroke}" stroke-width="1.3" /><circle cx="234" cy="72" r="3" fill="${item.fill}" stroke="${item.stroke}" stroke-width="1.2" />`
       : "";
     return `
       <div class="guide-card">
         <div class="guide-preview">
-          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+          <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
             <path d="${pathD}" fill="${item.fill}" stroke="${item.stroke}" stroke-width="${item.borderWidth}"${dash} stroke-linejoin="round" />
             ${dots}
           </svg>
