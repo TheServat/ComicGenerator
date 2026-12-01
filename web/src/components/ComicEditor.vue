@@ -35,9 +35,11 @@ import {
 import { api } from "../api";
 import type { StatusResponse } from "../types";
 import {
+  BUBBLE_BORDERS_20,
   BUBBLE_SHAPES_40,
   BUBBLE_TYPES_META,
   buildBubbleShapeSvgPath,
+  getBubbleBorderMeta,
 } from "../../../src/domain/comic/bubbleShapes";
 import {
   SFX_STYLES_20,
@@ -76,6 +78,8 @@ interface ElementStyle {
   theme?: string;
   bubbleType?: BubbleType;
   bubbleShape?: string;
+  bubbleBorder?: string;
+  scale?: number;
   sfxStyle?: string;
   tail?: string;
   tailBaseX?: number;
@@ -443,8 +447,16 @@ function getBubbleSvgParts(id: string, defaultType: string, defaultTailDir: stri
   const fill = (st.theme && THEME_PRESETS[st.theme]?.bg) || meta.fill;
   const isThought = Boolean(meta.thoughtDots);
   const isDashed = Boolean(meta.dashed);
-  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : meta.borderWidth;
+  const borderMeta = getBubbleBorderMeta(st.bubbleBorder);
+  const baseBorderW = st.borderWidth ? parseFloat(st.borderWidth) : meta.borderWidth;
+  const borderW = borderMeta ? +(baseBorderW * (borderMeta.widthMul || 1)).toFixed(2) : baseBorderW;
   const strokeColor = meta.stroke;
+  const dasharray = borderMeta?.dasharray || (isDashed ? "5 4" : undefined);
+  const linecap = borderMeta?.linecap || "round";
+  const borderFilter = borderMeta?.filterId ? `url(#${borderMeta.filterId})` : undefined;
+  const doubleInk = Boolean(borderMeta?.doubleInk);
+  const doubleOffsetX = borderMeta?.doubleOffsetX || 1.5;
+  const doubleOffsetY = borderMeta?.doubleOffsetY || 1.5;
   const shapePathD = buildBubbleShapeSvgPath(shapeId, w, h);
 
   let bx = st.tailBaseX;
@@ -495,6 +507,12 @@ function getBubbleSvgParts(id: string, defaultType: string, defaultTailDir: stri
     fill,
     isThought,
     isDashed,
+    dasharray,
+    linecap,
+    borderFilter,
+    doubleInk,
+    doubleOffsetX,
+    doubleOffsetY,
     borderW,
     strokeColor,
     bx,
@@ -531,6 +549,7 @@ function getBoxInlineStyle(id: string) {
     display: st.hidden ? "none" : undefined,
     translate: `${st.dx || 0}px ${st.dy || 0}px`,
     rotate: st.rot ? `${st.rot}deg` : undefined,
+    scale: st.scale && st.scale !== 1 ? String(st.scale) : undefined,
     fontSize: st.fontSize ? `${st.fontSize}px` : undefined,
     maxWidth: st.maxWidth ? `${st.maxWidth}px` : undefined,
     fontFamily: st.fontFamily || undefined,
@@ -719,6 +738,24 @@ onBeforeUnmount(() => {
 
 <template>
   <div class="vue-editor-shell">
+    <!-- Shared 20 Irregular Hand-Drawn Bubble Border SVG Filters -->
+    <svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true">
+      <defs>
+        <filter
+          v-for="b in BUBBLE_BORDERS_20"
+          :id="b.filterId"
+          :key="b.id"
+          x="-18%"
+          y="-18%"
+          width="136%"
+          height="136%"
+          color-interpolation-filters="sRGB"
+        >
+          <feTurbulence type="fractalNoise" :baseFrequency="b.baseFrequency" :numOctaves="b.numOctaves || 3" :seed="b.seed || 1" result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" :scale="b.scale || 2.5" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </defs>
+    </svg>
     <!-- Top Studio Toolbar -->
     <header class="ve-topbar">
       <div class="ve-group">
@@ -879,6 +916,21 @@ onBeforeUnmount(() => {
                 {{ sh.index }}. {{ sh.nameFa }} ({{ sh.category }})
               </option>
             </select>
+            <select
+              class="ve-select"
+              :value="getElStyle(selectedId).bubbleBorder || 'simple'"
+              @change="updateElStyle(selectedId, { bubbleBorder: ($event.target as HTMLSelectElement).value === 'simple' ? undefined : ($event.target as HTMLSelectElement).value })"
+            >
+              <option value="simple">خط دور: ساده و صاف</option>
+              <option v-for="bd in BUBBLE_BORDERS_20" :key="bd.id" :value="bd.id">
+                {{ bd.index }}. {{ bd.nameFa }} ({{ bd.category }})
+              </option>
+            </select>
+            <div class="ve-row">
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { scale: Math.max(0.65, +((getElStyle(selectedId).scale || 1) - 0.08).toFixed(2)) })">کوچکتر −</button>
+              <button class="ve-btn" style="font-size: 10.5px" @click="updateElStyle(selectedId, { scale: 1 })">{{ Math.round((getElStyle(selectedId).scale || 1) * 100).toLocaleString("fa-IR") }}٪</button>
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { scale: Math.min(1.45, +((getElStyle(selectedId).scale || 1) + 0.08).toFixed(2)) })">بزرگتر +</button>
+            </div>
             <select
               class="ve-select"
               :value="getElStyle(selectedId).tail || 'tail-bottom-right'"
@@ -1078,30 +1130,48 @@ onBeforeUnmount(() => {
                     >
                       <svg class="bubble-tail-svg" aria-hidden="true">
                         <template v-for="svgInfo in [getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection)]" :key="1">
-                          <path
-                            :d="svgInfo.shapePathD"
-                            :fill="svgInfo.strokeColor"
-                            :stroke="svgInfo.strokeColor"
-                            :stroke-width="svgInfo.borderW * 2"
-                            stroke-linejoin="round"
-                            :stroke-dasharray="svgInfo.isDashed ? '5 4' : undefined"
-                          />
-                          <path
-                            v-if="svgInfo.hasTail && !svgInfo.isThought"
-                            :d="svgInfo.tailPathD"
-                            :fill="svgInfo.strokeColor"
-                            :stroke="svgInfo.strokeColor"
-                            :stroke-width="svgInfo.borderW * 2"
-                            stroke-linejoin="round"
-                          />
+                          <g opacity="0.97">
+                            <g :filter="svgInfo.borderFilter">
+                              <path
+                                v-if="svgInfo.doubleInk"
+                                :d="svgInfo.shapePathD"
+                                fill="none"
+                                :stroke="svgInfo.strokeColor"
+                                :stroke-width="Math.max(1, svgInfo.borderW * 0.85)"
+                                stroke-opacity="0.55"
+                                stroke-linejoin="round"
+                                :stroke-linecap="svgInfo.linecap"
+                                :stroke-dasharray="svgInfo.dasharray"
+                                :transform="`translate(${svgInfo.doubleOffsetX},${svgInfo.doubleOffsetY})`"
+                              />
+                              <path
+                                :d="svgInfo.shapePathD"
+                                :fill="svgInfo.strokeColor"
+                                :stroke="svgInfo.strokeColor"
+                                :stroke-width="svgInfo.borderW * 2"
+                                stroke-linejoin="round"
+                                :stroke-linecap="svgInfo.linecap"
+                                :stroke-dasharray="svgInfo.dasharray"
+                              />
+                              <path
+                                v-if="svgInfo.hasTail && !svgInfo.isThought"
+                                :d="svgInfo.tailPathD"
+                                :fill="svgInfo.strokeColor"
+                                :stroke="svgInfo.strokeColor"
+                                :stroke-width="svgInfo.borderW * 2"
+                                stroke-linejoin="round"
+                                :stroke-linecap="svgInfo.linecap"
+                              />
+                            </g>
 
-                          <path :d="svgInfo.shapePathD" :fill="svgInfo.fill" />
-                          <path v-if="svgInfo.hasTail && !svgInfo.isThought" :d="svgInfo.tailPathD" :fill="svgInfo.fill" />
+                            <path :d="svgInfo.shapePathD" :fill="svgInfo.fill" />
+                            <path v-if="svgInfo.hasTail && !svgInfo.isThought" :d="svgInfo.tailPathD" :fill="svgInfo.fill" />
 
-                          <template v-if="svgInfo.hasTail && svgInfo.isThought">
-                            <circle :cx="svgInfo.c1x" :cy="svgInfo.c1y" r="6" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.6" />
-                            <circle :cx="svgInfo.c2x" :cy="svgInfo.c2y" r="4" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.4" />
-                          </template>
+                            <template v-if="svgInfo.hasTail && svgInfo.isThought">
+                              <circle :cx="svgInfo.c1x" :cy="svgInfo.c1y" r="6" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.6" />
+                              <circle :cx="svgInfo.c2x" :cy="svgInfo.c2y" r="4" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.4" />
+                            </template>
+                          </g>
                         </template>
                       </svg>
                       <template v-if="getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection).hasTail">
@@ -1147,28 +1217,46 @@ onBeforeUnmount(() => {
                     >
                       <svg v-if="item.kind === 'bubble'" class="bubble-tail-svg" aria-hidden="true">
                         <template v-for="svgInfo in [getBubbleSvgParts(item.id, 'speech', 'right')]" :key="1">
-                          <path
-                            :d="svgInfo.shapePathD"
-                            :fill="svgInfo.strokeColor"
-                            :stroke="svgInfo.strokeColor"
-                            :stroke-width="svgInfo.borderW * 2"
-                            stroke-linejoin="round"
-                            :stroke-dasharray="svgInfo.isDashed ? '5 4' : undefined"
-                          />
-                          <path
-                            v-if="svgInfo.hasTail && !svgInfo.isThought"
-                            :d="svgInfo.tailPathD"
-                            :fill="svgInfo.strokeColor"
-                            :stroke="svgInfo.strokeColor"
-                            :stroke-width="svgInfo.borderW * 2"
-                            stroke-linejoin="round"
-                          />
-                          <path :d="svgInfo.shapePathD" :fill="svgInfo.fill" />
-                          <path v-if="svgInfo.hasTail && !svgInfo.isThought" :d="svgInfo.tailPathD" :fill="svgInfo.fill" />
-                          <template v-if="svgInfo.hasTail && svgInfo.isThought">
-                            <circle :cx="svgInfo.c1x" :cy="svgInfo.c1y" r="6" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.6" />
-                            <circle :cx="svgInfo.c2x" :cy="svgInfo.c2y" r="4" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.4" />
-                          </template>
+                          <g opacity="0.97">
+                            <g :filter="svgInfo.borderFilter">
+                              <path
+                                v-if="svgInfo.doubleInk"
+                                :d="svgInfo.shapePathD"
+                                fill="none"
+                                :stroke="svgInfo.strokeColor"
+                                :stroke-width="Math.max(1, svgInfo.borderW * 0.85)"
+                                stroke-opacity="0.55"
+                                stroke-linejoin="round"
+                                :stroke-linecap="svgInfo.linecap"
+                                :stroke-dasharray="svgInfo.dasharray"
+                                :transform="`translate(${svgInfo.doubleOffsetX},${svgInfo.doubleOffsetY})`"
+                              />
+                              <path
+                                :d="svgInfo.shapePathD"
+                                :fill="svgInfo.strokeColor"
+                                :stroke="svgInfo.strokeColor"
+                                :stroke-width="svgInfo.borderW * 2"
+                                stroke-linejoin="round"
+                                :stroke-linecap="svgInfo.linecap"
+                                :stroke-dasharray="svgInfo.dasharray"
+                              />
+                              <path
+                                v-if="svgInfo.hasTail && !svgInfo.isThought"
+                                :d="svgInfo.tailPathD"
+                                :fill="svgInfo.strokeColor"
+                                :stroke="svgInfo.strokeColor"
+                                :stroke-width="svgInfo.borderW * 2"
+                                stroke-linejoin="round"
+                                :stroke-linecap="svgInfo.linecap"
+                              />
+                            </g>
+                            <path :d="svgInfo.shapePathD" :fill="svgInfo.fill" />
+                            <path v-if="svgInfo.hasTail && !svgInfo.isThought" :d="svgInfo.tailPathD" :fill="svgInfo.fill" />
+                            <template v-if="svgInfo.hasTail && svgInfo.isThought">
+                              <circle :cx="svgInfo.c1x" :cy="svgInfo.c1y" r="6" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.6" />
+                              <circle :cx="svgInfo.c2x" :cy="svgInfo.c2y" r="4" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.4" />
+                            </template>
+                          </g>
                         </template>
                       </svg>
                       <template v-if="item.kind === 'bubble' && getBubbleSvgParts(item.id, 'speech', 'right').hasTail">
@@ -1379,7 +1467,7 @@ onBeforeUnmount(() => {
 .editable[contenteditable="true"] { outline: 2px solid #6366f1 !important; cursor: text !important; user-select: text !important; }
 
 .narration-box { position: absolute; top: 14px; right: 14px; max-width: 315px; background: linear-gradient(180deg, rgba(255,253,248,0.97), rgba(246,239,224,0.97)); border: 1.5px solid #18181b; border-right: 4px solid #d97706; border-radius: 6px; box-shadow: 0 8px 22px rgba(0,0,0,0.34); padding: 9px 14px; font-size: 12.6px; line-height: 1.72; font-weight: 700; color: #18181b; }
-.bubble { position: absolute; max-width: 295px; min-width: 120px; padding: 14px 20px; text-align: center; font-size: 12.6px; line-height: 1.62; font-weight: 700; color: #111; }
+.bubble { position: absolute; max-width: 245px; min-width: 96px; padding: 9px 14px; text-align: center; font-size: 11.8px; line-height: 1.56; font-weight: 700; color: #111; transform-origin: center center; }
 .bubble .editable { position: relative; z-index: 4; }
 .bubble-tail-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; filter: drop-shadow(0 6px 16px rgba(15,23,42,0.24)); }
 .bubble-shout { color: #991b1b; font-weight: 900; }

@@ -21,6 +21,321 @@ export interface BubbleShapeMeta {
   category: string;
 }
 
+export interface BubbleBorderStyleMeta {
+  id: string;
+  index: number;
+  nameFa: string;
+  category: string;
+  filterId?: string;
+  baseFrequency?: string;
+  numOctaves?: number;
+  scale?: number;
+  seed?: number;
+  dasharray?: string;
+  linecap?: "round" | "square" | "butt";
+  widthMul?: number;
+  doubleInk?: boolean;
+  doubleOffsetX?: number;
+  doubleOffsetY?: number;
+}
+
+export const BUBBLE_BORDERS_20: BubbleBorderStyleMeta[] = [
+  {
+    id: "ink_quill",
+    index: 1,
+    nameFa: "قلم‌نی خوشنویسی (لرزش ظریف)",
+    category: "قلم و مرکب",
+    filterId: "bb_ink_quill",
+    baseFrequency: "0.035",
+    numOctaves: 3,
+    scale: 2.2,
+    seed: 2,
+    linecap: "round",
+    widthMul: 1.25,
+  },
+  {
+    id: "hand_sketch",
+    index: 2,
+    nameFa: "طراحی دستی مدادی",
+    category: "قلم و مرکب",
+    filterId: "bb_hand_sketch",
+    baseFrequency: "0.055",
+    numOctaves: 2,
+    scale: 2.8,
+    seed: 5,
+    linecap: "round",
+    doubleInk: true,
+    doubleOffsetX: 1.5,
+    doubleOffsetY: -1.2,
+    widthMul: 1.1,
+  },
+  {
+    id: "brush_calligraphy",
+    index: 3,
+    nameFa: "قلم‌موی مرکب ایرانی",
+    category: "قلم و مرکب",
+    filterId: "bb_brush_calligraphy",
+    baseFrequency: "0.025",
+    numOctaves: 4,
+    scale: 3.4,
+    seed: 9,
+    linecap: "round",
+    widthMul: 1.65,
+  },
+  {
+    id: "charcoal_rough",
+    index: 4,
+    nameFa: "ذغال و کنتهٔ زبر",
+    category: "قلم و مرکب",
+    filterId: "bb_charcoal_rough",
+    baseFrequency: "0.14",
+    numOctaves: 4,
+    scale: 3.6,
+    seed: 11,
+    linecap: "round",
+    widthMul: 1.5,
+  },
+  {
+    id: "fine_liner_wobble",
+    index: 5,
+    nameFa: "راپید دست‌کشیدهٔ لطیف",
+    category: "قلم و مرکب",
+    filterId: "bb_fine_liner",
+    baseFrequency: "0.028",
+    numOctaves: 2,
+    scale: 1.6,
+    seed: 14,
+    linecap: "round",
+    widthMul: 1.0,
+  },
+  {
+    id: "watercolor_edge",
+    index: 6,
+    nameFa: "حاشیهٔ آبرنگی نرم",
+    category: "هنری و نقاشی",
+    filterId: "bb_watercolor",
+    baseFrequency: "0.045",
+    numOctaves: 5,
+    scale: 4.2,
+    seed: 17,
+    linecap: "round",
+    widthMul: 1.55,
+  },
+  {
+    id: "parchment_deckle",
+    index: 7,
+    nameFa: "لبهٔ کاغذ دست‌ساز کهن",
+    category: "هنری و نقاشی",
+    filterId: "bb_parchment",
+    baseFrequency: "0.085",
+    numOctaves: 3,
+    scale: 3.2,
+    seed: 21,
+    linecap: "round",
+    widthMul: 1.35,
+  },
+  {
+    id: "woodblock_carve",
+    index: 8,
+    nameFa: "حکاکی چوب و چاپ سنتی",
+    category: "هنری و نقاشی",
+    filterId: "bb_woodblock",
+    baseFrequency: "0.06 0.02",
+    numOctaves: 3,
+    scale: 3.8,
+    seed: 24,
+    linecap: "square",
+    widthMul: 1.75,
+  },
+  {
+    id: "pastel_soft",
+    index: 9,
+    nameFa: "پاستل گچی لطیف",
+    category: "هنری و نقاشی",
+    filterId: "bb_pastel",
+    baseFrequency: "0.18",
+    numOctaves: 3,
+    scale: 2.6,
+    seed: 29,
+    linecap: "round",
+    widthMul: 1.45,
+  },
+  {
+    id: "oil_impasto",
+    index: 10,
+    nameFa: "رنگ‌روغن بافت‌دار",
+    category: "هنری و نقاشی",
+    filterId: "bb_impasto",
+    baseFrequency: "0.04",
+    numOctaves: 4,
+    scale: 4.5,
+    seed: 33,
+    linecap: "round",
+    widthMul: 1.8,
+  },
+  {
+    id: "double_sketch",
+    index: 11,
+    nameFa: "دوخطیِ اسکیس آزاد",
+    category: "نامنظم و مدرن",
+    filterId: "bb_double_sketch",
+    baseFrequency: "0.032",
+    numOctaves: 2,
+    scale: 2.2,
+    seed: 37,
+    doubleInk: true,
+    doubleOffsetX: -2.2,
+    doubleOffsetY: 1.8,
+    linecap: "round",
+    widthMul: 1.15,
+  },
+  {
+    id: "broken_ink",
+    index: 12,
+    nameFa: "مرکبِ مقطع و هنری",
+    category: "نامنظم و مدرن",
+    filterId: "bb_broken_ink",
+    baseFrequency: "0.04",
+    numOctaves: 3,
+    scale: 2.5,
+    seed: 41,
+    dasharray: "14 4 6 3 22 4",
+    linecap: "round",
+    widthMul: 1.35,
+  },
+  {
+    id: "stitched_thread",
+    index: 13,
+    nameFa: "کوک‌دوزیِ نامنظم",
+    category: "نامنظم و مدرن",
+    filterId: "bb_stitched",
+    baseFrequency: "0.03",
+    numOctaves: 2,
+    scale: 1.8,
+    seed: 45,
+    dasharray: "7 4 3 4",
+    linecap: "round",
+    widthMul: 1.3,
+  },
+  {
+    id: "bead_dots",
+    index: 14,
+    nameFa: "نقطه‌چینِ مرواریدی نامنظم",
+    category: "نامنظم و مدرن",
+    filterId: "bb_bead_dots",
+    baseFrequency: "0.035",
+    numOctaves: 2,
+    scale: 2.0,
+    seed: 49,
+    dasharray: "2 5 6 4",
+    linecap: "round",
+    widthMul: 1.65,
+  },
+  {
+    id: "wave_ribbon",
+    index: 15,
+    nameFa: "موجِ ابریشمی روان",
+    category: "نامنظم و مدرن",
+    filterId: "bb_wave_ribbon",
+    baseFrequency: "0.018",
+    numOctaves: 2,
+    scale: 4.8,
+    seed: 53,
+    linecap: "round",
+    widthMul: 1.3,
+  },
+  {
+    id: "manga_speed_ink",
+    index: 16,
+    nameFa: "مرکبِ پرشتاب مانگا",
+    category: "حماسی و پرانرژی",
+    filterId: "bb_manga_ink",
+    baseFrequency: "0.09 0.03",
+    numOctaves: 3,
+    scale: 3.6,
+    seed: 57,
+    doubleInk: true,
+    doubleOffsetX: 2.4,
+    doubleOffsetY: 1.4,
+    linecap: "round",
+    widthMul: 1.5,
+  },
+  {
+    id: "stone_chisel",
+    index: 17,
+    nameFa: "تراشِ سنگِ کتیبه",
+    category: "حماسی و پرانرژی",
+    filterId: "bb_stone_chisel",
+    baseFrequency: "0.07",
+    numOctaves: 4,
+    scale: 4.0,
+    seed: 61,
+    linecap: "square",
+    widthMul: 1.85,
+  },
+  {
+    id: "flame_flicker",
+    index: 18,
+    nameFa: "لرزشِ شعلهٔ آتش",
+    category: "حماسی و پرانرژی",
+    filterId: "bb_flame_flicker",
+    baseFrequency: "0.03 0.08",
+    numOctaves: 3,
+    scale: 4.6,
+    seed: 67,
+    linecap: "round",
+    widthMul: 1.45,
+  },
+  {
+    id: "frost_crystal",
+    index: 19,
+    nameFa: "بلورِ یخ و تگرگ",
+    category: "حماسی و پرانرژی",
+    filterId: "bb_frost_crystal",
+    baseFrequency: "0.12",
+    numOctaves: 2,
+    scale: 3.4,
+    seed: 71,
+    dasharray: "18 3 8 2",
+    linecap: "square",
+    widthMul: 1.4,
+  },
+  {
+    id: "royal_double_gold",
+    index: 20,
+    nameFa: "دوقابِ دست‌کشیدهٔ شاهانه",
+    category: "حماسی و پرانرژی",
+    filterId: "bb_royal_double",
+    baseFrequency: "0.022",
+    numOctaves: 2,
+    scale: 2.0,
+    seed: 79,
+    doubleInk: true,
+    doubleOffsetX: 2.0,
+    doubleOffsetY: 2.0,
+    linecap: "round",
+    widthMul: 1.35,
+  },
+];
+
+export function getBubbleBorderMeta(borderId?: string): BubbleBorderStyleMeta | undefined {
+  if (!borderId || borderId === "simple") return undefined;
+  return BUBBLE_BORDERS_20.find((b) => b.id === borderId);
+}
+
+export function buildBubbleBorderSvgDefs(): string {
+  const filters = BUBBLE_BORDERS_20.filter((b) => b.filterId)
+    .map(
+      (b) =>
+        `<filter id="${b.filterId}" x="-18%" y="-18%" width="136%" height="136%" color-interpolation-filters="sRGB">` +
+        `<feTurbulence type="fractalNoise" baseFrequency="${b.baseFrequency}" numOctaves="${b.numOctaves || 3}" seed="${b.seed || 1}" result="noise" />` +
+        `<feDisplacementMap in="SourceGraphic" in2="noise" scale="${b.scale || 2.5}" xChannelSelector="R" yChannelSelector="G" />` +
+        `</filter>`,
+    )
+    .join("");
+  return `<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true"><defs>${filters}</defs></svg>`;
+}
+
 export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
   {
     type: "speech",
@@ -28,10 +343,10 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "سخنِ روزمره و گفتگوی آرام میان شخصیت‌ها در جریان داستان.",
     sampleTextFa: "بیایید با هم راهِ روشنایی را بسازیم!",
     defaultShapeId: "squircle_soft",
-    fill: "rgba(255,255,255,0.96)",
-    stroke: "rgba(15,23,42,0.22)",
+    fill: "#ffffff",
+    stroke: "#334155",
     textColor: "#111827",
-    borderWidth: 1.2,
+    borderWidth: 1.3,
   },
   {
     type: "shout",
@@ -50,10 +365,10 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "گفتگوی درونیِ شخصیت با خودش که دیگران آن را نمی‌شنوند.",
     sampleTextFa: "آیا این آرامش برای همیشه پایدار خواهد ماند؟",
     defaultShapeId: "cloud_fluffy_12",
-    fill: "rgba(248,250,252,0.96)",
-    stroke: "rgba(71,85,105,0.38)",
+    fill: "#f8fafc",
+    stroke: "#64748b",
     textColor: "#1e293b",
-    borderWidth: 1.3,
+    borderWidth: 1.35,
     thoughtDots: true,
   },
   {
@@ -62,8 +377,8 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "سخنِ آهسته، پچ‌پچِ محرمانه یا آخرین کلماتِ آرام و احساسی.",
     sampleTextFa: "آرام‌تر… سایه‌ای در تنگهٔ شمال کمین کرده است…",
     defaultShapeId: "pill_dashed",
-    fill: "rgba(241,245,249,0.94)",
-    stroke: "rgba(100,116,139,0.55)",
+    fill: "#f1f5f9",
+    stroke: "#64748b",
     textColor: "#334155",
     borderWidth: 1.4,
     dashed: true,
@@ -74,7 +389,7 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "سخنانِ رسمی پادشاهان، پیمان‌های بزرگ و پندهای ماندگارِ خرد.",
     sampleTextFa: "از امروز داد و مهربانی قانونِ این سرزمین است!",
     defaultShapeId: "persian_cartouche",
-    fill: "rgba(255,251,235,0.97)",
+    fill: "#fffbeb",
     stroke: "#b45309",
     textColor: "#451a03",
     borderWidth: 1.8,
@@ -85,7 +400,7 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "سخنِ فرشته سروش، سیمرغ و الهام‌های آسمانی و شگفت‌انگیز.",
     sampleTextFa: "برخیز ای شاه! نورِ یزدان پشتیبانِ توست!",
     defaultShapeId: "celestial_aura",
-    fill: "rgba(239,246,255,0.96)",
+    fill: "#eff6ff",
     stroke: "#2563eb",
     textColor: "#1e3a8a",
     borderWidth: 1.7,
@@ -96,7 +411,7 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "توطئه، تهدید و خروشِ اهریمن، دیوِ سیاه و ضحاک.",
     sampleTextFa: "این آرامش و نور را به خاکستر تبدیل خواهم کرد!",
     defaultShapeId: "jagged_dark",
-    fill: "rgba(24,18,36,0.95)",
+    fill: "#181224",
     stroke: "#a855f7",
     textColor: "#f3e8ff",
     borderWidth: 1.8,
@@ -107,7 +422,7 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "لحظه‌های ترس، غافلگیری ناگهانی و بهتِ شخصیت‌ها.",
     sampleTextFa: "وای… آن دو چشمِ سرخ میانِ صخره‌ها چیست؟!",
     defaultShapeId: "tremble_wave",
-    fill: "rgba(236,254,255,0.96)",
+    fill: "#ecfeff",
     stroke: "#0891b2",
     textColor: "#164e63",
     borderWidth: 1.6,
@@ -118,7 +433,7 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "صدایی که از دوردست، کوهستان یا درونِ خواب به گوش می‌رسد.",
     sampleTextFa: "ای فرزندِ البرز… سرنوشت تو را فرا می‌خواند…",
     defaultShapeId: "echo_double",
-    fill: "rgba(245,243,255,0.96)",
+    fill: "#f5f3ff",
     stroke: "#6d28d9",
     textColor: "#3b0764",
     borderWidth: 1.5,
@@ -129,7 +444,7 @@ export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
     descriptionFa: "توضیحِ راوی برای پیوند صحنه‌ها و معرفی کاملِ قهرمانانِ داستان.",
     sampleTextFa: "در سپیده‌دمِ آفرینش، نورِ خرد جهان را روشن کرد.",
     defaultShapeId: "plaque_notched",
-    fill: "rgba(255,253,248,0.97)",
+    fill: "#fffdf8",
     stroke: "#d97706",
     textColor: "#18181b",
     borderWidth: 1.6,
@@ -190,8 +505,8 @@ export const BUBBLE_SHAPES_40: BubbleShapeMeta[] = [
  * with generous outer padding (padX, padY) so multi-line Persian text NEVER clips outside!
  */
 export function buildBubbleShapeSvgPath(shapeId: string, w: number, h: number): string {
-  const padX = 14;
-  const padY = 10;
+  const padX = 6;
+  const padY = 4;
   const x0 = -padX;
   const y0 = -padY;
   const bw = w + padX * 2;

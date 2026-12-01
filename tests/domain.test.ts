@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
+  BUBBLE_BORDERS_20,
   BUBBLE_SHAPES_40,
   BUBBLE_TYPES_META,
+  buildBubbleBorderSvgDefs,
   buildBubbleShapeSvgPath,
 } from "../src/domain/comic/bubbleShapes";
 import { SFX_STYLES_20, detectSfxStyle, generateSfxStylesCss } from "../src/domain/comic/sfxStyles";
@@ -231,7 +233,15 @@ describe("Comic Domain - Bubble Types & 40 SVG Shapes", () => {
         uniqueShapeIds.has(meta.defaultShapeId),
         `Missing default shape ${meta.defaultShapeId}`,
       );
+      // Solid opaque fills prevent semi-transparent tail overlap seam inside bubbles
+      assert.ok(meta.fill.startsWith("#"), `Bubble type ${meta.type} fill must be solid hex`);
     }
+
+    assert.equal(BUBBLE_BORDERS_20.length, 20);
+    const uniqueBorderIds = new Set(BUBBLE_BORDERS_20.map((b) => b.id));
+    assert.equal(uniqueBorderIds.size, 20);
+    const defsSvg = buildBubbleBorderSvgDefs();
+    assert.ok(defsSvg.includes('id="bb_ink_quill"') && defsSvg.includes('id="bb_royal_double"'));
 
     for (const shape of BUBBLE_SHAPES_40) {
       const pathD = buildBubbleShapeSvgPath(shape.id, 240, 110);

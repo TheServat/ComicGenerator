@@ -570,13 +570,14 @@ body.editor-mode .draggable.selected { outline: 2px solid #3b82f6; outline-offse
   font-size: 12.6px; line-height: 1.72; font-weight: 700; color: #18181b;
 }
 
-/* Speech Bubbles & Safe Expanded SVG Bubble+Tail (40 Shapes, 10 Types, Zero Text Overflow) */
+/* Speech Bubbles & Safe Expanded SVG Bubble+Tail (40 Shapes, 20 Artistic Borders, 10 Types) */
 .bubble {
-  position: absolute; max-width: 295px; min-width: 120px;
+  position: absolute; max-width: 245px; min-width: 96px;
   background: transparent !important; color: #111827; border: none !important;
-  padding: 16px 22px; text-align: center;
-  font-size: 12.5px; line-height: 1.65; font-weight: 700;
+  padding: 9px 14px; text-align: center;
+  font-size: 11.8px; line-height: 1.56; font-weight: 700;
   box-shadow: none !important;
+  transform-origin: center center;
 }
 .bubble-royal { color: #451a03; }
 .bubble-magic { color: #1e3a8a; }

@@ -1,4 +1,9 @@
-import { BUBBLE_SHAPES_40, BUBBLE_TYPES_META } from "../../domain/comic/bubbleShapes";
+import {
+  BUBBLE_BORDERS_20,
+  BUBBLE_SHAPES_40,
+  BUBBLE_TYPES_META,
+  buildBubbleBorderSvgDefs,
+} from "../../domain/comic/bubbleShapes";
 import { SFX_STYLES_20 } from "../../domain/comic/sfxStyles";
 import { MasterPlan, ProjectConfig, VolumeMetadata } from "../../domain/comic/types";
 import { IBookRenderer } from "../../domain/ports/IBookRenderer";
@@ -86,6 +91,7 @@ export class ComicHtmlRenderer implements IBookRenderer {
   <style>${COMIC_BOOK_CSS}</style>
 </head>
 <body class="editor-mode">
+  ${buildBubbleBorderSvgDefs()}
   <header class="studio-bar">
     <div class="studio-group">
       <div class="brand-pill">
@@ -186,6 +192,15 @@ export class ComicHtmlRenderer implements IBookRenderer {
           <option value="">شکل حباب: پیش‌فرض نوع</option>
           ${BUBBLE_SHAPES_40.map((s) => `<option value="${s.id}">${s.index}. ${s.nameFa} (${s.category})</option>`).join("\n          ")}
         </select>
+        <select id="insp-bubble-border" class="select-input" onchange="changeSelectedBorder(this.value)" title="خط دور حباب (ساده یا ۲۰ مدل نامنظم زیبا)">
+          <option value="simple">خط دور: ساده و صاف</option>
+          ${BUBBLE_BORDERS_20.map((b) => `<option value="${b.id}">${b.index}. ${b.nameFa} (${b.category})</option>`).join("\n          ")}
+        </select>
+        <div class="rail-row">
+          <button class="btn" style="flex:1" onclick="adjustBubbleScale(-0.08)">کوچکتر −</button>
+          <button class="btn" style="padding:3px 8px;font-size:10.5px" id="insp-bubble-scale-lbl" onclick="resetBubbleScale()" title="بازگشت به اندازه ۱۰۰٪">۱۰۰٪</button>
+          <button class="btn" style="flex:1" onclick="adjustBubbleScale(0.08)">بزرگتر +</button>
+        </div>
         <select id="insp-tail-dir" class="select-input" onchange="changeSelectedTail(this.value)">
           <option value="tail-bottom-right">فلش پایین-راست</option>
           <option value="tail-bottom-left">فلش پایین-چپ</option>

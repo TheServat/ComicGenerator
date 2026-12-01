@@ -1,13 +1,20 @@
-import { BUBBLE_TYPES_META, buildBubbleShapeSvgPath } from "../../domain/comic/bubbleShapes";
+import {
+  BUBBLE_BORDERS_20,
+  BUBBLE_TYPES_META,
+  buildBubbleShapeSvgPath,
+} from "../../domain/comic/bubbleShapes";
 import { SFX_STYLES_20 } from "../../domain/comic/sfxStyles";
 
 export function buildEditorScript(storageKey: string): string {
   const bubbleTypesMap: Record<string, (typeof BUBBLE_TYPES_META)[number]> = {};
   for (const bt of BUBBLE_TYPES_META) bubbleTypesMap[bt.type] = bt;
+  const bubbleBordersMap: Record<string, (typeof BUBBLE_BORDERS_20)[number]> = {};
+  for (const bb of BUBBLE_BORDERS_20) bubbleBordersMap[bb.id] = bb;
 
   return `
 const STORAGE_KEY = ${JSON.stringify(storageKey)};
 const BUBBLE_TYPES_MAP = ${JSON.stringify(bubbleTypesMap)};
+const BUBBLE_BORDERS_MAP = ${JSON.stringify(bubbleBordersMap)};
 const ALL_BUBBLE_CLASSES = ${JSON.stringify(BUBBLE_TYPES_META.map((b) => `bubble-${b.type}`))};
 const ALL_SFX_CLASSES = ${JSON.stringify(SFX_STYLES_20.map((s) => `sfx-style-${s.id}`))};
 const __name = (fn) => fn;
@@ -147,6 +154,15 @@ function selectElement(el) {
       });
       if (shapeSelect) {
         shapeSelect.value = (state.elements[el.dataset.id] && state.elements[el.dataset.id].bubbleShape) || '';
+      }
+      const borderSelect = document.getElementById('insp-bubble-border');
+      if (borderSelect) {
+        borderSelect.value = (state.elements[el.dataset.id] && state.elements[el.dataset.id].bubbleBorder) || 'simple';
+      }
+      const scaleLbl = document.getElementById('insp-bubble-scale-lbl');
+      if (scaleLbl) {
+        const sc = (state.elements[el.dataset.id] && state.elements[el.dataset.id].scale) || 1;
+        scaleLbl.textContent = Math.round(sc * 100).toLocaleString('fa-IR') + '٪';
       }
       const tails = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none'];
       const foundTail = tails.find(t => el.classList.contains(t))
@@ -432,9 +448,14 @@ function renderBubbleTail(el) {
   const isDashed = Boolean(typeMeta.dashed) || st.bubbleShape === 'pill_dashed' || st.bubbleShape === 'dotted_soft';
   const hasTail = !el.classList.contains('tail-none') && ![bx, by, tx, ty].some(v => Number.isNaN(v));
 
-  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : typeMeta.borderWidth;
+  const borderMeta = (st.bubbleBorder && st.bubbleBorder !== 'simple') ? BUBBLE_BORDERS_MAP[st.bubbleBorder] : null;
+  const baseBorderW = st.borderWidth ? parseFloat(st.borderWidth) : typeMeta.borderWidth;
+  const borderW = borderMeta ? +(baseBorderW * (borderMeta.widthMul || 1)).toFixed(2) : baseBorderW;
   const strokeColor = typeMeta.stroke;
-  const dashAttr = isDashed ? ' stroke-dasharray="5 4"' : '';
+  const activeDash = (borderMeta && borderMeta.dasharray) ? borderMeta.dasharray : (isDashed ? '5 4' : '');
+  const dashAttr = activeDash ? ' stroke-dasharray="' + activeDash + '"' : '';
+  const capAttr = (borderMeta && borderMeta.linecap) ? ' stroke-linecap="' + borderMeta.linecap + '"' : ' stroke-linecap="round"';
+  const filterAttr = (borderMeta && borderMeta.filterId) ? ' filter="url(#' + borderMeta.filterId + ')"' : '';
   const shapeId = st.bubbleShape || typeMeta.defaultShapeId || 'squircle_soft';
   const shapePathD = buildBubbleShapeSvgPath(shapeId, w, h);
 
@@ -442,13 +463,17 @@ function renderBubbleTail(el) {
     el.style.color = typeMeta.textColor;
   }
 
-  // Safe expanded 40-shape SVG bubble body (padX=14, padY=10 => zero text overflow!)
+  // Unified opaque body + tail inside a single <g opacity="0.97"> so tail NEVER shows inside the bubble!
   const shapeTag = (mode) => {
     const sw = mode === 'stroke' ? borderW * 2 : 0;
     const sc = mode === 'stroke' ? strokeColor : 'none';
     const fl = mode === 'fill' ? fill : strokeColor;
-    return '<path d="' + shapePathD + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" stroke-linejoin="round"' + (mode === 'stroke' ? dashAttr : '') + ' />';
+    return '<path d="' + shapePathD + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" stroke-linejoin="round"' + (mode === 'stroke' ? dashAttr + capAttr : '') + ' />';
   };
+
+  const doubleInkTag = (borderMeta && borderMeta.doubleInk)
+    ? '<path d="' + shapePathD + '" fill="none" stroke="' + strokeColor + '" stroke-width="' + Math.max(1, borderW * 0.85).toFixed(2) + '" stroke-opacity="0.55" stroke-linejoin="round"' + dashAttr + capAttr + ' transform="translate(' + (borderMeta.doubleOffsetX || 1.5) + ',' + (borderMeta.doubleOffsetY || 1.5) + ')" />'
+    : '';
 
   let tailStroke = '';
   let tailFill = '';
@@ -494,11 +519,16 @@ function renderBubbleTail(el) {
     }
   }
 
-  // Unified 2-pass render: 1) unified black outline, 2) unified seamless fill (shadow via CSS filter on SVG)
+  // Unified 2-pass opaque render inside <g opacity="0.97"> (zero internal tail seam + optional organic border filter)
   svg.innerHTML =
-    shapeTag('stroke') + tailStroke +
-    shapeTag('fill') + (isThought ? '' : tailFill) +
-    (isThought ? tailFill : '');
+    '<g opacity="0.97">' +
+      '<g' + filterAttr + '>' +
+        doubleInkTag +
+        shapeTag('stroke') + tailStroke +
+      '</g>' +
+      shapeTag('fill') + (isThought ? '' : tailFill) +
+      (isThought ? tailFill : '') +
+    '</g>';
 }
 
 function initBubbleTail(el) {
@@ -603,6 +633,42 @@ function changeSelectedShape(shapeId) {
   showToast('شکل حباب تغییر یافت');
 }
 
+function changeSelectedBorder(borderId) {
+  if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  state.elements[id] = { ...(state.elements[id] || {}), bubbleBorder: borderId === 'simple' ? undefined : borderId };
+  renderBubbleTail(selectedEl);
+  saveState();
+  showToast('خط دور حباب تغییر یافت');
+}
+
+function adjustBubbleScale(delta) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  const cur = (state.elements[id] && state.elements[id].scale) || 1;
+  const next = Math.max(0.65, Math.min(1.45, +(cur + delta).toFixed(2)));
+  selectedEl.dataset.scale = next;
+  applyTransform(selectedEl);
+  state.elements[id] = { ...(state.elements[id] || {}), scale: next };
+  const lbl = document.getElementById('insp-bubble-scale-lbl');
+  if (lbl) lbl.textContent = Math.round(next * 100).toLocaleString('fa-IR') + '٪';
+  saveState();
+}
+
+function resetBubbleScale() {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.dataset.scale = 1;
+  applyTransform(selectedEl);
+  state.elements[id] = { ...(state.elements[id] || {}), scale: 1 };
+  const lbl = document.getElementById('insp-bubble-scale-lbl');
+  if (lbl) lbl.textContent = '۱۰۰٪';
+  saveState();
+}
+
 function changeSelectedSfxStyle(styleId) {
   if (!selectedEl || !selectedEl.classList.contains('sfx-text')) return;
   pushUndo();
@@ -679,10 +745,10 @@ function applyTransform(el) {
   const dx = el.dataset.dx || 0;
   const dy = el.dataset.dy || 0;
   const rot = el.dataset.rot || 0;
+  const sc = parseFloat(el.dataset.scale || '1');
   el.style.translate = dx + 'px ' + dy + 'px';
-  if (rot !== 0 && rot !== '0') {
-    el.style.rotate = rot + 'deg';
-  }
+  el.style.rotate = (rot !== 0 && rot !== '0') ? rot + 'deg' : '';
+  el.style.scale = sc !== 1 ? String(sc) : '';
 }
 
 function toLatinDigits(str) {
@@ -729,6 +795,7 @@ function bindDraggable(el) {
     if (st.dx !== undefined) el.dataset.dx = st.dx;
     if (st.dy !== undefined) el.dataset.dy = st.dy;
     if (st.rot !== undefined) el.dataset.rot = st.rot;
+    if (st.scale !== undefined) el.dataset.scale = st.scale;
     applyTransform(el);
     if (st.fontSize) el.style.fontSize = st.fontSize + 'px';
     if (st.maxWidth) el.style.maxWidth = st.maxWidth + 'px';
