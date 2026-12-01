@@ -172,6 +172,9 @@ export function selectPanelCameraShot(
   const compatible = basePool.filter((s) => {
     if (s.id === "profile_silhouette" && isFrontFacing) return false;
     if (s.id === "over_shoulder_tension" && isCloseUpOrPortrait) return false;
+    if ((s.id === "tracking_side_wide" || s.id === "high_angle_aerial") && isCloseUpOrPortrait) {
+      return false;
+    }
     if (s.id === "macro_eyes_closeup" && isWideOrFullBody) return false;
     if (s.id === "high_angle_aerial" && isLowAngle) return false;
     if ((s.id === "low_angle_hero" || s.id === "worms_eye_towering") && isHighAngle) return false;
@@ -181,6 +184,10 @@ export function selectPanelCameraShot(
   const fallbackAll = candidates.filter((s) => {
     if (s.id === "profile_silhouette" && isFrontFacing) return false;
     if (s.id === "over_shoulder_tension" && isCloseUpOrPortrait) return false;
+    if ((s.id === "tracking_side_wide" || s.id === "high_angle_aerial") && isCloseUpOrPortrait) {
+      return false;
+    }
+    if (s.id === "macro_eyes_closeup" && isWideOrFullBody) return false;
     return true;
   });
 
@@ -317,21 +324,17 @@ export function buildBookTrailerSpec(
     return p ? `${p.hemistich1} — ${p.hemistich2}` : plan.volumeTitle;
   };
 
-  // Pick real 16:9 (or first) panels from the volume so Google Flow "Frames to Video" stays 100% visually locked
-  const widePanels = plan.pages
-    .flatMap((pg) =>
-      pg.panels.map((pan) => ({ id: pan.fileName.replace(/\.png$/i, ""), ratio: pan.aspectRatio })),
-    )
-    .filter((p) => p.ratio === "16:9");
-  const panelPool =
-    widePanels.length >= 8
-      ? widePanels
-      : plan.pages.flatMap((pg) =>
-          pg.panels.map((pan) => ({
-            id: pan.fileName.replace(/\.png$/i, ""),
-            ratio: pan.aspectRatio,
-          })),
-        );
+  // Pick real 16:9 (or matching story) panels so Google Flow "Frames to Video" stays 100% visually locked
+  const allPanelRecords = plan.pages.flatMap((pg) =>
+    pg.panels.map((pan) => ({
+      id: pan.fileName.replace(/\.png$/i, ""),
+      ratio: pan.aspectRatio,
+      chars: pan.charactersToTag,
+      text: `${pan.imagePrompt} ${pan.continuityNote}`,
+    })),
+  );
+  const widePanels = allPanelRecords.filter((p) => p.ratio === "16:9");
+  const panelPool = widePanels.length >= 8 ? widePanels : allPanelRecords;
   const startPanelAt = (ratio: number) => {
     if (!panelPool.length) return "p01_1";
     const idx = Math.min(
@@ -340,6 +343,29 @@ export function buildBookTrailerSpec(
     );
     return panelPool[idx].id;
   };
+  const findActPanel = (textRe: RegExp, charName?: string, fallbackRatio = 0.5) => {
+    for (const pool of [widePanels, allPanelRecords]) {
+      const match = pool.find(
+        (p) => textRe.test(p.text) && (!charName || p.chars.includes(charName)),
+      );
+      if (match) return match.id;
+    }
+    if (charName) {
+      for (const pool of [widePanels, allPanelRecords]) {
+        const byChar = pool.find((p) => p.chars.includes(charName));
+        if (byChar) return byChar.id;
+      }
+    }
+    return startPanelAt(fallbackRatio);
+  };
+
+  const part1Start = startPanelAt(0.02);
+  const part2Start = findActPanel(/feast|harmony|terrace|throne|garden/i, ally, 0.16);
+  const part3Start = findActPanel(/chasm|obsidian|volcanic|ember|abyss/i, antagonist, 0.32);
+  const part4Start = findActPanel(/\b(soroush|angel)\b/i, undefined, 0.48);
+  const part5Start = findActPanel(/council|map|oath|rally|banner|army/i, successor, 0.62);
+  const part6Start = findActPanel(/\bflint\b/i, undefined, 0.76);
+  const part7Start = findActPanel(/climax|charge|defeat|victory|thunder|clash/i, successor, 0.88);
 
   const visualContinuityLock =
     "Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.";
@@ -355,7 +381,7 @@ export function buildBookTrailerSpec(
       aspectRatio: "16:9",
       title: "Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz",
       flowTransitionMode: "frames_to_video",
-      startFramePanelId: startPanelAt(0.02),
+      startFramePanelId: part1Start,
       locationId: primaryLoc?.id,
       charactersToUse: [hero],
       narrationVoiceover: poemAt(0),
@@ -363,7 +389,7 @@ export function buildBookTrailerSpec(
       musicCue: "00:00–00:08: Solo haunting Persian ney flute over deep cosmic sub-bass swell.",
       endFrameCue:
         "Smooth slow forward glide into golden mist (clean 0.4s dissolve out into Act 2).",
-      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.02)}.png). ${styleLead} Seconds 0–4: Slow sweeping aerial drone glide parting sapphire dawn clouds over ${primaryLoc?.visualAnchor || "snow-capped ancient Persian mountain peaks at golden sunrise"}. Seconds 5–8: Gentle forward push-in through drifting amber mist as sunbeams illuminate the terraced cedar valleys below. ${audioRule("soft high-altitude mountain wind and distant birds")}`,
+      videoPrompt: `Animate from the uploaded start keyframe panel (${part1Start}.png). ${styleLead} Seconds 0–4: Slow sweeping aerial drone glide parting sapphire dawn clouds over ${primaryLoc?.visualAnchor || "snow-capped ancient Persian mountain peaks at golden sunrise"}. Seconds 5–8: Gentle forward push-in through drifting amber mist as sunbeams illuminate the terraced cedar valleys below. ${audioRule("soft high-altitude mountain wind and distant birds")}`,
     },
     {
       id: "trailer_part_2",
@@ -372,7 +398,7 @@ export function buildBookTrailerSpec(
       aspectRatio: "16:9",
       title: "Act 2 (00:08–00:16): The Golden Age & Heroes",
       flowTransitionMode: "frames_to_video",
-      startFramePanelId: startPanelAt(0.16),
+      startFramePanelId: part2Start,
       continuesFrom: "trailer_part_1",
       locationId: courtLoc?.id,
       charactersToUse: Array.from(new Set([hero, ally])),
@@ -382,7 +408,7 @@ export function buildBookTrailerSpec(
         "00:08–00:16: Warm santur arpeggios and kamancheh strings join the ney with noble wonder.",
       endFrameCue:
         "Slow orbit behind hero looking toward darkening horizon (motivated cut on bass hit into Act 3).",
-      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.16)}.png) with identical golden-hour lighting to Act 1. ${styleLead} Seconds 0–4: Subtle living-illustration camera drift across the sunlit terrace where ${hero} and ${ally} stand in radiant harmony, cloaks and hair swaying naturally in the breeze. Seconds 5–8: Slow heroic arc-shot around ${hero}'s noble profile as a distant dark cloud creeps across the far sky. ${audioRule("gentle breeze and soft cloth rustle")}`,
+      videoPrompt: `Animate from the uploaded start keyframe panel (${part2Start}.png) with identical golden-hour lighting to Act 1. ${styleLead} Seconds 0–4: Subtle living-illustration camera drift across the sunlit terrace where ${hero} and ${ally} stand in radiant harmony, cloaks and hair swaying naturally in the breeze. Seconds 5–8: Slow heroic arc-shot around ${hero}'s noble profile as a distant dark cloud creeps across the far sky. ${audioRule("gentle breeze and soft cloth rustle")}`,
     },
     {
       id: "trailer_part_3",
@@ -391,7 +417,7 @@ export function buildBookTrailerSpec(
       aspectRatio: "16:9",
       title: "Act 3 (00:16–00:24): Awakening of the Shadow",
       flowTransitionMode: "frames_to_video",
-      startFramePanelId: startPanelAt(0.32),
+      startFramePanelId: part3Start,
       continuesFrom: "trailer_part_2",
       locationId: darkLoc?.id,
       charactersToUse: [antagonist],
@@ -401,7 +427,7 @@ export function buildBookTrailerSpec(
         "00:16–00:24: Sudden low brass braaam, rumbling volcanic bass, and ominous percussion.",
       endFrameCue:
         "Tight push-in on glowing crimson eyes piercing dark smoke (clean flash-cut into Act 4).",
-      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.32)}.png). ${styleLead} Seconds 0–4: Slow descending tracking shot through rising crimson-violet embers in ${darkLoc?.visualAnchor || "a cavernous obsidian volcanic gorge"} as ${antagonist} looms out of shadow. Seconds 5–8: Tense slow push-in toward ${antagonist}'s glowing eyes igniting with dark resolve. ${audioRule("deep subterranean rumble and crackling embers")}`,
+      videoPrompt: `Animate from the uploaded start keyframe panel (${part3Start}.png). ${styleLead} Seconds 0–4: Slow descending tracking shot through rising crimson-violet embers in ${darkLoc?.visualAnchor || "a cavernous obsidian volcanic gorge"} as ${antagonist} looms out of shadow. Seconds 5–8: Tense slow push-in toward ${antagonist}'s glowing eyes igniting with dark resolve. ${audioRule("deep subterranean rumble and crackling embers")}`,
     },
     {
       id: "trailer_part_4",
@@ -410,7 +436,7 @@ export function buildBookTrailerSpec(
       aspectRatio: "16:9",
       title: "Act 4 (00:24–00:32): The Celestial Warning",
       flowTransitionMode: "frames_to_video",
-      startFramePanelId: startPanelAt(0.48),
+      startFramePanelId: part4Start,
       continuesFrom: "trailer_part_3",
       locationId: primaryLoc?.id,
       charactersToUse: Array.from(new Set([mentor, ally])),
@@ -420,7 +446,7 @@ export function buildBookTrailerSpec(
         "00:24–00:32: Ethereal choir shimmer breaking the dark bass, followed by tense heartbeat drums.",
       endFrameCue:
         "Luminous starlight particles drift across foreground lens (0.4s light-wipe dissolve into Act 5).",
-      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.48)}.png). ${styleLead} Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as ${mentor} appears before ${ally} on a windswept ridge, robes and luminous aura gently billowing. Seconds 5–8: Emotional medium push-in as ${ally} steels their gaze while glowing starlight particles drift past the camera. ${audioRule("shimmering wind and soft celestial chime")}`,
+      videoPrompt: `Animate from the uploaded start keyframe panel (${part4Start}.png). ${styleLead} Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as ${mentor} appears before ${ally} on a windswept ridge, robes and luminous aura gently billowing. Seconds 5–8: Emotional medium push-in as ${ally} steels their gaze while glowing starlight particles drift past the camera. ${audioRule("shimmering wind and soft celestial chime")}`,
     },
     {
       id: "trailer_part_5",
@@ -429,7 +455,7 @@ export function buildBookTrailerSpec(
       aspectRatio: "16:9",
       title: "Act 5 (00:32–00:40): Storm & Sacred Oath",
       flowTransitionMode: "frames_to_video",
-      startFramePanelId: startPanelAt(0.62),
+      startFramePanelId: part5Start,
       continuesFrom: "trailer_part_4",
       locationId: primaryLoc?.id,
       charactersToUse: Array.from(new Set([hero, successor])),
@@ -439,7 +465,7 @@ export function buildBookTrailerSpec(
         "00:32–00:40: Driving Persian daf and tombak war-drums accelerate beneath soaring cello ostinato.",
       endFrameCue:
         "Hero steps forward into amber torchlight (rhythmic cut on drum impact into Act 6).",
-      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.62)}.png). ${styleLead} Seconds 0–4: Low-angle slow push-in on ${hero} and ${successor} standing resolute against whipping wind and distant lightning, banners snapping heroically. Seconds 5–8: Intense medium close-up as ${successor} raises their chin in a solemn oath, eyes reflecting warm amber torchlight. ${audioRule("whipping storm wind and snapping fabric banners")}`,
+      videoPrompt: `Animate from the uploaded start keyframe panel (${part5Start}.png). ${styleLead} Seconds 0–4: Low-angle slow push-in on ${hero} and ${successor} standing resolute against whipping wind and distant lightning, banners snapping heroically. Seconds 5–8: Intense medium close-up as ${successor} raises their chin in a solemn oath, eyes reflecting warm amber torchlight. ${audioRule("whipping storm wind and snapping fabric banners")}`,
     },
     {
       id: "trailer_part_6",
@@ -448,7 +474,7 @@ export function buildBookTrailerSpec(
       aspectRatio: "16:9",
       title: "Act 6 (00:40–00:48): The Spark of Fire & Courage",
       flowTransitionMode: "frames_to_video",
-      startFramePanelId: startPanelAt(0.76),
+      startFramePanelId: part6Start,
       continuesFrom: "trailer_part_5",
       locationId: primaryLoc?.id,
       charactersToUse: Array.from(new Set([successor, antagonist])),
@@ -456,7 +482,7 @@ export function buildBookTrailerSpec(
       ambientSfxCue: "sharp flint-stone strike, explosive whoosh of roaring golden flames",
       musicCue: "00:40–00:48: Explosive orchestral brass fanfare with blazing cymbal swell.",
       endFrameCue: "Golden fire wave sweeps across frame (clean flame-wipe transition into Act 7).",
-      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.76)}.png). ${styleLead} Seconds 0–4: Dynamic slow-motion burst as ${successor} leaps into action amid rocky crags, a dazzling shower of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Swirling ribbons of luminous golden fire push back the encroaching dark mist of ${antagonist}. ${audioRule("sharp flint spark strike and roaring fire whoosh")}`,
+      videoPrompt: `Animate from the uploaded start keyframe panel (${part6Start}.png). ${styleLead} Seconds 0–4: Dynamic slow-motion burst as ${successor} leaps into action amid rocky crags, a dazzling shower of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Swirling ribbons of luminous golden fire push back the encroaching dark mist of ${antagonist}. ${audioRule("sharp flint spark strike and roaring fire whoosh")}`,
     },
     {
       id: "trailer_part_7",
@@ -465,7 +491,7 @@ export function buildBookTrailerSpec(
       aspectRatio: "16:9",
       title: "Act 7 (00:48–00:56): Grand Epic Climax",
       flowTransitionMode: "frames_to_video",
-      startFramePanelId: startPanelAt(0.88),
+      startFramePanelId: part7Start,
       continuesFrom: "trailer_part_6",
       locationId: primaryLoc?.id,
       charactersToUse: Array.from(new Set([hero, successor, antagonist])),
@@ -475,7 +501,7 @@ export function buildBookTrailerSpec(
         "00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.",
       endFrameCue:
         "Storm clouds break into golden sunrise (0.5s smooth crossfade into Act 8 finale).",
-      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.88)}.png). ${styleLead} Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, ${successor} and ${hero} leading the charge with luminous energy trails (heroic mythic adventure tone for young readers). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and ${antagonist}'s shadows dissolve. ${audioRule("rushing wind and crackling light energy")}`,
+      videoPrompt: `Animate from the uploaded start keyframe panel (${part7Start}.png). ${styleLead} Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, ${successor} and ${hero} leading the charge with luminous energy trails (heroic mythic adventure tone for young readers). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and ${antagonist}'s shadows dissolve. ${audioRule("rushing wind and crackling light energy")}`,
     },
     {
       id: "trailer_part_8",

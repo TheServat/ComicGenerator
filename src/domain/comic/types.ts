@@ -179,6 +179,16 @@ export interface FlowBundleTrailer {
   clips: FlowBundleTrailerClip[];
 }
 
+export interface FlowBundleCreditAccount {
+  userCredits: number;
+  imageCost: number;
+  videoCost: number;
+}
+
+export interface FlowBundleGlobalStyle {
+  sourceName: string;
+}
+
 export interface FlowBundlePanel {
   id: string;
   pageNumber: number;
@@ -192,10 +202,15 @@ export interface FlowBundlePanel {
   continuityNote: string;
   prompt: string;
   chainPreviousPanel: boolean;
+  isStarred?: boolean;
+  isVariantPicker?: boolean;
+  variantCount?: number;
 }
 
 export interface FlowBundle {
   projectTitle: string;
+  creditAccount?: FlowBundleCreditAccount;
+  globalStyle?: FlowBundleGlobalStyle;
   artDirection: {
     masterStyle: string;
     negativePrompt: string;

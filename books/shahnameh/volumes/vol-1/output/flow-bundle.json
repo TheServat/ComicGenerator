@@ -1,5 +1,13 @@
 {
   "projectTitle": "جلد اول: سپیده‌دم پادشاهی و پیدایش آتش",
+  "creditAccount": {
+    "userCredits": 240,
+    "imageCost": 0,
+    "videoCost": 30
+  },
+  "globalStyle": {
+    "sourceName": "master_art_style.png"
+  },
   "artDirection": {
     "masterStyle": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting.",
     "negativePrompt": "text, letters, typography, speech bubbles, captions, watermark, signature, white borders, black frames, comic panel borders, split panels, cropped head, deformed hands, extra limbs, gore, blood, graphic violence, horror, grotesque monsters, disturbing imagery, nudity, revealing outfits"
@@ -95,7 +103,10 @@
       ],
       "continuityNote": "Alborz cover splash [Page 1/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Masterpiece graphic novel cover illustration in crisp early spring: King Keyumars stands tall in center midground atop the snow-capped twin peaks of Mount Alborz at blazing golden sunrise, facing front-three-quarter right with a noble uplifting gaze skyward, wearing layered royal spotted leopard-skin robes, hammered gold-and-green-leaf crown, and holding his gnarled wooden staff raised diagonally right; arranged below across the lower foreground slopes are a golden-maned lion on the left facing right, perched mountain eagles on rocky crags, and hopeful early mountain folk in stitched animal-pelt tunics gathered along the cedar terrace looking up toward the king. Three-quarter medium framing capturing expressive posture and environmental context. Curved dark-obsidian ridge visible on the left side of Alborz. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Masterpiece graphic novel cover illustration in crisp early spring: King Keyumars stands tall in center midground atop the snow-capped twin peaks of Mount Alborz at blazing golden sunrise, facing front-three-quarter right with a noble uplifting gaze skyward, wearing layered royal spotted leopard-skin robes, hammered gold-and-green-leaf crown, and holding his gnarled wooden staff raised diagonally right; arranged below across the lower foreground slopes are a golden-maned lion on the left facing right, perched mountain eagles on rocky crags, and hopeful early mountain folk in stitched animal-pelt tunics gathered along the cedar terrace looking up toward the king. Three-quarter medium framing capturing expressive posture and environmental context. Curved dark-obsidian ridge visible on the left side of Alborz. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork.",
+      "isStarred": true,
+      "isVariantPicker": true,
+      "variantCount": 4
     },
     {
       "id": "p2_1",
@@ -120,14 +131,14 @@
       "panelIndex": 2,
       "fileName": "p02_2.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Prince Siamak"
       ],
       "continuityNote": "Meet Prince Siamak character intro portrait",
       "chainPreviousPanel": false,
-      "prompt": "Heroic storybook introduction portrait in lush warm spring: athletic Prince Siamak stands center-left foreground in a sunlit cedar clearing of Alborz, facing three-quarter left toward the viewer with a bright confident smile, wearing fitted spotted leopard-skin warrior pelts and braided leather forearm wraps with zero metal armor, holding his bronze-tipped wooden spear planted vertically in his left hand. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Heroic full-body storybook introduction portrait in lush warm spring: athletic Prince Siamak stands center-left foreground in a sunlit cedar clearing of Alborz, facing three-quarter left toward the viewer with a bright confident smile, wearing unarmored fitted spotted leopard-skin warrior pelts and braided leather forearm wraps, holding his bronze-tipped wooden spear planted vertically in his left hand. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p2_3",
@@ -136,14 +147,14 @@
       "panelIndex": 3,
       "fileName": "p02_3.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Hushang"
       ],
       "continuityNote": "Meet King Hushang character intro portrait",
       "chainPreviousPanel": false,
-      "prompt": "Heroic storybook introduction portrait in crisp golden autumn twilight: young King Hushang stands center-right midground beside a crackling granite-ringed campfire on a breezy Alborz ridge, turned three-quarter right looking back over his shoulder toward the viewer, wearing his spotted leopard-skin mantle over a bronze-trimmed leather tunic, golden circlet crown, and resting his gleaming bronze battle-axe at his right side. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Heroic storybook introduction portrait in crisp golden autumn twilight: young King Hushang stands center-right midground beside a crackling granite-ringed campfire on a breezy Alborz ridge, turned three-quarter right looking back over his shoulder toward the viewer, wearing his spotted leopard-skin mantle over a bronze-trimmed leather tunic, golden circlet crown, and resting his gleaming bronze battle-axe at his right side. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_1",
@@ -152,14 +163,14 @@
       "panelIndex": 1,
       "fileName": "p03_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Low-Angle Monumental Shot",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Ahriman"
       ],
       "continuityNote": "Meet Ahriman character intro portrait",
       "chainPreviousPanel": false,
-      "prompt": "Dramatic mythic introduction portrait inside a subterranean ash-choked volcanic obsidian chasm: towering shadowy Ahriman rises across the center-right background out of swirling violet-black smoke and cracked obsidian armor plates, angled in brooding three-quarter right profile with glowing crimson-amber eyes glaring toward the distant light. Low-angle upward perspective emphasizing heroic scale and depth. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dramatic mythic introduction portrait inside a subterranean ash-choked volcanic obsidian chasm: towering shadowy Ahriman rises across the center-right background out of swirling violet-black smoke and cracked obsidian armor plates, angled in brooding three-quarter right profile with glowing crimson-amber eyes glaring toward the distant light. Natural foreground elements framing the central scene for deep parallax. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_2",
@@ -175,7 +186,7 @@
       ],
       "continuityNote": "Meet Black Demon character intro portrait",
       "chainPreviousPanel": false,
-      "prompt": "Bold square introduction portrait inside a glowing ember-filled subterranean volcanic obsidian cavern: the hulking charcoal-black Black Demon (Div) fills the center frame with curved obsidian ram horns, scarred dark-iron waist wraps, spiked forearm bracers, and fierce amber-red eyes facing straight ahead over a roaring jagged-fang grin toward the lower right. Three-quarter medium framing capturing expressive posture and environmental context. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Bold square introduction portrait inside a glowing ember-filled subterranean volcanic obsidian cavern: the hulking charcoal-black Black Demon (Div) stands in center foreground framed thigh-up with curved obsidian ram horns, scarred volcanic basalt waist wraps, spiked obsidian forearm bracers, and fierce amber-red eyes facing straight ahead over a roaring jagged-fang grin toward the lower right. Three-quarter medium framing capturing expressive posture and environmental context. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_3",
@@ -184,14 +195,14 @@
       "panelIndex": 3,
       "fileName": "p03_3.png",
       "aspectRatio": "16:9",
-      "cameraAngle": "Cinematic Wide Tracking Shot",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Tahmuras"
       ],
       "continuityNote": "Meet King Tahmuras character intro portrait",
       "chainPreviousPanel": false,
-      "prompt": "Heroic wide storybook introduction portrait in mild late-spring afternoon light: resolute King Tahmuras stands center-right midground on a sunlit limestone Persian terrace overlooking hazy cedar valleys, angled in three-quarter left stance with his determined gaze directed left, clad in gleaming bronze scale-mail armor and flowing crimson royal cloak while holding his coiled shimmering golden lasso in his left hand. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Heroic wide storybook introduction portrait in mild late-spring afternoon light: resolute King Tahmuras stands center-right midground on a sunlit limestone Persian terrace overlooking hazy cedar valleys, angled in three-quarter left stance with his determined gaze directed left, clad in gleaming bronze scale-mail armor and flowing crimson royal cloak while holding his coiled shimmering golden lasso in his left hand. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p4_1",
@@ -243,7 +254,7 @@
       "panelIndex": 2,
       "fileName": "p05_2.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "Expressive Close-Up",
       "charactersToUse": [
         "King Keyumars"
       ],
@@ -294,7 +305,7 @@
       ],
       "continuityNote": "Keyumars staff striking stone [Page 6/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Crisp square detail shot in cool early-spring morning sunlight: King Keyumars's gnarled wooden staff plants firmly onto a damp mossy granite stone center foreground beside the hem of his layered spotted leopard-skin robe, as golden dawn rays slant right toward the shadowed cavern. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Crisp square detail shot in cool early-spring morning sunlight: King Keyumars stands facing right in the left midground as his gnarled wooden staff plants firmly onto a damp mossy granite stone center foreground beside the spotted leopard-skin hem of his layered robes, golden dawn rays slanting right toward the shadowed cavern. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p6_3",
@@ -357,7 +368,7 @@
       ],
       "continuityNote": "Families rising with hope [Page 7/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Joyful early-spring departure scene: along the center-midground rocky path beneath clearing azure skies, parents in stitched wool-and-hide tunics pack woven reed bundles and wooden bowls side by side, turning their smiling faces toward each other and looking up toward the sunlit trail on the upper right. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Joyful early-spring departure scene: along the center-midground rocky path beneath clearing azure skies, parents in stitched wool-and-hide tunics pack woven reed bundles side by side looking right toward elder King Keyumars standing on the upper-right sunlit trail in his spotted leopard-skin robes and gold-and-leaf crown facing left to beckon them upward. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p7_4",
@@ -450,7 +461,7 @@
       ],
       "continuityNote": "Keyumars vow of justice [Page 9/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Warm humble medium shot in bright mid-spring sunbeams: King Keyumars stands on the right midground dais facing left toward his cheering people on the left border, wearing his spotted leopard-skin cloak and gold-and-leaf crown, bowing his head slightly with his right hand pressed over his heart. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Warm humble medium shot in bright mid-spring sunbeams: King Keyumars stands on the right midground dais facing left toward his cheering people gathered along the left edge, wearing his spotted leopard-skin cloak and gold-and-leaf crown, bowing his head slightly with his right hand pressed over his heart. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_1",
@@ -473,7 +484,7 @@
       "panelIndex": 2,
       "fileName": "p10_2.png",
       "aspectRatio": "1:1",
-      "cameraAngle": "Cinematic Wide Tracking Shot",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "charactersToUse": [],
       "continuityNote": "Macro dewdrops on spring petal [Page 10/62, Panel 2]",
       "chainPreviousPanel": true,
@@ -585,7 +596,7 @@
       ],
       "continuityNote": "Community feast under woven banners [Page 12/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Abundant early-summer community feast: colorful woven rugs cover sun-warmed Alborz stone steps across the center midground where smiling families in light linen tunics share carved wooden bowls of honeycombs, apricots, and figs, while King Keyumars walks fondly on the far left facing three-quarter right toward the laughing guests. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Abundant early-summer community feast: colorful woven rugs cover sun-warmed Alborz stone steps across the center midground where smiling families in light linen tunics share carved wooden bowls of honeycombs and figs, while King Keyumars in layered spotted leopard-skin robes and hammered gold-and-leaf crown walks fondly on the far left facing three-quarter right toward the laughing guests. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p13_1",
@@ -601,7 +612,7 @@
       ],
       "continuityNote": "Lion and leopard stepping calmly out of forest [Page 13/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Dramatic high-summer afternoon scene: on the left foreground, startled villagers in colorful summer tunics step backward in a loose huddle looking right, while a massive golden-maned Persian lion and a sleek spotted leopard stride majestically out of sun-dappled cedar woods on the upper right, facing center-left without hostility. Low-angle upward perspective emphasizing heroic scale and depth. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dramatic high-summer afternoon scene: on the left foreground, startled villagers in colorful summer tunics step backward beside serene King Keyumars (center-left in spotted leopard-skin robes and gold crown, facing right with calming open palm), while a golden-maned Persian lion and a spotted leopard stride gently out of sun-dappled cedar woods on the upper right facing center-left. Low-angle upward perspective emphasizing heroic scale and depth. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p13_2",
@@ -655,7 +666,7 @@
       "panelIndex": 2,
       "fileName": "p14_2.png",
       "aspectRatio": "1:1",
-      "cameraAngle": "Dynamic Tilted Angle",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "charactersToUse": [],
       "continuityNote": "Fawn nuzzling child's hand [Page 14/62, Panel 2]",
       "chainPreviousPanel": true,
@@ -738,7 +749,7 @@
       ],
       "continuityNote": "Offering fresh spring water to traveler [Page 16/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Hospitable late-summer moment: in the right midground beside a cool mossy spring, King Keyumars (in leopard-skin cloak and gold crown) faces left holding out a carved wooden cup of crystal mountain water with both hands to a weary bearded traveler in a dusty travel cloak standing on the left bowing in gratitude. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Hospitable late-summer moment: in the right midground beside a cool mossy spring, King Keyumars (in spotted leopard-skin cloak and gold-and-leaf crown) faces left holding out a carved wooden cup of crystal mountain water with both hands to a weary bearded traveler in a dusty travel cloak standing on the left facing right in grateful bow. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p16_3",
@@ -769,7 +780,7 @@
       ],
       "continuityNote": "Heroic introduction of Prince Siamak [Page 17/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Dynamic early-autumn athletic reveal: Prince Siamak leaps mid-air diagonally from upper-left to center-right foreground across sunlit mossy Alborz boulders edged with amber autumn ferns, body angled three-quarter right with long dark wavy hair and beard streaming, clad in fitted warrior spotted leopard-skin pelts and leather forearm/shin wraps (zero metal armor), gripping his bronze-tipped wooden spear cleanly. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dynamic early-autumn athletic reveal: Prince Siamak leaps mid-air diagonally from upper-left to center-right foreground across sunlit mossy Alborz boulders edged with amber autumn ferns, body angled three-quarter right with long dark wavy hair and beard streaming, clad in unarmored fitted warrior spotted leopard-skin pelts and leather forearm/shin wraps, gripping his bronze-tipped wooden spear cleanly. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p17_2",
@@ -826,7 +837,7 @@
       "panelIndex": 2,
       "fileName": "p18_2.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Keyumars",
@@ -834,7 +845,7 @@
       ],
       "continuityNote": "Father and son walking under giant cedars [Page 18/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Affectionate early-autumn woodland walk: elder King Keyumars (on the right in royal spotted leopard-skin robes and gold-and-leaf crown) and taller Prince Siamak (on the left in warrior leopard pelts with leather wraps and spear) walk slowly forward together beneath amber-tinted Alborz cedars, faces turned warmly inward toward each other. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Affectionate early-autumn woodland walk: elder King Keyumars (on the right in royal spotted leopard-skin robes and gold-and-leaf crown) and taller Prince Siamak (on the left in warrior leopard pelts with leather wraps and spear) walk slowly forward together beneath amber-tinted Alborz cedars, facing each other warmly in three-quarter profile. Low-angle upward perspective emphasizing heroic scale and depth. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p18_3",
@@ -882,7 +893,7 @@
       ],
       "continuityNote": "Golden sunset silhouette of father and son [Page 19/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Poetic crisp mid-autumn golden-hour panorama: on the left cliffside midground, elder King Keyumars (royal leopard-skin robes and gold-and-leaf crown) and young Prince Siamak (fitted leopard pelts and leather wraps) sit side by side facing three-quarter right over glowing amber valley clouds, watching infant boy Hushang in a small woven tunic chasing golden falling autumn leaves on the right sunlit terrace. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Poetic crisp mid-autumn golden-hour panorama: on the left cliffside midground, elder King Keyumars (royal leopard-skin robes and gold-and-leaf crown) and young Prince Siamak (fitted leopard pelts and leather wraps) sit side by side facing three-quarter right over glowing amber valley clouds, watching toddler grandson Hushang in a small woven wool tunic chasing golden falling autumn leaves on the right sunlit terrace. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p19_2",
@@ -906,14 +917,14 @@
       "panelIndex": 1,
       "fileName": "p20_1.png",
       "aspectRatio": "9:16",
-      "cameraAngle": "Expressive Close-Up",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "King Keyumars"
       ],
       "continuityNote": "Glowing sunlit Alborz village from afar [Page 20/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Tall late-autumn atmospheric contrast vista: in the sunlit upper center slopes of Alborz, King Keyumars's tiny stone village gleams warmly amid amber autumn trees as Keyumars watches from an upper right ridge in spotted leopard-skin robes and gold crown facing downward, while deep inside the frost-rimmed shadowy northern ravine across the bottom third, cold purple-black mist coils ominously leftward. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Tall late-autumn atmospheric contrast vista: in the sunlit upper center slopes of Alborz, King Keyumars's tiny stone village gleams warmly amid amber autumn trees as Keyumars watches from an upper right ridge in spotted leopard-skin robes and gold crown facing downward, while deep inside the frost-rimmed shadowy northern ravine across the bottom third, cold purple-black mist coils ominously leftward. Low-angle upward perspective emphasizing heroic scale and depth. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p20_2",
@@ -974,7 +985,7 @@
       ],
       "continuityNote": "Ahriman glaring at reflection of Alborz [Page 21/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Eerie square shot deep in the volcanic obsidian chasm: Ahriman's dark shadowy silhouette leans over the lower-right rim facing center-left into a mirror-still black volcanic pool that vividly reflects bright autumn-sunlit Alborz terraces and joyful mountain folk in crisp golden miniature. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Eerie square shot deep in the subterranean volcanic obsidian chasm: Ahriman's dark shadowy silhouette wrapped in cracked obsidian plates and jagged black-smoke robes leans over the lower-right rim facing center-left into a mirror-still black volcanic pool reflecting sunlit autumn Alborz terraces and joyful folk in golden miniature. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p21_3",
@@ -990,7 +1001,7 @@
       ],
       "continuityNote": "Ahriman shattering the reflection [Page 21/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Violent volcanic outburst inside the ash-choked obsidian cavern: Ahriman stands on the right bank facing left in fierce three-quarter profile, slashing his smoky obsidian-clawed right hand straight across the dark mirror pool, shattering the golden reflection into glowing crimson ripples splashing upward toward the left edge. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Violent volcanic outburst inside the subterranean ash-choked obsidian cavern: Ahriman clad in jagged black-smoke aura and cracked obsidian torso plates stands on the right bank facing left in fierce three-quarter profile, slashing his smoky obsidian-clawed right hand straight across the dark mirror pool into glowing crimson ripples splashing left. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p22_1",
@@ -1006,7 +1017,7 @@
       ],
       "continuityNote": "Ahriman spreading smoky wings in chasm [Page 22/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Grand menacing reveal inside the subterranean volcanic chasm: Ahriman floats centered above a jagged obsidian spire facing front-three-quarter left, unfurling massive jagged wings of black smoke and crackling orange volcanic embers that stretch across both upper corners. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Grand menacing reveal inside the subterranean volcanic chasm: Ahriman clad in jagged cracked-obsidian armor plates and billowing dark-flame cape floats in center foreground above an obsidian spire facing front-three-quarter left, unfurling massive jagged wings of black smoke and crackling orange volcanic embers across both upper corners. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p22_2",
@@ -1022,7 +1033,7 @@
       ],
       "continuityNote": "Shadow warriors rising from canyon mist [Page 22/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Chilling wide cavern shot inside the subterranean ash-choked volcanic Shadow Chasm: Ahriman hovers dimly in the upper-right background facing left and pointing forward, while dozens of dark-armored shadow spirits wearing matte charcoal-iron cuirasses and horned masks march left-to-right in tight ranks across the foggy floor gripping jagged obsidian spears. Wide lateral composition with layered foreground, midground, and distant horizon. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Chilling wide cavern shot inside the subterranean ash-choked volcanic Shadow Chasm: Ahriman (wearing jagged obsidian shoulder plates and dark-smoke robes) hovers dimly in the upper-right background facing left and pointing forward, while shadow spirits wearing matte charcoal-basalt armor and horned masks march left-to-right across the foggy floor gripping jagged obsidian spears. Wide lateral composition with layered foreground, midground, and distant horizon. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p22_3",
@@ -1038,7 +1049,7 @@
       ],
       "continuityNote": "Ahriman summoning his giant son [Page 22/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Commanding wide cavern staging inside the dark subterranean volcanic Shadow Chasm: towering Ahriman stands on the right foreground obsidian ledge facing three-quarter left, pointing his sharp obsidian-plated arm straight toward a colossal basalt archway on the left background where glowing ember dust trembles. Natural foreground elements framing the central scene for deep parallax. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Commanding wide cavern staging inside the dark subterranean volcanic Shadow Chasm: towering Ahriman clad in cracked obsidian plates and swirling dark-smoke mantle stands on the right foreground obsidian ledge facing three-quarter left, pointing his sharp obsidian-plated arm straight toward a colossal basalt archway on the left background where glowing ember dust trembles. Natural foreground elements framing the central scene for deep parallax. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p23_1",
@@ -1054,7 +1065,7 @@
       ],
       "continuityNote": "Black Demon stepping out of obsidian gate [Page 23/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Colossal dramatic entrance inside the glowing ash-filled subterranean volcanic chasm: the towering charcoal-black Black Demon (Div) strides diagonally forward from center-left archway facing straight toward the viewer, massive muscular shoulders bare beside spiked dark-iron armlets and heavy tattered iron-plated waist wraps, curved obsidian ram horns gleaming as floor tiles crack beneath his feet. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Colossal dramatic entrance inside the glowing ash-filled subterranean volcanic chasm: the towering charcoal-black Black Demon (Div) strides diagonally forward from center-left archway facing straight toward the viewer, massive muscular shoulders gleaming beside spiked obsidian armlets and heavy tattered volcanic-stone waist wraps, curved obsidian ram horns shining as floor tiles crack beneath his feet. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p23_2",
@@ -1070,7 +1081,7 @@
       ],
       "continuityNote": "Black Demon fierce horned close-up [Page 23/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Intense square close-up inside the swirling subterranean volcanic ash chasm: the Black Demon's fierce horned face and broad spiked obsidian-rimmed pauldrons fill the center frame facing three-quarter right, wide jaw open in a mighty mythic roar, jagged white fangs and glowing amber-red eyes lit from below by rising cavern embers. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Intense square close-up inside the swirling subterranean volcanic ash chasm: the Black Demon's fierce horned face, glowing amber-red eyes, and broad spiked obsidian-plated shoulder armor fill the center foreground angled three-quarter right, wide jaw open in a mighty mythic roar lit from below by rising cavern embers. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p23_3",
@@ -1087,7 +1098,7 @@
       ],
       "continuityNote": "Ahriman and Black Demon plotting [Page 23/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Sinister wide cavern assembly inside the subterranean volcanic chasm: on the right midground, hovering smoky Ahriman in jagged obsidian plates faces left hovering over glowing magma veins, while the hulking Black Demon in spiked dark-iron bracers and waist armor kneels briefly on the center-left floor facing right before tight ranks of shadow warriors stretching across the distant left gloom. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Sinister wide cavern assembly inside the subterranean volcanic chasm: on the right midground over glowing magma veins, hovering Ahriman in jagged obsidian plates and black-smoke cloak faces left, while the hulking Black Demon in spiked obsidian bracers and dark waist wraps kneels briefly on the center-left floor facing right before tight ranks of shadow warriors stretching across the left gloom. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p24_1",
@@ -1104,7 +1115,7 @@
       ],
       "continuityNote": "Black Demon looking north toward Alborz [Page 24/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Dramatic late-autumn twilight vista from an overcast obsidian frontier ridge: towering in the right foreground in spiked dark-iron armlets and tattered dark waist armor, the Black Demon faces left gazing fiercely across miles of frost-dusted canyons toward the sunlit distant white peaks of Alborz on the far upper-left horizon, while smoky Ahriman floats softly behind his right shoulder. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dramatic late-autumn twilight vista from an overcast obsidian frontier ridge: towering in the right foreground wearing spiked dark-obsidian armlets and tattered charcoal waist armor, the Black Demon faces left gazing fiercely across miles of frost-dusted canyons toward sunlit white Alborz peaks on the far upper-left horizon, while smoky obsidian-clad Ahriman floats behind his right shoulder facing left. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p24_2",
@@ -1120,7 +1131,7 @@
       ],
       "continuityNote": "Black Demon lifting colossal basalt club [Page 24/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Mighty heroic-villain pose beneath cold overcast late-autumn storm clouds: the Black Demon stands center-right foreground on a bleak obsidian crag facing three-quarter left, hoisting a massive carved basalt war-club high above his horned head with both huge clawed hands against crackling crimson-violet lightning. Natural foreground elements framing the central scene for deep parallax. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Mighty heroic-villain pose beneath cold overcast late-autumn storm clouds: the Black Demon clad in spiked dark-obsidian bracers and jagged volcanic waist wraps stands center-right foreground on a bleak obsidian crag facing three-quarter left, hoisting a massive carved basalt war-club high above his horned head with both clawed hands against crimson-violet lightning. Natural foreground elements framing the central scene for deep parallax. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_1",
@@ -1136,7 +1147,7 @@
       ],
       "continuityNote": "Shadow army surging through northern gorge [Page 25/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Kinetic diagonal action in biting early-winter mountain wind: the huge Black Demon (curved ram horns, spiked dark-iron bracers, heavy basalt club) charges forward across the center-right foreground up a frost-crusted northern canyon trail facing left, leading rushing shadow warriors in dark iron armor as dusty snow and dark ash billow behind them. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Kinetic diagonal action in biting early-winter mountain wind: the huge Black Demon (curved ram horns, spiked obsidian bracers, tattered waist wraps, heavy basalt club) charges forward across the center-right foreground up a frost-crusted northern canyon trail facing left, leading rushing shadow warriors in dark basalt armor as dusty snow and dark ash billow behind them. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_2",
@@ -1166,7 +1177,7 @@
       ],
       "continuityNote": "Black Demon reaching Alborz rocky pass [Page 25/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Foreboding wide canyon shot in cold early-winter mist: the giant Black Demon in charcoal skin and heavy dark-iron waist wraps halts in center-left midground at the frozen mouth of the steep Alborz pass, facing up-right with a sneering profile toward King Keyumars's peaceful snowy-topped sunlit terraces high above. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Foreboding wide canyon shot in cold early-winter mist: the giant Black Demon in charcoal skin, spiked obsidian armlets, and heavy dark waist wraps halts in center-left midground at the frozen mouth of the steep Alborz pass, facing up-right with a sneering profile toward the peaceful snow-topped royal sunlit terraces high above. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p26_1",
@@ -1182,7 +1193,7 @@
       ],
       "continuityNote": "Peaceful twilight at Keyumars's stone court [Page 26/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Tranquil early-winter night vertical shot: elder King Keyumars rests peacefully wrapped in warm layered spotted leopard-skin blankets inside his lantern-lit cedar shelter on the right midground, angled sideways looking serene, while crisp early-winter frost sparkles softly across dark pine boughs outside the left window. Dramatic ground-level upward angle emphasizing towering vertical scale. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Tranquil early-winter night vertical shot: elder King Keyumars rests peacefully wrapped in warm layered spotted leopard-skin robes and thick woven blankets inside his lantern-lit cedar shelter on the right midground, angled sideways in calm left profile as crisp early-winter frost sparkles across dark pine boughs outside the left window. Dramatic ground-level upward angle emphasizing towering vertical scale. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p26_2",
@@ -1221,13 +1232,13 @@
       "panelIndex": 1,
       "fileName": "p27_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Backlit Side-Profile Shot",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "charactersToUse": [
         "Prince Siamak"
       ],
       "continuityNote": "Soroush descending before Prince Siamak [Page 27/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Awe-inspiring frosty early-winter night encounter: descending onto the center-right moonlit granite terrace draped in luminous silver-and-sapphire flowing celestial robes with wide radiant white-gold wings, winged Angel Soroush faces left with serene majesty toward surprised Prince Siamak standing in the lower-left foreground in fitted spotted leopard-skin pelts and leather wraps. Dramatic side-profile composition with crisp backlit rim-lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Awe-inspiring frosty early-winter night encounter: descending onto the center-right moonlit granite terrace draped in luminous silver-and-sapphire flowing celestial robes with wide radiant white-gold wings, winged Angel Soroush faces left with serene majesty toward surprised Prince Siamak standing in the lower-left foreground in fitted spotted leopard-skin pelts and leather wraps, turned upward facing three-quarter right. Low-angle upward perspective emphasizing heroic scale and depth. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p27_2",
@@ -1242,7 +1253,7 @@
       ],
       "continuityNote": "Siamak eyes reflecting celestial light [Page 27/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Crisp square close-up portrait on the cold early-winter ridge: Prince Siamak's handsome bearded face and fitted spotted leopard-skin shoulder collar fill the center frame facing three-quarter right, long dark hair stirred by icy night wind as luminous silver-gold celestial light illuminates his alert, determined dark eyes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Crisp square close-up portrait on the cold early-winter ridge: Prince Siamak's handsome bearded face above his fitted spotted leopard-skin warrior tunic and shoulder pelt fills the center foreground facing three-quarter right, long dark wavy hair stirred by icy night wind as luminous silver-gold celestial light illuminates his alert, determined eyes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p27_3",
@@ -1275,7 +1286,7 @@
       ],
       "continuityNote": "Celestial light vision of Black Demon army [Page 28/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Mystic early-winter night vision scene: on the frosted Alborz cliff, luminous Angel Soroush (right midground in glowing silver-sapphire robes, facing left) and Prince Siamak (left foreground in fitted warrior leopard pelts, facing right) flank a shimmering floating ribbon of golden starlight in center frame that clearly reveals the Black Demon in spiked dark-iron armlets marching his shadow legion up the icy northern canyon. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Mystic early-winter night vision scene: on the frosted Alborz cliff, luminous Angel Soroush (right midground in glowing silver-sapphire robes, facing left) and Prince Siamak (left foreground in fitted warrior leopard pelts, facing right) flank a floating ribbon of golden starlight in center midground revealing the Black Demon in spiked obsidian armlets marching his shadow legion up the icy canyon. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p28_2",
@@ -1385,7 +1396,7 @@
       ],
       "continuityNote": "Black Demon emerging from canyon fog [Page 30/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Intimidating close medium shot in swirling cold winter canyon snow: the colossal charcoal-black Black Demon strides out of dark fog across the center-right foreground facing left toward Siamak, towering past frost-crusted boulders in his curved obsidian ram horns, spiked dark-iron bracers, and massive basalt war-club resting on his shoulder. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Intimidating close medium shot in swirling cold winter canyon snow: the colossal charcoal-black Black Demon strides out of dark fog across the center-right foreground facing left toward the unseen defender, towering past frost-crusted boulders in his curved obsidian ram horns, spiked dark-obsidian bracers, tattered waist armor, and massive basalt war-club resting on his shoulder. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p30_3",
@@ -1394,7 +1405,7 @@
       "panelIndex": 3,
       "fileName": "p30_3.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Cinematic Wide Tracking Shot",
+      "cameraAngle": "Dynamic Tilted Angle",
       "charactersToUse": [
         "Prince Siamak"
       ],
@@ -1409,7 +1420,7 @@
       "panelIndex": 1,
       "fileName": "p31_1.png",
       "aspectRatio": "16:9",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Prince Siamak",
@@ -1417,7 +1428,7 @@
       ],
       "continuityNote": "Siamak vaulting off rock ledge into duel [Page 31/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "High-energy snowy winter diagonal action: Prince Siamak (fitted warrior leopard-skin pelts, leather wraps, dark wavy hair) springs diagonally upward from a snow-dusted left boulder facing up-right mid-air, thrusting his bronze-tipped spear straight at the towering Black Demon (spiked iron armlets, basalt club) facing left on the right ledge amid flying snow dust. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "High-energy snowy winter diagonal action: Prince Siamak (fitted warrior leopard-skin pelts, leather wraps, dark wavy hair) springs diagonally upward from a snow-dusted left boulder facing up-right mid-air, thrusting his bronze-tipped spear straight at the towering Black Demon (spiked obsidian armlets, basalt club) facing left on the right ledge amid flying snow dust. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p31_2",
@@ -1434,7 +1445,7 @@
       ],
       "continuityNote": "Spear colliding with demon forearm [Page 31/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Explosive close clash in blowing early-winter snow: in tight horizontal balance, Prince Siamak on the left facing right drives his gleaming bronze spearhead against the raised heavy obsidian gauntlet of the Black Demon on the right facing left, sending a dazzling shower of orange-gold sparks spraying diagonally across the center. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Explosive close clash in blowing early-winter snow: in tight horizontal balance across center midground, Prince Siamak (clad in fitted spotted leopard-skin pelts and leather forearm wraps) on the left facing right drives his gleaming bronze spearhead against the raised heavy spiked-obsidian gauntlet of the Black Demon (curved ram horns, dark waist wraps) on the right facing left, spraying bright golden sparks. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p31_3",
@@ -1468,7 +1479,7 @@
       ],
       "continuityNote": "Siamak grappling boldly with towering demon [Page 32/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Grim close-quarters struggle inside the freezing snowy winter gorge: in the center frame amid howling icy wind, courageous Prince Siamak on the left (fitted leopard-skin warrior tunic, leather wraps) faces up-right bracing both forearms against the giant Black Demon on the right (curved ram horns, spiked dark-iron armlets) facing down-left. Dramatic side-profile composition with crisp backlit rim-lighting. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Grim close-quarters struggle inside the freezing snowy winter gorge: in center foreground amid howling icy wind, courageous Prince Siamak on the left (fitted leopard-skin warrior tunic, leather wraps) faces up-right bracing both forearms against the giant Black Demon on the right (curved ram horns, spiked dark-obsidian armlets) facing down-left. Dramatic side-profile composition with crisp backlit rim-lighting. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p32_2",
@@ -1501,7 +1512,7 @@
       ],
       "continuityNote": "Shadow wave shattering Siamak's spear [Page 32/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Climactic shadow surge in clean mythic-adventure winter style: standing center-right on the snow-covered pass facing left, the Black Demon releases Ahriman's violet-black energy wave toward Prince Siamak planted firmly on the left facing right in fitted leopard pelts, snapping Siamak's wooden spear cleanly into glowing golden splinters without any grim injury. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Climactic shadow surge in clean mythic-adventure winter style: standing center-right on the snow-covered pass facing left in spiked obsidian bracers and dark waist wraps, the Black Demon unleashes a violet-black shadow energy wave toward Prince Siamak planted firmly on the left facing right in fitted leopard pelts, snapping the wooden spear cleanly into glowing golden splinters. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p33_1",
@@ -1517,7 +1528,7 @@
       ],
       "continuityNote": "Siamak resting peacefully in breaking golden sunbeam [Page 33/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Poetic dignified winter twilight tribute in clean mythic-adventure style: heroic Prince Siamak lies peacefully resting upon smooth snow-dusted Alborz stones across the center foreground in his fitted leopard-skin warrior pelt, face turned calmly upward as a warm shaft of golden sunlight breaks through dark winter clouds over him and his broken spear rests gently beside his hand. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Poetic dignified winter twilight tribute in clean mythic-adventure style: heroic Prince Siamak lies peacefully resting upon smooth snow-dusted Alborz stones across the center foreground in his fitted leopard-skin warrior pelt and leather wraps, face turned calmly upward facing the parting dark winter clouds as a warm golden sunbeam shines softly over him beside his broken wooden spear. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p33_2",
@@ -1533,7 +1544,7 @@
       ],
       "continuityNote": "Black Demon retreating into mist as mountain horn echoes [Page 33/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Tense winter retreat shot: standing center-left midground in swirling snow and wearing heavy dark-iron bracers and waist armor, the Black Demon snaps his horned head sharply three-quarter right looking upward in sudden alarm as echoing rescue horns ring from high sunlit ridges, pulling his shadow legion back toward the dark northern gorge on the left. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Tense winter retreat shot: standing center-left midground in swirling snow and wearing heavy dark-obsidian bracers and jagged basalt waist armor, the Black Demon snaps his horned head sharply three-quarter right looking upward in sudden alarm as echoing rescue horns ring from high sunlit ridges, pulling his shadow legion back toward the dark northern gorge on the left. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_1",
@@ -1549,7 +1560,7 @@
       ],
       "continuityNote": "Scout bringing Siamak's broken spear to Keyumars [Page 34/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Heartbreaking freezing winter twilight courtyard scene: on the frost-covered stone terrace, a breathless young mountain defender wrapped in a thick wool winter cloak kneels in the left midground facing right holding Siamak's broken bronze-tipped spear upward, while tall elder King Keyumars stands on the right foreground in layered leopard-skin robes and gold crown facing left with stunned sorrow. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Heartbreaking freezing winter twilight courtyard scene: on the frost-covered stone terrace, a breathless young mountain defender wrapped in a thick wool winter cloak kneels in the left midground facing right holding the broken bronze-tipped wooden spear upward, while tall elder King Keyumars stands on the right foreground in layered leopard-skin robes and gold crown facing left with stunned sorrow. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_2",
@@ -1564,7 +1575,7 @@
       ],
       "continuityNote": "Keyumars tearful weathered close-up [Page 34/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Deeply moving square close-up in pale wintry dusk light: elder King Keyumars fills the center frame angled three-quarter left, weathered brow lowered gently beneath his gold-and-leaf crown and royal leopard-skin mantle as he closes his eyes and sheds a single glistening bright tear. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Deeply moving square close-up in pale winter dusk light: elder King Keyumars fills the center foreground angled three-quarter left, weathered brow lowered gently beneath his gold-and-leaf crown and royal leopard-skin mantle as he closes his eyes and sheds a single glistening bright tear. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_3",
@@ -1596,7 +1607,7 @@
       ],
       "continuityNote": "Villagers in turquoise mourning robes [Page 35/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Grand solemn mid-winter panorama: hundreds of Alborz villagers and warriors dressed in heavy muted turquoise-blue wool winter cloaks stand silently in orderly rows stretching from left to right midground beneath drifting winter mist, all facing inward toward elder King Keyumars standing humbled on his lower terrace in front of them. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Grand solemn mid-winter panorama: hundreds of Alborz villagers and warriors dressed in heavy muted turquoise-blue wool winter cloaks stand silently in a wide semicircular crowd across the misty stone courtyard facing center-right, where tall King Keyumars in layered spotted leopard-skin robes and gold-and-leaf crown stands beside gentle lions and deer looking warmly left over his gathered realm. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p35_2",
@@ -1654,7 +1665,7 @@
       ],
       "continuityNote": "Keyumars holding Siamak's spear by hearth [Page 36/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Quiet deep-winter vigil inside the stone sanctuary: elder King Keyumars sits alone in profile facing left on a low cedar bench at center-right, draped in heavy spotted leopard-skin robes for winter warmth and cradling Prince Siamak's broken wooden spear gently across his knees while snowflakes swirl past the open archway behind left. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Quiet deep-winter vigil inside the stone sanctuary: elder King Keyumars sits alone in calm left profile on a low cedar bench at center-right midground, draped in heavy spotted leopard-skin robes for winter warmth and cradling his fallen son's broken wooden spear gently across his knees while snowflakes swirl past the open archway behind left. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p37_1",
@@ -1755,13 +1766,13 @@
       "panelIndex": 2,
       "fileName": "p39_2.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Cinematic Wide Tracking Shot",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [
         "King Hushang"
       ],
       "continuityNote": "Hushang sharp intelligent eyes [Page 39/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Expressive mid-spring close-up portrait: young Hushang's confident face fills the center-right frame turned three-quarter left toward the rising dawn sun, golden circlet gleaming against dark hair stirred by spring wind while amber light shines warmly in his keen eyes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Expressive mid-spring close-up portrait: young King Hushang's confident face above the collar of his spotted leopard-skin mantle and bronze-trimmed leather tunic fills the center-right foreground turned three-quarter left toward the rising dawn sun, golden circlet crown gleaming against dark hair stirred by spring wind. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p39_3",
@@ -1804,13 +1815,14 @@
       "panelIndex": 2,
       "fileName": "p40_2.png",
       "aspectRatio": "16:9",
-      "cameraAngle": "Cinematic Wide Tracking Shot",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [
-        "King Hushang"
+        "King Hushang",
+        "King Keyumars"
       ],
       "continuityNote": "Hushang pointing decisively to canyon pincer [Page 40/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Confident medium close-up in clear late-spring sunlight: sharp-eyed young Hushang stands behind the sandstone map table on the left midground facing three-quarter right toward Keyumars and nearby scout elders, wearing his bronze-trimmed tunic and leopard-skin mantle while jabbing his right finger sharply onto the northern gorge pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Confident medium close-up in clear late-spring sunlight: sharp-eyed young King Hushang stands behind the sandstone map table on the left midground facing three-quarter right toward elder King Keyumars (standing on the right in spotted leopard-skin robes and gold-and-leaf crown looking left) and scout elders, jabbing his finger firmly onto the northern gorge pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p41_1",
@@ -1947,7 +1959,7 @@
       ],
       "continuityNote": "Black Demon stunned at canyon mouth [Page 43/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Dramatic late-spring storm-clearing confrontation at the canyon mouth: on the left midground rocky floor, the huge Black Demon in curved ram horns, spiked dark-iron armlets, and basalt club stumbles half a step backward facing right in wide-eyed shock, as golden beams, leaping lions, and swooping azure Peris pour relentlessly down the slopes from upper right toward his dark ranks. Wide lateral composition with layered foreground, midground, and distant horizon. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dramatic late-spring storm-clearing confrontation at the canyon mouth: on the left midground rocky floor, the huge Black Demon in curved ram horns, spiked dark-obsidian armlets, jagged basalt waist wraps, and basalt club stumbles half a step backward facing right in wide-eyed shock, as golden beams, leaping lions, and swooping azure Peris pour relentlessly down the slopes from upper right. Wide lateral composition with layered foreground, midground, and distant horizon. Jagged obsidian spires and glowing amber fissures in the dark canyon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p43_2",
@@ -2027,7 +2039,7 @@
       ],
       "continuityNote": "Black Demon swinging basalt club furiously [Page 44/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Explosive vertical duel action in stormy late-spring gusts: on the right midground, the huge Black Demon in spiked dark-iron armlets and heavy waist wraps faces left roaring furiously as he swings his massive basalt war-club horizontally across the rocks, while agile young Hushang (leopard-skin mantle, leather armor, bronze axe) vaults cleanly high above the club through upper-center mid-air facing down-right. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Explosive vertical duel action in stormy late-spring gusts: on the right midground, the huge Black Demon in spiked dark-obsidian armlets and heavy basalt waist wraps faces left roaring furiously as he swings his massive war-club horizontally across the rocks, while agile young Hushang (leopard-skin mantle, bronze-trimmed leather armor, golden circlet, bronze axe) vaults cleanly high above through upper-center mid-air facing down-right. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p44_4",
@@ -2143,7 +2155,7 @@
       ],
       "continuityNote": "King Hushang enthroned on sunlit Alborz court [Page 47/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Majestic vertical portrait in clear early-summer morning light: King Hushang sits proudly centered upon his newly carved limestone throne overlooking Mount Alborz facing forward with regal poise, dressed in his royal spotted leopard-skin mantle over bronze-trimmed leather tunic and hammered gold crown while crimson-and-gold banners snap brightly in clear mountain air. Low-angle upward perspective emphasizing heroic scale and depth. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Majestic vertical portrait in clear early-summer morning light: King Hushang sits proudly in center midground upon his newly carved limestone throne overlooking Mount Alborz facing forward with regal poise, dressed in his royal spotted leopard-skin mantle over bronze-trimmed leather tunic and hammered gold circlet crown while crimson-and-gold banners snap brightly in clear mountain air. Low-angle upward perspective emphasizing heroic scale and depth. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p47_2",
@@ -2176,7 +2188,7 @@
       ],
       "continuityNote": "Young Prince Tahmuras admiring his father [Page 47/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Proud early-summer royal observer shot: young Prince Tahmuras stands quietly beside tall carved limestone terrace columns on the right foreground facing three-quarter left toward his father in the distance, dressed in a bright crimson-and-bronze embroidered summer princely tunic with a neatly braided small dark queue and sparkling eyes of admiration. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Fluted bull-headed limestone columns and bronze braziers of the Royal Court. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Proud early-summer royal observer shot: young Prince Tahmuras stands quietly beside tall carved limestone terrace columns on the right foreground facing three-quarter left toward King Hushang standing in the sunlit left background in leopard-skin mantle and golden crown, Tahmuras dressed in a bright crimson-and-bronze embroidered summer princely cloak and bronze-trimmed tunic with neatly braided dark hair. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Fluted bull-headed limestone columns and bronze braziers of the Royal Court. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p48_1",
@@ -2243,7 +2255,7 @@
       ],
       "continuityNote": "Hushang keen alert eyes [Page 49/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Tense square close-up in fading mid-autumn twilight: King Hushang's sharp face fills the center foreground angled three-quarter right toward the shadowy boulders off-frame, golden circlet catching faint sunset glow while his eyes narrow intently toward sudden scraping sounds. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Tense square close-up in fading mid-autumn twilight: King Hushang's sharp face above his spotted leopard-skin mantle shoulder and bronze-trimmed tunic fills the center foreground angled three-quarter right toward shadowy boulders off-camera, golden circlet crown catching faint sunset glow while his eyes narrow intently toward sudden scraping sounds. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p49_3",
@@ -2334,7 +2346,7 @@
       ],
       "continuityNote": "Hushang hurling flint with kinetic force [Page 51/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Explosive wide throw in crisp autumn dusk: anchored cleanly on the left foreground rocks in his swirling leopard-skin mantle and bronze-trimmed tunic, King Hushang unleashes a full-torso forward whip-throw facing straight right, sending the dark flint stone hurtling horizontally toward the right border trailed by sweeping bright motion lines. Wide lateral composition with layered foreground, midground, and distant horizon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Explosive wide throw in crisp autumn dusk: anchored cleanly on the left foreground rocks in his swirling leopard-skin mantle and bronze-trimmed leather tunic, King Hushang unleashes a full-torso forward whip-throw facing straight right, sending the dark flint stone hurtling horizontally toward the far-right rockface trailed by sweeping bright motion lines. Wide lateral composition with layered foreground, midground, and distant horizon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p51_3",
@@ -2357,11 +2369,13 @@
       "panelIndex": 1,
       "fileName": "p52_1.png",
       "aspectRatio": "16:9",
-      "cameraAngle": "High-Angle Sweeping Vista",
-      "charactersToUse": [],
+      "cameraAngle": "Dynamic Tilted Angle",
+      "charactersToUse": [
+        "King Hushang"
+      ],
       "continuityNote": "Flint hitting boulder unleashing blinding golden sparks [Page 52/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Iconic crisp mid-autumn night impact panorama: dead center where flint meets granite, the hurled flint stone slams straight into the massive dark granite boulder—CRACK!—erupting outward in a dazzling radial fountain of bright golden-orange sparks illuminating every face of the dark twilight ravine, while Hushang watches from the lower-left silhouette facing right. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Full-bleed borderless graphic novel artwork."
+      "prompt": "Iconic crisp mid-autumn night impact panorama: dead center midground where flint meets granite, the hurled flint stone slams straight into the massive dark granite boulder, erupting outward in a dazzling radial fountain of bright golden-orange sparks illuminating the twilight ravine, while King Hushang in spotted leopard-skin mantle and golden circlet crown watches in awe from lower-left foreground facing right. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p52_2",
@@ -2370,11 +2384,11 @@
       "panelIndex": 2,
       "fileName": "p52_2.png",
       "aspectRatio": "1:1",
-      "cameraAngle": "Cinematic Wide Tracking Shot",
+      "cameraAngle": "Ground-Level Upward Shot",
       "charactersToUse": [],
       "continuityNote": "Sparks igniting dry mountain twigs into first flame [Page 52/62, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Macro square close-up on dry autumn ground: tiny blazing golden-orange sparks drift onto a crisp dry bundle of golden autumn grass and cedar needles centered in the frame, instantly blossoming into the very first warm bright dancing crimson-and-amber flame. Full-bleed borderless graphic novel artwork."
+      "prompt": "Macro crisp autumn twilight ground detail: tiny blazing golden-orange flint sparks drift cleanly onto a crisp dry bundle of golden autumn grass and cedar needles resting in the center foreground, instantly blossoming into the very first warm bright dancing crimson-and-amber flame illuminating dark stones around it. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p52_3",
@@ -2389,7 +2403,7 @@
       ],
       "continuityNote": "Hushang face lit by warm firelight for first time [Page 52/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Breathtaking square portrait in cool autumn dusk air: King Hushang's amazed noble face fills the center-right frame turned three-quarter left, golden circlet gleaming as soft flickering warm orange firelight glows directly across his stunned smiling features for the very first time in human history. Three-quarter medium framing capturing expressive posture and environmental context. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Breathtaking square portrait in cool autumn dusk air: King Hushang's amazed noble face above his spotted leopard-skin mantle and bronze-trimmed tunic fills the center-right foreground turned three-quarter left, golden circlet crown gleaming as soft warm orange firelight glows across his stunned smiling features for the very first time. Three-quarter medium framing capturing expressive posture and environmental context. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p52_4",
@@ -2510,11 +2524,12 @@
       "aspectRatio": "3:4",
       "cameraAngle": "Backlit Side-Profile Shot",
       "charactersToUse": [
-        "King Hushang"
+        "King Hushang",
+        "King Tahmuras"
       ],
       "continuityNote": "Building first stone furnace in Alborz [Page 55/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Energetic warm early-summer workshop scene: inside an open-sided mountain stone smithy lit by golden rays, King Hushang (center-left in bronze-trimmed leather apron and leopard-skin belt facing right) and three burly smiths in leather vests pump dual leather bellows at the stone furnace on the right, turning glowing coals bright white-gold. Dramatic side-profile composition with crisp backlit rim-lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Energetic warm early-summer workshop scene: inside an open-sided mountain stone smithy lit by golden rays, King Hushang (center-left in bronze-trimmed leather apron, golden circlet, and leopard-skin belt facing right) points excitedly toward glowing molten iron beside young King Tahmuras (left in crimson cloak and bronze scale vest facing right) as burly smiths pump dual bellows at the furnace on the right. Dramatic side-profile composition with crisp backlit rim-lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p55_2",
@@ -2576,7 +2591,7 @@
       ],
       "continuityNote": "Craftspeople using first saws and chisels [Page 56/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Bustling sunny mid-summer timber yard panorama: arranged across freshly hewn cedar logs from left to right midground, smiling bearded carpenters in light linen tunics saw thick fragrant cedar beams using Hushang's bright new iron saws and chisels, while King Hushang and growing Tahmuras walk together across the far-left yard facing right to admire the wooden archways. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Bustling sunny mid-summer timber yard panorama: arranged across freshly hewn cedar logs from left to right midground, smiling bearded carpenters in light linen tunics saw thick fragrant cedar beams using Hushang's bright new iron saws and chisels, while King Hushang (leopard mantle, gold crown) and tall young King Tahmuras (crimson cloak, bronze tunic) walk side by side across the far-left yard facing right. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p56_2",
@@ -2617,7 +2632,7 @@
       "panelIndex": 2,
       "fileName": "p57_2.png",
       "aspectRatio": "1:1",
-      "cameraAngle": "Ground-Level Upward Shot",
+      "cameraAngle": "Dynamic Tilted Angle",
       "charactersToUse": [],
       "continuityNote": "Water glistening across thirsty soil [Page 57/62, Panel 2]",
       "chainPreviousPanel": true,
@@ -2636,7 +2651,7 @@
       ],
       "continuityNote": "Farmers celebrating flowing canals [Page 57/62, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Joyful high-summer harvest celebration shot: ankle-deep along the shimmering water canal running diagonally across the center midground, smiling Persian farmers in rolled-up linen trousers splash cool crystal water playfully toward each other while King Hushang rides up along the upper-right bank looking warmly left. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Joyful high-summer harvest celebration shot: ankle-deep along the shimmering water canal running diagonally across the center midground, smiling Persian farmers in rolled-up linen trousers splash cool crystal water playfully toward each other while King Hushang (in spotted leopard-skin mantle and golden circlet crown) rides along the upper-right bank looking warmly left. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p58_1",
@@ -2802,7 +2817,10 @@
       "charactersToUse": [],
       "continuityNote": "Alborz collector back cover [Page 62/62, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Atmospheric collector's edition back cover artwork in crisp late-autumn twilight (no text, no characters): centered across the upper-midground horizon, the iconic snow-capped twin peaks of Mount Alborz glow softly gold along their granite flanks from the distant warm Festival of Sadeh firelight flickering in the lower-right terraced valley, while streams of luminous golden embers drift slowly upward into a clear starry deep-indigo Persian night sky. Dramatic ground-level upward angle emphasizing towering vertical scale. Curved dark-obsidian ridge visible on the left side of Alborz. Full-bleed borderless graphic novel artwork."
+      "prompt": "Atmospheric collector's edition back cover artwork in crisp late-autumn twilight, empty scenic vista devoid of human or animal figures: centered across the upper-midground horizon, the iconic snow-capped twin peaks of Mount Alborz glow softly gold along their granite flanks from the distant warm Festival of Sadeh firelight flickering in the lower-right terraced valley, while streams of luminous golden embers drift slowly upward into a clear starry deep-indigo Persian night sky. Dramatic ground-level upward angle emphasizing towering vertical scale. Curved dark-obsidian ridge visible on the left side of Alborz. Full-bleed borderless graphic novel artwork.",
+      "isStarred": true,
+      "isVariantPicker": true,
+      "variantCount": 4
     }
   ],
   "trailer": {
@@ -2817,7 +2835,7 @@
       "masterVoiceoverScript": "# Continuous 64-Second Persian Narrator Voiceover (record/generate as ONE single audio track so voice tone & acoustics never break)\n[00:01–00:08] (آرام، اسطوره‌ای و پرشکوه): «به نام خداوندِ جان و خرد — کز این برتر، اندیشه، بر نگذرد»\n[00:09–00:15] (گرم و امیدوار): «در سپیده‌دمِ جهان، بر فرازِ البرزِ سپیدپوش، نخستین پادشاهیِ داد و دوستی آغاز شد…»\n[00:17–00:23] (تیره، بم و رازآلود): «اما در ژرفای تاریکی، حسدِ اهریمن بیدار شد تا نورِ جهان را خاموش کند!»\n[00:25–00:31] (نورانی و پرهیجان): «تا آنکه فرشتهٔ سروش از آسمان فرود آمد و زنگِ خطر را به صدا درآورد…»\n[00:33–00:39] (استوار و حماسی): «سوگند بر قلهٔ کوه بسته شد؛ نبردِ روشنایی و تاریکی آغاز گردید!»\n[00:41–00:48] (پرشتاب و پرانرژی): «جرقه‌ای از دلِ سنگ جهید… و آتش، هدیهٔ جاودانِ خرد، شب را شکافت!»\n[00:49–00:55] (اوج حماسی): «نخستین یکی گوهر آمد به چنگ — به آتش ز آهن جدا کرد سنگ»\n[00:57–01:03] (باوقار و ماندگار): «شاهنامه — جلد اول: سپیده‌دم پادشاهی و پیدایش آتش. حماسهٔ جاودانِ ایران، این‌بار به شکلی که هرگز ندیده‌اید!»",
       "ffmpegAssemblyTemplate": "# Step 1: Concatenate 8 Veo clips with smooth 0.4s cinematic crossfades (strip Veo's choppy audio)\n# Step 2: Mix ONE continuous 64s master_music.mp3 (at 38% volume) + ONE continuous 64s master_vo.mp3 (at 100%)\nffmpeg -i clip1.mp4 -i clip2.mp4 -i clip3.mp4 -i clip4.mp4 -i clip5.mp4 -i clip6.mp4 -i clip7.mp4 -i clip8.mp4 -i master_music.mp3 -i master_vo.mp3 -filter_complex \"[0:v][1:v]xfade=transition=fade:duration=0.4:offset=7.6[v1];[v1][2:v]xfade=transition=fade:duration=0.4:offset=15.2[v2];[v2][3:v]xfade=transition=fade:duration=0.4:offset=22.8[v3];[v3][4:v]xfade=transition=fade:duration=0.4:offset=30.4[v4];[v4][5:v]xfade=transition=fade:duration=0.4:offset=38.0[v5];[v5][6:v]xfade=transition=fade:duration=0.4:offset=45.6[v6];[v6][7:v]xfade=transition=fade:duration=0.4:offset=53.2[vout];[8:a]volume=0.38[bgm];[9:a]volume=1.0[vo];[bgm][vo]amix=inputs=2:duration=longest:normalize=0[aout]\" -map \"[vout]\" -map \"[aout]\" -c:v libx264 -pix_fmt yuv420p -crf 18 -c:a aac -b:a 192k trailer_64s_master.mp4"
     },
-    "masterVideoPrompt": "64-SECOND SEAMLESS GRAPHIC NOVEL TRAILER — شاهنامه: جلد اول: سپیده‌دم پادشاهی و پیدایش آتش (16:9, 8 x 8s Frames-to-Video Google Flow Veo 3 sequence + 1 continuous 64s music track + 1 continuous 64s Persian VO).\nVisual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.\n[Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz] StartFrame: p04_1.png | Characters: King Keyumars | AmbientSFX: soft high-altitude mountain wind and distant eagle cry\n[Act 2 (00:08–00:16): The Golden Age & Heroes] StartFrame: p15_1.png | Characters: King Keyumars, Prince Siamak | AmbientSFX: gentle mountain breeze, rustling cedar leaves, warm distant hearth\n[Act 3 (00:16–00:24): Awakening of the Shadow] StartFrame: p24_2.png | Characters: Ahriman | AmbientSFX: deep cavern rumble, crackling volcanic ash, distant low thunder\n[Act 4 (00:24–00:32): The Celestial Warning] StartFrame: p32_3.png | Characters: Prince Siamak | AmbientSFX: shimmering celestial wind chime, rushing storm gusts\n[Act 5 (00:32–00:40): Storm & Sacred Oath] StartFrame: p40_1.png | Characters: King Keyumars, King Hushang | AmbientSFX: whipping mountain storm wind, flapping banners, distant thunder roll\n[Act 6 (00:40–00:48): The Spark of Fire & Courage] StartFrame: p48_1.png | Characters: King Hushang, Ahriman | AmbientSFX: sharp flint-stone strike, explosive whoosh of roaring golden flames\n[Act 7 (00:48–00:56): Grand Epic Climax] StartFrame: p53_2.png | Characters: King Keyumars, King Hushang, Ahriman | AmbientSFX: whoosh of heroic energy, breaking storm clouds, triumphant wind rush\n[Act 8 (00:56–01:04): Iconic Finale & Title Reveal] StartFrame: p01_1.png | Characters: King Keyumars, King Hushang | AmbientSFX: gentle triumphant breeze and soft shimmering golden embers\nEnd Title Card Overlay (added in edit at 01:01–01:04): شاهنامه — جلد اول: سپیده‌دم پادشاهی و پیدایش آتش (جلد اول).",
+    "masterVideoPrompt": "64-SECOND SEAMLESS GRAPHIC NOVEL TRAILER — شاهنامه: جلد اول: سپیده‌دم پادشاهی و پیدایش آتش (16:9, 8 x 8s Frames-to-Video Google Flow Veo 3 sequence + 1 continuous 64s music track + 1 continuous 64s Persian VO).\nVisual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.\n[Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz] StartFrame: p04_1.png | Characters: King Keyumars | AmbientSFX: soft high-altitude mountain wind and distant eagle cry\n[Act 2 (00:08–00:16): The Golden Age & Heroes] StartFrame: p19_1.png | Characters: King Keyumars, Prince Siamak | AmbientSFX: gentle mountain breeze, rustling cedar leaves, warm distant hearth\n[Act 3 (00:16–00:24): Awakening of the Shadow] StartFrame: p21_3.png | Characters: Ahriman | AmbientSFX: deep cavern rumble, crackling volcanic ash, distant low thunder\n[Act 4 (00:24–00:32): The Celestial Warning] StartFrame: p27_3.png | Characters: Prince Siamak | AmbientSFX: shimmering celestial wind chime, rushing storm gusts\n[Act 5 (00:32–00:40): Storm & Sacred Oath] StartFrame: p40_1.png | Characters: King Keyumars, King Hushang | AmbientSFX: whipping mountain storm wind, flapping banners, distant thunder roll\n[Act 6 (00:40–00:48): The Spark of Fire & Courage] StartFrame: p51_1.png | Characters: King Hushang, Ahriman | AmbientSFX: sharp flint-stone strike, explosive whoosh of roaring golden flames\n[Act 7 (00:48–00:56): Grand Epic Climax] StartFrame: p43_2.png | Characters: King Keyumars, King Hushang, Ahriman | AmbientSFX: whoosh of heroic energy, breaking storm clouds, triumphant wind rush\n[Act 8 (00:56–01:04): Iconic Finale & Title Reveal] StartFrame: p01_1.png | Characters: King Keyumars, King Hushang | AmbientSFX: gentle triumphant breeze and soft shimmering golden embers\nEnd Title Card Overlay (added in edit at 01:01–01:04): شاهنامه — جلد اول: سپیده‌دم پادشاهی و پیدایش آتش (جلد اول).",
     "clips": [
       {
         "id": "trailer_part_1",
@@ -2844,7 +2862,7 @@
         "aspectRatio": "16:9",
         "title": "Act 2 (00:08–00:16): The Golden Age & Heroes",
         "flowTransitionMode": "frames_to_video",
-        "startFramePanelId": "p15_1",
+        "startFramePanelId": "p19_1",
         "continuesFrom": "trailer_part_1",
         "locationId": "loc_persian_court",
         "charactersToUse": [
@@ -2855,7 +2873,7 @@
         "ambientSfxCue": "gentle mountain breeze, rustling cedar leaves, warm distant hearth",
         "musicCue": "00:08–00:16: Warm santur arpeggios and kamancheh strings join the ney with noble wonder.",
         "endFrameCue": "Slow orbit behind hero looking toward darkening horizon (motivated cut on bass hit into Act 3).",
-        "videoPrompt": "Animate from the uploaded start keyframe panel (p15_1.png) with identical golden-hour lighting to Act 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Subtle living-illustration camera drift across the sunlit terrace where King Keyumars and Prince Siamak stand in radiant harmony, cloaks and hair swaying naturally in the breeze. Seconds 5–8: Slow heroic arc-shot around King Keyumars's noble profile as a distant dark cloud creeps across the far sky. Audio: subtle diegetic ambient sound only (gentle breeze and soft cloth rustle) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p19_1.png) with identical golden-hour lighting to Act 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Subtle living-illustration camera drift across the sunlit terrace where King Keyumars and Prince Siamak stand in radiant harmony, cloaks and hair swaying naturally in the breeze. Seconds 5–8: Slow heroic arc-shot around King Keyumars's noble profile as a distant dark cloud creeps across the far sky. Audio: subtle diegetic ambient sound only (gentle breeze and soft cloth rustle) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       },
       {
         "id": "trailer_part_3",
@@ -2864,7 +2882,7 @@
         "aspectRatio": "16:9",
         "title": "Act 3 (00:16–00:24): Awakening of the Shadow",
         "flowTransitionMode": "frames_to_video",
-        "startFramePanelId": "p24_2",
+        "startFramePanelId": "p21_3",
         "continuesFrom": "trailer_part_2",
         "locationId": "loc_ahriman_chasm",
         "charactersToUse": [
@@ -2874,7 +2892,7 @@
         "ambientSfxCue": "deep cavern rumble, crackling volcanic ash, distant low thunder",
         "musicCue": "00:16–00:24: Sudden low brass braaam, rumbling volcanic bass, and ominous percussion.",
         "endFrameCue": "Tight push-in on glowing crimson eyes piercing dark smoke (clean flash-cut into Act 4).",
-        "videoPrompt": "Animate from the uploaded start keyframe panel (p24_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Slow descending tracking shot through rising crimson-violet embers in Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. as Ahriman looms out of shadow. Seconds 5–8: Tense slow push-in toward Ahriman's glowing eyes igniting with dark resolve. Audio: subtle diegetic ambient sound only (deep subterranean rumble and crackling embers) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p21_3.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Slow descending tracking shot through rising crimson-violet embers in Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. as Ahriman looms out of shadow. Seconds 5–8: Tense slow push-in toward Ahriman's glowing eyes igniting with dark resolve. Audio: subtle diegetic ambient sound only (deep subterranean rumble and crackling embers) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       },
       {
         "id": "trailer_part_4",
@@ -2883,7 +2901,7 @@
         "aspectRatio": "16:9",
         "title": "Act 4 (00:24–00:32): The Celestial Warning",
         "flowTransitionMode": "frames_to_video",
-        "startFramePanelId": "p32_3",
+        "startFramePanelId": "p27_3",
         "continuesFrom": "trailer_part_3",
         "locationId": "loc_alborz",
         "charactersToUse": [
@@ -2893,7 +2911,7 @@
         "ambientSfxCue": "shimmering celestial wind chime, rushing storm gusts",
         "musicCue": "00:24–00:32: Ethereal choir shimmer breaking the dark bass, followed by tense heartbeat drums.",
         "endFrameCue": "Luminous starlight particles drift across foreground lens (0.4s light-wipe dissolve into Act 5).",
-        "videoPrompt": "Animate from the uploaded start keyframe panel (p32_3.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as Prince Siamak appears before Prince Siamak on a windswept ridge, robes and luminous aura gently billowing. Seconds 5–8: Emotional medium push-in as Prince Siamak steels their gaze while glowing starlight particles drift past the camera. Audio: subtle diegetic ambient sound only (shimmering wind and soft celestial chime) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p27_3.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as Prince Siamak appears before Prince Siamak on a windswept ridge, robes and luminous aura gently billowing. Seconds 5–8: Emotional medium push-in as Prince Siamak steels their gaze while glowing starlight particles drift past the camera. Audio: subtle diegetic ambient sound only (shimmering wind and soft celestial chime) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       },
       {
         "id": "trailer_part_5",
@@ -2922,7 +2940,7 @@
         "aspectRatio": "16:9",
         "title": "Act 6 (00:40–00:48): The Spark of Fire & Courage",
         "flowTransitionMode": "frames_to_video",
-        "startFramePanelId": "p48_1",
+        "startFramePanelId": "p51_1",
         "continuesFrom": "trailer_part_5",
         "locationId": "loc_alborz",
         "charactersToUse": [
@@ -2933,7 +2951,7 @@
         "ambientSfxCue": "sharp flint-stone strike, explosive whoosh of roaring golden flames",
         "musicCue": "00:40–00:48: Explosive orchestral brass fanfare with blazing cymbal swell.",
         "endFrameCue": "Golden fire wave sweeps across frame (clean flame-wipe transition into Act 7).",
-        "videoPrompt": "Animate from the uploaded start keyframe panel (p48_1.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Dynamic slow-motion burst as King Hushang leaps into action amid rocky crags, a dazzling shower of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Swirling ribbons of luminous golden fire push back the encroaching dark mist of Ahriman. Audio: subtle diegetic ambient sound only (sharp flint spark strike and roaring fire whoosh) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p51_1.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Dynamic slow-motion burst as King Hushang leaps into action amid rocky crags, a dazzling shower of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Swirling ribbons of luminous golden fire push back the encroaching dark mist of Ahriman. Audio: subtle diegetic ambient sound only (sharp flint spark strike and roaring fire whoosh) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       },
       {
         "id": "trailer_part_7",
@@ -2942,7 +2960,7 @@
         "aspectRatio": "16:9",
         "title": "Act 7 (00:48–00:56): Grand Epic Climax",
         "flowTransitionMode": "frames_to_video",
-        "startFramePanelId": "p53_2",
+        "startFramePanelId": "p43_2",
         "continuesFrom": "trailer_part_6",
         "locationId": "loc_alborz",
         "charactersToUse": [
@@ -2954,7 +2972,7 @@
         "ambientSfxCue": "whoosh of heroic energy, breaking storm clouds, triumphant wind rush",
         "musicCue": "00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.",
         "endFrameCue": "Storm clouds break into golden sunrise (0.5s smooth crossfade into Act 8 finale).",
-        "videoPrompt": "Animate from the uploaded start keyframe panel (p53_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, King Hushang and King Keyumars leading the charge with luminous energy trails (heroic mythic adventure tone for young readers). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and Ahriman's shadows dissolve. Audio: subtle diegetic ambient sound only (rushing wind and crackling light energy) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p43_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, King Hushang and King Keyumars leading the charge with luminous energy trails (heroic mythic adventure tone for young readers). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and Ahriman's shadows dissolve. Audio: subtle diegetic ambient sound only (rushing wind and crackling light energy) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       },
       {
         "id": "trailer_part_8",

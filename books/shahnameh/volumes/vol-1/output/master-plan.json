@@ -135,7 +135,7 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "من «کیومرث» هستم، نخستین پادشاهِ جهان در شاهنامه. در روزگاری که آدمیان پراکنده و بی‌پناه در کوه‌ها می‌زیستند، جامهٔ پلنگینه بر تن کردم، بر قلهٔ البرز پناهگاه ساختم و راهِ دوستی، خرد و دادگری را به مردمان و حتی جانورانِ وحشی آموختم.",
+              "text": "من «کیومرث» هستم، نخستین پادشاهِ شاهنامه. در روزگاری که آدمیان پراکنده و بی‌پناه در کوه‌ها می‌زیستند، بر فرازِ البرز پناهگاه ساختم و راهِ خرد، دوستی و دادگری را به مردمان و جانوران آموختم.",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -151,13 +151,13 @@
             "Prince Siamak"
           ],
           "continuityNote": "Meet Prince Siamak character intro portrait",
-          "imagePrompt": "Heroic storybook introduction portrait in lush warm spring: athletic Prince Siamak stands center-left foreground in a sunlit cedar clearing of Alborz, facing three-quarter left toward the viewer with a bright confident smile, wearing fitted spotted leopard-skin warrior pelts and braided leather forearm wraps with zero metal armor, holding his bronze-tipped wooden spear planted vertically in his left hand.",
+          "imagePrompt": "Heroic full-body storybook introduction portrait in lush warm spring: athletic Prince Siamak stands center-left foreground in a sunlit cedar clearing of Alborz, facing three-quarter left toward the viewer with a bright confident smile, wearing unarmored fitted spotted leopard-skin warrior pelts and braided leather forearm wraps, holding his bronze-tipped wooden spear planted vertically in his left hand.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Prince Siamak",
-              "text": "من «سیامک» هستم، فرزندِ دلیرِ کیومرث و پدرِ هوشنگ. همیشه شانه به شانهٔ پدرم از کوهسارِ البرز نگهبانی می‌کردم. وقتی فرشتهٔ سروش از توطئهٔ اهریمن خبر داد، بی‌زره و با دلی بی‌باک به جنگِ دیوِ سیاه رفتم تا سرزمینم را حفظ کنم.",
+              "text": "من «سیامک» هستم، فرزندِ دلیرِ کیومرث و پدرِ هوشنگ. همیشه شانه به شانهٔ پدرم از البرز نگهبانی می‌کردم و با خبرِ فرشتهٔ سروش، بی‌زره و با دلی استوار به نبردِ دیوِ سیاه شتافتم.",
               "type": "speech",
               "position": "top-right",
               "tailDirection": "left"
@@ -179,7 +179,7 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "من «هوشنگ» هستم، فرزندِ سیامک و نوهٔ کیومرث. با سپاهِ آدمیان، پریان و شیرانِ البرز، دیوِ سیاه را شکست دادم. من از برخوردِ دو سنگِ سرد، نخستین شعلهٔ آتش را کشف کردم، جشنِ سده را برپا داشتم و آهنگری و کشاورزی را به جهان آموختم.",
+              "text": "من «هوشنگ» هستم، فرزندِ سیامک و نوهٔ کیومرث. با یاریِ پریان و شیران، دیوِ سیاه را شکست دادم؛ آن‌گاه از برخوردِ دو سنگ آتش را کشف کردم و آهنگری و کشاورزی را به ایران آموختم.",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -228,7 +228,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Meet Black Demon character intro portrait",
-          "imagePrompt": "Bold square introduction portrait inside a glowing ember-filled subterranean volcanic obsidian cavern: the hulking charcoal-black Black Demon (Div) fills the center frame with curved obsidian ram horns, scarred dark-iron waist wraps, spiked forearm bracers, and fierce amber-red eyes facing straight ahead over a roaring jagged-fang grin toward the lower right.",
+          "imagePrompt": "Bold square introduction portrait inside a glowing ember-filled subterranean volcanic obsidian cavern: the hulking charcoal-black Black Demon (Div) stands in center foreground framed thigh-up with curved obsidian ram horns, scarred volcanic basalt waist wraps, spiked obsidian forearm bracers, and fierce amber-red eyes facing straight ahead over a roaring jagged-fang grin toward the lower right.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [
@@ -407,7 +407,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars staff striking stone [Page 6/62, Panel 2]",
-          "imagePrompt": "Crisp square detail shot in cool early-spring morning sunlight: King Keyumars's gnarled wooden staff plants firmly onto a damp mossy granite stone center foreground beside the hem of his layered spotted leopard-skin robe, as golden dawn rays slant right toward the shadowed cavern.",
+          "imagePrompt": "Crisp square detail shot in cool early-spring morning sunlight: King Keyumars stands facing right in the left midground as his gnarled wooden staff plants firmly onto a damp mossy granite stone center foreground beside the spotted leopard-skin hem of his layered robes, golden dawn rays slanting right toward the shadowed cavern.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -498,7 +498,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Families rising with hope [Page 7/62, Panel 3]",
-          "imagePrompt": "Joyful early-spring departure scene: along the center-midground rocky path beneath clearing azure skies, parents in stitched wool-and-hide tunics pack woven reed bundles and wooden bowls side by side, turning their smiling faces toward each other and looking up toward the sunlit trail on the upper right.",
+          "imagePrompt": "Joyful early-spring departure scene: along the center-midground rocky path beneath clearing azure skies, parents in stitched wool-and-hide tunics pack woven reed bundles side by side looking right toward elder King Keyumars standing on the upper-right sunlit trail in his spotted leopard-skin robes and gold-and-leaf crown facing left to beckon them upward.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -626,14 +626,14 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars vow of justice [Page 9/62, Panel 3]",
-          "imagePrompt": "Warm humble medium shot in bright mid-spring sunbeams: King Keyumars stands on the right midground dais facing left toward his cheering people on the left border, wearing his spotted leopard-skin cloak and gold-and-leaf crown, bowing his head slightly with his right hand pressed over his heart.",
+          "imagePrompt": "Warm humble medium shot in bright mid-spring sunbeams: King Keyumars stands on the right midground dais facing left toward his cheering people gathered along the left edge, wearing his spotted leopard-skin cloak and gold-and-leaf crown, bowing his head slightly with his right hand pressed over his heart.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
               "text": "در برابرِ آسمان و همهٔ شما پیمان می‌بندم که این تاج را برای برتری‌جویی نخواهم؛ بلکه تا نفس دارم پناهِ بی‌پناهان و یاورِ راستی و آرامش باشم!",
-              "type": "fear",
+              "type": "royal",
               "position": "top-left",
               "tailDirection": "right"
             }
@@ -819,7 +819,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Community feast under woven banners [Page 12/62, Panel 2]",
-          "imagePrompt": "Abundant early-summer community feast: colorful woven rugs cover sun-warmed Alborz stone steps across the center midground where smiling families in light linen tunics share carved wooden bowls of honeycombs, apricots, and figs, while King Keyumars walks fondly on the far left facing three-quarter right toward the laughing guests.",
+          "imagePrompt": "Abundant early-summer community feast: colorful woven rugs cover sun-warmed Alborz stone steps across the center midground where smiling families in light linen tunics share carved wooden bowls of honeycombs and figs, while King Keyumars in layered spotted leopard-skin robes and hammered gold-and-leaf crown walks fondly on the far left facing three-quarter right toward the laughing guests.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -852,7 +852,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Lion and leopard stepping calmly out of forest [Page 13/62, Panel 1]",
-          "imagePrompt": "Dramatic high-summer afternoon scene: on the left foreground, startled villagers in colorful summer tunics step backward in a loose huddle looking right, while a massive golden-maned Persian lion and a sleek spotted leopard stride majestically out of sun-dappled cedar woods on the upper right, facing center-left without hostility.",
+          "imagePrompt": "Dramatic high-summer afternoon scene: on the left foreground, startled villagers in colorful summer tunics step backward beside serene King Keyumars (center-left in spotted leopard-skin robes and gold crown, facing right with calming open palm), while a golden-maned Persian lion and a spotted leopard stride gently out of sun-dappled cedar woods on the upper right facing center-left.",
           "chainPreviousPanel": false,
           "narrationBox": "روزگارِ کیومرث شگفتیِ دیگری هم داشت: شیران، پلنگان و آهوانِ وحشی از مهرِ او رام شدند و به پیشگاهش آمدند!",
           "speechBubbles": [
@@ -1047,7 +1047,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Offering fresh spring water to traveler [Page 16/62, Panel 2]",
-          "imagePrompt": "Hospitable late-summer moment: in the right midground beside a cool mossy spring, King Keyumars (in leopard-skin cloak and gold crown) faces left holding out a carved wooden cup of crystal mountain water with both hands to a weary bearded traveler in a dusty travel cloak standing on the left bowing in gratitude.",
+          "imagePrompt": "Hospitable late-summer moment: in the right midground beside a cool mossy spring, King Keyumars (in spotted leopard-skin cloak and gold-and-leaf crown) faces left holding out a carved wooden cup of crystal mountain water with both hands to a weary bearded traveler in a dusty travel cloak standing on the left facing right in grateful bow.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1102,7 +1102,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Heroic introduction of Prince Siamak [Page 17/62, Panel 1]",
-          "imagePrompt": "Dynamic early-autumn athletic reveal: Prince Siamak leaps mid-air diagonally from upper-left to center-right foreground across sunlit mossy Alborz boulders edged with amber autumn ferns, body angled three-quarter right with long dark wavy hair and beard streaming, clad in fitted warrior spotted leopard-skin pelts and leather forearm/shin wraps (zero metal armor), gripping his bronze-tipped wooden spear cleanly.",
+          "imagePrompt": "Dynamic early-autumn athletic reveal: Prince Siamak leaps mid-air diagonally from upper-left to center-right foreground across sunlit mossy Alborz boulders edged with amber autumn ferns, body angled three-quarter right with long dark wavy hair and beard streaming, clad in unarmored fitted warrior spotted leopard-skin pelts and leather forearm/shin wraps, gripping his bronze-tipped wooden spear cleanly.",
           "chainPreviousPanel": false,
           "narrationBox": "در دامانِ کیومرث، پسری خوش‌چهره، تیزچنگ و پاک‌دل می‌بالید که همه او را امیدِ فردای البرز می‌دانستند: «سیامک»!",
           "speechBubbles": [],
@@ -1138,7 +1138,7 @@
             {
               "speaker": "Prince Siamak",
               "text": "بامداد بخیر پدرِ گرامی! از سپیده‌دم تمامِ گردنه‌ها و چشمه‌های شمالِ البرز را گشتم؛ هیچ خطری در راه نیست و کوهسار در آرامشِ کامل به سر می‌برد!",
-              "type": "fear",
+              "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
             },
@@ -1186,7 +1186,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Father and son walking under giant cedars [Page 18/62, Panel 2]",
-          "imagePrompt": "Affectionate early-autumn woodland walk: elder King Keyumars (on the right in royal spotted leopard-skin robes and gold-and-leaf crown) and taller Prince Siamak (on the left in warrior leopard pelts with leather wraps and spear) walk slowly forward together beneath amber-tinted Alborz cedars, faces turned warmly inward toward each other.",
+          "imagePrompt": "Affectionate early-autumn woodland walk: elder King Keyumars (on the right in royal spotted leopard-skin robes and gold-and-leaf crown) and taller Prince Siamak (on the left in warrior leopard pelts with leather wraps and spear) walk slowly forward together beneath amber-tinted Alborz cedars, facing each other warmly in three-quarter profile.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1265,7 +1265,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Golden sunset silhouette of father and son [Page 19/62, Panel 1]",
-          "imagePrompt": "Poetic crisp mid-autumn golden-hour panorama: on the left cliffside midground, elder King Keyumars (royal leopard-skin robes and gold-and-leaf crown) and young Prince Siamak (fitted leopard pelts and leather wraps) sit side by side facing three-quarter right over glowing amber valley clouds, watching infant boy Hushang in a small woven tunic chasing golden falling autumn leaves on the right sunlit terrace.",
+          "imagePrompt": "Poetic crisp mid-autumn golden-hour panorama: on the left cliffside midground, elder King Keyumars (royal leopard-skin robes and gold-and-leaf crown) and young Prince Siamak (fitted leopard pelts and leather wraps) sit side by side facing three-quarter right over glowing amber valley clouds, watching toddler grandson Hushang in a small woven wool tunic chasing golden falling autumn leaves on the right sunlit terrace.",
           "chainPreviousPanel": false,
           "narrationBox": "مهرِ کیومرث به سیامک آن‌چنان ژرف بود که حتی اندیشهٔ یک دم جدایی، لرزه‌ای پنهان بر دلِ پدر می‌انداخت.",
           "speechBubbles": [
@@ -1352,7 +1352,7 @@
           "speechBubbles": [
             {
               "speaker": "Ahriman",
-              "text": "بس است این همه نور و خنده… نوبتِ سایه‌ها فرا رسیده!",
+              "text": "بس است این همه نور و خنده در البرز… سرانجام نوبتِ تاریکی و تازیانهٔ سایه‌ها فرا رسیده است!",
               "type": "villain",
               "position": "top-right",
               "tailDirection": "left"
@@ -1393,7 +1393,7 @@
             "Ahriman"
           ],
           "continuityNote": "Ahriman glaring at reflection of Alborz [Page 21/62, Panel 2]",
-          "imagePrompt": "Eerie square shot deep in the volcanic obsidian chasm: Ahriman's dark shadowy silhouette leans over the lower-right rim facing center-left into a mirror-still black volcanic pool that vividly reflects bright autumn-sunlit Alborz terraces and joyful mountain folk in crisp golden miniature.",
+          "imagePrompt": "Eerie square shot deep in the subterranean volcanic obsidian chasm: Ahriman's dark shadowy silhouette wrapped in cracked obsidian plates and jagged black-smoke robes leans over the lower-right rim facing center-left into a mirror-still black volcanic pool reflecting sunlit autumn Alborz terraces and joyful folk in golden miniature.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1407,7 +1407,7 @@
             "Ahriman"
           ],
           "continuityNote": "Ahriman shattering the reflection [Page 21/62, Panel 3]",
-          "imagePrompt": "Violent volcanic outburst inside the ash-choked obsidian cavern: Ahriman stands on the right bank facing left in fierce three-quarter profile, slashing his smoky obsidian-clawed right hand straight across the dark mirror pool, shattering the golden reflection into glowing crimson ripples splashing upward toward the left edge.",
+          "imagePrompt": "Violent volcanic outburst inside the subterranean ash-choked obsidian cavern: Ahriman clad in jagged black-smoke aura and cracked obsidian torso plates stands on the right bank facing left in fierce three-quarter profile, slashing his smoky obsidian-clawed right hand straight across the dark mirror pool into glowing crimson ripples splashing left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -1440,7 +1440,7 @@
             "Ahriman"
           ],
           "continuityNote": "Ahriman spreading smoky wings in chasm [Page 22/62, Panel 1]",
-          "imagePrompt": "Grand menacing reveal inside the subterranean volcanic chasm: Ahriman floats centered above a jagged obsidian spire facing front-three-quarter left, unfurling massive jagged wings of black smoke and crackling orange volcanic embers that stretch across both upper corners.",
+          "imagePrompt": "Grand menacing reveal inside the subterranean volcanic chasm: Ahriman clad in jagged cracked-obsidian armor plates and billowing dark-flame cape floats in center foreground above an obsidian spire facing front-three-quarter left, unfurling massive jagged wings of black smoke and crackling orange volcanic embers across both upper corners.",
           "chainPreviousPanel": false,
           "narrationBox": "اهریمنِ بدسگال در تاریکیِ دره بالِ توطئه گشود و سپاهی از سایه‌های سرکش را به نبرد فراخواند.",
           "speechBubbles": [],
@@ -1454,7 +1454,7 @@
             "Ahriman"
           ],
           "continuityNote": "Shadow warriors rising from canyon mist [Page 22/62, Panel 2]",
-          "imagePrompt": "Chilling wide cavern shot inside the subterranean ash-choked volcanic Shadow Chasm: Ahriman hovers dimly in the upper-right background facing left and pointing forward, while dozens of dark-armored shadow spirits wearing matte charcoal-iron cuirasses and horned masks march left-to-right in tight ranks across the foggy floor gripping jagged obsidian spears.",
+          "imagePrompt": "Chilling wide cavern shot inside the subterranean ash-choked volcanic Shadow Chasm: Ahriman (wearing jagged obsidian shoulder plates and dark-smoke robes) hovers dimly in the upper-right background facing left and pointing forward, while shadow spirits wearing matte charcoal-basalt armor and horned masks march left-to-right across the foggy floor gripping jagged obsidian spears.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1468,13 +1468,13 @@
             "Ahriman"
           ],
           "continuityNote": "Ahriman summoning his giant son [Page 22/62, Panel 3]",
-          "imagePrompt": "Commanding wide cavern staging inside the dark subterranean volcanic Shadow Chasm: towering Ahriman stands on the right foreground obsidian ledge facing three-quarter left, pointing his sharp obsidian-plated arm straight toward a colossal basalt archway on the left background where glowing ember dust trembles.",
+          "imagePrompt": "Commanding wide cavern staging inside the dark subterranean volcanic Shadow Chasm: towering Ahriman clad in cracked obsidian plates and swirling dark-smoke mantle stands on the right foreground obsidian ledge facing three-quarter left, pointing his sharp obsidian-plated arm straight toward a colossal basalt archway on the left background where glowing ember dust trembles.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Ahriman",
-              "text": "برخیز ای فرزندِ توفان! وقتِ تاختن به تختِ کیومرث است!",
+              "text": "برخیز ای فرزندِ توفان! اکنون وقتِ آن است که به سوی تختِ کیومرث بتازی و آرامشش را بشکنی!",
               "type": "villain",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -1501,7 +1501,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon stepping out of obsidian gate [Page 23/62, Panel 1]",
-          "imagePrompt": "Colossal dramatic entrance inside the glowing ash-filled subterranean volcanic chasm: the towering charcoal-black Black Demon (Div) strides diagonally forward from center-left archway facing straight toward the viewer, massive muscular shoulders bare beside spiked dark-iron armlets and heavy tattered iron-plated waist wraps, curved obsidian ram horns gleaming as floor tiles crack beneath his feet.",
+          "imagePrompt": "Colossal dramatic entrance inside the glowing ash-filled subterranean volcanic chasm: the towering charcoal-black Black Demon (Div) strides diagonally forward from center-left archway facing straight toward the viewer, massive muscular shoulders gleaming beside spiked obsidian armlets and heavy tattered volcanic-stone waist wraps, curved obsidian ram horns shining as floor tiles crack beneath his feet.",
           "chainPreviousPanel": false,
           "narrationBox": "فرزندِ اهریمن، «دیوِ سیاه»، غولی گرگ‌صفت و کوه‌پیکر بود که با سپاهی انبوه از دلِ دود بیرون آمد!",
           "speechBubbles": [],
@@ -1515,7 +1515,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon fierce horned close-up [Page 23/62, Panel 2]",
-          "imagePrompt": "Intense square close-up inside the swirling subterranean volcanic ash chasm: the Black Demon's fierce horned face and broad spiked obsidian-rimmed pauldrons fill the center frame facing three-quarter right, wide jaw open in a mighty mythic roar, jagged white fangs and glowing amber-red eyes lit from below by rising cavern embers.",
+          "imagePrompt": "Intense square close-up inside the swirling subterranean volcanic ash chasm: the Black Demon's fierce horned face, glowing amber-red eyes, and broad spiked obsidian-plated shoulder armor fill the center foreground angled three-quarter right, wide jaw open in a mighty mythic roar lit from below by rising cavern embers.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1530,13 +1530,13 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Ahriman and Black Demon plotting [Page 23/62, Panel 3]",
-          "imagePrompt": "Sinister wide cavern assembly inside the subterranean volcanic chasm: on the right midground, hovering smoky Ahriman in jagged obsidian plates faces left hovering over glowing magma veins, while the hulking Black Demon in spiked dark-iron bracers and waist armor kneels briefly on the center-left floor facing right before tight ranks of shadow warriors stretching across the distant left gloom.",
+          "imagePrompt": "Sinister wide cavern assembly inside the subterranean volcanic chasm: on the right midground over glowing magma veins, hovering Ahriman in jagged obsidian plates and black-smoke cloak faces left, while the hulking Black Demon in spiked obsidian bracers and dark waist wraps kneels briefly on the center-left floor facing right before tight ranks of shadow warriors stretching across the left gloom.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Black Demon (Div)",
-              "text": "فرمان بده پدر! کدام قله را زیرِ پا له کنم؟",
+              "text": "فرمان بده ای پدر! کدام قلهٔ پرنورِ البرز را همین امشب زیرِ پاهایم خرد کنم؟",
               "type": "villain",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -1571,7 +1571,7 @@
             "Ahriman"
           ],
           "continuityNote": "Black Demon looking north toward Alborz [Page 24/62, Panel 1]",
-          "imagePrompt": "Dramatic late-autumn twilight vista from an overcast obsidian frontier ridge: towering in the right foreground in spiked dark-iron armlets and tattered dark waist armor, the Black Demon faces left gazing fiercely across miles of frost-dusted canyons toward the sunlit distant white peaks of Alborz on the far upper-left horizon, while smoky Ahriman floats softly behind his right shoulder.",
+          "imagePrompt": "Dramatic late-autumn twilight vista from an overcast obsidian frontier ridge: towering in the right foreground wearing spiked dark-obsidian armlets and tattered charcoal waist armor, the Black Demon faces left gazing fiercely across miles of frost-dusted canyons toward sunlit white Alborz peaks on the far upper-left horizon, while smoky obsidian-clad Ahriman floats behind his right shoulder facing left.",
           "chainPreviousPanel": false,
           "narrationBox": "از بختِ بلند و محبوبیتِ سیامک، جهان به چشمِ دیوِ سیاه تیره شده بود و آتشِ کین در سینه‌اش زبانه می‌کشید.",
           "speechBubbles": [
@@ -1593,13 +1593,13 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon lifting colossal basalt club [Page 24/62, Panel 2]",
-          "imagePrompt": "Mighty heroic-villain pose beneath cold overcast late-autumn storm clouds: the Black Demon stands center-right foreground on a bleak obsidian crag facing three-quarter left, hoisting a massive carved basalt war-club high above his horned head with both huge clawed hands against crackling crimson-violet lightning.",
+          "imagePrompt": "Mighty heroic-villain pose beneath cold overcast late-autumn storm clouds: the Black Demon clad in spiked dark-obsidian bracers and jagged volcanic waist wraps stands center-right foreground on a bleak obsidian crag facing three-quarter left, hoisting a massive carved basalt war-club high above his horned head with both clawed hands against crimson-violet lightning.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Black Demon (Div)",
-              "text": "ای سپاهِ سایه! به سوی البرز بتازید!",
+              "text": "ای سپاهِ بی‌شمارِ سایه! صف بکشید و چون توفانی سیاه به سوی البرز بتازید!",
               "type": "villain",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -1626,7 +1626,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Shadow army surging through northern gorge [Page 25/62, Panel 1]",
-          "imagePrompt": "Kinetic diagonal action in biting early-winter mountain wind: the huge Black Demon (curved ram horns, spiked dark-iron bracers, heavy basalt club) charges forward across the center-right foreground up a frost-crusted northern canyon trail facing left, leading rushing shadow warriors in dark iron armor as dusty snow and dark ash billow behind them.",
+          "imagePrompt": "Kinetic diagonal action in biting early-winter mountain wind: the huge Black Demon (curved ram horns, spiked obsidian bracers, tattered waist wraps, heavy basalt club) charges forward across the center-right foreground up a frost-crusted northern canyon trail facing left, leading rushing shadow warriors in dark basalt armor as dusty snow and dark ash billow behind them.",
           "chainPreviousPanel": false,
           "narrationBox": "لشکرِ تاریکی به راه افتاد؛ گردی سیاه در گذرگاه‌های شمال پیچید و آسمانِ آبی رنگِ خاکستر گرفت.",
           "speechBubbles": [],
@@ -1652,13 +1652,13 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon reaching Alborz rocky pass [Page 25/62, Panel 3]",
-          "imagePrompt": "Foreboding wide canyon shot in cold early-winter mist: the giant Black Demon in charcoal skin and heavy dark-iron waist wraps halts in center-left midground at the frozen mouth of the steep Alborz pass, facing up-right with a sneering profile toward King Keyumars's peaceful snowy-topped sunlit terraces high above.",
+          "imagePrompt": "Foreboding wide canyon shot in cold early-winter mist: the giant Black Demon in charcoal skin, spiked obsidian armlets, and heavy dark waist wraps halts in center-left midground at the frozen mouth of the steep Alborz pass, facing up-right with a sneering profile toward the peaceful snow-topped royal sunlit terraces high above.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Black Demon (Div)",
-              "text": "هیچ نگهبانی بیدار نیست! این پیروزی از آنِ ماست!",
+              "text": "در این گذرگاهِ خاموش هیچ نگهبانی بیدار نیست! امشب کاخِ کوهستانیِ کیومرث از آنِ ماست!",
               "type": "villain",
               "position": "top-left",
               "tailDirection": "right"
@@ -1685,7 +1685,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Peaceful twilight at Keyumars's stone court [Page 26/62, Panel 1]",
-          "imagePrompt": "Tranquil early-winter night vertical shot: elder King Keyumars rests peacefully wrapped in warm layered spotted leopard-skin blankets inside his lantern-lit cedar shelter on the right midground, angled sideways looking serene, while crisp early-winter frost sparkles softly across dark pine boughs outside the left window.",
+          "imagePrompt": "Tranquil early-winter night vertical shot: elder King Keyumars rests peacefully wrapped in warm layered spotted leopard-skin robes and thick woven blankets inside his lantern-lit cedar shelter on the right midground, angled sideways in calm left profile as crisp early-winter frost sparkles across dark pine boughs outside the left window.",
           "chainPreviousPanel": false,
           "narrationBox": "در بلندایِ کوهسار، کیومرث هنوز از نزدیک‌شدنِ دشمنِ پنهان بی‌خبر بود… اما دلِ سیامک ناآرامیِ طبیعت را حس کرد!",
           "speechBubbles": [],
@@ -1754,7 +1754,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Soroush descending before Prince Siamak [Page 27/62, Panel 1]",
-          "imagePrompt": "Awe-inspiring frosty early-winter night encounter: descending onto the center-right moonlit granite terrace draped in luminous silver-and-sapphire flowing celestial robes with wide radiant white-gold wings, winged Angel Soroush faces left with serene majesty toward surprised Prince Siamak standing in the lower-left foreground in fitted spotted leopard-skin pelts and leather wraps.",
+          "imagePrompt": "Awe-inspiring frosty early-winter night encounter: descending onto the center-right moonlit granite terrace draped in luminous silver-and-sapphire flowing celestial robes with wide radiant white-gold wings, winged Angel Soroush faces left with serene majesty toward surprised Prince Siamak standing in the lower-left foreground in fitted spotted leopard-skin pelts and leather wraps, turned upward facing three-quarter right.",
           "chainPreviousPanel": false,
           "narrationBox": "ناگهان فرشتهٔ خجسته «سروش» در جامه‌ای سپید و پلنگینه، چون پریِ روشنایی در برابرِ سیامک فرود آمد!",
           "speechBubbles": [],
@@ -1768,7 +1768,7 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak eyes reflecting celestial light [Page 27/62, Panel 2]",
-          "imagePrompt": "Crisp square close-up portrait on the cold early-winter ridge: Prince Siamak's handsome bearded face and fitted spotted leopard-skin shoulder collar fill the center frame facing three-quarter right, long dark hair stirred by icy night wind as luminous silver-gold celestial light illuminates his alert, determined dark eyes.",
+          "imagePrompt": "Crisp square close-up portrait on the cold early-winter ridge: Prince Siamak's handsome bearded face above his fitted spotted leopard-skin warrior tunic and shoulder pelt fills the center foreground facing three-quarter right, long dark wavy hair stirred by icy night wind as luminous silver-gold celestial light illuminates his alert, determined eyes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -1788,14 +1788,14 @@
           "speechBubbles": [
             {
               "speaker": "Prince Siamak",
-              "text": "ای پیکِ روشنایی! چه خطری سرزمینِ ما را تهدید می‌کند؟ هیچ سایه‌ای را یارایِ شکستنِ آرامشِ البرز نیست!",
-              "type": "fear",
+              "text": "ای پیکِ روشنایی، کدام توفان در راه است؟ با تمامِ جانم در برابرِ هر خطری می‌ایستم!",
+              "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
             },
             {
               "speaker": "Soroush",
-              "text": "گوش بسپار سیامک! رازی هولناک در دلِ این شب پنهان است!",
+              "text": "گوش بسپار سیامک! توطئه‌ای هولناک از دره‌های سیاهِ اهریمن در دلِ این شب پنهان است!",
               "type": "magic",
               "position": "top-right",
               "tailDirection": "left"
@@ -1823,7 +1823,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Celestial light vision of Black Demon army [Page 28/62, Panel 1]",
-          "imagePrompt": "Mystic early-winter night vision scene: on the frosted Alborz cliff, luminous Angel Soroush (right midground in glowing silver-sapphire robes, facing left) and Prince Siamak (left foreground in fitted warrior leopard pelts, facing right) flank a shimmering floating ribbon of golden starlight in center frame that clearly reveals the Black Demon in spiked dark-iron armlets marching his shadow legion up the icy northern canyon.",
+          "imagePrompt": "Mystic early-winter night vision scene: on the frosted Alborz cliff, luminous Angel Soroush (right midground in glowing silver-sapphire robes, facing left) and Prince Siamak (left foreground in fitted warrior leopard pelts, facing right) flank a floating ribbon of golden starlight in center midground revealing the Black Demon in spiked obsidian armlets marching his shadow legion up the icy canyon.",
           "chainPreviousPanel": false,
           "narrationBox": "سروش تمامِ توطئهٔ اهریمن و تاختنِ دیوِ سیاه به سوی تختِ کیومرث را یک‌به‌یک برای شاهزاده فاش کرد.",
           "speechBubbles": [
@@ -1975,7 +1975,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon emerging from canyon fog [Page 30/62, Panel 2]",
-          "imagePrompt": "Intimidating close medium shot in swirling cold winter canyon snow: the colossal charcoal-black Black Demon strides out of dark fog across the center-right foreground facing left toward Siamak, towering past frost-crusted boulders in his curved obsidian ram horns, spiked dark-iron bracers, and massive basalt war-club resting on his shoulder.",
+          "imagePrompt": "Intimidating close medium shot in swirling cold winter canyon snow: the colossal charcoal-black Black Demon strides out of dark fog across the center-right foreground facing left toward the unseen defender, towering past frost-crusted boulders in his curved obsidian ram horns, spiked dark-obsidian bracers, tattered waist armor, and massive basalt war-club resting on his shoulder.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2031,7 +2031,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Siamak vaulting off rock ledge into duel [Page 31/62, Panel 1]",
-          "imagePrompt": "High-energy snowy winter diagonal action: Prince Siamak (fitted warrior leopard-skin pelts, leather wraps, dark wavy hair) springs diagonally upward from a snow-dusted left boulder facing up-right mid-air, thrusting his bronze-tipped spear straight at the towering Black Demon (spiked iron armlets, basalt club) facing left on the right ledge amid flying snow dust.",
+          "imagePrompt": "High-energy snowy winter diagonal action: Prince Siamak (fitted warrior leopard-skin pelts, leather wraps, dark wavy hair) springs diagonally upward from a snow-dusted left boulder facing up-right mid-air, thrusting his bronze-tipped spear straight at the towering Black Demon (spiked obsidian armlets, basalt club) facing left on the right ledge amid flying snow dust.",
           "chainPreviousPanel": false,
           "narrationBox": "دو صف در تنگهٔ سنگی به هم رسیدند و سیامک بی‌هراس، چون پلنگِ البرز به سوی دیوِ سیاه جهید!",
           "speechBubbles": [],
@@ -2046,13 +2046,13 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Spear colliding with demon forearm [Page 31/62, Panel 2]",
-          "imagePrompt": "Explosive close clash in blowing early-winter snow: in tight horizontal balance, Prince Siamak on the left facing right drives his gleaming bronze spearhead against the raised heavy obsidian gauntlet of the Black Demon on the right facing left, sending a dazzling shower of orange-gold sparks spraying diagonally across the center.",
+          "imagePrompt": "Explosive close clash in blowing early-winter snow: in tight horizontal balance across center midground, Prince Siamak (clad in fitted spotted leopard-skin pelts and leather forearm wraps) on the left facing right drives his gleaming bronze spearhead against the raised heavy spiked-obsidian gauntlet of the Black Demon (curved ram horns, dark waist wraps) on the right facing left, spraying bright golden sparks.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Black Demon (Div)",
-              "text": "چه سرعت و جسارتی! اما نیرویِ من چون کوه است!",
+              "text": "آفرین به این سرعت و جسارت! اما نیرویِ دیوانهٔ من چون صخرهٔ کوهستان درهم‌نشکستنی است!",
               "type": "villain",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -2103,7 +2103,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Siamak grappling boldly with towering demon [Page 32/62, Panel 1]",
-          "imagePrompt": "Grim close-quarters struggle inside the freezing snowy winter gorge: in the center frame amid howling icy wind, courageous Prince Siamak on the left (fitted leopard-skin warrior tunic, leather wraps) faces up-right bracing both forearms against the giant Black Demon on the right (curved ram horns, spiked dark-iron armlets) facing down-left.",
+          "imagePrompt": "Grim close-quarters struggle inside the freezing snowy winter gorge: in center foreground amid howling icy wind, courageous Prince Siamak on the left (fitted leopard-skin warrior tunic, leather wraps) faces up-right bracing both forearms against the giant Black Demon on the right (curved ram horns, spiked dark-obsidian armlets) facing down-left.",
           "chainPreviousPanel": false,
           "narrationBox": "نبردی نابرابر بود میانِ پهلوانی بی‌زره و غولی جادویی؛ اما سیامک حتی یک گام به عقب ننشست!",
           "speechBubbles": [],
@@ -2123,7 +2123,7 @@
           "speechBubbles": [
             {
               "speaker": "Ahriman",
-              "text": "کارش را تمام کن فرزندم! بگذار البرز در اندوه فرو برود!",
+              "text": "لحظه‌ای درنگ نکن فرزندم! کارش را یکسره کن و شادیِ البرز را به اندوه بدل ساز!",
               "type": "villain",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -2140,7 +2140,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Shadow wave shattering Siamak's spear [Page 32/62, Panel 3]",
-          "imagePrompt": "Climactic shadow surge in clean mythic-adventure winter style: standing center-right on the snow-covered pass facing left, the Black Demon releases Ahriman's violet-black energy wave toward Prince Siamak planted firmly on the left facing right in fitted leopard pelts, snapping Siamak's wooden spear cleanly into glowing golden splinters without any grim injury.",
+          "imagePrompt": "Climactic shadow surge in clean mythic-adventure winter style: standing center-right on the snow-covered pass facing left in spiked obsidian bracers and dark waist wraps, the Black Demon unleashes a violet-black shadow energy wave toward Prince Siamak planted firmly on the left facing right in fitted leopard pelts, snapping the wooden spear cleanly into glowing golden splinters.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2165,13 +2165,13 @@
             "Prince Siamak"
           ],
           "continuityNote": "Siamak resting peacefully in breaking golden sunbeam [Page 33/62, Panel 1]",
-          "imagePrompt": "Poetic dignified winter twilight tribute in clean mythic-adventure style: heroic Prince Siamak lies peacefully resting upon smooth snow-dusted Alborz stones across the center foreground in his fitted leopard-skin warrior pelt, face turned calmly upward as a warm shaft of golden sunlight breaks through dark winter clouds over him and his broken spear rests gently beside his hand.",
+          "imagePrompt": "Poetic dignified winter twilight tribute in clean mythic-adventure style: heroic Prince Siamak lies peacefully resting upon smooth snow-dusted Alborz stones across the center foreground in his fitted leopard-skin warrior pelt and leather wraps, face turned calmly upward facing the parting dark winter clouds as a warm golden sunbeam shines softly over him beside his broken wooden spear.",
           "chainPreviousPanel": false,
           "narrationBox": "سرانجام شاهزادهٔ دلیر در دفاع از پدر و سرزمینش بر خاکِ البرز افتاد؛ نامش اما چون ستاره‌ای جاودان در دلِ کوهستان ماند.",
           "speechBubbles": [
             {
               "speaker": "Prince Siamak",
-              "text": "پدر… هوشنگِ کوچک را… با امیدِ روشنایی بزرگ کن… هیچ سایه‌ای را یارایِ شکستنِ آرامشِ البرز نیست!",
+              "text": "پدر… هوشنگِ کوچک را با چراغِ امید بزرگ کن… بگذار نورِ دادگری همیشه بر قلهٔ البرز بدرخشد…",
               "type": "whisper",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -2187,13 +2187,13 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon retreating into mist as mountain horn echoes [Page 33/62, Panel 2]",
-          "imagePrompt": "Tense winter retreat shot: standing center-left midground in swirling snow and wearing heavy dark-iron bracers and waist armor, the Black Demon snaps his horned head sharply three-quarter right looking upward in sudden alarm as echoing rescue horns ring from high sunlit ridges, pulling his shadow legion back toward the dark northern gorge on the left.",
+          "imagePrompt": "Tense winter retreat shot: standing center-left midground in swirling snow and wearing heavy dark-obsidian bracers and jagged basalt waist armor, the Black Demon snaps his horned head sharply three-quarter right looking upward in sudden alarm as echoing rescue horns ring from high sunlit ridges, pulling his shadow legion back toward the dark northern gorge on the left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Black Demon (Div)",
-              "text": "کارِ ما اینجا تمام شد… بگذار کیومرث در اندوه بسوزد!",
+              "text": "کارِ ما در این گذرگاه تمام شد… بگذارید کیومرث تا سال‌ها در داغِ فرزندش بسوزد!",
               "type": "villain",
               "position": "top-right",
               "tailDirection": "left"
@@ -2220,7 +2220,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Scout bringing Siamak's broken spear to Keyumars [Page 34/62, Panel 1]",
-          "imagePrompt": "Heartbreaking freezing winter twilight courtyard scene: on the frost-covered stone terrace, a breathless young mountain defender wrapped in a thick wool winter cloak kneels in the left midground facing right holding Siamak's broken bronze-tipped spear upward, while tall elder King Keyumars stands on the right foreground in layered leopard-skin robes and gold crown facing left with stunned sorrow.",
+          "imagePrompt": "Heartbreaking freezing winter twilight courtyard scene: on the frost-covered stone terrace, a breathless young mountain defender wrapped in a thick wool winter cloak kneels in the left midground facing right holding the broken bronze-tipped wooden spear upward, while tall elder King Keyumars stands on the right foreground in layered leopard-skin robes and gold crown facing left with stunned sorrow.",
           "chainPreviousPanel": false,
           "narrationBox": "چون خبرِ جان‌باختنِ سیامک به گوشِ کیومرث رسید، گویی خورشیدِ البرز خاموش شد و جهان در چشمِ پدر سیاه گشت.",
           "speechBubbles": [
@@ -2242,7 +2242,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars tearful weathered close-up [Page 34/62, Panel 2]",
-          "imagePrompt": "Deeply moving square close-up in pale wintry dusk light: elder King Keyumars fills the center frame angled three-quarter left, weathered brow lowered gently beneath his gold-and-leaf crown and royal leopard-skin mantle as he closes his eyes and sheds a single glistening bright tear.",
+          "imagePrompt": "Deeply moving square close-up in pale winter dusk light: elder King Keyumars fills the center foreground angled three-quarter left, weathered brow lowered gently beneath his gold-and-leaf crown and royal leopard-skin mantle as he closes his eyes and sheds a single glistening bright tear.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2289,7 +2289,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Villagers in turquoise mourning robes [Page 35/62, Panel 1]",
-          "imagePrompt": "Grand solemn mid-winter panorama: hundreds of Alborz villagers and warriors dressed in heavy muted turquoise-blue wool winter cloaks stand silently in orderly rows stretching from left to right midground beneath drifting winter mist, all facing inward toward elder King Keyumars standing humbled on his lower terrace in front of them.",
+          "imagePrompt": "Grand solemn mid-winter panorama: hundreds of Alborz villagers and warriors dressed in heavy muted turquoise-blue wool winter cloaks stand silently in a wide semicircular crowd across the misty stone courtyard facing center-right, where tall King Keyumars in layered spotted leopard-skin robes and gold-and-leaf crown stands beside gentle lions and deer looking warmly left over his gathered realm.",
           "chainPreviousPanel": false,
           "narrationBox": "مردمانِ البرز همه جامه‌های فیروزه‌ایِ سوگواری بر تن کردند و در سکوتی پرشکوه بر درگاهِ شهریار صف کشیدند.",
           "speechBubbles": [
@@ -2368,7 +2368,7 @@
             "King Keyumars"
           ],
           "continuityNote": "Keyumars holding Siamak's spear by hearth [Page 36/62, Panel 3]",
-          "imagePrompt": "Quiet deep-winter vigil inside the stone sanctuary: elder King Keyumars sits alone in profile facing left on a low cedar bench at center-right, draped in heavy spotted leopard-skin robes for winter warmth and cradling Prince Siamak's broken wooden spear gently across his knees while snowflakes swirl past the open archway behind left.",
+          "imagePrompt": "Quiet deep-winter vigil inside the stone sanctuary: elder King Keyumars sits alone in calm left profile on a low cedar bench at center-right midground, draped in heavy spotted leopard-skin robes for winter warmth and cradling his fallen son's broken wooden spear gently across his knees while snowflakes swirl past the open archway behind left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -2513,7 +2513,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang sharp intelligent eyes [Page 39/62, Panel 2]",
-          "imagePrompt": "Expressive mid-spring close-up portrait: young Hushang's confident face fills the center-right frame turned three-quarter left toward the rising dawn sun, golden circlet gleaming against dark hair stirred by spring wind while amber light shines warmly in his keen eyes.",
+          "imagePrompt": "Expressive mid-spring close-up portrait: young King Hushang's confident face above the collar of his spotted leopard-skin mantle and bronze-trimmed leather tunic fills the center-right foreground turned three-quarter left toward the rising dawn sun, golden circlet crown gleaming against dark hair stirred by spring wind.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2596,10 +2596,11 @@
           "fileName": "p40_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
-            "King Hushang"
+            "King Hushang",
+            "King Keyumars"
           ],
           "continuityNote": "Hushang pointing decisively to canyon pincer [Page 40/62, Panel 2]",
-          "imagePrompt": "Confident medium close-up in clear late-spring sunlight: sharp-eyed young Hushang stands behind the sandstone map table on the left midground facing three-quarter right toward Keyumars and nearby scout elders, wearing his bronze-trimmed tunic and leopard-skin mantle while jabbing his right finger sharply onto the northern gorge pass.",
+          "imagePrompt": "Confident medium close-up in clear late-spring sunlight: sharp-eyed young King Hushang stands behind the sandstone map table on the left midground facing three-quarter right toward elder King Keyumars (standing on the right in spotted leopard-skin robes and gold-and-leaf crown looking left) and scout elders, jabbing his finger firmly onto the northern gorge pass.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -2746,7 +2747,7 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "هوشنگ پیشروست و من پشتیبانِ لشکر! دل‌ها استوار باشد! باید با همدلی و خرد از این سرزمینِ روشن پاسداری کنیم.",
+              "text": "هوشنگ پیشروِ سپاه است و من پشتیبانِ صفوف! دل‌ها را استوار نگه دارید که پیروزی از آنِ ماست.",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -2795,7 +2796,7 @@
             "Black Demon (Div)"
           ],
           "continuityNote": "Black Demon stunned at canyon mouth [Page 43/62, Panel 1]",
-          "imagePrompt": "Dramatic late-spring storm-clearing confrontation at the canyon mouth: on the left midground rocky floor, the huge Black Demon in curved ram horns, spiked dark-iron armlets, and basalt club stumbles half a step backward facing right in wide-eyed shock, as golden beams, leaping lions, and swooping azure Peris pour relentlessly down the slopes from upper right toward his dark ranks.",
+          "imagePrompt": "Dramatic late-spring storm-clearing confrontation at the canyon mouth: on the left midground rocky floor, the huge Black Demon in curved ram horns, spiked dark-obsidian armlets, jagged basalt waist wraps, and basalt club stumbles half a step backward facing right in wide-eyed shock, as golden beams, leaping lions, and swooping azure Peris pour relentlessly down the slopes from upper right.",
           "chainPreviousPanel": false,
           "narrationBox": "دیوِ سیاه با ترس و هراس از دیدنِ این سپاهِ باشکوه به میدان آمد و گردِ نبرد تا آسمان بالا رفت!",
           "speechBubbles": [
@@ -2893,13 +2894,13 @@
             "King Hushang"
           ],
           "continuityNote": "Black Demon swinging basalt club furiously [Page 44/62, Panel 3]",
-          "imagePrompt": "Explosive vertical duel action in stormy late-spring gusts: on the right midground, the huge Black Demon in spiked dark-iron armlets and heavy waist wraps faces left roaring furiously as he swings his massive basalt war-club horizontally across the rocks, while agile young Hushang (leopard-skin mantle, leather armor, bronze axe) vaults cleanly high above the club through upper-center mid-air facing down-right.",
+          "imagePrompt": "Explosive vertical duel action in stormy late-spring gusts: on the right midground, the huge Black Demon in spiked dark-obsidian armlets and heavy basalt waist wraps faces left roaring furiously as he swings his massive war-club horizontally across the rocks, while agile young Hushang (leopard-skin mantle, bronze-trimmed leather armor, golden circlet, bronze axe) vaults cleanly high above through upper-center mid-air facing down-right.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Black Demon (Div)",
-              "text": "چگونه از چنگالِ گرزِ سنگینم این‌گونه سریع می‌جهی، پسرکِ گستاخ؟!",
+              "text": "چگونه از ضربهٔ گرزِ سنگینم این‌گونه چابک به هوا می‌جهی، ای پسرکِ بی‌پروا و گستاخ؟!",
               "type": "villain",
               "position": "top-right",
               "tailDirection": "left"
@@ -2992,7 +2993,7 @@
             },
             {
               "speaker": "King Keyumars",
-              "text": "آفرین بر تو فرزندم… اکنون دلِ پیرم آرام گرفت! باید با همدلی و خرد از این سرزمینِ روشن پاسداری کنیم.",
+              "text": "آفرین بر تو فرزندم هوشنگ! امروز خونِ پاکِ سیامک آرام گرفت و شادی بارِ دیگر به دامنهٔ البرز بازگشت.",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -3075,7 +3076,7 @@
             "King Hushang"
           ],
           "continuityNote": "King Hushang enthroned on sunlit Alborz court [Page 47/62, Panel 1]",
-          "imagePrompt": "Majestic vertical portrait in clear early-summer morning light: King Hushang sits proudly centered upon his newly carved limestone throne overlooking Mount Alborz facing forward with regal poise, dressed in his royal spotted leopard-skin mantle over bronze-trimmed leather tunic and hammered gold crown while crimson-and-gold banners snap brightly in clear mountain air.",
+          "imagePrompt": "Majestic vertical portrait in clear early-summer morning light: King Hushang sits proudly in center midground upon his newly carved limestone throne overlooking Mount Alborz facing forward with regal poise, dressed in his royal spotted leopard-skin mantle over bronze-trimmed leather tunic and hammered gold circlet crown while crimson-and-gold banners snap brightly in clear mountain air.",
           "chainPreviousPanel": false,
           "narrationBox": "جهاندار هوشنگِ باهوش و دادگر به جای نیا تاج بر سر نهاد و چهل سالِ شگفت‌انگیزِ کشف و سازندگی آغاز شد!",
           "speechBubbles": [],
@@ -3112,13 +3113,13 @@
             "King Tahmuras"
           ],
           "continuityNote": "Young Prince Tahmuras admiring his father [Page 47/62, Panel 3]",
-          "imagePrompt": "Proud early-summer royal observer shot: young Prince Tahmuras stands quietly beside tall carved limestone terrace columns on the right foreground facing three-quarter left toward his father in the distance, dressed in a bright crimson-and-bronze embroidered summer princely tunic with a neatly braided small dark queue and sparkling eyes of admiration.",
+          "imagePrompt": "Proud early-summer royal observer shot: young Prince Tahmuras stands quietly beside tall carved limestone terrace columns on the right foreground facing three-quarter left toward King Hushang standing in the sunlit left background in leopard-skin mantle and golden crown, Tahmuras dressed in a bright crimson-and-bronze embroidered summer princely cloak and bronze-trimmed tunic with neatly braided dark hair.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Tahmuras",
-              "text": "پدر، من هم می‌خواهم در کشفِ رازهای کوهستان همراهت بیایم! هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
+              "text": "پدر، از همین امروز کنارِ دستت می‌مانم تا رازِ جهانداری و شناختنِ کوهستان را از تو بیاموزم!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -3159,7 +3160,7 @@
             },
             {
               "speaker": "King Tahmuras",
-              "text": "یعنی روزی می‌توانیم این سنگِ سخت را نرم کنیم، پدر؟ هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
+              "text": "پدر، یعنی روزی کسی می‌تواند این سنگ‌های سخت را بشکافد و جوهرِ پنهانِ آن‌ها را بیرون بکشد؟",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -3216,7 +3217,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang keen alert eyes [Page 49/62, Panel 2]",
-          "imagePrompt": "Tense square close-up in fading mid-autumn twilight: King Hushang's sharp face fills the center foreground angled three-quarter right toward the shadowy boulders off-frame, golden circlet catching faint sunset glow while his eyes narrow intently toward sudden scraping sounds.",
+          "imagePrompt": "Tense square close-up in fading mid-autumn twilight: King Hushang's sharp face above his spotted leopard-skin mantle shoulder and bronze-trimmed tunic fills the center foreground angled three-quarter right toward shadowy boulders off-camera, golden circlet crown catching faint sunset glow while his eyes narrow intently toward sudden scraping sounds.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3237,7 +3238,7 @@
           "speechBubbles": [
             {
               "speaker": "King Tahmuras",
-              "text": "پدر… صدایی از میانِ آن تخته‌سنگ‌ها می‌آید! هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
+              "text": "پدر… آن سایهٔ غول‌پیکر میانِ تخته‌سنگ‌ها را می‌بینی؟ چشم‌های سرخش به سوی ما خیره شده!",
               "type": "whisper",
               "position": "top-left",
               "tailDirection": "right"
@@ -3340,7 +3341,7 @@
           "continuityNote": "Hushang hoisting heavy jagged flint rock [Page 51/62, Panel 1]",
           "imagePrompt": "Dynamic crisp mid-autumn twilight power pose: planted solidly across center foreground stones facing three-quarter right, King Hushang (leopard-skin mantle, leather forearm wraps, circlet crown) braces both legs and hoists a heavy jagged black flint rock shoulder-high with coiled athletic strength.",
           "chainPreviousPanel": false,
-          "narrationBox": "هوشنگِ تیزچنگ سنگِ گرانی برگرفت و با زورِ کیانی به سوی مارِ سیاه رها کرد!",
+          "narrationBox": "هوشنگِ تیزچنگ بی‌درنگ سنگِ گران و تیزی را از روی خاک برگرفت و با نیرویِ کیانی به سوی مارِ سیاه رها کرد!",
           "speechBubbles": [],
           "sfx": ""
         },
@@ -3352,7 +3353,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang hurling flint with kinetic force [Page 51/62, Panel 2]",
-          "imagePrompt": "Explosive wide throw in crisp autumn dusk: anchored cleanly on the left foreground rocks in his swirling leopard-skin mantle and bronze-trimmed tunic, King Hushang unleashes a full-torso forward whip-throw facing straight right, sending the dark flint stone hurtling horizontally toward the right border trailed by sweeping bright motion lines.",
+          "imagePrompt": "Explosive wide throw in crisp autumn dusk: anchored cleanly on the left foreground rocks in his swirling leopard-skin mantle and bronze-trimmed leather tunic, King Hushang unleashes a full-torso forward whip-throw facing straight right, sending the dark flint stone hurtling horizontally toward the far-right rockface trailed by sweeping bright motion lines.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3393,9 +3394,11 @@
           "panelIndex": 1,
           "fileName": "p52_1.png",
           "aspectRatio": "16:9",
-          "charactersToTag": [],
+          "charactersToTag": [
+            "King Hushang"
+          ],
           "continuityNote": "Flint hitting boulder unleashing blinding golden sparks [Page 52/62, Panel 1]",
-          "imagePrompt": "Iconic crisp mid-autumn night impact panorama: dead center where flint meets granite, the hurled flint stone slams straight into the massive dark granite boulder—CRACK!—erupting outward in a dazzling radial fountain of bright golden-orange sparks illuminating every face of the dark twilight ravine, while Hushang watches from the lower-left silhouette facing right.",
+          "imagePrompt": "Iconic crisp mid-autumn night impact panorama: dead center midground where flint meets granite, the hurled flint stone slams straight into the massive dark granite boulder, erupting outward in a dazzling radial fountain of bright golden-orange sparks illuminating the twilight ravine, while King Hushang in spotted leopard-skin mantle and golden circlet crown watches in awe from lower-left foreground facing right.",
           "chainPreviousPanel": false,
           "narrationBox": "سنگِ خرد بر سنگِ گران کوبیده شد… و ناگهان از دلِ سنگِ سرد، نخستین فروغِ آتش در تاریخِ بشر زبانه کشید!",
           "speechBubbles": [],
@@ -3407,7 +3410,7 @@
           "aspectRatio": "1:1",
           "charactersToTag": [],
           "continuityNote": "Sparks igniting dry mountain twigs into first flame [Page 52/62, Panel 2]",
-          "imagePrompt": "Macro square close-up on dry autumn ground: tiny blazing golden-orange sparks drift onto a crisp dry bundle of golden autumn grass and cedar needles centered in the frame, instantly blossoming into the very first warm bright dancing crimson-and-amber flame.",
+          "imagePrompt": "Macro crisp autumn twilight ground detail: tiny blazing golden-orange flint sparks drift cleanly onto a crisp dry bundle of golden autumn grass and cedar needles resting in the center foreground, instantly blossoming into the very first warm bright dancing crimson-and-amber flame illuminating dark stones around it.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3421,7 +3424,7 @@
             "King Hushang"
           ],
           "continuityNote": "Hushang face lit by warm firelight for first time [Page 52/62, Panel 3]",
-          "imagePrompt": "Breathtaking square portrait in cool autumn dusk air: King Hushang's amazed noble face fills the center-right frame turned three-quarter left, golden circlet gleaming as soft flickering warm orange firelight glows directly across his stunned smiling features for the very first time in human history.",
+          "imagePrompt": "Breathtaking square portrait in cool autumn dusk air: King Hushang's amazed noble face above his spotted leopard-skin mantle and bronze-trimmed tunic fills the center-right foreground turned three-quarter left, golden circlet crown gleaming as soft warm orange firelight glows across his stunned smiling features for the very first time.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
@@ -3587,7 +3590,7 @@
             },
             {
               "speaker": "King Tahmuras",
-              "text": "زیباترین شبِ تمامِ عمرم است، پدر! هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
+              "text": "این نورِ زرین تاریکیِ شب را شکست، پدر! شکوهِ امشب تا همیشه در یادِ مردم می‌ماند!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -3611,16 +3614,17 @@
           "fileName": "p55_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
-            "King Hushang"
+            "King Hushang",
+            "King Tahmuras"
           ],
           "continuityNote": "Building first stone furnace in Alborz [Page 55/62, Panel 1]",
-          "imagePrompt": "Energetic warm early-summer workshop scene: inside an open-sided mountain stone smithy lit by golden rays, King Hushang (center-left in bronze-trimmed leather apron and leopard-skin belt facing right) and three burly smiths in leather vests pump dual leather bellows at the stone furnace on the right, turning glowing coals bright white-gold.",
+          "imagePrompt": "Energetic warm early-summer workshop scene: inside an open-sided mountain stone smithy lit by golden rays, King Hushang (center-left in bronze-trimmed leather apron, golden circlet, and leopard-skin belt facing right) points excitedly toward glowing molten iron beside young King Tahmuras (left in crimson cloak and bronze scale vest facing right) as burly smiths pump dual bellows at the furnace on the right.",
           "chainPreviousPanel": false,
           "narrationBox": "به یاریِ آتش، رازِ سنگ‌های تیره گشوده شد! هوشنگ نخستین کوره را ساخت و آهنِ آبگون را از دلِ سنگِ خارا بیرون کشید.",
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "یادَت هست آن سنگ‌های سخت را، طهمورث؟ آتش کلیدِ گشودنِ آن‌ها بود!",
+              "text": "یادَت هست آن سنگ‌های سختِ کوهستان را، طهمورث؟ این شعلهٔ سرکش سرانجام کلیدِ ذوبِ آهن شد!",
               "type": "royal",
               "position": "top-left",
               "tailDirection": "right"
@@ -3698,7 +3702,7 @@
             "King Tahmuras"
           ],
           "continuityNote": "Craftspeople using first saws and chisels [Page 56/62, Panel 1]",
-          "imagePrompt": "Bustling sunny mid-summer timber yard panorama: arranged across freshly hewn cedar logs from left to right midground, smiling bearded carpenters in light linen tunics saw thick fragrant cedar beams using Hushang's bright new iron saws and chisels, while King Hushang and growing Tahmuras walk together across the far-left yard facing right to admire the wooden archways.",
+          "imagePrompt": "Bustling sunny mid-summer timber yard panorama: arranged across freshly hewn cedar logs from left to right midground, smiling bearded carpenters in light linen tunics saw thick fragrant cedar beams using Hushang's bright new iron saws and chisels, while King Hushang (leopard mantle, gold crown) and tall young King Tahmuras (crimson cloak, bronze tunic) walk side by side across the far-left yard facing right.",
           "chainPreviousPanel": false,
           "narrationBox": "چون آهنگری پدید آمد، اره، تبر و تیشه ساخته شد و نجاران و بنایان شهرهای استوار و زیبا بنا کردند!",
           "speechBubbles": [
@@ -3779,7 +3783,7 @@
             "King Hushang"
           ],
           "continuityNote": "Farmers celebrating flowing canals [Page 57/62, Panel 3]",
-          "imagePrompt": "Joyful high-summer harvest celebration shot: ankle-deep along the shimmering water canal running diagonally across the center midground, smiling Persian farmers in rolled-up linen trousers splash cool crystal water playfully toward each other while King Hushang rides up along the upper-right bank looking warmly left.",
+          "imagePrompt": "Joyful high-summer harvest celebration shot: ankle-deep along the shimmering water canal running diagonally across the center midground, smiling Persian farmers in rolled-up linen trousers splash cool crystal water playfully toward each other while King Hushang (in spotted leopard-skin mantle and golden circlet crown) rides along the upper-right bank looking warmly left.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
@@ -3828,7 +3832,7 @@
           "speechBubbles": [
             {
               "speaker": "Villager",
-              "text": "بویِ نانِ تازه در همهٔ شهر پیچیده است!",
+              "text": "عطرِ نانِ تازه در تمامِ کوچه پیچیده است! بیایید که تنورِ شهر همیشه گرم و پرنان است!",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -3851,7 +3855,7 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "ببین پسرم… آتش، آهن، آب و کشتزار؛ این چهار ستونِ آبادانیِ ایران‌اند!",
+              "text": "ببین طهمورث… آتش، آهن، جویبار و گندم‌زار؛ این چهار ستونِ پایدار، ایران را برای همیشه آباد نگه می‌دارند!",
               "type": "royal",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -3907,7 +3911,7 @@
           "speechBubbles": [
             {
               "speaker": "King Tahmuras",
-              "text": "پدر، کارِ تو جهان را برای همیشه دگرگون کرد. هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
+              "text": "پدر، دستاوردِ تو زندگیِ آدمیان را از پناهگاهِ غارها به شهرهای پرنور و آباد رساند؛ چه میراثِ بزرگی!",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -3941,7 +3945,7 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "طهمورثِ دلاورم… سایه‌های اهریمن هنوز در دوردست کمین کرده‌اند. اکنون نوبتِ توست!",
+              "text": "طهمورثِ دلیرم… با آن‌که سال‌های آبادانی گذشت، سایه‌های اهریمن هنوز در کمین‌اند؛ اکنون نوبتِ فرمانرواییِ توست!",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -3963,7 +3967,7 @@
           "speechBubbles": [
             {
               "speaker": "King Tahmuras",
-              "text": "سوگند می‌خورم از این نور و مردمانش پاسداری کنم، پدر! هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
+              "text": "سوگند می‌خورم با تاج و کمندم نه‌تنها حافظِ این آتش، بلکه بندزنِ هر دیو و تاریکیِ پیشِ رو باشم!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -4045,7 +4049,7 @@
           "aspectRatio": "3:4",
           "charactersToTag": [],
           "continuityNote": "Alborz collector back cover [Page 62/62, Panel 1]",
-          "imagePrompt": "Atmospheric collector's edition back cover artwork in crisp late-autumn twilight (no text, no characters): centered across the upper-midground horizon, the iconic snow-capped twin peaks of Mount Alborz glow softly gold along their granite flanks from the distant warm Festival of Sadeh firelight flickering in the lower-right terraced valley, while streams of luminous golden embers drift slowly upward into a clear starry deep-indigo Persian night sky.",
+          "imagePrompt": "Atmospheric collector's edition back cover artwork in crisp late-autumn twilight, empty scenic vista devoid of human or animal figures: centered across the upper-midground horizon, the iconic snow-capped twin peaks of Mount Alborz glow softly gold along their granite flanks from the distant warm Festival of Sadeh firelight flickering in the lower-right terraced valley, while streams of luminous golden embers drift slowly upward into a clear starry deep-indigo Persian night sky.",
           "chainPreviousPanel": false,
           "narrationBox": "",
           "speechBubbles": [],

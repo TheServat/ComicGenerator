@@ -50,12 +50,23 @@ export class ExportFlowBundleUseCase {
           continuityNote: panel.continuityNote,
           chainPreviousPanel: panel.chainPreviousPanel ?? panel.panelIndex > 1,
           prompt: enrichPanelPrompt(panel.imagePrompt, shot, loc, hasCharacters),
+          ...(page.layoutType === "splash_cover"
+            ? { isStarred: true, isVariantPicker: true, variantCount: 4 }
+            : {}),
         });
       }
     }
 
     const flowBundle: FlowBundle = {
       projectTitle: targetPlan.volumeTitle,
+      creditAccount: {
+        userCredits: 240,
+        imageCost: 0,
+        videoCost: 30,
+      },
+      globalStyle: {
+        sourceName: "master_art_style.png",
+      },
       artDirection: {
         masterStyle: config.masterStyle,
         negativePrompt: config.negativePrompt,

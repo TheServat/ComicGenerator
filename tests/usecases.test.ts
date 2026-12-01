@@ -124,6 +124,18 @@ describe("Multi-Book Repository & Use Cases", () => {
     const bundle = exportFlow.execute(plan);
     assert.equal(bundle.characters.length, 1);
     assert.equal(bundle.panels.length, 5);
+    assert.deepEqual(bundle.creditAccount, {
+      userCredits: 240,
+      imageCost: 0,
+      videoCost: 30,
+    });
+    assert.deepEqual(bundle.globalStyle, {
+      sourceName: "master_art_style.png",
+    });
+    assert.equal(bundle.panels[0].isStarred, true);
+    assert.equal(bundle.panels[0].isVariantPicker, true);
+    assert.equal(bundle.panels[0].variantCount, 4);
+    assert.equal(bundle.panels[1].isStarred, undefined);
     assert.equal(repo.hasFlowBundle(), true);
 
     const buildBook = new BuildComicBookUseCase(repo, new ComicHtmlRenderer());

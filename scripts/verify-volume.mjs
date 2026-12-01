@@ -12,6 +12,7 @@ const LAYOUT_SPECS = {
 };
 
 const NEGATIVE_LEAK_RE = /\b(blood|gore|gory|corpse|severed|decapitat\w*|nude|nudity)\b/i;
+const BORDER_TEXT_LEAK_RE = /\b(border|no text)\b/i;
 const ZWNJ_SPACE_RE = /(?:^|\s)(می|نمی)\s+[آ-ی]{2,}|[آ-ی]{2,}\s+ها(?:ی|یی)?(?=\s|[.،!؟]|$)/u;
 const SEASON_RE = /\b(spring|summer|autumn|fall|winter|subterranean|volcanic|dawn|snow)\b/i;
 const CLOTHING_RE = /\b(robes?|armor|cape|cloak|tunic|crown|pelts?|apron|scale-mail|sash|garments?)\b/i;
@@ -96,6 +97,9 @@ function verifyVolume(bookSlug, volumeSlug) {
       if (NEGATIVE_LEAK_RE.test(pan.imagePrompt)) {
         issues.push(`Negative-word leakage in ${pan.fileName}`);
       }
+      if (BORDER_TEXT_LEAK_RE.test(pan.imagePrompt)) {
+        issues.push(`Border/no-text risk phrase in ${pan.fileName}`);
+      }
       if (/\b(Visual beat \d|Scene focus:)/i.test(pan.imagePrompt)) {
         issues.push(`Generic template/fallback prompt in ${pan.fileName}`);
       }
@@ -126,6 +130,20 @@ function verifyVolume(bookSlug, volumeSlug) {
     if (NEGATIVE_LEAK_RE.test(bp.prompt || "")) {
       issues.push(`Negative-word leakage in bundle panel ${bp.id}`);
     }
+    if (bp.layoutType === "splash_cover" && (!bp.isStarred || !bp.isVariantPicker || !bp.variantCount)) {
+      issues.push(`Missing A/B variant picker flags on cover panel ${bp.id}`);
+    }
+  }
+
+  const fragCounts = new Map();
+  for (const txt of [...nars, ...bubs]) {
+    for (const part of txt.split(/[.!؟…]+/).map((s) => s.trim()).filter((s) => s.length > 20)) {
+      fragCounts.set(part, (fragCounts.get(part) || 0) + 1);
+    }
+  }
+  const repeatedClauses = [...fragCounts.entries()].filter(([, cnt]) => cnt > 1).map(([s]) => s);
+  if (repeatedClauses.length > 0) {
+    issues.push(`Repeated Persian sentence clauses (${repeatedClauses.length}): ${repeatedClauses[0]}`);
   }
 
   if (poems.size !== plan.pages.length) issues.push(`Duplicate poems: ${poems.size}/${plan.pages.length}`);
@@ -134,6 +152,12 @@ function verifyVolume(bookSlug, volumeSlug) {
   if (bubs.size !== totalBub) issues.push(`Duplicate bubbles: ${bubs.size}/${totalBub}`);
   if (consecutiveSameLayout > 0) issues.push(`Consecutive identical layouts: ${consecutiveSameLayout}`);
   if (adjacentDupCam > 0) issues.push(`Adjacent duplicate camera angles: ${adjacentDupCam}`);
+  if (!bundle.creditAccount || typeof bundle.creditAccount.userCredits !== "number") {
+    issues.push("Missing creditAccount in flow-bundle.json");
+  }
+  if (!bundle.globalStyle?.sourceName) {
+    issues.push("Missing globalStyle.sourceName in flow-bundle.json");
+  }
   if (!bundle.characters?.every((c) => c.portraitPrompt && c.fullBodyPrompt)) {
     issues.push("Missing portraitPrompt/fullBodyPrompt in flow-bundle.json");
   }
