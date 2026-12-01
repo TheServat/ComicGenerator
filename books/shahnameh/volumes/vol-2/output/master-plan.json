@@ -97,7 +97,15 @@
           "imagePrompt": "King Tahmuras stepping onto the sunlit limestone terrace of the Ancient Persian Royal Court, golden crown gleaming against morning clouds over Alborz.",
           "chainPreviousPanel": false,
           "narrationBox": "پس از هوشنگ، فرزندش طهمورث با دلی استوار بر تختِ ایران نشست و سوگند خورد جهان را از بدی پاک کند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Shidasp",
+              "text": "مردمِ ایران چشم به شجاعت و دادگریِ تو دوخته‌اند، ای شاهِ جوان!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -144,7 +152,15 @@
           "imagePrompt": "King Tahmuras inspecting a wooden spinning loom in a bright Alborz courtyard filled with colorful dyed wool yarns.",
           "chainPreviousPanel": false,
           "narrationBox": "طهمورث نخستین کسی بود که رشتنِ پشم و بافتنِ فرش و پارچه‌های رنگارنگ را به مردمان آموخت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Weaver",
+              "text": "ببینید این نقش‌های رنگین چه گرمایی به خانه‌هایمان داده است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -205,7 +221,15 @@
           "imagePrompt": "King Tahmuras standing on a breezy sunlit Alborz ridge with a magnificent golden-eyed falcon perched calmly on his leather gauntlet.",
           "chainPreviousPanel": false,
           "narrationBox": "او شاهینِ تیزپرواز و یوزِ چابک را رام کرد و یارانِ تازه‌ای از طبیعت برای مردمان یافت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Hunter",
+              "text": "هیچ شاهینی تا امروز چنین رام و همدلِ آدمیان نبوده است!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -266,7 +290,15 @@
           "imagePrompt": "King Tahmuras conversing deeply with his white-robed wise counselor Shidasp beside glowing bronze braziers on the royal stone terrace.",
           "chainPreviousPanel": false,
           "narrationBox": "طهمورث وزیری خردمند به نام «شیداسپ» داشت که شب و روز راهِ داد و نیکی را یادآوری می‌کرد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Shidasp",
+              "text": "راهِ دانش و داد، کشور را از هر دشمنی استوارتر نگه می‌دارد.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -314,7 +346,15 @@
           "imagePrompt": "Ahriman looming amidst jagged obsidian spires in the Shadow Chasm as purple storm sparks swirl around his dark cloak.",
           "chainPreviousPanel": false,
           "narrationBox": "اما در درهٔ تاریکِ شمال، اهریمن و سپاهِ دیوان دوباره برای برانداختنِ نور سر برآوردند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "فرمان بده ای اهریمن! سپاهِ سایه آمادهٔ هجوم به کوهسار است!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -378,7 +418,15 @@
           "imagePrompt": "King Tahmuras galloping on a swift mountain steed toward the dark canyon mouth, golden lasso glowing brightly in his hand.",
           "chainPreviousPanel": false,
           "narrationBox": "طهمورث بی‌هراس کمندِ طلایی‌اش را برداشت و به نبردِ جادویی با اهریمن شتافت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Ahriman",
+              "text": "کمندِ زرینت را دور بینداز طهمورث؛ این دره جایِ ماندنِ تو نیست!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -442,7 +490,15 @@
           "imagePrompt": "Climactic heroic fantasy moment: King Tahmuras's glowing golden lasso loops cleanly around shadowy Ahriman, binding his dark magic in shimmering light.",
           "chainPreviousPanel": false,
           "narrationBox": "با افسونِ خرد و نیرویِ ایزدی، طهمورث کمند را بر گردنِ اهریمن انداخت و او را رام کرد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Ahriman",
+              "text": "نه! این بندِ روشنایی نیرویِ مرا در خود قفل کرده است!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -506,7 +562,15 @@
           "imagePrompt": "Mythic graphic-novel spread: King Tahmuras triumphantly riding a subdued shadowy winged steed form of Ahriman high above the clouds of Alborz.",
           "chainPreviousPanel": false,
           "narrationBox": "شگفتیِ جهان! طهمورث بر اهریمنِ مهارشده زین نهاد و چون اسبی رام بر گردِ کوهستان تاخت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Villager",
+              "text": "نگاه کنید! طهمورثِ دیوبند بر پشتِ تاریکی در آسمان می‌تازد!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -554,7 +618,15 @@
           "imagePrompt": "King Tahmuras sweeping his gleaming bronze mace through a swirling wall of shadow warriors in a canyon lit by golden sunbeams.",
           "chainPreviousPanel": false,
           "narrationBox": "سپاهِ دیوانِ سرکش برای نجاتِ سرورشان یورش آوردند، اما طهمورث با گرزِ گران به میدان زد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "سلاح‌ها را بیندازید! تابِ رویارویی با گرزِ او را نداریم!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -615,7 +687,15 @@
           "imagePrompt": "A humbled scholar-demon kneeling respectfully before King Tahmuras's royal terrace holding glowing carved stone tablets covered in ancient scripts.",
           "chainPreviousPanel": false,
           "narrationBox": "دیوانِ اسیر برای رهاییِ جان، بزرگ‌ترین رازشان را پیشکش کردند: هنرِ شگفت‌انگیزِ «نوشتن»!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Shidasp",
+              "text": "ای شاه، اگر هنرِ نوشتن را بیاموزیم، گنجی بی‌بها برای آیندگان ساخته‌ایم!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -684,7 +764,15 @@
           "imagePrompt": "Bright sunlit library terrace at the Ancient Persian Royal Court where King Tahmuras teaches eager young boys and girls to write on clay tablets.",
           "chainPreviousPanel": false,
           "narrationBox": "طهمورثِ دانش‌دوست نزدیک به سی خطِ گوناگون را آموخت: پارسی، پهلوی، سغدی، رومی و تازی!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Student",
+              "text": "استاد ببین! توانستم نامِ ایران را روی لوحِ گِلی بنویسم!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -746,7 +834,15 @@
           "imagePrompt": "Elder King Tahmuras placing the royal crown gently upon tall, radiant young King Jamshid under a golden sunset arch.",
           "chainPreviousPanel": false,
           "narrationBox": "سی سالِ پرشکوه گذشت؛ طهمورثِ دیوبند نامی جاودان ساخت و تاج را به فرزندِ درخشانش «جمشید» سپرد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Shidasp",
+              "text": "با رفتنِ طهمورثِ دیوبند، نامِ نیکش در همین دفترها جاودان می‌ماند.",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -801,7 +897,15 @@
           "imagePrompt": "Sunlit alpine pastures of Alborz filled with white sheep and wooden fences built by cheerful shepherds.",
           "chainPreviousPanel": false,
           "narrationBox": "طهمورث به مردمان آموخت چگونه دام‌ها و پرندگانِ سودمند را پرورش دهند و از کوهستان مراقبت کنند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Shepherd",
+              "text": "گله‌ها در دامنه‌های سبزِ البرز آرام‌تر از همیشه می‌چرند!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -876,7 +980,15 @@
           "imagePrompt": "Mountain watchmen pointing urgently from a snow-dusted crag toward faint purple flares rising in the northern gorge.",
           "chainPreviousPanel": false,
           "narrationBox": "یک شبِ پاییزی، دیده‌بانان از قلهٔ شمال خبر آوردند که سایه‌های سرکش دوباره بیدار شده‌اند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Scout",
+              "text": "شعله‌های بنفشِ شمال نزدیک‌تر شده‌اند؛ باید امشب نگهبانی بدهیم!",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -923,7 +1035,15 @@
           "imagePrompt": "Tall sunlit archway of the first Persian school courtyard where children sit on woven rugs practicing letters.",
           "chainPreviousPanel": false,
           "narrationBox": "پس از آموختنِ خط‌ها، نخستین دبستان‌ها در سایهٔ البرز گشوده شد و کودکانِ ایران خواندن و نوشتن آموختند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Elder",
+              "text": "چه شادیِ بزرگی است دیدنِ کودکانی که خواندن و نوشتن می‌آموزند!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -984,7 +1104,15 @@
           "imagePrompt": "Heroic vertical portrait of King Jamshid on his jeweled turquoise-and-gold throne, sunbeams streaming through bull-headed limestone columns.",
           "chainPreviousPanel": false,
           "narrationBox": "جمشید با فرّ کیانی بر تخت نشست؛ درخششِ خرد و شکوهش سراسرِ هفت اقلیم را روشن کرد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Noble",
+              "text": "تختِ شاهیِ جمشید چون خورشید بر هفت اقلیم می‌درخشد!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1031,7 +1159,15 @@
           "imagePrompt": "Glowing royal smithy where master smiths quench gleaming steel helmets in steaming stone troughs under Jamshid's supervision.",
           "chainPreviousPanel": false,
           "narrationBox": "پنجاه سالِ نخست، جمشید به یاریِ فرّ خود هنرِ ساختِ زره، کلاه‌خود و شمشیرِ فولادی را آفرید.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Blacksmith",
+              "text": "این کلاه‌خودهای پولادین حتی در برابرِ سنگین‌ترین ضربه‌ها تاب می‌آورند!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1106,7 +1242,15 @@
           "imagePrompt": "Vibrant sunlit bazaar filled with cascading bolts of emerald, sapphire, crimson, and gold silk swaying in the breeze.",
           "chainPreviousPanel": false,
           "narrationBox": "پنجاه سالِ دوم، بافتنِ حریر، دیبا و کتانِ درخشان را به مردم آموخت و شهرها رنگارنگ شدند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Merchant",
+              "text": "حریر و دیبایِ ایرانی از شرق تا غرب خواهان پیدا کرده است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1153,7 +1297,15 @@
           "imagePrompt": "Grand amphitheater courtyard where scholars, guardians, farmers, and artisans stand in four harmonious colored banners before King Jamshid.",
           "chainPreviousPanel": false,
           "narrationBox": "جمشید جامعه را به چهار گروهِ همکار بخش کرد: دانایان، پهلوانان، کشاورزان و هنرمندان.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Architect",
+              "text": "وقتی هر گروه کارِ خویش را با دل انجام دهد، شهر چون باغی می‌شکفد!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1214,7 +1366,15 @@
           "imagePrompt": "Monumental vertical shot of gleaming limestone palace columns rising high into the sky as builders hoist carved capitals with wooden cranes.",
           "chainPreviousPanel": false,
           "narrationBox": "او با خشت و گچ و سنگ، کاخ‌های باشکوه، گرمابه‌ها و ایوان‌های سربه‌فلک‌کشیده ساخت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Builder",
+              "text": "این ستون‌های سنگی تا قرن‌ها شکوهِ هنرِ ما را فریاد خواهند زد!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1275,7 +1435,15 @@
           "imagePrompt": "Sleek wooden Persian sailing ships with crimson-and-gold sails gliding across sparkling turquoise waves under billowing white clouds.",
           "chainPreviousPanel": false,
           "narrationBox": "جمشید کشتی ساخت تا از دریاها بگذرد، گوهرها را از دلِ سنگ بیرون کشید و پزشکی و عطر را پدید آورد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sailor",
+              "text": "بادبان‌ها را بکشید! دریاهای آبی پیشِ روی کشتی‌های ایران گشوده‌اند!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1322,7 +1490,15 @@
           "imagePrompt": "Breathtaking panoramic spread: King Jamshid seated on his radiant jeweled sky-throne lifted smoothly above the clouds over the sunlit Royal Court as golden petals rain down!",
           "chainPreviousPanel": false,
           "narrationBox": "در نخستین روزِ فروردین، تختِ گوهرنشانِ جمشید بر فرازِ آسمان درخشید و «نوروز» در ایران زاده شد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Child",
+              "text": "نوروز آمد! ببینید تختِ شاه در آسمانِ بهاری می‌درخشد!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1411,7 +1587,15 @@
           "imagePrompt": "Golden aerial panorama of thriving terraced cities, sparkling aqueducts, lush green orchards, and bustling marketplaces below Alborz.",
           "chainPreviousPanel": false,
           "narrationBox": "سیصد سالِ تمام نه بیماری بود، نه قحطی و نه جنگ؛ ایران بهشتی بر روی زمین شده بود.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sage",
+              "text": "ای شاه، این همه شکوه را شکرگزار باش و دل به غرور مسپار!",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1458,7 +1642,15 @@
           "imagePrompt": "Dramatic low-angle vertical shot of King Jamshid looking down haughtily from his towering throne as the sky behind the columns turns cool overcast gray.",
           "chainPreviousPanel": false,
           "narrationBox": "اما آفتِ پنهان از راه رسید: غرور! جمشید کم‌کم فراموش کرد که این همه نعمت هدیهٔ آفریدگار بود.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sage",
+              "text": "افسوس… سخنانِ مغرورانهٔ شاه دلِ دانایان را لرزانده است!",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1519,7 +1711,15 @@
           "imagePrompt": "Awe-inspiring mythic moment: a luminous golden bird-shaped aura of royal grace (Farr) lifts off King Jamshid's shoulders and flies away through the darkening palace arches!",
           "chainPreviousPanel": false,
           "narrationBox": "چون جمشید به خود بالید و سپاسِ یزدان را فراموش کرد، «فرّ ایزدی» چون پرنده‌ای طلایی از او جدا شد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Noble",
+              "text": "بنگرید! فرّ ایزدی چون مرغی طلایی از کاخ پر کشید و رفت!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1580,7 +1780,15 @@
           "imagePrompt": "Noble commanders riding away from the misty palace gates on horseback under a heavy gray sky.",
           "chainPreviousPanel": false,
           "narrationBox": "با رفتنِ فرّ، آرامش و همدلی از سرزمین رخت بربست و سردارانِ خشمگین از دربار روی برگرداندند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Commander",
+              "text": "وقتی داد و فروتنی از تخت برود، دیگر امیدی به ماندن نیست.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1627,7 +1835,15 @@
           "imagePrompt": "Bright lantern-lit mountain quarry where miners carefully lift shimmering blue turquoise veins from pale rock.",
           "chainPreviousPanel": false,
           "narrationBox": "کارگرانِ چیره‌دستِ جمشید از دلِ کوه‌های ایران فیروزه، یاقوت و زر بیرون کشیدند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Miner",
+              "text": "این فیروزه‌های آسمانی را از ژرفای کوهستان بیرون کشیده‌ایم!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1688,7 +1904,15 @@
           "imagePrompt": "Lush rose garden in full pink bloom beside sparkling marble fountains where botanists distill fragrant rosewater.",
           "chainPreviousPanel": false,
           "narrationBox": "در باغ‌های سرسبزِ جمشید، گلاب و عطرهای خوشبو ساخته شد و دانشِ درمانِ بیماری‌ها گسترش یافت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Healer",
+              "text": "عطرِ گلاب و داروهای گیاهی، آرامش را به هر خانه‌ای برمی‌گرداند.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1735,7 +1959,15 @@
           "imagePrompt": "Grand multi-arched stone bridge spanning a rushing turquoise mountain river below snow-capped Alborz peaks.",
           "chainPreviousPanel": false,
           "narrationBox": "مهندسانِ دورانِ جمشید پل‌های سنگیِ استوار بر روی رودهای خروشان ساختند تا شهرها به هم پیوند بخورند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Traveler",
+              "text": "چه پلِ باشکوهی! دیگر هیچ رودی راهِ کاروان‌ها را نمی‌بندد!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1796,7 +2028,15 @@
           "imagePrompt": "Grand sunlit boulevard lined with cypress trees, tiled fountains, and cheerful crowds welcoming visiting astronomers.",
           "chainPreviousPanel": false,
           "narrationBox": "از شرق تا غرب، هنرمندان و دانشمندان برای دیدنِ شکوهِ پایتختِ جمشید سفر می‌کردند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Astronomer",
+              "text": "ای شاه، نقشهٔ ستارگانِ این دیار بی‌همتاست!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1857,7 +2097,15 @@
           "imagePrompt": "King Jamshid standing imperiously atop the grand steps looking down at a silent, uneasy hall of nobles and sages.",
           "chainPreviousPanel": false,
           "narrationBox": "یک روز جمشید بزرگانِ کشور را فراخواند و سخنی گفت که لرزه بر دلِ دانایان انداخت…",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Elder",
+              "text": "هیچ انسانی برتر از آفریدگار نیست… خدایا عاقبتِ این غرور را به خیر کن!",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1904,7 +2152,15 @@
           "imagePrompt": "Tall atmospheric shot of young Prince Zahhak standing on a sandstone desert tower watching sunset flames paint the arid dunes.",
           "chainPreviousPanel": false,
           "narrationBox": "در دشت‌های دورِ غرب، پادشاهی نیکوکار به نام مرداس پسری جاه‌طلب و بی‌قرار داشت: ضحاک!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Guard",
+              "text": "شاهزاده ضحاک باز هم تا نیمه‌شب بر برجِ سنگی قدم می‌زند.",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1966,7 +2222,15 @@
           "imagePrompt": "Sly silver-tongued Iblis dressed in dark emerald-and-black robes whispering persuasively beside greedy Prince Zahhak beneath moonlit palm trees.",
           "chainPreviousPanel": false,
           "narrationBox": "ابلیسِ فریبکار در چهرهٔ یک سخنورِ خوش‌زبان به ضحاک نزدیک شد و آتشِ طمع را در دلش برافروخت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Iblis",
+              "text": "تنها کافی است پیمان ببندی؛ کلیدِ هفت اقلیم در مشتِ من است!",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2038,7 +2302,15 @@
           "imagePrompt": "Zahhak ascending a dark sandstone desert throne flanked by flickering torches while Iblis watches smugly from the shadows.",
           "chainPreviousPanel": false,
           "narrationBox": "با نیرنگِ ابلیس، ضحاک جای پدرش را گرفت و تاجِ طمع را بر سر نهاد؛ اما این تازه آغازِ فریب بود…",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Iblis",
+              "text": "تاج بر سرت نشست… اما بازیِ اصلی تازه از فردا آغاز می‌شود!",
+              "type": "thought",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2087,7 +2359,15 @@
           "imagePrompt": "Disguised Iblis presenting gleaming golden covered trays of aromatic royal dishes in a lavish torch-lit dining hall.",
           "chainPreviousPanel": false,
           "narrationBox": "ابلیس این بار در جامهٔ آشپزی چیره‌دست بازگشت و با خوراک‌های رنگارنگ دلِ ضحاک را به دست آورد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Servant",
+              "text": "این آشپزِ غریبه با هر خوراک، شاه را بیشتر در دامِ خود می‌کشد!",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2174,7 +2454,15 @@
           "imagePrompt": "Shocking mythic flash: Iblis vanishes into a swirl of green-black smoke the instant he touches Zahhak's shoulders!",
           "chainPreviousPanel": false,
           "narrationBox": "همین که ابلیس لب بر شانه‌های ضحاک نهاد و در زمین ناپدید شد، دو مارِ سیاه از شانه‌هایش سر برآوردند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Guard",
+              "text": "عقب بروید! آن دو مارِ سیاه از دودِ جادو زاده شده‌اند!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2238,7 +2526,15 @@
           "imagePrompt": "Troubled Zahhak sitting in a shadowed candle-lit hall with the two restless black serpents coiled over his bronze pauldrons.",
           "chainPreviousPanel": false,
           "narrationBox": "هر چه پزشکان کوشیدند مارها آرام نشدند؛ سرانجام ابلیس در جامهٔ پزشکی مرموز بازگشت و شرطی هولناک گذاشت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "چگونه این عذابِ بی‌پایان را آرام کنم؟ هر چه بگویی انجام می‌دهم!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2286,7 +2582,15 @@
           "imagePrompt": "Dust-covered riders galloping across golden dunes toward Zahhak's dark fortress bearing news from the east.",
           "chainPreviousPanel": false,
           "narrationBox": "در همین هنگام، خبرِ آشوب در سرزمینِ ایران و رفتنِ فرّ از جمشید به گوشِ ضحاکِ ماردوش رسید!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Scout",
+              "text": "سردارانِ ایران پراکنده شده‌اند؛ راهِ شرق برای سپاهِ ما باز است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2348,7 +2652,15 @@
           "imagePrompt": "Sweeping dark legion led by armored Zahhak crossing rocky mountain ridges beneath thunderclouds.",
           "chainPreviousPanel": false,
           "narrationBox": "سپاهِ سیاهِ ضحاک چون توفانی سهمگین از مرزهای غربی گذشت و به سوی تختگاهِ جمشید تاخت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Watchman",
+              "text": "آتشِ هشدار را روشن کنید! سپاهِ سیاهِ ضحاک از مرز گذشت!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2411,7 +2723,15 @@
           "imagePrompt": "Cloaked King Jamshid riding swiftly away from the grand limestone palace at midnight while wind scatters his fallen banners.",
           "chainPreviousPanel": false,
           "narrationBox": "جمشید که دیگر نه فرّ ایزدی داشت و نه همدلیِ مردمان، با دلی پشیمان از تختگاهِ خود گریخت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Servant",
+              "text": "کاخ خاموش شد… جمشیدِ بزرگ در دلِ شب تختگاه را ترک کرد!",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2458,7 +2778,15 @@
           "imagePrompt": "Imposing shot of Zahhak claiming the Ancient Persian Royal Court throne, dark crimson-and-black banners replacing the golden ones of Nowruz.",
           "chainPreviousPanel": false,
           "narrationBox": "ضحاکِ ماردوش بر تختِ زرینِ ایران نشست و شبِ درازِ ستم بر سرزمینِ روشنایی سایه افکند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Citizen",
+              "text": "پرچم‌های نوروز را پایین آوردند… شبِ درازی در پیش داریم.",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2520,7 +2848,15 @@
           "imagePrompt": "Poetic twilight seascape: weary elder Jamshid standing by rolling misty waves on a rocky eastern shore as Zahhak's distant ships appear on the horizon.",
           "chainPreviousPanel": false,
           "narrationBox": "صد سال جمشید در سرزمین‌های دور پنهان ماند تا سرانجام در کرانهٔ دریای شرق، عصرِ او به پایان رسید.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sailor",
+              "text": "موج‌ها نامِ جمشید را زمزمه می‌کنند… درسِ تلخی برای تاریخ ماند.",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2568,7 +2904,15 @@
           "imagePrompt": "Atmospheric vertical view of the shadowed Persian city under purple storm clouds, yet one distant blacksmith's forge still glows warmly with bright orange sparks!",
           "chainPreviousPanel": false,
           "narrationBox": "هنر و خرد در خفا رفت و جادو و ترس آشکار شد؛ اما در دلِ شبِ تاریک، کورسویِ امید هنوز خاموش نشده بود…",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Scholar",
+              "text": "دفترهای دانش را پنهان کنید تا روزی دوباره به دستِ آزادگان برسد!",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2629,7 +2973,15 @@
           "imagePrompt": "Hopeful mountain campsite hidden high in the sunlit emerald valleys of Alborz where rescued youths gather safely beneath cedar trees.",
           "chainPreviousPanel": false,
           "narrationBox": "در دامنه‌های بلندِ البرز، جوانانِ نجات‌یافته پناه گرفتند و در انتظارِ روزی ماندند که قهرمانی برخیزد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Youth",
+              "text": "در پناهِ کوهِ البرز می‌مانیم تا روزِ برخاستنِ قهرمانِ آزادی فرا برسد!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2677,7 +3029,15 @@
           "imagePrompt": "Moonlit desert balcony where shadowed Iblis leans near restless Zahhak beneath a crimson crescent moon.",
           "chainPreviousPanel": false,
           "narrationBox": "ابلیس شبانه در گوشِ ضحاکِ جوان زمزمه می‌کرد و هر روز شعلهٔ خودخواهی را در او تندتر می‌ساخت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zahhak",
+              "text": "آری… دیگر طاقتِ انتظار ندارم! راه را به من نشان بده!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2740,7 +3100,15 @@
           "imagePrompt": "Zahhak pacing furiously through a shadowy torch-lit corridor as the two black serpents sway restlessly over his cloak.",
           "chainPreviousPanel": false,
           "narrationBox": "از آن روز شوم، آرامش برای همیشه از خوابِ ضحاک رخت بربست و سایهٔ دو مار لحظه‌ای رهایش نکرد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Attendant",
+              "text": "صدایِ خشمِ شاهِ ماردوش هر شب در تالارها می‌پیچد.",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2787,7 +3155,15 @@
           "imagePrompt": "Towering silhouette of Zahhak on a black charger pausing outside a sunlit Persian city gate as dark clouds sweep overhead.",
           "chainPreviousPanel": false,
           "narrationBox": "خبرِ تاخت‌وتازِ شاهِ ماردوش در شهرهای مرزی پیچید؛ مردم بهت‌زده در پیِ پناهگاهی می‌گشتند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Villager",
+              "text": "بچه‌ها را به خانه ببرید! پرچمِ سیاهِ ضحاک به دروازه رسید!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2848,7 +3224,15 @@
           "imagePrompt": "Iron-armored guards hanging dark crimson-and-black banners along the once-bright limestone columns.",
           "chainPreviousPanel": false,
           "narrationBox": "کاخِ درخشانِ نوروز در خاموشی فرو رفت و پرچم‌های سیاهِ ضحاک بر برج‌ها برافراشته شد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Shahrnaz",
+              "text": "امیدت را از دست مده ارنواز؛ آن ستارهٔ روی دماوند نشانهٔ رهایی است.",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2923,7 +3307,15 @@
           "imagePrompt": "Two brave young cooks in humble linen robes quietly unlocking a moonlit garden postern gate to guide a rescued youth toward the mountain trail.",
           "chainPreviousPanel": false,
           "narrationBox": "در دلِ کاخِ ضحاک، دو جوانِ پاک‌دل به نام «ارمایل و گرمایل» پنهانی جانِ جوانان را نجات می‌دادند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Youth",
+              "text": "سپاس ای ارمایل و گرمایل! جانِ ما را از چنگِ تاریکی نجات دادید!",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2970,7 +3362,15 @@
           "imagePrompt": "Dramatic warm-lit forge scene: muscular Kaveh the Blacksmith hammering glowing orange iron on his anvil, golden sparks illuminating his determined face and leather apron.",
           "chainPreviousPanel": false,
           "narrationBox": "در گوشه‌ای از شهر، آهنگری دلیر به نام «کاوه» در سکوتِ شب، چکشِ آهنینش را برای روزِ قیام صیقل می‌داد…",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Apprentice",
+              "text": "استاد کاوه، چشم‌هایت امشب مثلِ کورهٔ آتش می‌درخشد!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {

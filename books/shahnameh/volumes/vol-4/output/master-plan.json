@@ -106,7 +106,15 @@
           "imagePrompt": "Elder wise King Fereydun watching his three tall sons practicing archery together in the sunlit Ancient Persian Royal Court.",
           "chainPreviousPanel": false,
           "narrationBox": "پنجاه سال از پادشاهیِ دادگرانهٔ فریدون گذشت و سه پسرِ برومندش بزرگ شدند؛ اما هنوز نامی برایشان نگذاشته بود!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "ببین برادر، اگر شانه را آرام نگه داری، تیرت دقیق‌تر به هدف می‌نشیند!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -159,7 +167,15 @@
           "imagePrompt": "Wise envoy Jandal bowing before King Fereydun on the marble terrace.",
           "chainPreviousPanel": false,
           "narrationBox": "فریدون فرستاده‌ای خردمند به نام جندل را به یمن فرستاد تا سه شاهزادهٔ دانا را برای پسرانش خواستگاری کند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Jandal",
+              "text": "به دیدهٔ منت ای شاه؛ پیامِ دوستیِ ایران را با افتخار به یمن می‌برم.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -228,7 +244,15 @@
           "imagePrompt": "Salm, Tur, and Iraj riding grandly through the arched sandstone gates of Yemen on white chargers.",
           "chainPreviousPanel": false,
           "narrationBox": "سه پسرِ فریدون به یمن رفتند و با هوشمندی و ادب از آزمون‌های شاهِ سَرو سربلند بیرون آمدند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Sarv",
+              "text": "آفرین بر هوش و ادبِ فرزندانِ فریدون! شایستگی‌تان بی‌مانند است!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -279,7 +303,15 @@
           "imagePrompt": "Festive sunlit Yemen courtyard draped with turquoise tapestries and glowing brass lanterns.",
           "chainPreviousPanel": false,
           "narrationBox": "سه دخترِ خردمندِ شاهِ یمن با ادب و شکوه به استقبالِ شاهزادگانِ ایران آمدند و پیوندِ دوستی بسته شد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Princess",
+              "text": "خوش آمدید ای شاهزادگانِ ایران؛ این پیوند مایهٔ افتخارِ هر دو دیار است.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -347,7 +379,15 @@
           "imagePrompt": "Dramatic mythic illusion in a misty mountain canyon: a towering shimmering golden-scaled dragon conjured by Fereydun blocking the narrow pass!",
           "chainPreviousPanel": false,
           "narrationBox": "در راهِ بازگشت به ایران، فریدون خود را به جادویِ پندآموزی به شکلِ اژدهایی آتش‌نفس درآورد تا دلِ پسرانش را بسنجد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Tur",
+              "text": "عقب نکش سلم! من خود با شمشیر به این اژدها حمله می‌کنم!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -415,7 +455,15 @@
           "imagePrompt": "Fiery Tur charging forward recklessly with drawn blade while dust kicks up around his horse.",
           "chainPreviousPanel": false,
           "narrationBox": "تور بی‌پروا شمشیر کشید، اما پسرِ کوچک‌تر با آرامش، خرد و شجاعت در برابرِ اژدها ایستاد و سخن گفت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "آفرین بر تو که هم شجاعت داری و هم زبانِ خرد و آرامش!",
+              "type": "thought",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -473,7 +521,15 @@
           "imagePrompt": "Fereydun revealing himself in a swirl of golden mountain mist as the three amazed princes dismount.",
           "chainPreviousPanel": false,
           "narrationBox": "فریدون ابرِ آزمون را کنار زد، پسرانش را در آغوش گرفت و به هر یک نامی درخورِ خویش داد: سلم، تور و ایرج!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Iraj",
+              "text": "سپاس پدر! نامِ «ایرج» را با مهربانی و دادگری سربلند نگه می‌دارم.",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -543,7 +599,15 @@
           "imagePrompt": "King Fereydun unrolling a huge illuminated golden map of the ancient world before his three sons.",
           "chainPreviousPanel": false,
           "narrationBox": "فریدون جهانِ پهناور را به سه بخش کرد: غرب و روم را به سلم داد، شرق و توران را به تور، و قلبِ جهان یعنی ایران را به ایرج!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "پدر، من فرمانرواییِ غرب را می‌پذیرم… اما چشمم هنوز به ایران است.",
+              "type": "thought",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -594,7 +658,15 @@
           "imagePrompt": "Sunlit library alcove where elder Fereydun shares ancient justice scrolls with attentive Iraj.",
           "chainPreviousPanel": false,
           "narrationBox": "ایرجِ جوان ساعت‌ها در کنارِ پدرش می‌نشست و می‌آموخت چگونه با مهربانی و انصاف بر دل‌ها فرمان براند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "به یاد بسپار ایرج: پادشاهی یعنی نگهبانی از آرامشِ مردمان.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -658,7 +730,15 @@
           "imagePrompt": "Salm pacing restlessly on a marble terrace overlooking the western sea as storm clouds gather.",
           "chainPreviousPanel": false,
           "narrationBox": "سال‌ها گذشت؛ اما آتشِ حسادت در دلِ سلم روشن شد که چرا ایرانِ آباد و زیبا سهمِ برادرِ کوچک‌تر شده است!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Messenger",
+              "text": "نامهٔ محرمانهٔ سلم را بی‌درنگ به توران می‌رسانم!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -722,7 +802,15 @@
           "imagePrompt": "Tur riding swiftly across windy golden steppes reviewing ranks of horse-archers.",
           "chainPreviousPanel": false,
           "narrationBox": "در شرق، تورِ پرهیجان هر روز سپاهش را می‌آزمود و رویای فرمانروایی بر ایران را در سر می‌پروراند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Advisor",
+              "text": "ای تور، اندیشهٔ جنگ با برادر سودی جز پشیمانی ندارد!",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -786,7 +874,15 @@
           "imagePrompt": "Salm and Tur meeting inside a stark iron-bannered pavilion on the steppe border.",
           "chainPreviousPanel": false,
           "narrationBox": "تورِ تندخو نیز با سخنانِ سلم هم‌صدا شد و دو برادر پیامی تهدیدآمیز برای پدرشان فریدون فرستادند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "پس پیمان بستیم! فرستاده را با پیامِ هشدار نزدِ پدر می‌فرستیم.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -835,7 +931,15 @@
           "imagePrompt": "White-bearded King Fereydun holding the harsh letter with deep sorrow on the sunlit throne.",
           "chainPreviousPanel": false,
           "narrationBox": "فریدونِ پیر از خواندنِ نامهٔ سردِ سلم و تور دلشکسته شد و به ایرج هشدار داد که برادرانش خشمگین‌اند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "ایرجِ پاک‌دلم… می‌ترسم مهربانی‌ات را در برابرِ حسدشان نشناسند!",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -907,7 +1011,15 @@
           "imagePrompt": "King Fereydun embracing beloved Iraj warmly at the palace archway as golden autumn light fades.",
           "chainPreviousPanel": false,
           "narrationBox": "ایرجِ صلح‌دوست بی‌سپاه و بی‌سلاح، تنها با نامه‌ای پرمهر از پدر راهیِ اردوگاهِ برادرانش شد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "به سلامت برو نورِ چشمم… هر روز چشم به راهِ بازگشتت می‌مانم.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -955,7 +1067,15 @@
           "imagePrompt": "Iraj riding gently along a winding sunlit mountain stream lined with blooming wildflowers.",
           "chainPreviousPanel": false,
           "narrationBox": "در طولِ راهِ کوهستان، یارانِ ایرج نگران بودند، اما او با لبخندی آرام از پیوندِ برادری سخن می‌گفت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Companion",
+              "text": "شاهزاده، سپاهی عظیم پیشِ روست؛ مطمئنید بی‌سلاح برویم؟",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1018,7 +1138,15 @@
           "imagePrompt": "Warm sunrise over the vast tented border camp where curious soldiers bow admiringly as gentle Iraj rides by.",
           "chainPreviousPanel": false,
           "narrationBox": "وقتی ایرج به اردوگاهِ سلم و تور رسید، حتی سربازانِ خودِ آنان مجذوبِ مهربانی و شکوهِ ایرج شدند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Soldier",
+              "text": "چه شکوه و مهربانیِ عجیبی در چهرهٔ ایرج است! او راستی شایستهٔ تاج است!",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1085,7 +1213,15 @@
           "imagePrompt": "Noble Iraj standing calmly inside the crimson silk pavilion offering his golden circlet peacefully to angry Tur and cold Salm.",
           "chainPreviousPanel": false,
           "narrationBox": "در خیمهٔ شاهی، ایرج با بزرگواری گفت: «اگر تاجِ ایران مایهٔ رنجِ شماست، از آن می‌گذرم تا برادر بمانیم!»",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Tur",
+              "text": "تاجی که به التماس بدهی ارزشی ندارد! خشمِ ما خاموش‌شدنی نیست!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1134,7 +1270,15 @@
           "imagePrompt": "Moonlit royal rose garden where sudden autumn gusts scatter pale petals across the stone pool.",
           "chainPreviousPanel": false,
           "narrationBox": "همان شب در پایتخت، بادی سرد گلبرگ‌های باغِ ایرج را پراکند و دلِ فریدون به لرزه افتاد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Servant",
+              "text": "چرا گلبرگ‌های باغِ ایرج امشب این‌گونه پریشان در باد می‌ریزند؟",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1197,7 +1341,15 @@
           "imagePrompt": "Dramatic shadowed silhouette inside the pavilion as storm wind extinguishes the golden lanterns (respectful mythic storytelling, zero graphic imagery).",
           "chainPreviousPanel": false,
           "narrationBox": "اما تورِ خشمگین و سلمِ حسود، ندایِ صلح را نشنیدند و بزرگ‌ترین بی‌عدالتیِ تاریخِ شاهنامه را رقم زدند…",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "کار تمام شد تور… اما چرا این سکوتِ سرد دلم را می‌لرزاند؟",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1262,7 +1414,15 @@
           "imagePrompt": "King Fereydun standing happily at the flower-decked city gate under crimson-and-gold celebratory banners.",
           "chainPreviousPanel": false,
           "narrationBox": "در پایتخت، فریدونِ پیر با تختِ آراسته و گل‌های بهاری چشم‌انتظارِ بازگشتِ فرزندِ مهربانش بود…",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Guard",
+              "text": "ای شاه… آن سوارِ سیاه‌پوش تنها آمده است…",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1309,7 +1469,15 @@
           "imagePrompt": "Moving emotional scene: elder King Fereydun kneeling in the rose garden of Iraj, holding his son's abandoned white peace cloak.",
           "chainPreviousPanel": false,
           "narrationBox": "با رسیدنِ خبرِ تلخِ ستمِ سلم و تور، آسمانِ ایران در اندوه فرو رفت و فریدونِ سالخورده به سوگ نشست.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Commander",
+              "text": "ای شاهِ بزرگ، همهٔ پهلوانانِ ایران در کنارِ تو و داغِ ایرج ایستاده‌اند.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1371,7 +1539,15 @@
           "imagePrompt": "Sunbeams bursting through the palace garden clouds onto elder Fereydun cradling radiant infant Manuchehr with joyful tears.",
           "chainPreviousPanel": false,
           "narrationBox": "اما امید هرگز نمی‌میرد! از خاندانِ ایرج، کودکی با فرّ ایزدی و چهره‌ای هم‌چون ایرج زاده شد: «منوچهر»!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sage",
+              "text": "در ستارگان می‌بینم که این کودکِ روشن‌چهره دادِ ایرج را خواهد ستاند!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1421,7 +1597,15 @@
           "imagePrompt": "Athletic young Manuchehr sparring skillfully with wooden practice swords against mighty Sam the champion in the sunlit courtyard.",
           "chainPreviousPanel": false,
           "narrationBox": "منوچهر در دامانِ فریدون و زیرِ نظرِ پهلوانانِ بزرگ مانند «سامِ نریمان» و «قارن» بالید و پهلوانی بی‌همتا شد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Fereydun",
+              "text": "آفرین منوچهر! هر روز بیشتر به پدربزرگت ایرج شبیه می‌شوی!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1495,7 +1679,15 @@
           "imagePrompt": "Young Manuchehr loosing an arrow cleanly from horseback at full gallop across a green Alborz valley.",
           "chainPreviousPanel": false,
           "narrationBox": "منوچهرِ نوجوان در تیراندازی و سوارکاری چنان چیره شد که تمامِ پهلوانانِ ایران به او امید بستند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sam",
+              "text": "چه تیرِ دقیقی! هیچ سپری در برابرِ این چابکی تاب نمی‌آورد!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1559,7 +1751,15 @@
           "imagePrompt": "Grand sunlit coronation on the Ancient Persian Royal Court terrace: Fereydun placing the golden crown upon kneeling Manuchehr.",
           "chainPreviousPanel": false,
           "narrationBox": "فریدون تاجِ زرینِ خود را بر سرِ منوچهرِ جوان نهاد و او را جانشینِ برحقِ ایران خواند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "پیمان می‌بندم تاجِ تو را با دادگری و شجاعت پاس بدارم، پدربزرگ!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1608,7 +1808,15 @@
           "imagePrompt": "Anxious Salm and Tur reading a scout's report inside their dimly lit border fortress.",
           "chainPreviousPanel": false,
           "narrationBox": "خبرِ بالیدنِ منوچهر و تاج‌گذاری‌اش، لرزه بر اندامِ سلم و تور انداخت؛ آنان شتابان پیامی پشیمانانه فرستادند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Tur",
+              "text": "اگر عذرخواهی را نپذیرند، ناچاریم دوباره شمشیر بکشیم!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1672,7 +1880,15 @@
           "imagePrompt": "Dignified elder Fereydun dismissing the trembling envoy before the assembled Iranian heroes.",
           "chainPreviousPanel": false,
           "narrationBox": "فریدون به فرستادهٔ آنان پاسخ داد: «آنچه شکستید با زر خریدنی نیست؛ منوچهر با سپاهِ داد در راه است!»",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Envoy",
+              "text": "این پیامِ سنگینِ فریدون را باید هر چه زودتر به سلم و تور برسانم!",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1721,7 +1937,15 @@
           "imagePrompt": "Epic panoramic muster across the sunlit Alborz plains: Manuchehr, Sam, and thousands of shining cavalry beneath the fluttering Derafsh Kaviani.",
           "chainPreviousPanel": false,
           "narrationBox": "درفشِ کاویانی دوباره برافراشته شد و منوچهر در کنارِ سامِ نریمان با سپاهی پرشکوه به سوی مرز تاخت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sam",
+              "text": "ای شاه منوچهر، پهلوانان از سراسرِ ایران زیرِ درفشِ کاویانی گرد آمده‌اند!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1785,7 +2009,15 @@
           "imagePrompt": "Manuchehr and Sam studying terrain markers over a glowing bronze brazier inside the command tent.",
           "chainPreviousPanel": false,
           "narrationBox": "سپاهِ منوچهر در دشتِ وسیعِ شمال اردو زد و سامِ پهلوان صف‌های میمنه و میسره را با هوشمندی چید.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "تدبیرت عالی است سام؛ امشب کمینگاهِ نور را در تپه‌ها می‌چینیم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1834,7 +2066,15 @@
           "imagePrompt": "Two vast colorful armies facing each other across a sweeping valley under bright morning clouds.",
           "chainPreviousPanel": false,
           "narrationBox": "سپاهیانِ دو سو در دشتِ سبز روبه‌رو شدند؛ فریادِ کوس و کرنا در کوهستان پیچید!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "صف‌ها را استوار نگه دارید! خورشیدِ داد امروز با ماست!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1898,7 +2138,15 @@
           "imagePrompt": "Tur's dark cavalry charging silently through moonlit grass straight into a ring of suddenly blazing Iranian signal torches!",
           "chainPreviousPanel": false,
           "narrationBox": "نیمه‌شب، تور برای غافلگیرکردنِ ایرانیان شبیخون زد… اما درست در دامِ هوشمندانه‌ای که منوچهر چیده بود افتاد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Tur",
+              "text": "دام است! همهٔ تپه‌ها پر از مشعل و سوارانِ ایرانی است!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1962,7 +2210,15 @@
           "imagePrompt": "Mighty Sam swinging his gleaming mace to scatter advancing shields across the sunlit plain.",
           "chainPreviousPanel": false,
           "narrationBox": "سامِ نریمان چون کوهِ استوار به قلبِ صفِ دشمن زد و راه را برای پیشرویِ منوچهر گشود!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "آفرین ای سامِ نریمان! قلبِ صفِ دشمن از هم پاشید!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2026,7 +2282,15 @@
           "imagePrompt": "Dynamic diagonal action: Manuchehr parrying Tur's heavy mace with dazzling horsemanship.",
           "chainPreviousPanel": false,
           "narrationBox": "منوچهر و تور در میانِ میدان روبه‌رو شدند؛ نیزهٔ دادگریِ منوچهر بر خشمِ تور چیره گشت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Tur",
+              "text": "چگونه این‌همه چابک و استواری، منوچهر؟!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2090,7 +2354,15 @@
           "imagePrompt": "Golden sunrise over the clearing valley as Manuchehr offers a water flask to a humbled young Turanian scout.",
           "chainPreviousPanel": false,
           "narrationBox": "با سپیده‌دم، بخشِ شرقیِ سپاهِ دشمن تسلیم شد و منوچهر فرمان داد با سربازانِ اسیر به مهربانی رفتار کنند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Turanian Scout",
+              "text": "سپاس ای شاهِ جوانمرد… هرگز چنین مهربانی در میدانِ نبرد ندیده بودم.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2138,7 +2410,15 @@
           "imagePrompt": "Salm galloping furiously along rocky coastal cliffs toward a towering white-stone fortress rising from turquoise sea waves.",
           "chainPreviousPanel": false,
           "narrationBox": "سلمِ هراسان به سوی دژِ استوارِ دریاییِ «آلانان» گریخت تا پشتِ دیوارهای بلندش پنهان شود.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Guard",
+              "text": "دروازه‌های دژِ آلانان بسته شد؛ هیچ راهی از خشکی به درون نیست!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2200,7 +2480,15 @@
           "imagePrompt": "Swift Iranian cavalry thundering along sunlit coastal cliffs overlooking sparkling turquoise water.",
           "chainPreviousPanel": false,
           "narrationBox": "پس از شکستِ تور، منوچهر بی‌درنگ به تعقیبِ سلم شتافت تا پیش از رسیدنِ نیروی تازه، جنگ را پایان دهد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sam",
+              "text": "قارنِ تیزهوش کلیدِ گشودنِ این دژِ دریایی را در دست دارد!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2264,7 +2552,15 @@
           "imagePrompt": "Manuchehr, Sam, and clever Qaren observing the seaside fortress through sunlit coastal mist.",
           "chainPreviousPanel": false,
           "narrationBox": "قارنِ تیزهوش نقشه‌ای زیرکانه کشید تا پیش از بسته شدنِ راهِ دریا، دژِ آلانان را بدونِ خونریزیِ بی‌هوده بگشاید.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Qaren",
+              "text": "نقشه آماده است ای شاه! امشب پیش از سپیده مشعلِ پیروزی را بر برج می‌افروزم!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2313,7 +2609,15 @@
           "imagePrompt": "Bright orange signal fire flaring atop the highest sea-fortress tower against a violet dusk sky.",
           "chainPreviousPanel": false,
           "narrationBox": "با تدبیرِ قارن، مشعلِ پیروزی بر برجِ دژ برافروخته شد و سپاهِ منوچهر دروازهٔ دژ را گشود!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "خیانت شد! چگونه دروازهٔ دژِ آلانان را گشودند؟! به سوی کشتی‌ها بدوید!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2377,7 +2681,15 @@
           "imagePrompt": "Dramatic sunset standoff on the golden-lit rocky shore: Manuchehr's steed halting before Salm as turquoise waves crash behind them.",
           "chainPreviousPanel": false,
           "narrationBox": "در کرانهٔ دریای خروشان، منوچهر راه را بر سلم بست و سرانجام پروندهٔ حسد و پیمان‌شکنی بسته شد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Salm",
+              "text": "افسوس… حق با ایرج بود؛ از حسادت جز ویرانی چیزی نصیبمان نشد.",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2426,7 +2738,15 @@
           "imagePrompt": "Triumphant column of Iranian heroes riding homeward along sunlit green hills beneath clear skies.",
           "chainPreviousPanel": false,
           "narrationBox": "منوچهر فرمانِ صلح و بخشش همگانی داد و سپاهِ پیروز با شادی به سوی پایتختِ فریدون بازگشت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "سپاس از همهٔ پهلوانان؛ اکنون وقتِ بازگشت به آغوشِ فریدونِ بزرگ است!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2490,7 +2810,15 @@
           "imagePrompt": "Emotional reunion at the sunlit Royal Court gates: elder King Fereydun embracing victorious young King Manuchehr warmly.",
           "chainPreviousPanel": false,
           "narrationBox": "فریدونِ پیر در دروازهٔ شهر به استقبالِ منوچهر آمد و اشکِ شوق بر گونه‌هایش جاری شد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Citizen",
+              "text": "زنده باد شاه منوچهر! دادِ ایرج ستانده شد و صلح بازگشت!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2546,7 +2874,15 @@
           "imagePrompt": "Sunlit grand avenue of the Persian capital bursting with colorful silk awnings and smiling families.",
           "chainPreviousPanel": false,
           "narrationBox": "هنگامِ بازگشتِ منوچهر، تمامِ شهر چراغانی شد و کودکان با شاخه‌های زیتون در مسیرِ پهلوانان ایستادند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sam",
+              "text": "شادیِ امروزِ پایتخت را تا سال‌ها در افسانه‌ها خواهند سرود!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2611,7 +2947,15 @@
           "imagePrompt": "Poetic twilight chamber at the Ancient Persian Royal Court: white-bearded Fereydun imparting his final words of wisdom to Manuchehr and loyal Sam.",
           "chainPreviousPanel": false,
           "narrationBox": "فریدونِ بزرگ دستِ منوچهر را در دستِ پهلوان سام نهاد و پندِ جاودانه‌اش را بر زبان آورد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "سخنانِ گوهربارت را تا پایانِ عمر چراغِ راهم می‌کنم، پدربزرگ.",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2677,7 +3021,15 @@
           "imagePrompt": "Solemn, radiant memorial terrace draped in white-and-gold silk under a serene azure sky.",
           "chainPreviousPanel": false,
           "narrationBox": "پس از پانصد سال دادگری، فریدون چشم از جهان فروبست و نامش برای همیشه نمادِ نیکی در ایران ماند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sam",
+              "text": "یادِ فریدونِ دادگر تا ایران برپاست در دل‌ها زنده خواهد ماند.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2726,7 +3078,15 @@
           "imagePrompt": "Bright sunlit palace plaza where King Manuchehr presents the golden belt of World-Champion (Jahan-Pahlavan) to towering Sam.",
           "chainPreviousPanel": false,
           "narrationBox": "در روزگارِ منوچهر، صلح و آبادی بازگشت و سامِ نریمان به عنوانِ جهان‌پهلوانِ ایران برگزیده شد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "با پشتیبانیِ تو ای سامِ پهلوان، مرزهای ایران چون کوهِ البرز استوارند!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2789,7 +3149,15 @@
           "imagePrompt": "Warm lantern-lit sandstone fortress of Zabolestan beneath a blanket of shimmering desert stars.",
           "chainPreviousPanel": false,
           "narrationBox": "در سرزمینِ زابلستان، سامِ پهلوان سال‌ها آرزوی داشتنِ فرزندی را در دل داشت… و سرانجام آن شب فرا رسید!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Attendant",
+              "text": "مژده باد ای جهان‌پهلوان! فرزندی سالم و درخشان در راه است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2837,7 +3205,15 @@
           "imagePrompt": "Glowing chamber in Zabolestan: amazed nurses holding a healthy, radiant baby boy with luminous silver-white hair and bright sparkling eyes.",
           "chainPreviousPanel": false,
           "narrationBox": "پسری زیبا و درخشان زاده شد… اما شگفتا! موهای کودک از همان لحظهٔ تولد چون برفِ البرز سپید بود!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Nurse",
+              "text": "بنگرید چه چهرهٔ تابناک و چشمانِ هوشمندی دارد؛ موهایش چون نقره می‌درخشد!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2901,7 +3277,15 @@
           "imagePrompt": "Breathtaking mythic spread: the colossal luminous Simurgh with shimmering emerald, gold, and crimson plumage swooping gently down over snow-capped Alborz to lift infant Zal safely in soft talons!",
           "chainPreviousPanel": false,
           "narrationBox": "سامِ شتاب‌زده کودک را به دامنهٔ کوهِ البرز سپرد… اما بر فرازِ قله، پرندهٔ افسانه‌ایِ خرد، «سیمرغ»، او را دید!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Simurgh",
+              "text": "چه کودکِ تابناکی بر دامنهٔ کوهِ من رها شده… نترس کوچولو، آمدم!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2950,7 +3334,15 @@
           "imagePrompt": "Golden morning rays warming a soft woven blanket cradling serene white-haired baby Zal on a mossy Alborz meadow.",
           "chainPreviousPanel": false,
           "narrationBox": "در سکوتِ بامدادِ البرز، کودکِ سپیدمو آرام به آسمانِ آبی می‌نگریست؛ گویی می‌دانست فرشته‌ای در راه است.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "آوا… آوا…",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3015,7 +3407,15 @@
           "imagePrompt": "Regretful Sam gazing up at the distant towering silhouette of Mount Alborz glowing gold at sunset.",
           "chainPreviousPanel": false,
           "narrationBox": "در آشیانهٔ سیمرغ، رازِ بزرگ‌ترین خاندانِ پهلوانیِ ایران شکل می‌گرفت: داستانِ زال، رودابه و رستمِ دستان…",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Simurgh",
+              "text": "روزی فرا می‌رسد که پدرت با اشکِ پشیمانی به جستجویت بیاید، فرزندم!",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {

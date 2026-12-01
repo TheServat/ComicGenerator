@@ -92,7 +92,15 @@
           "imagePrompt": "Sunlit cliffside nest of giant luminous Simurgh high atop snow-capped Mount Alborz, young white-haired Zal smiling warmly beneath her iridescent golden-and-emerald wing.",
           "chainPreviousPanel": false,
           "narrationBox": "سال‌ها بر بلندایِ قلهٔ البرز، سیمرغِ دانا زالِ سپیدمو را چون فرزندِ خود با مهر، خرد و شجاعت پرورش داد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Simurgh",
+              "text": "گوش بسپار زالِ من؛ هر بادی که از البرز می‌گذرد، پیامی از جهانِ پایین دارد!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -141,7 +149,15 @@
           "imagePrompt": "Breathtaking sunrise above a sea of pink-and-gold clouds around Simurgh's rocky spire.",
           "chainPreviousPanel": false,
           "narrationBox": "هر بامداد بر فرازِ ابرها، زال طلوعِ خورشید را از آشیانهٔ سیمرغ تماشا می‌کرد و زبانِ پرندگان را می‌آموخت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Simurgh",
+              "text": "تو در میانِ ابرها بزرگ شدی، اما قلبت به وسعتِ تمامِ ایران است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -205,7 +221,15 @@
           "imagePrompt": "Athletic teenage Zal with flowing silver-white hair leaping joyfully across sunlit Alborz crags while Simurgh glides beside him.",
           "chainPreviousPanel": false,
           "narrationBox": "زال در دلِ کوهستانِ بلند چنان نیرومند، تیزچشم و چابک بالید که چون عقاب از صخره‌ای به صخره می‌پرید!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Traveler",
+              "text": "سوگند می‌خورم بالایِ قلهٔ البرز جوانی سپیدمو کنارِ سیمرغ دیدم!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -268,7 +292,15 @@
           "imagePrompt": "Sam jolting awake in his moonlit Zabolestan chamber, visionary silver-and-gold light showing a tall white-haired youth atop Alborz.",
           "chainPreviousPanel": false,
           "narrationBox": "شبی در زابلستان، سامِ پهلوان خوابی تکان‌دهنده دید: سواری مژده داد که فرزندش در کوهِ البرز زنده و سرافراز است!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Counselor",
+              "text": "این خواب نشانهٔ بخششِ یزدان است ای سام؛ بی‌درنگ راهیِ البرز شو!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -315,7 +347,15 @@
           "imagePrompt": "White-bearded sages speaking solemnly to humbled Sam in a sunlit arched chamber.",
           "chainPreviousPanel": false,
           "narrationBox": "داناهای زابلستان به سام گفتند: «پرنده‌ای که کودکت را پرورده، نشانهٔ مهرِ یزدان است؛ بی‌درنگ به البرز بشتاب!»",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sage",
+              "text": "دل قوی دار جهان‌پهلوان؛ مهربانیِ سیمرغ فرزندت را در امان نگه داشته است.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -376,7 +416,15 @@
           "imagePrompt": "Mighty Sam climbing rugged snow-dusted Alborz trails with his small escort looking up into towering golden clouds.",
           "chainPreviousPanel": false,
           "narrationBox": "سام با دلی سرشار از پشیمانی و امید، روزها از دامنه‌های پرشیبِ البرز بالا رفت تا آشیانهٔ سیمرغ را بیابد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Scout",
+              "text": "سرورم! آنجا بر فرازِ بلندترین صخره، درخششِ بال‌های سیمرغ پیداست!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -438,7 +486,15 @@
           "imagePrompt": "Emotional sunset atop the Alborz aerie: young Zal leaning affectionately against Simurgh's glowing golden feathers.",
           "chainPreviousPanel": false,
           "narrationBox": "سیمرغِ دانا از فرازِ کوه، سام را دید و به زال گفت: «پسرم، پدرت با دلی پشیمان به دنبالت آمده است!»",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Simurgh",
+              "text": "دوری ما تنها به چشم است پسرم؛ مهرِ من همیشه پشتیبانِ توست.",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -494,7 +550,15 @@
           "imagePrompt": "Macro glowing panel of Simurgh's magical iridescent gold-and-emerald feather resting gently in Zal's open palms!",
           "chainPreviousPanel": false,
           "narrationBox": "سیمرغ یکی از پرهای درخشانش را به زال سپرد و گفت: «هر گاه در تنگنا افتادی، این پر را بر آتش بفکن تا چون ابرِ سیاه به یاریت بیایم!»",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "این پرِ زرین را چون جانِ خودم در کنارِ قلبم نگه می‌دارم، مادر!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -559,7 +623,15 @@
           "imagePrompt": "Unforgettable emotional reunion on a sunlit Alborz ridge: towering Sam dropping to one knee and embracing silver-haired Zal warmly while giant Simurgh watches proudly overhead.",
           "chainPreviousPanel": false,
           "narrationBox": "سیمرغ چون ابرِ زرین فرود آمد و زالِ برومند را در برابرِ چشمانِ اشکبارِ سام بر زمین نهاد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Scout",
+              "text": "چه دیدارِ باشکوهی! سیمرغِ افسانه‌ای فرزندِ سام را به آغوشِ پدر سپرد!",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -616,7 +688,15 @@
           "imagePrompt": "Sam and Zal riding side by side down sunlit cedar trails toward the plains.",
           "chainPreviousPanel": false,
           "narrationBox": "در راهِ بازگشت از البرز، سام با شگفتی به سخنانِ پخته و پرخردِ پسرِ جوانش گوش می‌داد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "مادرِ کوهستانم به من آموخت که خرد و مهربانی از هر زرهی نیرومندترند، پدر!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -681,7 +761,15 @@
           "imagePrompt": "Grand sunlit reception at the Ancient Persian Royal Court where King Manuchehr drapes a golden embroidered cloak over Zal's shoulders.",
           "chainPreviousPanel": false,
           "narrationBox": "سام فرزندش را به دربارِ شاه منوچهر برد؛ شاه و بزرگان از هوش، ادب و شکوهِ زال به شگفت آمدند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sam",
+              "text": "سپاس ای شاه منوچهر! امروز سرافرازترین پدرِ سراسرِ ایرانم!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -747,7 +835,15 @@
           "imagePrompt": "Royal astronomers bowing before King Manuchehr and young Zal in the sunlit marble hall.",
           "chainPreviousPanel": false,
           "narrationBox": "در دربارِ شاه منوچهر، دانایان طالعِ زال را درخشان و سرشار از پیروزی و دادگری خواندند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Astronomer",
+              "text": "بختِ این جوانِ سپیدمو چون آفتابِ نیمروز درخشان است، ای شاه!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -811,7 +907,15 @@
           "imagePrompt": "Sam handing the golden seal of Zabolestan to confident young Zal atop a sunlit sandstone tower.",
           "chainPreviousPanel": false,
           "narrationBox": "سام حکومتِ زابلستان و سیستان را به زال سپرد و خود به فرمانِ شاه برای نگهبانی از مرزهای شمال رفت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "با افتخار نگهبانِ آرامش و آبادانیِ زابلستان خواهم بود، پدر!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -859,7 +963,15 @@
           "imagePrompt": "Zal riding his swift golden-maned steed along flowering riverbanks leading toward the terraced gardens of Kabul.",
           "chainPreviousPanel": false,
           "narrationBox": "یک بهارِ دل‌انگیز، زال برای دیدار با شهرهای شرق و آشنایی با مردمان، راهیِ سرزمینِ سرسبزِ «کابل» شد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Mehrab",
+              "text": "خوش آمدی ای زالِ دستان! شهرِ کابل به دیدارِ تو روشن شده است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -920,7 +1032,15 @@
           "imagePrompt": "Sunlit terraced orchards of Kabul blooming with pink blossoms along turquoise streams.",
           "chainPreviousPanel": false,
           "narrationBox": "نسیمِ بهاریِ کابل بویِ شکوفهٔ بادام می‌آورد و زال از آرامش و زیباییِ آن دیار شگفت‌زده شده بود.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Merchant",
+              "text": "از هر باغِ کابل بویِ شکوفه و مهمان‌نوازی می‌آید، ای پهلوان!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -981,7 +1101,15 @@
           "imagePrompt": "Warm lantern-lit banquet pavilion where nobles share tales of Princess Rudabeh's wisdom and kindness while Zal listens captivated.",
           "chainPreviousPanel": false,
           "narrationBox": "در مهمانیِ کابل، زال وصفِ خرد، مهربانی و زیباییِ «رودابه»، دخترِ شاه مهراب را شنید و دل در گروِ مهرش نهاد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Mehrab",
+              "text": "دخترم رودابه در خرد، سخنوری و مهربانی همتا ندارد!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1028,7 +1156,15 @@
           "imagePrompt": "Elegant Princess Rudabeh in royal emerald-and-gold Persian robes speaking excitedly with her clever attendants in a sunlit mosaic courtyard.",
           "chainPreviousPanel": false,
           "narrationBox": "در کاخِ کابل نیز آوازهٔ پهلوانی، سپیدموییِ درخشان و داستانِ سیمرغِ زال، دلِ رودابه را شیفته کرده بود!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Attendant",
+              "text": "بانو! ما فردا کنارِ رودخانه به چیدنِ گل می‌رویم تا با او هم‌سخن شویم!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1089,7 +1225,15 @@
           "imagePrompt": "Sunlit indoor garden of Kabul palace with bubbling turquoise fountain and singing nightingales.",
           "chainPreviousPanel": false,
           "narrationBox": "رودابه با چهره‌ای درخشان به ندیمه‌های وفادارش گفت که خرد و نجابتِ زال دلش را روشن کرده است.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Attendant",
+              "text": "این نامهٔ خوشبو را با گل‌های سرخ به سوی اردوگاهِ زال می‌بریم!",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1150,7 +1294,15 @@
           "imagePrompt": "Sparkling sunlit riverbank in Kabul where Zal's golden arrow lands deftly in a distant reed, impressing the smiling rose-gatherers.",
           "chainPreviousPanel": false,
           "narrationBox": "بامداد، ندیمه‌های رودابه در کنارِ رود گل می‌چیدند تا توجهِ زال را جلب کنند؛ زال تیرِ شگفتی رها کرد و به گفتگو آمدند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Attendant",
+              "text": "چه تیراندازیِ بی‌نظیری! بانو رودابه امشب چشم‌انتظارِ دیدارِ شماست!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1197,7 +1349,15 @@
           "imagePrompt": "Close-up of Zal's sparkling turquoise-and-gold ring placed gently into a basket of crimson roses.",
           "chainPreviousPanel": false,
           "narrationBox": "ندیمه‌ها پیامِ مهرِ رودابه را به زال رساندند و زال با شادی انگشتریِ فیروزه‌ای به نشانهٔ پیمان فرستاد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Attendant",
+              "text": "انگشتریِ فیروزهٔ پهلوان رسید بانو! امشب ماهِ کابل درخشان‌تر است!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1258,7 +1418,15 @@
           "imagePrompt": "Enchanting moonlit Persian terrace draped with jasmine garlands, glowing turquoise lanterns, and embroidered silk cushions.",
           "chainPreviousPanel": false,
           "narrationBox": "رودابه ایوانِ بلندِ کاخ را با گل‌های نرگس، یاس و چراغ‌های زرین آراست و چشم‌انتظارِ دیدارِ زال شد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "چراغ‌های ایوانِ رودابه چون ستاره در دلِ شب می‌درخشند…",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1320,7 +1488,15 @@
           "imagePrompt": "Iconic fairytale graphic-novel spread: Zal deftly tossing his silken lasso onto a carved marble merlon and climbing swiftly up the moonlit tower toward smiling Rudabeh!",
           "chainPreviousPanel": false,
           "narrationBox": "در یکی از زیباترین صحنه‌های شاهنامه، زال با کمندِ پهلوانی از دیوارِ ایوان بالا رفت و رودابه با لبخندی گرم به پیشوازش آمد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "چابکیِ کوهستانِ البرز امشب مرا به زیباترین قلهٔ زندگی رساند!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1392,7 +1568,15 @@
           "imagePrompt": "Magical starlit view of Kabul's terraced roofs from the high marble balcony.",
           "chainPreviousPanel": false,
           "narrationBox": "زیرِ آسمانِ پرستارهٔ کابل، زال و رودابه از آرزوهایشان برای آینده‌ای سرشار از صلح و روشنایی سخن گفتند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "در کنارِ تو ای رودابه، هیچ تنگنایی در جهان تاریک نیست.",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1456,7 +1640,15 @@
           "imagePrompt": "Zal clasping Rudabeh's hand respectfully beneath the glowing lanterns as dawn tints the eastern mountains pink.",
           "chainPreviousPanel": false,
           "narrationBox": "زال و رودابه پیمان بستند که پیوندشان با آبرومندی، خرد و رضایتِ خانواده‌ها و شاهِ ایران برپا شود.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Rudabeh",
+              "text": "من نیز با امید منتظرِ خبرِ خوشِ صلح و پیوندمان می‌مانم، زال!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1505,7 +1697,15 @@
           "imagePrompt": "Zal writing earnestly with a reed pen on fine parchment by candlelight inside his tent.",
           "chainPreviousPanel": false,
           "narrationBox": "زال نامه‌ای صادقانه و پرمهر برای پدرش سام نوشت و از پیمانش با رودابهٔ دانا سخن گفت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Courier",
+              "text": "پیامِ پهلوان زال را تا سپیده‌دم به دستِ جهان‌پهلوان سام می‌رسانم!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1568,7 +1768,15 @@
           "imagePrompt": "Sam leaning eagerly over glowing star scrolls inside his frontier tent.",
           "chainPreviousPanel": false,
           "narrationBox": "سام پیش از پاسخ به زال، ستاره‌شناسان را فراخواند و آنان مژدهٔ تولدِ بزرگ‌ترین پهلوانِ تاریخِ ایران را دادند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Astrologer",
+              "text": "شیرِ پهلوانی از این پیوند برخواهد خاست که جهان را شگفت‌زده کند!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1630,7 +1838,15 @@
           "imagePrompt": "Tense council in the Ancient Persian Royal Court: King Manuchehr questioning Sam while white-bearded astronomers step forward holding glowing star charts.",
           "chainPreviousPanel": false,
           "narrationBox": "مشکلِ بزرگی سر راه بود: شاه مهرابِ کابل از تبارِ دورِ ضحاک بود و شاه منوچهر از این پیوند نگران شد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sage",
+              "text": "ای شاه منوچهر، ستارگان گواهی می‌دهند این پیوند به سودِ ایران است!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1685,7 +1901,15 @@
           "imagePrompt": "Wise, dignified Queen Sindokht calmly soothing King Mehrab inside the Kabul palace courtyard.",
           "chainPreviousPanel": false,
           "narrationBox": "در کابل نیز «سیندخت»، مادرِ تیزهوشِ رودابه، با درایت و شجاعت پا پیش گذاشت تا جلوی جنگ را بگیرد و صلح بسازد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sindokht",
+              "text": "نگران نباش دخترم؛ با سخنِ راست و خرد، گرهِ این کار را می‌گشایم!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1746,7 +1970,15 @@
           "imagePrompt": "Sindokht speaking calmly beside King Mehrab in a richly carpeted reception hall.",
           "chainPreviousPanel": false,
           "narrationBox": "سیندخت با آرامش و منطق رازِ پیمانِ رودابه و زال را به شاه مهراب گفت و او را از خشم به امید آورد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Mehrab",
+              "text": "سیندختِ دانا… حق با توست؛ با خرد و دوستی می‌توان از جنگ پرهیز کرد.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1808,7 +2040,15 @@
           "imagePrompt": "Queen Sindokht standing fearlessly before mighty Sam's royal pavilion speaking with crystal-clear wisdom.",
           "chainPreviousPanel": false,
           "narrationBox": "سیندخت با سخنانی هوشمندانه و بی‌هراس به اردوگاهِ سام رفت و دلِ جهان‌پهلوان را به صلح و این پیوند راضی کرد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sindokht",
+              "text": "کابل و زابلستان در کنارِ هم سپرِ استوارِ ایران خواهند بود، ای پهلوان!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1857,7 +2097,15 @@
           "imagePrompt": "Zal galloping across sunlit golden plains with his silver-white hair streaming in the wind.",
           "chainPreviousPanel": false,
           "narrationBox": "زال با نامهٔ پدرش سام، شتابان به سوی تختگاهِ شاه منوچهر تاخت تا با ادب و دانایی رضایتِ شاه را بگیرد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Guard",
+              "text": "دروازه‌ها را بگشایید! زالِ دستان به دربارِ شاه منوچهر رسیده است!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1921,7 +2169,15 @@
           "imagePrompt": "Grand sunlit assembly hall where six elder sages pose mystical riddles of time, twelve cypresses, and two horses (day and night) to composed young Zal.",
           "chainPreviousPanel": false,
           "narrationBox": "شاه منوچهر برای سنجشِ شایستگیِ زال، شش موبدِ دانا را فرستاد تا دشوارترین چیستان‌های جهان را از او بپرسند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Mobed",
+              "text": "شگفتا! پاسخِ هر شش چیستانِ کهن را بدونِ یک دم درنگ و کاملاً درست گفت!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1985,7 +2241,15 @@
           "imagePrompt": "Dynamic action: Zal riding at full speed across the Royal Court arena, firing three arrows in rapid succession straight through a gleaming bronze ring!",
           "chainPreviousPanel": false,
           "narrationBox": "سپس در میدانِ هنر، زال با سوارکاری و تیراندازیِ بی‌نظیرش تمامِ پهلوانانِ دربار را به تحسین واداشت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Manuchehr",
+              "text": "آفرین بر بازو و خردِ تو ای زال! پیوندتان با رودابه فرخنده باد!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2035,7 +2299,15 @@
           "imagePrompt": "Radiant panoramic wedding celebration in flower-filled Kabul gardens: Zal and Rudabeh beneath a canopy of golden silk and lanterns while Sam and Sindokht beam proudly.",
           "chainPreviousPanel": false,
           "narrationBox": "جشنی به یادماندنی در کابل و زابلستان برپا شد؛ زال و رودابه با شادیِ دو سرزمین پیمانِ زندگی بستند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Sam",
+              "text": "مبارک باد فرزندانم! امروز دو سرزمین در شادی و دوستی یکی شدند!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2109,7 +2381,15 @@
           "imagePrompt": "Zal and Rudabeh strolling together through a sunlit courtyard of blooming orange trees.",
           "chainPreviousPanel": false,
           "narrationBox": "در زابلستانِ سرسبز، زال و رودابه با مهربانی و دادگری بر مردمان فرمان می‌راندند و همه دوستشان داشتند.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "این همه سرسبزی از مهر و آرامشی است که تو به این خانه آورده‌ای، رودابه!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2173,7 +2453,15 @@
           "imagePrompt": "Warm sunlit courtyard of Zabolestan palace where gentle Rudabeh rests beside flowering pomegranates while attentive Zal holds her hand.",
           "chainPreviousPanel": false,
           "narrationBox": "ماهها گذشت و زمانِ تولدِ فرزندِ زال و رودابه فرا رسید؛ کودکی که از همان آغاز، شکوه و بزرگی‌اش بی‌مانند بود!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Physician",
+              "text": "ای پهلوان، این نوزاد بسیار تنومند است؛ به تدبیری فراتر از دانشِ ما نیاز داریم!",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2222,7 +2510,15 @@
           "imagePrompt": "Dramatic golden-lit courtyard: Zal stepping swiftly to a glowing bronze brazier and touching the radiant iridescent Simurgh feather to the flame!",
           "chainPreviousPanel": false,
           "narrationBox": "وقتی پزشکان ناتوان ماندند، ناگهان زال به یادِ هدیهٔ مادرِ کوهستانش افتاد: پرِ درخشانِ سیمرغ!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Rudabeh",
+              "text": "زال… نوری زرین آسمانِ حیاط را روشن کرد! آیا سیمرغ آمده است؟",
+              "type": "whisper",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2286,7 +2582,15 @@
           "imagePrompt": "Awe-inspiring scene: giant radiant Simurgh landing gently on the marble balustrade of Zabolestan, illuminating the entire palace with warm golden light.",
           "chainPreviousPanel": false,
           "narrationBox": "در چشم‌برهم‌زدنی، سیمرغِ بزرگ بر ایوان فرود آمد و رازِ جراحیِ شگفت‌انگیز و گیاهِ شفابخش را به زال آموخت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "سپاس ای مادرِ مهربانم! دوباره در سخت‌ترین لحظه جانمان را نجات دادی!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2336,7 +2640,15 @@
           "imagePrompt": "Warm, radiant morning inside Zabolestan chamber: smiling healthy Rudabeh cradling joyful, sturdy newborn Rostam while Zal beams beside them.",
           "chainPreviousPanel": false,
           "narrationBox": "با راهنماییِ سیمرغ و شفایِ گیاهِ کوهی، رودابه در سلامتِ کامل چشم گشود و فرزندِ پهلوانشان زاده شد: «رستم»!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Physician",
+              "text": "معجزه شد! هم بانو رودابه در سلامتِ کامل است و هم نوزاد چون شیرِ نیرومند!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2410,7 +2722,15 @@
           "imagePrompt": "Radiant golden dust drifting gently down from Simurgh's majestic wings over the moonlit roof of Zabolestan.",
           "chainPreviousPanel": false,
           "narrationBox": "پیش از پرواز، سیمرغ بال‌های زرینش را بر فرازِ کاخ گشود و آیندهٔ پرشکوهِ رستم را بشارت داد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "بدرود ای سیمرغِ جاودان… نامِ مهربانی‌ات تا ابد در خانهٔ ما خواهد ماند!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2475,7 +2795,15 @@
           "imagePrompt": "Delighted grandfather Sam lifting beaming young Rostam high toward the sunny ceiling while Zal and Rudabeh laugh warmly.",
           "chainPreviousPanel": false,
           "narrationBox": "وقتی خبر به سام رسید، شتابان به زابلستان آمد و با دیدنِ نوهٔ تنومند و خندانش از شوق اشک ریخت!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Rudabeh",
+              "text": "ببین پدرجان، رستمِ کوچک از همین حالا با خنده به گرزت خیره شده است!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2525,7 +2853,15 @@
           "imagePrompt": "Cheerful Young Rostam helping an elderly baker lift a heavy sack of flour effortlessly onto a wooden cart.",
           "chainPreviousPanel": false,
           "narrationBox": "رستمِ نوجوان نه تنها نیرومندترین کودکِ شهر بود، بلکه همیشه هوایِ بچه‌های کوچک‌تر و سالمندان را داشت.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Baker",
+              "text": "آفرین به تو رستمِ مهربان! خدا بازو و دلِ پاکت را همیشه توانا بدارد!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2589,7 +2925,15 @@
           "imagePrompt": "Energetic Young Rostam practicing wrestling stances and lifting a hefty wooden training beam effortlessly in the sunlit garden.",
           "chainPreviousPanel": false,
           "narrationBox": "رستمِ کوچک به شگفتیِ همگان رشد می‌کرد؛ هنوز کودک بود که هوش، قدرت و دلِ مهربانش زبانزدِ شهر شد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "به زودی زمانش می‌رسد پسرم؛ اما نخست باید هنرِ صبر و خرد را بیاموزی!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2653,7 +2997,15 @@
           "imagePrompt": "Sunlit stone armory where Young Rostam lifts the massive gleaming bronze bull-mace of Sam cleanly overhead!",
           "chainPreviousPanel": false,
           "narrationBox": "یک روز در تالارِ سلاح‌ها، رستمِ نوجوان گرزِ سنگینِ پدربزرگش سام را چنان آسان بلند کرد که همه بهت‌زده شدند!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Young Rostam",
+              "text": "پدربزرگ، این گرز خیلی خوش‌دست است! وقتی بزرگ شدم به من می‌دهی؟",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2716,7 +3068,15 @@
           "imagePrompt": "Moonlit chaos in the Zabolestan plaza: a massive trumpeting white war-elephant rampaging past stone fountains as guards scramble clear.",
           "chainPreviousPanel": false,
           "narrationBox": "یک شبِ مهتابی، ناگهان فریادی در کاخ پیچید: فیلِ سپیدِ غول‌پیکرِ شاه زنجیر پاره کرده و در حیاط می‌تازد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Guard",
+              "text": "فرار کنید! فیلِ سپید زنجیر پاره کرده و هیچ‌کس حریفش نمی‌شود!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2763,7 +3123,15 @@
           "imagePrompt": "Explosive heroic action panel: Young Rostam leaping forward with dazzling speed and delivering a clean, non-lethal stunning tap of his bronze mace that brings the giant white elephant peacefully to its knees!",
           "chainPreviousPanel": false,
           "narrationBox": "رستمِ نوجوان بی‌هیچ هراسی در برابرِ فیلِ سپید ایستاد و با یک ضربهٔ دقیق و پهلوانی آن را آرام و مهار کرد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "شگفتا! پسرِ نوجوانم با یک ضربهٔ دقیق غولِ سپید را رام و آرام کرد!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2825,7 +3193,15 @@
           "imagePrompt": "Zal briefing clever Young Rostam beside a loaded salt-merchant caravan at dawn.",
           "chainPreviousPanel": false,
           "narrationBox": "زال دید پسرش آمادهٔ نخستین آزمونِ واقعی است؛ او را به مأموریتی هوشمندانه در دژِ بلندِ «کوهِ سپند» فرستاد.",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Zal",
+              "text": "به یاد بسپار رستم: در دژِ سپند، هوشمندی از هر شمشیری کارآمدتر است!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2873,7 +3249,15 @@
           "imagePrompt": "Young Rostam revealing his gleaming mace inside the sunlit courtyard of Mount Sepand fortress as surprised defenders drop their spears.",
           "chainPreviousPanel": false,
           "narrationBox": "رستمِ تیزهوش با کاروانِ نمک واردِ دژِ نفوذناپذیر شد و با شجاعت و زیرکی، دژ را برای ایران گشود!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Defender",
+              "text": "این کاروانِ نمک نیست… پهلوانِ جوانِ زابلستان درونِ دژ است!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2935,7 +3319,15 @@
           "imagePrompt": "Triumphant Young Rostam riding through the flower-decked gates of Zabolestan waving warmly to cheering crowds.",
           "chainPreviousPanel": false,
           "narrationBox": "هنگامِ بازگشتِ رستم از نخستین پیروزی‌اش در کوهِ سپند، تمامِ زابلستان به پیشوازِ قهرمانِ جوان آمد!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Rudabeh",
+              "text": "به خانه خوش آمدی قهرمانِ کوچکِ من! به هوش و شجاعتت می‌بالیم!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3000,7 +3392,15 @@
           "imagePrompt": "Grand sunset finale atop the sandstone cliffs of Zabolestan: Young Rostam standing heroically beside proud Zal and radiant Rudabeh, while far above in the golden clouds Simurgh spreads her luminous wings!",
           "chainPreviousPanel": false,
           "narrationBox": "شیربچهٔ ایران بالیده بود؛ از این پس، افسانه‌های بزرگِ رستم، رخش و هفت‌خوان در جلدهای آینده آغاز می‌شود!",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Rudabeh",
+              "text": "بنگرید… رستمِ دستان آمادهٔ نوشتنِ بزرگ‌ترین حماسه‌های تاریخِ ایران است!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
