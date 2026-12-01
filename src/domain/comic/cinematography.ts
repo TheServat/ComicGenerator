@@ -17,76 +17,67 @@ interface CameraShotSpec {
 const CAMERA_SHOTS: CameraShotSpec[] = [
   {
     id: "low_angle_hero",
-    label: "Extreme Low-Angle Hero Shot",
-    directive:
-      "Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky.",
+    label: "Low-Angle Monumental Shot",
+    directive: "Low-angle upward perspective emphasizing heroic scale and depth.",
     preferredRatios: ["3:4", "9:16"],
   },
   {
     id: "high_angle_aerial",
-    label: "High-Angle Bird's-Eye Vista",
-    directive:
-      "High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze.",
+    label: "High-Angle Sweeping Vista",
+    directive: "High-angle sweeping perspective with vast spatial depth and atmospheric haze.",
     preferredRatios: ["16:9", "4:3"],
   },
   {
     id: "dutch_angle_action",
-    label: "Dynamic Dutch-Angle Action",
-    directive:
-      "Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening.",
+    label: "Dynamic Tilted Angle",
+    directive: "Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum.",
     preferredRatios: ["16:9", "4:3", "3:4"],
   },
   {
     id: "macro_eyes_closeup",
-    label: "Intense Macro Close-Up",
-    directive:
-      "Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting.",
+    label: "Expressive Close-Up",
+    directive: "Tight cinematic close-up with shallow depth of field and crisp rim lighting.",
     preferredRatios: ["1:1", "4:3"],
     requiresCharacters: true,
   },
   {
     id: "over_shoulder_tension",
     label: "Over-the-Shoulder Depth Shot",
-    directive:
-      "Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus.",
+    directive: "Over-the-shoulder framing with soft foreground depth leading to the focal subject.",
     preferredRatios: ["4:3", "16:9", "3:4"],
     requiresCharacters: true,
   },
   {
     id: "profile_silhouette",
-    label: "Backlit Side-Profile Silhouette",
-    directive:
-      "Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour.",
+    label: "Backlit Side-Profile Shot",
+    directive: "Dramatic side-profile composition with crisp backlit rim-lighting.",
     preferredRatios: ["1:1", "3:4", "16:9"],
     requiresCharacters: true,
   },
   {
     id: "worms_eye_towering",
-    label: "Worm's-Eye Monumental Shot",
-    directive:
-      "Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures.",
+    label: "Ground-Level Upward Shot",
+    directive: "Dramatic ground-level upward angle emphasizing towering vertical scale.",
     preferredRatios: ["9:16", "3:4"],
   },
   {
     id: "tracking_side_wide",
-    label: "Cinematic Side-Tracking Wide",
-    directive:
-      "Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks.",
+    label: "Cinematic Wide Tracking Shot",
+    directive: "Wide lateral composition with layered foreground, midground, and distant horizon.",
     preferredRatios: ["16:9", "4:3"],
   },
   {
     id: "three_quarter_mid",
     label: "Three-Quarter Dramatic Medium",
     directive:
-      "Three-quarter front-side medium shot at chest level, dynamic body language and crisp environmental storytelling.",
+      "Three-quarter medium framing capturing expressive posture and environmental context.",
     preferredRatios: ["3:4", "1:1", "4:3"],
     requiresCharacters: true,
   },
   {
     id: "foreground_frame",
     label: "Foreground-Framed Depth Shot",
-    directive:
-      "Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax.",
+    directive: "Natural foreground elements framing the central scene for deep parallax.",
     preferredRatios: ["4:3", "3:4", "16:9"],
   },
 ];
@@ -96,6 +87,7 @@ interface LocationTemplate {
   name: string;
   keywords: RegExp;
   visualAnchor: string;
+  shortAnchor: string;
   referencePrompt: string;
 }
 
@@ -103,44 +95,56 @@ const LOCATION_CATALOG: LocationTemplate[] = [
   {
     id: "loc_alborz",
     name: "Alborz Sacred Mountain Range",
-    keywords: /alborz|mountain|peak|cliff|valley|snow|ridge|cave|forest/i,
+    keywords: /alborz|mountain|peak|cliff|valley|snow|ridge|cedar/i,
     visualAnchor:
-      "Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass.",
+      "Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below.",
+    shortAnchor: "Curved dark-obsidian ridge visible on the left side of Alborz.",
     referencePrompt:
       "Master environment concept art reference sheet (no characters, no text, no borders): Iconic Alborz Mountain range of ancient Persia — twin jagged snow-capped granite peaks with a distinctive curved obsidian ridge on the left, sunlit emerald cedar valleys below, golden mist drifting through the central pass, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
   },
   {
     id: "loc_ahriman_chasm",
     name: "Shadow Chasm of Ahriman",
-    keywords: /ahriman|demon|div|shadow|volcanic|obsidian|dark|abyss|smoke|ember|infernal/i,
+    keywords: /ahriman|demon|div|shadow|volcanic|obsidian|abyss/i,
     visualAnchor:
-      "Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting.",
+      "Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist.",
+    shortAnchor: "Jagged obsidian spires and glowing amber fissures in the dark canyon.",
     referencePrompt:
       "Master environment concept art reference sheet (no characters, no text, no borders): Mythic shadow volcanic canyon of Ahriman — cracked dark-basalt gorge with dramatic jagged obsidian spires, glowing amber-crimson magma streams, swirling purple-dark mist and embers, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
   },
   {
     id: "loc_persian_court",
     name: "Ancient Persian Royal Court",
-    keywords: /throne|palace|court|king|crown|hall|city|banner|feast|council|jamshid|fereydun/i,
+    keywords: /throne|palace|court|royal terrace|columns|hall|council|jamshid|fereydun/i,
     visualAnchor:
-      "Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners.",
+      "Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners.",
+    shortAnchor: "Fluted bull-headed limestone columns and bronze braziers of the Royal Court.",
     referencePrompt:
       "Master environment concept art reference sheet (no characters, no text, no borders): Ancient Persian epic royal stone terrace palace with fluted bull-headed limestone columns, glowing bronze fire braziers, crimson-and-gold banners, sweeping mountain horizon behind, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
   },
   {
     id: "loc_damavand",
     name: "Mount Damavand & Cavern",
-    keywords: /damavand|chain|zahhak|serpent|storm|anvil|forge|kaveh|battlefield|war/i,
+    keywords: /damavand|chain|zahhak|cavern|forge|anvil|kaveh/i,
     visualAnchor:
-      "Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes.",
+      "Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs.",
+    shortAnchor: "Solitary snow-crowned conical silhouette of Mount Damavand on the horizon.",
     referencePrompt:
       "Master environment concept art reference sheet (no characters, no text, no borders): Colossal solitary snow-crowned volcanic peak of Mount Damavand piercing storm clouds, craggy dark basalt cliffs and ancient cavern entrance, dramatic lightning glow, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
   },
 ];
 
+const INDOOR_OR_MACRO_RE =
+  /\b(macro|close-up|inside|chamber|dungeon|kitchen|tent|library|forge|workshop|shelter|armory|hallway|corridor|indoor|alcove|brazier|anvil|table|hearth|cradle)\b/i;
+
+const FOREIGN_REGION_RE =
+  /\b(yemen|desert|dunes|sea|ship|ocean|coastal|kabul|zabolestan|steppe|turan|arvand)\b/i;
+
+const COSMIC_ONLY_RE = /\b(cosmic|universe|nebula|galaxy|starlight)\b/i;
+
 /**
  * Selects a varied, non-repeating cinematic camera shot for a panel,
- * avoiding repeating the previous panel's camera angle.
+ * avoiding repeating the previous panel's camera angle and respecting whether characters appear.
  */
 export function selectPanelCameraShot(
   pageNumber: number,
@@ -163,21 +167,32 @@ export function selectPanelCameraShot(
 }
 
 /**
- * Detects the canonical recurring location for a panel so mountains, palaces,
- * and landmarks stay visually consistent across the entire volume.
+ * Detects the canonical recurring location for a panel while avoiding
+ * mismatching indoor/macro, cosmic, or foreign-region scenes.
  */
 export function matchPanelLocation(
   imagePrompt: string,
   continuityNote: string,
 ): LocationTemplate | undefined {
   const haystack = `${imagePrompt} ${continuityNote}`;
+
   if (
-    /\b(cosmic|universe|nebula|galaxy|starlight)\b/i.test(haystack) &&
+    COSMIC_ONLY_RE.test(haystack) &&
     !/\b(alborz|mountain|peak|palace|court|damavand)\b/i.test(haystack)
   ) {
     return undefined;
   }
-  return LOCATION_CATALOG.find((loc) => loc.keywords.test(haystack));
+
+  const isIndoorOrMacro = INDOOR_OR_MACRO_RE.test(imagePrompt);
+  const isForeignRegion = FOREIGN_REGION_RE.test(haystack) && !/\balborz\b/i.test(continuityNote);
+
+  for (const loc of LOCATION_CATALOG) {
+    if (!loc.keywords.test(haystack)) continue;
+    if ((loc.id === "loc_alborz" || loc.id === "loc_damavand") && isIndoorOrMacro) continue;
+    if (loc.id === "loc_alborz" && isForeignRegion) continue;
+    return loc;
+  }
+  return undefined;
 }
 
 /**
@@ -203,8 +218,8 @@ export function buildVolumeLocations(plan: MasterPlan): FlowBundleLocation[] {
 }
 
 /**
- * Strips generic repetitive shot phrasing and injects a fresh camera angle
- * plus canonical location consistency anchor.
+ * Strips generic repetitive shot phrasing and builds a crisp, scene-first,
+ * non-redundant visual prompt with appropriate camera & location cues.
  */
 export function enrichPanelPrompt(
   rawPrompt: string,
@@ -219,9 +234,28 @@ export function enrichPanelPrompt(
     )
     .trim();
 
-  const locPart = location ? ` ${location.visualAnchor}` : "";
+  let locPart = "";
+  if (location) {
+    const alreadyDescribed =
+      (location.id === "loc_alborz" &&
+        /alborz/i.test(cleaned) &&
+        /snow-capped|twin/i.test(cleaned)) ||
+      (location.id === "loc_damavand" &&
+        /damavand/i.test(cleaned) &&
+        /snow|conical/i.test(cleaned)) ||
+      (location.id === "loc_persian_court" &&
+        /columns/i.test(cleaned) &&
+        /terrace|palace|court/i.test(cleaned)) ||
+      (location.id === "loc_ahriman_chasm" &&
+        /obsidian/i.test(cleaned) &&
+        /canyon|chasm|gorge/i.test(cleaned));
+    locPart = ` ${alreadyDescribed ? location.shortAnchor : location.visualAnchor}`;
+  }
+
+  const isCloseUp = /\b(macro|close-up)\b/i.test(cleaned);
+  const cameraPart = isCloseUp ? "" : ` ${shot.directive}`;
   const headroomPart = hasCharacters ? " Generous headroom above heads and crowns." : "";
-  return `${cleaned} ${shot.directive}${locPart}${headroomPart} Full-bleed borderless graphic novel artwork.`;
+  return `${cleaned}${cameraPart}${locPart}${headroomPart} Full-bleed borderless graphic novel artwork.`;
 }
 
 /**
