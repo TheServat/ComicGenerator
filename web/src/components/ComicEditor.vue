@@ -1186,7 +1186,8 @@ onBeforeUnmount(() => {
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
 .panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; }
 .panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
-.panel-img { width: 100%; height: 100%; object-fit: cover; display: block; user-select: none; }
+.panel-img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; user-select: none; }
+.cover-art .panel-img { object-position: 50% 25%; }
 .panel-placeholder { width: 100%; height: 100%; background: #1e222b; color: #9ca3af; display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: monospace; font-size: 12px; }
 
 .panel-add-bar { display: none; position: absolute; top: 8px; left: 8px; z-index: 45; background: rgba(12,14,20,0.9); border: 1px solid rgba(255,255,255,0.15); border-radius: 7px; padding: 3px; gap: 3px; }
@@ -1194,9 +1195,8 @@ onBeforeUnmount(() => {
 .mini-btn { background: transparent; color: #e2e8f0; border: none; border-radius: 4px; padding: 3px 6px; font-size: 10.5px; cursor: pointer; display: inline-flex; align-items: center; gap: 3px; font-family: inherit; }
 .mini-btn:hover, .mini-btn.active { background: rgba(99,102,241,0.35); color: #fff; }
 
-.layout-bleed-merge { position: relative; width: 100%; height: 100%; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 18px rgba(10,12,18,0.14); }
-.bleed-top { position: absolute; top: 0; left: 0; right: 0; height: 57%; z-index: 2; }
-.bleed-bottom { position: absolute; bottom: 0; left: 0; right: 0; height: 57%; z-index: 1; }
+.layout-bleed-merge { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
+.bleed-top, .bleed-bottom { position: relative; width: 100%; height: 100%; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 18px rgba(10,12,18,0.14); }
 .layout-cinematic-inset { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 67.5% 31%; gap: 1.5%; }
 .inset-bg, .inset-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
 .inset-overlay { position: absolute; top: 43%; left: 26px; width: 240px; height: 240px; border: 3px solid #0e1015; border-radius: 6px; outline: 5px solid #faf8f4; box-shadow: 0 16px 36px rgba(0,0,0,0.68); z-index: 15; transform: rotate(-1.5deg); }

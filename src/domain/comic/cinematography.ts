@@ -206,7 +206,7 @@ export function enrichPanelPrompt(
     .trim();
 
   const locPart = location ? ` Environment consistency: ${location.visualAnchor}` : "";
-  return `Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins. Camera: ${shot.label} — ${shot.directive} ${cleaned}${locPart}`;
+  return `Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: ${shot.label} — ${shot.directive} ${cleaned}${locPart}`;
 }
 
 /**

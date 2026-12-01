@@ -356,9 +356,10 @@ body.show-guides .comic-page::after {
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
 .panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; }
 .panel-img {
-  width: 100%; height: 100%; object-fit: cover; display: block;
+  width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block;
   user-select: none; -webkit-user-drag: none; transition: transform 0.1s ease;
 }
+.cover-art .panel-img { object-position: 50% 25%; }
 .panel-placeholder {
   width: 100%; height: 100%; background: #1e222b; color: #9ca3af;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
@@ -379,11 +380,17 @@ body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
 }
 .mini-add-btn:hover { background: rgba(59, 130, 246, 0.28); color: #fff; }
 
-/* Layouts — Modern Sleek Ink Framing */
-.layout-bleed-merge { position: relative; width: 100%; height: 100%; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 18px rgba(10, 12, 18, 0.14); }
-.bleed-top { position: absolute; top: 0; left: 0; right: 0; height: 57%; z-index: 2; }
-.bleed-top .panel-media-wrap { -webkit-mask-image: linear-gradient(to bottom, black 74%, transparent 100%); mask-image: linear-gradient(to bottom, black 74%, transparent 100%); }
-.bleed-bottom { position: absolute; bottom: 0; left: 0; right: 0; height: 57%; z-index: 1; }
+/* Layouts — Modern Sleek Ink Framing (Head-Safe, Zero Overlap) */
+.layout-bleed-merge {
+  position: relative; width: 100%; height: 100%;
+  display: grid; grid-template-rows: 49.25% 49.25%; gap: 1.5%;
+}
+.bleed-top, .bleed-bottom {
+  position: relative; width: 100%; height: 100%;
+  border: 2.5px solid #0e1015; border-radius: 4px;
+  box-shadow: 0 6px 18px rgba(10, 12, 18, 0.14);
+}
+.bleed-top .panel-media-wrap, .bleed-bottom .panel-media-wrap { border-radius: 2px; }
 
 .layout-cinematic-inset { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 67.5% 31%; gap: 1.5%; }
 .inset-bg, .inset-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
@@ -396,12 +403,12 @@ body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
 .inset-overlay .panel-media-wrap { border-radius: 3px; }
 
 .layout-diagonal { position: relative; width: 100%; height: 100%; background: #0e1015; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 18px rgba(10, 12, 18, 0.16); }
-.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 39%; z-index: 3; }
-.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 80%, 0 98%); }
-.diag-2 { position: absolute; top: 31%; left: 0; right: 0; height: 40%; z-index: 2; }
-.diag-2 .panel-media-wrap { clip-path: polygon(0 18%, 100% 0, 100% 98%, 0 80%); }
-.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 39%; z-index: 1; }
-.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 18%, 100% 100%, 0 100%); }
+.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 36%; z-index: 3; }
+.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 98%); }
+.diag-2 { position: absolute; top: 32%; left: 0; right: 0; height: 37%; z-index: 2; }
+.diag-2 .panel-media-wrap { clip-path: polygon(0 10%, 100% 0, 100% 98%, 0 88%); }
+.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 36%; z-index: 1; }
+.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%); }
 
 .layout-asymmetric { width: 100%; height: 100%; display: grid; grid-template-columns: 44.5% 54%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
 .asym-tall { grid-row: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
