@@ -1,4 +1,6 @@
+import { buildEan13BarcodeSvg } from "../../domain/comic/barcode";
 import { WrapCoverSpec } from "../../domain/comic/printProduction";
+import { getComicFontStyles } from "./fonts";
 
 function esc(s: string): string {
   return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -18,6 +20,7 @@ export function renderWrapCoverHtml(params: {
   backImage?: string;
   backBlurb?: string;
   backPoem?: { hemistich1: string; hemistich2: string };
+  isbn?: string;
   showGuides?: boolean;
 }): string {
   const s = params.spec;
@@ -37,7 +40,7 @@ export function renderWrapCoverHtml(params: {
 <head>
 <meta charset="UTF-8" />
 <title>${esc(params.seriesTitle)} — Wrap Cover</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Lalezar&family=Vazirmatn:wght@500;700;900&display=swap" rel="stylesheet">
+${getComicFontStyles()}
 <style>
   @page { size: ${s.totalWidthMm}mm ${s.totalHeightMm}mm; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -80,7 +83,7 @@ export function renderWrapCoverHtml(params: {
       <p>${esc(params.backBlurb || "")}</p>
     </div>
     ${params.backPoem ? `<div class="back-poem">${esc(params.backPoem.hemistich1)} ❖ ${esc(params.backPoem.hemistich2)}</div>` : ""}
-    <div class="barcode">ISBN / BARCODE</div>
+    <div class="barcode" style="padding:1mm">${buildEan13BarcodeSvg(params.isbn)}</div>
     <div class="back-pub">${esc(params.publisherBadge)} • ${esc(params.issueBadge)}</div>
   </div>
 

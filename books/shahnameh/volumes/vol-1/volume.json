@@ -3,5 +3,9 @@
   "issueBadge": "جلد اول",
   "volumeTitle": "سپیده‌دم پادشاهی و پیدایش آتش",
   "targetPages": 62,
-  "outputHtmlName": "volume-1.html"
+  "outputHtmlName": "volume-1.html",
+  "colophon": {
+    "isbn": "978-600-8450-01-6",
+    "fipa": "۳۱۲۴-۹۹م"
+  }
 }

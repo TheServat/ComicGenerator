@@ -157,6 +157,7 @@ export class CliApp {
           backImage,
           backBlurb: config.foreword?.subtitle || config.foreword?.paragraphs?.[0] || "",
           backPoem: lastPage?.shahnamehPoem,
+          isbn: config.colophon?.isbn,
         });
         const outPath = path.join(this.deps.repo.getPaths().outputDir, "cover-wrap.html");
         fs.mkdirSync(path.dirname(outPath), { recursive: true });

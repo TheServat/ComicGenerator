@@ -330,6 +330,10 @@ export class FileSystemComicRepository implements IComicRepository {
       priceTag: book.priceTag || DEFAULT_PROJECT_CONFIG.priceTag,
       author: book.author,
       foreword: book.foreword,
+      colophon:
+        book.colophon || vol.colophon
+          ? { ...(book.colophon || {}), ...(vol.colophon || {}) }
+          : undefined,
       masterStyle: book.masterStyle || DEFAULT_PROJECT_CONFIG.masterStyle,
       negativePrompt: book.negativePrompt || DEFAULT_PROJECT_CONFIG.negativePrompt,
       qaRules: {

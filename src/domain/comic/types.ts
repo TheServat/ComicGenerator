@@ -40,6 +40,15 @@ export interface BookForeword {
   authorName: string;
 }
 
+export interface BookColophon {
+  isbn?: string;
+  fipa?: string;
+  edition?: string;
+  illustrator?: string;
+  printRun?: string;
+  copyrightNotice?: string;
+}
+
 export interface ProjectConfig {
   seriesTitle: string;
   issueBadge: string;
@@ -47,6 +56,7 @@ export interface ProjectConfig {
   priceTag: string;
   author?: string;
   foreword?: BookForeword;
+  colophon?: BookColophon;
   targetPages: number;
   masterStyle: string;
   negativePrompt: string;
@@ -220,6 +230,7 @@ export interface BookMetadata {
   priceTag: string;
   author?: string;
   foreword?: BookForeword;
+  colophon?: BookColophon;
   masterStyle: string;
   negativePrompt: string;
   qaRules: QARules;
@@ -231,6 +242,7 @@ export interface VolumeMetadata {
   volumeTitle: string;
   targetPages?: number;
   outputHtmlName: string;
+  colophon?: BookColophon;
 }
 
 export interface BookSummary {

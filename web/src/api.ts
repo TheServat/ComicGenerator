@@ -1,4 +1,11 @@
-import type { BookSummary, ProjectConfig, StatusResponse } from "./types";
+import type {
+  BookSummary,
+  GlossaryEntry,
+  PanelVersionEntry,
+  ProjectConfig,
+  SeriesVolumeRow,
+  StatusResponse,
+} from "./types";
 
 async function request<T>(url: string, options?: RequestInit): Promise<T> {
   const res = await fetch(url, {
@@ -63,7 +70,57 @@ export const api = {
       },
     ),
   getSeriesDashboard: (bookSlug?: string) =>
-    request<{ bookSlug: string; totalVolumes: number; volumes: any[] }>(
+    request<{ bookSlug: string; totalVolumes: number; volumes: SeriesVolumeRow[] }>(
       `/api/series/dashboard${bookSlug ? `?book=${encodeURIComponent(bookSlug)}` : ""}`,
     ),
+  uploadPanel: (fileName: string, dataUrl: string) =>
+    request<{ ok: boolean; fileName: string; archived: string | null }>("/api/panels/upload", {
+      method: "POST",
+      body: JSON.stringify({ fileName, dataUrl }),
+    }),
+  getPanelHistory: (fileName: string) =>
+    request<{ fileName: string; versions: PanelVersionEntry[] }>(
+      `/api/panels/history?fileName=${encodeURIComponent(fileName)}`,
+    ),
+  restorePanelVersion: (fileName: string, versionFile: string) =>
+    request<{ ok: boolean; fileName: string }>("/api/panels/restore", {
+      method: "POST",
+      body: JSON.stringify({ fileName, versionFile }),
+    }),
+  importPanelsZip: (zipBase64: string) =>
+    request<{ ok: boolean; importedPanels: number; importedCharacters: number }>(
+      "/api/panels/import-zip",
+      {
+        method: "POST",
+        body: JSON.stringify({ zipBase64 }),
+      },
+    ),
+  uploadCharacterImage: (fileName: string, dataUrl: string) =>
+    request<{ ok: boolean; fileName: string }>("/api/characters/upload", {
+      method: "POST",
+      body: JSON.stringify({ fileName, dataUrl }),
+    }),
+  updatePanelPrompt: (pageNumber: number, panelIndex: number, imagePrompt: string) =>
+    request<{ ok: boolean; fileName: string }>("/api/panels/update-prompt", {
+      method: "POST",
+      body: JSON.stringify({ pageNumber, panelIndex, imagePrompt }),
+    }),
+  saveGlossary: (glossary: GlossaryEntry[]) =>
+    request<{ ok: boolean; count: number; htmlPath: string }>("/api/glossary/save", {
+      method: "POST",
+      body: JSON.stringify({ glossary }),
+    }),
+  buildCoverWrap: (payload: { trimKey: string; paperKey: string; binding: string }) =>
+    request<{ ok: boolean; file: string; spec: any }>("/api/cover-wrap", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
+  getMissingPanels: () =>
+    request<{
+      volume: string;
+      total: number;
+      generated: number;
+      missingCount: number;
+      missing: { fileName: string; pageNumber: number }[];
+    }>("/api/missing-panels"),
 };

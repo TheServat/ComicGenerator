@@ -1,3 +1,4 @@
+import { buildEan13BarcodeSvg, normalizeIsbn13 } from "../../domain/comic/barcode";
 import { BUBBLE_TYPES_META, buildBubbleShapeSvgPath } from "../../domain/comic/bubbleShapes";
 import { detectSfxStyle } from "../../domain/comic/sfxStyles";
 import { ComicPage, ComicPanel, GlossaryEntry, ProjectConfig } from "../../domain/comic/types";
@@ -82,6 +83,64 @@ function renderSlot(
   if (!panel) return `<div class="panel-slot ${className}"></div>`;
   const panelId = `p${pageNumber}_${panel.panelIndex}`;
   return `<div class="panel-slot ${className}" data-panel-id="${panelId}">${renderPanelHtml(pageNumber, panel, panelExistsFn)}</div>`;
+}
+
+export function renderColophonPageHtml(config: ProjectConfig, volumeTitle: string): string {
+  const c = config.colophon || {};
+  const isbn = normalizeIsbn13(c.isbn);
+  const barcodeSvg = buildEan13BarcodeSvg(isbn);
+  const rows = [
+    { label: "نام اثر و مجموعه", value: `${config.seriesTitle} — ${volumeTitle}`, id: "col_title" },
+    { label: "شماره جلد", value: config.issueBadge, id: "col_issue" },
+    {
+      label: "نویسنده و بازآفرینی",
+      value: config.author || config.foreword?.authorName || "سجاد ثروت‌جو",
+      id: "col_author",
+    },
+    {
+      label: "کارگردانی هنری و تصویرسازی",
+      value: c.illustrator || "استودیو کمیک شاهنامه",
+      id: "col_illus",
+    },
+    { label: "ناشر", value: config.publisherBadge, id: "col_pub" },
+    {
+      label: "نوبت چاپ و ویرایش",
+      value: c.edition || "چاپ نخست — نسخه کلکسیونی",
+      id: "col_edition",
+    },
+    { label: "شمارگان", value: c.printRun || "۱۰۰۰ نسخه", id: "col_run" },
+    { label: "شماره فیپا", value: c.fipa || "ثبت کتابخانه ملی", id: "col_fipa" },
+    { label: "شابک (ISBN-13)", value: isbn, id: "col_isbn" },
+  ];
+
+  const rowsHtml = rows
+    .map(
+      (r) => `
+      <div class="colophon-row">
+        <span class="colophon-label">${r.label}:</span>
+        <span class="colophon-value inline-editable editable" data-id="${r.id}" contenteditable="false">${r.value}</span>
+      </div>`,
+    )
+    .join("\n");
+
+  return `
+  <section class="comic-page colophon-page">
+    <div class="colophon-frame">
+      <div class="colophon-header">
+        <div class="foreword-kicker inline-editable editable" data-id="col_kicker" contenteditable="false">${config.seriesTitle} • شناسنامه اثر</div>
+        <h2 class="colophon-title inline-editable editable" data-id="col_heading" contenteditable="false">شناسنامه و حقوق نشر کتاب</h2>
+        <div class="foreword-divider"><span>❖</span></div>
+      </div>
+      <div class="colophon-card">
+        ${rowsHtml}
+      </div>
+      <p class="colophon-notice inline-editable editable" data-id="col_notice" contenteditable="false">${c.copyrightNotice || "تمامی حقوق نشر، بازآفرینی ادبی و آثار تصویری این جلد محفوظ است."}</p>
+      <div class="colophon-bottom">
+        <div class="colophon-poem inline-editable editable" data-id="col_poem" contenteditable="false">بناهای آباد گردد خراب ❖ ز باران و از تابش آفتاب / پی افکندم از نظم کاخی بلند ❖ که از باد و باران نیابد گزند</div>
+        <div class="colophon-barcode-box">${barcodeSvg}</div>
+      </div>
+    </div>
+  </section>`;
 }
 
 export function renderForewordPageHtml(config: ProjectConfig, volumeTitle: string): string {

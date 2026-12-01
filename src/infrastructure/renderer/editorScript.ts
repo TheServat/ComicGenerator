@@ -1839,6 +1839,33 @@ function runPrintPreflight() {
         warnings.push({ pageIdx, label: 'صفحه ' + (pageIdx + 1) + ': المان به لبه برش (Bleed) بیش از حد نزدیک است', el });
       }
     });
+
+    pg.querySelectorAll('.panel-slot .panel-img').forEach(img => {
+      if (!img.complete || !img.naturalWidth || !img.naturalHeight) return;
+      const slot = img.closest('.panel-slot');
+      const sRect = (slot || img).getBoundingClientRect();
+      if (sRect.width <= 0 || sRect.height <= 0) return;
+      const printWIn = sRect.width / 96;
+      const printHIn = sRect.height / 96;
+      const effDpi = Math.round(Math.min(img.naturalWidth / printWIn, img.naturalHeight / printHIn));
+      if (effDpi < 180) {
+        warnings.push({
+          pageIdx,
+          label: 'صفحه ' + (pageIdx + 1) + ' (' + (img.alt || 'پنل') + '): رزولوشن پایین‌تر از استاندارد چاپ (' + effDpi + ' DPI)',
+          el: slot,
+        });
+      }
+      const imgRatio = img.naturalWidth / img.naturalHeight;
+      const slotRatio = sRect.width / sRect.height;
+      const diffPct = Math.abs(imgRatio - slotRatio) / Math.max(imgRatio, slotRatio);
+      if (diffPct > 0.45) {
+        warnings.push({
+          pageIdx,
+          label: 'صفحه ' + (pageIdx + 1) + ' (' + (img.alt || 'پنل') + '): تفاوت زیاد نسبت ابعاد تصویر و قاب (' + Math.round(diffPct * 100) + '٪)',
+          el: slot,
+        });
+      }
+    });
   });
 
   const parts = [];
@@ -1846,7 +1873,7 @@ function runPrintPreflight() {
     parts.push('<div class="preflight-item" style="border-color:#f59e0b;color:#fde68a"><span>تصاویر پنلِ در انتظار تولید: ' + missingPanels.toLocaleString('fa-IR') + ' پنل</span><span>در جریان</span></div>');
   }
   if (warnings.length === 0) {
-    parts.push('<div class="preflight-ok">همه حباب‌ها و متون در محدوده امن چاپ (Safe Zone) قرار دارند ✓</div>');
+    parts.push('<div class="preflight-ok">همه حباب‌ها، متون و کیفیت تصاویر در محدوده امن و استاندارد چاپ (Safe Zone &amp; DPI) قرار دارند ✓</div>');
   } else {
     warnings.slice(0, 30).forEach((w, idx) => {
       parts.push('<div class="preflight-item" data-pf-idx="' + idx + '"><span>' + w.label + '</span><span style="color:#a5b4fc">پرش ↗</span></div>');
@@ -1858,10 +1885,52 @@ function runPrintPreflight() {
       const item = warnings[parseInt(row.dataset.pfIdx, 10)];
       closeStudioModals();
       jumpToPage(item.pageIdx);
-      setTimeout(() => selectElement(item.el), 220);
+      setTimeout(() => {
+        if (!item.el) return;
+        if (item.el.classList.contains('panel-slot')) selectPanel(item.el.dataset.panelId);
+        else selectElement(item.el);
+      }, 220);
     });
   });
   modal.classList.add('open');
+}
+
+async function saveLayoutToServer() {
+  if (location.protocol === 'file:') {
+    showToast('برای ذخیره مستقیم روی سرور، فایل را از آدرس وب استودیو (npm run web) باز کنید یا از خروجی JSON استفاده کنید');
+    return;
+  }
+  try {
+    const res = await fetch('/api/editor/save', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ storageKey: STORAGE_KEY, state }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data?.error || 'خطا در ذخیره');
+    showToast('چیدمان مستقیماً در فایل‌های جلد روی سرور ذخیره شد ✓');
+  } catch (err) {
+    showToast('خطا در ذخیره سرور: ' + (err?.message || err));
+  }
+}
+
+async function syncMasterPlanToServer() {
+  if (location.protocol === 'file:') {
+    showToast('برای ثبت دائمی متون، کتاب را از طریق سرور وب (npm run web) باز کنید');
+    return;
+  }
+  try {
+    const res = await fetch('/api/editor/sync-master-plan', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ state }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data?.error || 'خطا در همگام‌سازی');
+    showToast('متون در master-plan.json و flow-bundle.json ثبت دائم شد (' + (data.updatedFields || 0).toLocaleString('fa-IR') + ' مورد) ✓');
+  } catch (err) {
+    showToast('خطا در همگام‌سازی سرور: ' + (err?.message || err));
+  }
 }
 
 // Keyboard shortcuts

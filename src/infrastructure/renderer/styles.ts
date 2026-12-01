@@ -252,6 +252,7 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
   animation: pageReveal 0.34s var(--ease-spring);
 }
 .pages-stage.mode-single .comic-page.foreword-page.active-page,
+.pages-stage.mode-single .comic-page.colophon-page.active-page,
 .pages-stage.mode-single .comic-page.guide-page.active-page,
 .pages-stage.mode-single .comic-page.glossary-page.active-page {
   display: flex;
@@ -689,6 +690,61 @@ body.editor-mode .inline-editable.selected {
   font-size: 12.2px; line-height: 1.72; color: #e2e8f0; margin: 0;
 }
 
+/* Collector's Colophon / شناسنامه Page */
+.colophon-page {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(217, 179, 82, 0.12), transparent 65%),
+    linear-gradient(180deg, #0b0e17 0%, #111624 55%, #090c14 100%);
+  padding: 34px;
+  display: flex; align-items: stretch; justify-content: center;
+}
+.colophon-frame {
+  width: 100%; height: 100%;
+  border: 1.5px solid rgba(217, 179, 82, 0.48);
+  border-radius: 16px;
+  background: rgba(12, 16, 26, 0.86);
+  padding: 34px 40px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  color: #f1f5f9;
+}
+.colophon-header { text-align: center; }
+.colophon-title {
+  font-family: 'Lalezar', cursive; font-size: 36px; line-height: 1.15;
+  background: linear-gradient(180deg, #fff8dc 0%, #f5c542 55%, #c98612 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.colophon-card {
+  border: 1px solid rgba(217, 179, 82, 0.25);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 18px 22px;
+  display: flex; flex-direction: column; gap: 11px;
+}
+.colophon-row {
+  display: flex; justify-content: space-between; gap: 16px;
+  border-bottom: 1px dashed rgba(217, 179, 82, 0.16);
+  padding-bottom: 8px; font-size: 13.5px;
+}
+.colophon-row:last-child { border-bottom: none; padding-bottom: 0; }
+.colophon-label { color: #94a3b8; font-weight: 700; white-space: nowrap; }
+.colophon-value { color: #fde68a; font-weight: 700; text-align: left; }
+.colophon-notice {
+  font-size: 13px; line-height: 1.85; color: #cbd5e1; text-align: justify;
+  padding: 12px 16px; border-right: 3px solid #d4af37;
+  background: rgba(217, 179, 82, 0.06); border-radius: 8px;
+}
+.colophon-bottom {
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  padding-top: 12px; border-top: 1px solid rgba(217, 179, 82, 0.22);
+}
+.colophon-poem {
+  font-family: 'Amiri', serif; font-size: 16px; color: #fde68a; line-height: 1.75; flex: 1;
+}
+.colophon-barcode-box {
+  width: 170px; height: 74px; padding: 4px; background: #fff; border-radius: 6px;
+  flex-shrink: 0; border: 1px solid rgba(217, 179, 82, 0.6);
+}
+
 /* Inner Comic Canvas & Panels */
 .comic-canvas { position: relative; width: 100%; height: 100%; }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
@@ -960,6 +1016,7 @@ ${generateSfxStylesCss()}
   }
   .pages-stage.mode-single .comic-page { display: block !important; }
   .pages-stage.mode-single .comic-page.foreword-page,
+  .pages-stage.mode-single .comic-page.colophon-page,
   .pages-stage.mode-single .comic-page.guide-page,
   .pages-stage.mode-single .comic-page.glossary-page { display: flex !important; }
   .comic-page {

@@ -28,8 +28,13 @@ import {
   computeSpineWidthMm,
   computeWrapCoverSpec,
 } from "../src/domain/comic/printProduction";
+import { buildEan13BarcodeSvg, normalizeIsbn13 } from "../src/domain/comic/barcode";
 import { ComicHtmlRenderer } from "../src/infrastructure/renderer/ComicHtmlRenderer";
-import { renderGlossaryPageHtml } from "../src/infrastructure/renderer/templates";
+import { getComicFontStyles, GOOGLE_FONTS_LINK } from "../src/infrastructure/renderer/fonts";
+import {
+  renderColophonPageHtml,
+  renderGlossaryPageHtml,
+} from "../src/infrastructure/renderer/templates";
 import { MasterPlan } from "../src/domain/comic/types";
 import { normalizeAndValidatePlan } from "../src/domain/comic/validation";
 
@@ -383,5 +388,40 @@ describe("Comic Domain - Bubble Types & 40 SVG Shapes", () => {
     assert.ok(fullHtml.includes("togglePopoutSelected"));
     assert.ok(fullHtml.includes("toggleGuidedView"));
     assert.ok(fullHtml.includes('id="guided-nav"'));
+  });
+
+  it("generates valid EAN-13 ISBN barcodes, Colophon pages, and offline/online font styles", () => {
+    assert.equal(normalizeIsbn13("978-600-8450-01-6"), "9786008450016");
+    assert.equal(normalizeIsbn13("978-600-8450-01"), "9786008450016");
+    const svg = buildEan13BarcodeSvg("978-600-8450-01-6");
+    assert.ok(svg.startsWith("<svg") && svg.includes("ISBN 978-600-8450-01-6"));
+
+    const colophonHtml = renderColophonPageHtml(
+      {
+        seriesTitle: "شاهنامه",
+        issueBadge: "جلد اول",
+        publisherBadge: "نشر اسطوره",
+        priceTag: "نسخه کلکسیونی",
+        author: "سجاد ثروت‌جو",
+        colophon: { isbn: "978-600-8450-01-6", edition: "چاپ نخست" },
+        outputHtmlName: "volume-1.html",
+        targetPages: 52,
+        masterStyle: "Comic",
+        negativePrompt: "text",
+        qaRules: {
+          forbidText: true,
+          forbidBorders: true,
+          strictCharacterMatch: true,
+          maxAutoRetries: 2,
+        },
+      },
+      "سپیده‌دم پادشاهی",
+    );
+    assert.ok(colophonHtml.includes('class="comic-page colophon-page"'));
+    assert.ok(colophonHtml.includes("9786008450016"));
+    assert.ok(colophonHtml.includes("چاپ نخست"));
+
+    const fallbackFonts = getComicFontStyles("nonexistent-font-dir");
+    assert.equal(fallbackFonts, GOOGLE_FONTS_LINK);
   });
 });

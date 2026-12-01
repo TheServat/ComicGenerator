@@ -19,6 +19,8 @@
     "series:dashboard": "node scripts/series-dashboard.mjs",
     "trailer": "node scripts/assemble-trailer.mjs",
     "export:digital": "node scripts/export-digital.mjs",
+    "fonts:download": "node scripts/download-fonts.mjs",
+    "pdf:cmyk": "node scripts/convert-cmyk.mjs",
     "lint": "eslint \"src/**/*.ts\" \"tests/**/*.ts\"",
     "lint:fix": "eslint \"src/**/*.ts\" \"tests/**/*.ts\" --fix",
     "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\"",

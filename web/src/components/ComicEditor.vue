@@ -13,11 +13,15 @@ import {
   Copy,
   Crop,
   Eye,
+  Focus,
   Grid,
   Italic,
   Layers,
+  Lock,
+  Maximize2,
   MessageSquare,
   Move,
+  Paintbrush,
   Palette,
   PenLine,
   Plus,
@@ -30,6 +34,7 @@ import {
   Trash2,
   Type,
   Undo2,
+  Unlock,
   ZoomIn,
   ZoomOut,
 } from "lucide-vue-next";
@@ -89,6 +94,8 @@ interface ElementStyle {
   tailTipY?: number;
   html?: string;
   hidden?: boolean;
+  locked?: boolean;
+  popout?: boolean;
 }
 
 interface CustomItem {
@@ -134,6 +141,9 @@ const selectedKind = ref<"bubble" | "narration" | "sfx" | "poem" | "badge" | "co
 const selectedPanelId = ref<string | null>(null);
 const editingId = ref<string | null>(null);
 const panPanelId = ref<string | null>(null);
+const copiedStyle = ref<Partial<ElementStyle> | null>(null);
+const guidedView = ref(false);
+const guidedSlotIdx = ref(0);
 
 const PANEL_FILTERS = [
   { name: "طبیعی", css: "none" },
@@ -348,6 +358,10 @@ function startDragElement(
   if (mode.value !== "editor" || editingId.value === id) return;
   if ((e.target as HTMLElement).closest(".tail-handle, .tool-btn")) return;
   selectElement(id, kind, panelId);
+  if (getElStyle(id).locked) {
+    emit("notify", "این المان قفل است — ابتدا قفل را باز کنید");
+    return;
+  }
 
   const startX = e.clientX;
   const startY = e.clientY;
@@ -577,9 +591,96 @@ function getBoxInlineStyle(id: string) {
     fontStyle: st.fontStyle || undefined,
     lineHeight: st.lineHeight ? String(st.lineHeight) : undefined,
     opacity: st.opacity || undefined,
-    zIndex: st.zIndex || undefined,
+    zIndex: st.popout ? 95 : st.zIndex || undefined,
     color: theme?.color || undefined,
+    filter: st.popout ? "drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45))" : undefined,
   };
+}
+
+function copySelectedStyle() {
+  if (!selectedId.value) return;
+  const st = getElStyle(selectedId.value);
+  copiedStyle.value = {
+    fontSize: st.fontSize,
+    fontFamily: st.fontFamily,
+    textAlign: st.textAlign,
+    fontWeight: st.fontWeight,
+    fontStyle: st.fontStyle,
+    lineHeight: st.lineHeight,
+    theme: st.theme,
+    maxWidth: st.maxWidth,
+    bubbleType: st.bubbleType,
+    bubbleShape: st.bubbleShape,
+    bubbleBorder: st.bubbleBorder,
+    sfxStyle: st.sfxStyle,
+  };
+  emit("notify", "سبک المان کپی شد ✓");
+}
+
+function pasteSelectedStyle() {
+  if (!selectedId.value || !copiedStyle.value) return;
+  const c = copiedStyle.value;
+  const patch: Partial<ElementStyle> = {
+    fontSize: c.fontSize,
+    fontFamily: c.fontFamily,
+    textAlign: c.textAlign,
+    fontWeight: c.fontWeight,
+    fontStyle: c.fontStyle,
+    lineHeight: c.lineHeight,
+    theme: c.theme,
+    maxWidth: c.maxWidth,
+  };
+  if (selectedKind.value === "bubble") {
+    patch.bubbleType = c.bubbleType;
+    patch.bubbleShape = c.bubbleShape;
+    patch.bubbleBorder = c.bubbleBorder;
+  }
+  if (selectedKind.value === "sfx") {
+    patch.sfxStyle = c.sfxStyle;
+  }
+  updateElStyle(selectedId.value, patch);
+  emit("notify", "سبک روی المان اعمال شد ✓");
+}
+
+function toggleLockSelected() {
+  if (!selectedId.value) return;
+  const next = !getElStyle(selectedId.value).locked;
+  updateElStyle(selectedId.value, { locked: next || undefined });
+  emit("notify", next ? "المان قفل شد" : "قفل المان باز شد ✓");
+}
+
+function togglePopoutSelected() {
+  if (!selectedId.value) return;
+  const next = !getElStyle(selectedId.value).popout;
+  updateElStyle(selectedId.value, { popout: next || undefined });
+  emit("notify", next ? "خروج حباب از کادر پنل فعال شد ✓" : "حباب به لایه عادی بازگشت");
+}
+
+const guidedPanelsList = computed(() => {
+  const res: { pageIdx: number; panelKey: string }[] = [];
+  pages.value.forEach((p: any, pageIdx: number) => {
+    (p.panels || []).forEach((pan: any) => {
+      res.push({ pageIdx, panelKey: `p${p.pageNumber}_${pan.panelIndex}` });
+    });
+  });
+  return res;
+});
+
+function toggleGuidedView() {
+  guidedView.value = !guidedView.value;
+  if (guidedView.value) {
+    mode.value = "reader";
+    selectedId.value = null;
+    const idx = guidedPanelsList.value.findIndex((item) => item.pageIdx === activePageIdx.value);
+    guidedSlotIdx.value = idx >= 0 ? idx : 0;
+  }
+}
+
+function stepGuidedPanel(delta: number) {
+  const list = guidedPanelsList.value;
+  if (!list.length) return;
+  guidedSlotIdx.value = Math.max(0, Math.min(list.length - 1, guidedSlotIdx.value + delta));
+  activePageIdx.value = list[guidedSlotIdx.value].pageIdx;
 }
 
 function addElementToPanel(panelId: string, kind: "bubble" | "narration" | "sfx") {
@@ -710,9 +811,26 @@ function onKeyDown(e: KeyboardEvent) {
     e.preventDefault();
     saveToVolume();
   } else if (e.key === "Escape") {
+    if (guidedView.value) {
+      guidedView.value = false;
+      return;
+    }
     selectedId.value = null;
     panPanelId.value = null;
+  } else if (guidedView.value) {
+    if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      stepGuidedPanel(1);
+    } else if (e.key === "ArrowRight") {
+      e.preventDefault();
+      stepGuidedPanel(-1);
+    }
   } else if (mode.value === "editor" && selectedId.value) {
+    if (getElStyle(selectedId.value).locked && (e.key === "Delete" || e.key.startsWith("Arrow"))) {
+      e.preventDefault();
+      emit("notify", "این المان قفل است");
+      return;
+    }
     if (e.key === "Delete") {
       e.preventDefault();
       deleteSelected();
@@ -789,6 +907,10 @@ onBeforeUnmount(() => {
           <button class="ve-seg-btn" :class="{ active: viewMode === 'spread' }" @click="viewMode = 'spread'">دوصفحه</button>
           <button class="ve-seg-btn" :class="{ active: viewMode === 'scroll' }" @click="viewMode = 'scroll'">اسکرول</button>
         </div>
+
+        <button class="ve-btn" :class="{ active: guidedView }" title="مرور سینمایی پنل‌به‌پنل" @click="toggleGuidedView">
+          <Focus :size="14" /> پنل‌به‌پنل
+        </button>
 
         <select v-model.number="activePageIdx" class="ve-select">
           <option v-for="(p, idx) in pages" :key="p.pageNumber" :value="idx">
@@ -1002,8 +1124,22 @@ onBeforeUnmount(() => {
             <div class="ve-row">
               <button class="ve-btn flex1" @click="updateElStyle(selectedId, { zIndex: (getElStyle(selectedId).zIndex || 30) + 2 })"><ChevronUp :size="13" /> جلو</button>
               <button class="ve-btn flex1" @click="updateElStyle(selectedId, { zIndex: Math.max(10, (getElStyle(selectedId).zIndex || 30) - 2) })"><ChevronDown :size="13" /> عقب</button>
-              <button class="ve-btn" @click="duplicateSelected"><Copy :size="13" /></button>
-              <button class="ve-btn danger" @click="deleteSelected"><Trash2 :size="13" /></button>
+              <button class="ve-btn" title="کپی المان" @click="duplicateSelected"><Copy :size="13" /></button>
+              <button class="ve-btn danger" title="حذف المان" @click="deleteSelected"><Trash2 :size="13" /></button>
+            </div>
+            <div class="ve-row">
+              <button class="ve-btn flex1" title="کپی سبک" @click="copySelectedStyle"><Paintbrush :size="13" /> کپی سبک</button>
+              <button class="ve-btn flex1" :class="{ active: Boolean(copiedStyle) }" title="اعمال سبک کپی‌شده" @click="pasteSelectedStyle">اعمال سبک</button>
+            </div>
+            <div class="ve-row">
+              <button class="ve-btn flex1" :class="{ active: Boolean(getElStyle(selectedId).popout) }" title="خروج حباب از کادر پنل" @click="togglePopoutSelected">
+                <Maximize2 :size="13" /> خروج از کادر
+              </button>
+              <button class="ve-btn flex1" :class="{ active: Boolean(getElStyle(selectedId).locked) }" title="قفل جابه‌جایی و حذف" @click="toggleLockSelected">
+                <Lock v-if="getElStyle(selectedId).locked" :size="13" />
+                <Unlock v-else :size="13" />
+                {{ getElStyle(selectedId).locked ? "باز کردن" : "قفل" }}
+              </button>
             </div>
           </div>
 
@@ -1012,7 +1148,7 @@ onBeforeUnmount(() => {
       </aside>
 
       <!-- Comic Canvas Area -->
-      <main class="ve-canvas-wrap" :class="{ guides: showGuides, 'edit-on': mode === 'editor' }">
+      <main class="ve-canvas-wrap" :class="{ guides: showGuides, 'edit-on': mode === 'editor', 'guided-on': guidedView }">
         <div
           class="ve-stage rtl"
           :class="`view-${viewMode}`"
@@ -1075,7 +1211,7 @@ onBeforeUnmount(() => {
                     v-for="(panel, pIdx) in page.panels"
                     :key="panel.fileName"
                     class="panel-slot"
-                    :class="
+                    :class="[
                       getPageLayout(page) === 'bleed_merge'
                         ? pIdx === 0 ? 'bleed-top' : 'bleed-bottom'
                         : getPageLayout(page) === 'cinematic_inset'
@@ -1086,8 +1222,11 @@ onBeforeUnmount(() => {
                               ? 'quad-cell'
                               : getPageLayout(page) === 'manga_five'
                                 ? pIdx === 0 ? 'manga-banner' : 'manga-cell'
-                                : pIdx === 0 ? 'asym-tall' : pIdx === 1 ? 'asym-top' : 'asym-bottom'
-                    "
+                                : pIdx === 0 ? 'asym-tall' : pIdx === 1 ? 'asym-top' : 'asym-bottom',
+                      {
+                        'guided-focus': guidedView && guidedPanelsList[guidedSlotIdx]?.panelKey === `p${page.pageNumber}_${panel.panelIndex}`,
+                      },
+                    ]"
                   >
                     <div
                       class="panel-media-wrap"
@@ -1125,7 +1264,7 @@ onBeforeUnmount(() => {
                     <div
                       v-if="panel.narrationBox"
                       class="draggable narration-box"
-                      :class="{ selected: selectedId === `p${page.pageNumber}_n${panel.panelIndex}` }"
+                      :class="{ selected: selectedId === `p${page.pageNumber}_n${panel.panelIndex}`, 'popout-el': Boolean(getElStyle(`p${page.pageNumber}_n${panel.panelIndex}`).popout) }"
                       :style="getBoxInlineStyle(`p${page.pageNumber}_n${panel.panelIndex}`)"
                       @pointerdown="startDragElement(`p${page.pageNumber}_n${panel.panelIndex}`, 'narration', `p${page.pageNumber}_${panel.panelIndex}`, $event)"
                       @dblclick.stop="editingId = `p${page.pageNumber}_n${panel.panelIndex}`"
@@ -1148,7 +1287,10 @@ onBeforeUnmount(() => {
                       :class="[
                         `bubble-${getElStyle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`).bubbleType || b.type}`,
                         `pos-${b.position}`,
-                        { selected: selectedId === `p${page.pageNumber}_b${panel.panelIndex}_${bIdx}` },
+                        {
+                          selected: selectedId === `p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`,
+                          'popout-el': Boolean(getElStyle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`).popout),
+                        },
                       ]"
                       :style="getBoxInlineStyle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`)"
                       @pointerdown="startDragElement(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, 'bubble', `p${page.pageNumber}_${panel.panelIndex}`, $event)"
@@ -1364,7 +1506,18 @@ onBeforeUnmount(() => {
           </section>
         </div>
 
-        <div v-if="viewMode === 'single' && pages.length" class="ve-pager">
+        <div v-if="guidedView && guidedPanelsList.length" class="ve-pager" style="border-color: rgba(251,191,36,0.5)">
+          <button class="ve-btn" :disabled="guidedSlotIdx <= 0" @click="stepGuidedPanel(-1)">
+            <ChevronRight :size="15" /> پنل قبل
+          </button>
+          <span>پنل {{ (guidedSlotIdx + 1).toLocaleString("fa-IR") }} از {{ guidedPanelsList.length.toLocaleString("fa-IR") }}</span>
+          <button class="ve-btn" :disabled="guidedSlotIdx >= guidedPanelsList.length - 1" @click="stepGuidedPanel(1)">
+            پنل بعد <ChevronLeft :size="15" />
+          </button>
+          <button class="ve-btn danger" @click="guidedView = false">خروج</button>
+        </div>
+
+        <div v-else-if="viewMode === 'single' && pages.length" class="ve-pager">
           <button class="ve-btn" :disabled="activePageIdx <= 0" @click="activePageIdx--">
             <ChevronRight :size="15" /> قبلی
           </button>
@@ -1434,6 +1587,9 @@ onBeforeUnmount(() => {
     radial-gradient(ellipse at center, transparent 52%, rgba(7, 8, 13, 0.55) 100%);
 }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
+.panel-slot:has(.popout-el) { z-index: 60 !important; overflow: visible !important; }
+.ve-canvas-wrap.guided-on .panel-slot { opacity: 0.24; filter: saturate(0.45) brightness(0.75); transition: opacity 0.25s ease, filter 0.25s ease; }
+.ve-canvas-wrap.guided-on .panel-slot.guided-focus { opacity: 1; filter: none; z-index: 75; outline: 2.5px solid #fbbf24; outline-offset: 2px; box-shadow: 0 24px 60px rgba(0,0,0,0.85); }
 .panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; z-index: 1; }
 .ve-canvas-wrap.edit-on .panel-media-wrap { cursor: grab; }
 .ve-canvas-wrap.edit-on .panel-media-wrap:active { cursor: grabbing; }

@@ -1,10 +1,13 @@
 <script setup lang="ts">
 import { computed, onMounted, reactive, ref } from "vue";
 import {
+  Archive,
+  BarChart3,
   BookOpen,
   FileText,
   Film,
   FolderPlus,
+  History,
   LayoutGrid,
   Play,
   Printer,
@@ -12,14 +15,21 @@ import {
   Save,
   Settings,
   Sparkles,
+  Upload,
   Users,
   Wand2,
 } from "lucide-vue-next";
 import { api } from "./api";
 import ComicEditor from "./components/ComicEditor.vue";
-import type { BookSummary, StatusResponse } from "./types";
+import type {
+  BookSummary,
+  GlossaryEntry,
+  PanelVersionEntry,
+  SeriesVolumeRow,
+  StatusResponse,
+} from "./types";
 
-type TabId = "overview" | "editor" | "prompts" | "pages" | "characters" | "settings";
+type TabId = "overview" | "series" | "editor" | "prompts" | "pages" | "characters" | "settings";
 
 const activeTab = ref<TabId>("overview");
 const loading = ref(false);
@@ -29,6 +39,9 @@ const toast = ref("");
 const books = ref<BookSummary[]>([]);
 const activeSelection = ref({ bookSlug: "", volumeSlug: "" });
 const data = ref<StatusResponse | null>(null);
+const seriesData = ref<{ bookSlug: string; totalVolumes: number; volumes: SeriesVolumeRow[] } | null>(
+  null,
+);
 
 const selectedPromptFile = ref("");
 const promptDraft = ref("");
@@ -36,6 +49,15 @@ const promptDraft = ref("");
 const selectedTrim = ref("us_comic");
 const customWidth = ref(170);
 const customHeight = ref(240);
+const bleedMarks = ref(false);
+
+const coverWrapForm = reactive({ trimKey: "us_comic", paperKey: "gloss_135", binding: "softcover" });
+const coverWrapReady = ref(false);
+const missingReport = ref<{ total: number; generated: number; missingCount: number } | null>(null);
+
+const panelPromptDrafts = reactive<Record<string, string>>({});
+const panelHistories = reactive<Record<string, PanelVersionEntry[]>>({});
+const glossaryDraft = ref<GlossaryEntry[]>([]);
 
 const newBookForm = reactive({ slug: "", seriesTitle: "", publisherBadge: "نشر اسطوره" });
 const newVolForm = reactive({ slug: "", issueBadge: "", volumeTitle: "" });
@@ -63,10 +85,15 @@ function notify(msg: string) {
 }
 
 async function refreshAll() {
-  const [booksRes, statusRes] = await Promise.all([api.getBooks(), api.getStatus()]);
+  const [booksRes, statusRes, seriesRes] = await Promise.all([
+    api.getBooks(),
+    api.getStatus(),
+    api.getSeriesDashboard(),
+  ]);
   books.value = booksRes.books;
   activeSelection.value = booksRes.active;
   data.value = statusRes;
+  seriesData.value = seriesRes;
 
   const cfg = statusRes.config;
   configForm.seriesTitle = cfg.seriesTitle;
@@ -79,6 +106,17 @@ async function refreshAll() {
   configForm.forbidBorders = cfg.qaRules.forbidBorders;
   configForm.strictCharacterMatch = cfg.qaRules.strictCharacterMatch;
   configForm.maxAutoRetries = cfg.qaRules.maxAutoRetries;
+
+  if (statusRes.plan) {
+    glossaryDraft.value = (statusRes.plan.glossary || []).map((g) => ({ ...g }));
+    for (const pg of statusRes.plan.pages) {
+      for (const pan of pg.panels) {
+        panelPromptDrafts[pan.fileName] = pan.imagePrompt || "";
+      }
+    }
+  } else {
+    glossaryDraft.value = [];
+  }
 
   if (statusRes.status.promptFiles.length > 0 && !selectedPromptFile.value) {
     selectedPromptFile.value = statusRes.status.promptFiles[0].fileName;
@@ -191,8 +229,114 @@ async function exportPdf() {
       key: selectedTrim.value,
       widthMm: customWidth.value,
       heightMm: customHeight.value,
+      bleedMarks: bleedMarks.value,
     });
     notify(`Exported ${res.pdfFile}`);
+  });
+}
+
+function readFileAsDataUrl(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result || ""));
+    reader.onerror = () => reject(new Error("Failed to read file"));
+    reader.readAsDataURL(file);
+  });
+}
+
+async function buildCoverWrapNow() {
+  await runAction("Building print wrap-around cover...", async () => {
+    const res = await api.buildCoverWrap(coverWrapForm);
+    coverWrapReady.value = true;
+    notify(`Wrap Cover ready (${res.spec.totalWidthMm}×${res.spec.totalHeightMm}mm)`);
+  });
+}
+
+async function fetchMissingPanels() {
+  await runAction("Scanning missing panels...", async () => {
+    missingReport.value = await api.getMissingPanels();
+    notify(`Generated ${missingReport.value.generated}/${missingReport.value.total} panels`);
+  });
+}
+
+async function onImportZipFile(ev: Event) {
+  const input = ev.target as HTMLInputElement;
+  const file = input.files?.[0];
+  if (!file) return;
+  input.value = "";
+  await runAction("Importing Google Flow ZIP...", async () => {
+    const dataUrl = await readFileAsDataUrl(file);
+    const res = await api.importPanelsZip(dataUrl);
+    notify(
+      `Imported ${res.importedPanels} panels and ${res.importedCharacters} character sheets!`,
+    );
+  });
+}
+
+async function onUploadPanelFile(fileName: string, ev: Event) {
+  const input = ev.target as HTMLInputElement;
+  const file = input.files?.[0];
+  if (!file) return;
+  input.value = "";
+  await runAction(`Uploading ${fileName}...`, async () => {
+    const dataUrl = await readFileAsDataUrl(file);
+    const res = await api.uploadPanel(fileName, dataUrl);
+    notify(res.archived ? `Updated ${fileName} (previous archived)` : `Uploaded ${fileName}`);
+    await loadPanelHistory(fileName);
+  });
+}
+
+async function loadPanelHistory(fileName: string) {
+  try {
+    const res = await api.getPanelHistory(fileName);
+    panelHistories[fileName] = res.versions;
+  } catch {
+    panelHistories[fileName] = [];
+  }
+}
+
+async function restorePanelVersion(fileName: string, versionFile: string) {
+  if (!versionFile) return;
+  await runAction(`Restoring ${fileName}...`, async () => {
+    await api.restorePanelVersion(fileName, versionFile);
+    await loadPanelHistory(fileName);
+    notify(`Restored ${fileName} from ${versionFile}`);
+  });
+}
+
+async function savePanelPrompt(pageNumber: number, panelIndex: number, fileName: string) {
+  const promptText = panelPromptDrafts[fileName] ?? "";
+  await runAction(`Saving prompt for ${fileName}...`, async () => {
+    await api.updatePanelPrompt(pageNumber, panelIndex, promptText);
+    notify(`Saved prompt for ${fileName} & updated flow-bundle.json`);
+  });
+}
+
+async function onUploadCharFile(fileName: string, ev: Event) {
+  const input = ev.target as HTMLInputElement;
+  const file = input.files?.[0];
+  if (!file) return;
+  input.value = "";
+  await runAction(`Uploading ${fileName}...`, async () => {
+    const dataUrl = await readFileAsDataUrl(file);
+    await api.uploadCharacterImage(fileName, dataUrl);
+    notify(`Uploaded character reference ${fileName}`);
+  });
+}
+
+function addGlossaryRow() {
+  glossaryDraft.value.push({ term: "", category: "مفهوم اسطوره‌ای", explanation: "" });
+}
+
+function removeGlossaryRow(idx: number) {
+  glossaryDraft.value.splice(idx, 1);
+}
+
+async function saveGlossaryChanges() {
+  await runAction("Saving glossary & rebuilding HTML...", async () => {
+    const cleaned = glossaryDraft.value.filter((g) => g.term.trim() && g.explanation.trim());
+    const res = await api.saveGlossary(cleaned);
+    notify(`Saved ${res.count} glossary entries!`);
   });
 }
 
@@ -266,6 +410,9 @@ onMounted(refreshAll);
       <nav class="nav-list">
         <button class="nav-btn" :class="{ active: activeTab === 'overview' }" @click="activeTab = 'overview'">
           <LayoutGrid :size="16" /> Pipeline & Export
+        </button>
+        <button class="nav-btn" :class="{ active: activeTab === 'series' }" @click="activeTab = 'series'">
+          <BarChart3 :size="16" /> Series Dashboard
         </button>
         <button class="nav-btn" :class="{ active: activeTab === 'editor' }" @click="activeTab = 'editor'">
           <BookOpen :size="16" /> Comic Studio Editor
@@ -376,11 +523,14 @@ onMounted(refreshAll);
 
           <div class="card" style="display: flex; flex-direction: column; gap: 10px">
             <div style="font-weight: 700">Headless Vector PDF Export</div>
-            <div style="display: flex; gap: 8px; align-items: center">
+            <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap">
               <select v-model="selectedTrim" class="select">
                 <option v-for="t in data.trims" :key="t.key" :value="t.key">{{ t.label }}</option>
                 <option value="custom">Custom (mm)</option>
               </select>
+              <label style="font-size: 12px; display: inline-flex; align-items: center; gap: 4px">
+                <input type="checkbox" v-model="bleedMarks" /> 3mm Bleed + Crop Marks
+              </label>
               <button class="btn primary" :disabled="loading" @click="exportPdf">
                 <Printer :size="14" /> Export PDF
               </button>
@@ -399,6 +549,89 @@ onMounted(refreshAll);
               >
                 {{ pdf }}
               </a>
+            </div>
+          </div>
+
+          <div class="card" style="display: flex; flex-direction: column; gap: 10px">
+            <div style="font-weight: 700">Google Flow Importer &amp; Missing Panels</div>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+              <label class="btn primary" style="cursor: pointer">
+                <Archive :size="14" /> Import Flow ZIP
+                <input type="file" accept=".zip" style="display: none" @change="onImportZipFile" />
+              </label>
+              <button class="btn" :disabled="loading" @click="fetchMissingPanels">
+                Check Missing Panels
+              </button>
+            </div>
+            <div v-if="missingReport" class="subtitle">
+              Panels: {{ missingReport.generated }} / {{ missingReport.total }} generated ({{ missingReport.missingCount }} missing — saved missing-panels.json)
+            </div>
+          </div>
+
+          <div class="card" style="display: flex; flex-direction: column; gap: 10px">
+            <div style="font-weight: 700">Print Cover Wrap &amp; Spine Generator</div>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap; align-items: center">
+              <select v-model="coverWrapForm.trimKey" class="select">
+                <option v-for="t in data.trims" :key="t.key" :value="t.key">{{ t.label }}</option>
+              </select>
+              <select v-model="coverWrapForm.paperKey" class="select">
+                <option value="gloss_115">115gsm Gloss</option>
+                <option value="gloss_135">135gsm Gloss</option>
+                <option value="matte_135">135gsm Matte</option>
+                <option value="offset_80">80gsm Offset</option>
+              </select>
+              <select v-model="coverWrapForm.binding" class="select">
+                <option value="softcover">Softcover</option>
+                <option value="hardcover">Hardcover</option>
+              </select>
+              <button class="btn warm" :disabled="loading" @click="buildCoverWrapNow">
+                Build Wrap Cover
+              </button>
+              <a
+                v-if="coverWrapReady"
+                class="btn"
+                href="/media/output/cover-wrap.html"
+                target="_blank"
+              >
+                Open Cover Wrap
+              </a>
+            </div>
+          </div>
+        </div>
+      </template>
+
+      <!-- TAB: SERIES DASHBOARD -->
+      <template v-if="activeTab === 'series'">
+        <div class="card" style="display: flex; flex-direction: column; gap: 12px">
+          <div style="display: flex; justify-content: space-between; align-items: center">
+            <strong>Series Production Dashboard — {{ seriesData?.bookSlug }} ({{ seriesData?.totalVolumes || 0 }} Volumes)</strong>
+            <button class="btn" :disabled="loading" @click="refreshAll">
+              <RefreshCw :size="14" /> Refresh
+            </button>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px">
+            <div v-for="vol in seriesData?.volumes || []" :key="vol.slug" class="card" style="padding: 12px; display: flex; flex-direction: column; gap: 6px">
+              <div style="display: flex; justify-content: space-between; align-items: center">
+                <strong>{{ vol.slug }} — {{ vol.issueBadge }}</strong>
+                <span class="badge" :class="vol.completionPct === 100 ? 'ok' : 'warn'">{{ vol.completionPct }}%</span>
+              </div>
+              <div class="subtitle rtl">{{ vol.volumeTitle }}</div>
+              <div class="subtitle">
+                Pages: {{ vol.totalPages }} | Panels: {{ vol.generatedPanels }}/{{ vol.expectedPanels }}
+              </div>
+              <div style="display: flex; gap: 6px; font-size: 11px">
+                <span class="badge" :class="vol.hasMasterPlan ? 'ok' : 'err'">Plan</span>
+                <span class="badge" :class="vol.hasFlowBundle ? 'ok' : 'err'">Flow</span>
+                <span class="badge" :class="vol.hasHtml ? 'ok' : 'err'">HTML</span>
+              </div>
+              <button
+                class="btn"
+                style="margin-top: 4px"
+                :disabled="activeSelection.volumeSlug === vol.slug"
+                @click="onSwitchBookVolume(activeSelection.bookSlug, vol.slug)"
+              >
+                {{ activeSelection.volumeSlug === vol.slug ? "Active Volume" : "Switch to Volume" }}
+              </button>
             </div>
           </div>
         </div>
@@ -439,7 +672,7 @@ onMounted(refreshAll);
         </div>
       </template>
 
-      <!-- TAB 3: PAGES & PANELS -->
+      <!-- TAB 3: PAGES & PANELS + GLOSSARY -->
       <template v-if="activeTab === 'pages'">
         <div v-if="!data.plan" class="card">No master-plan.json generated yet.</div>
         <div v-else style="display: flex; flex-direction: column; gap: 14px">
@@ -449,7 +682,7 @@ onMounted(refreshAll);
               <span class="subtitle rtl">{{ page.shahnamehPoem.hemistich1 }} ❖ {{ page.shahnamehPoem.hemistich2 }}</span>
             </div>
             <div class="kpi-grid">
-              <div v-for="panel in page.panels" :key="panel.fileName" class="card" style="padding: 10px">
+              <div v-for="panel in page.panels" :key="panel.fileName" class="card" style="padding: 10px; display: flex; flex-direction: column; gap: 6px">
                 <img
                   v-if="data.status.generatedPanels.includes(panel.fileName)"
                   :src="`/media/panels/${panel.fileName}`"
@@ -458,16 +691,78 @@ onMounted(refreshAll);
                 <div v-else class="panel-thumb" style="display: flex; align-items: center; justify-content: center; color: #64748b">
                   Missing: {{ panel.fileName }}
                 </div>
-                <div style="margin-top: 8px; font-size: 12px; display: flex; justify-content: space-between">
+                <div style="font-size: 12px; display: flex; justify-content: space-between">
                   <span>{{ panel.fileName }} ({{ panel.aspectRatio }})</span>
                   <span class="badge" :class="data.status.generatedPanels.includes(panel.fileName) ? 'ok' : 'err'">
                     {{ data.status.generatedPanels.includes(panel.fileName) ? "OK" : "MISSING" }}
                   </span>
                 </div>
-                <div class="subtitle rtl" style="margin-top: 4px">
+                <div class="subtitle rtl">
                   {{ panel.speechBubbles.length }} bubble(s)
                 </div>
+                <textarea
+                  v-model="panelPromptDrafts[panel.fileName]"
+                  class="textarea"
+                  style="min-height: 70px; font-size: 11px"
+                  placeholder="Visual imagePrompt..."
+                />
+                <div style="display: flex; gap: 6px; flex-wrap: wrap">
+                  <button
+                    class="btn"
+                    style="font-size: 11px; flex: 1"
+                    :disabled="loading"
+                    @click="savePanelPrompt(page.pageNumber, panel.panelIndex, panel.fileName)"
+                  >
+                    <Save :size="12" /> Prompt
+                  </button>
+                  <label class="btn" style="font-size: 11px; cursor: pointer">
+                    <Upload :size="12" /> Art
+                    <input type="file" accept="image/*" style="display: none" @change="onUploadPanelFile(panel.fileName, $event)" />
+                  </label>
+                  <button
+                    class="btn"
+                    style="font-size: 11px"
+                    title="Panel version history"
+                    @click="loadPanelHistory(panel.fileName)"
+                  >
+                    <History :size="12" />
+                  </button>
+                </div>
+                <div v-if="panelHistories[panel.fileName]?.length" style="display: flex; flex-direction: column; gap: 4px; margin-top: 4px">
+                  <select
+                    class="select"
+                    style="font-size: 11px"
+                    @change="restorePanelVersion(panel.fileName, ($event.target as HTMLSelectElement).value)"
+                  >
+                    <option value="">Restore previous version ({{ panelHistories[panel.fileName].length }})...</option>
+                    <option v-for="v in panelHistories[panel.fileName]" :key="v.versionFile" :value="v.versionFile">
+                      {{ v.versionFile }} ({{ Math.round(v.sizeBytes / 1024) }} KB)
+                    </option>
+                  </select>
+                </div>
               </div>
+            </div>
+          </div>
+
+          <div class="card" style="display: flex; flex-direction: column; gap: 10px">
+            <div style="display: flex; justify-content: space-between; align-items: center">
+              <strong>Collector's Glossary &amp; Mythology ({{ glossaryDraft.length }})</strong>
+              <div style="display: flex; gap: 8px">
+                <button class="btn" @click="addGlossaryRow">+ Add Entry</button>
+                <button class="btn primary" :disabled="loading" @click="saveGlossaryChanges">
+                  <Save :size="14" /> Save Glossary
+                </button>
+              </div>
+            </div>
+            <div v-for="(entry, gIdx) in glossaryDraft" :key="gIdx" class="grid-2" style="gap: 8px; padding: 8px; border: 1px solid #1e293b; border-radius: 8px">
+              <div style="display: flex; flex-direction: column; gap: 6px">
+                <input v-model="entry.term" class="input rtl" placeholder="اصطلاح (مثلاً: فَرّ ایزدی)" />
+                <div style="display: flex; gap: 6px">
+                  <input v-model="entry.category" class="input rtl" style="flex: 1" placeholder="دسته‌بندی" />
+                  <button class="btn" style="color: #f87171" @click="removeGlossaryRow(gIdx)">Remove</button>
+                </div>
+              </div>
+              <textarea v-model="entry.explanation" class="textarea rtl" style="min-height: 68px" placeholder="توضیح کامل و روان..." />
             </div>
           </div>
         </div>
@@ -487,6 +782,10 @@ onMounted(refreshAll);
               <div v-else style="width: 84px; height: 84px; border-radius: 8px; background: #111; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #64748b">
                 Portrait 1:1
               </div>
+              <label class="btn" style="font-size: 10px; padding: 3px 6px; justify-content: center; cursor: pointer">
+                <Upload :size="10" /> 1:1
+                <input type="file" accept="image/*" style="display: none" @change="onUploadCharFile(ch.portraitFileName, $event)" />
+              </label>
               <img
                 v-if="ch.exists"
                 :src="`/media/characters/${ch.fileName}`"
@@ -496,6 +795,10 @@ onMounted(refreshAll);
               <div v-else style="width: 84px; height: 112px; border-radius: 8px; background: #111; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #64748b">
                 Full-Body 3:4
               </div>
+              <label class="btn" style="font-size: 10px; padding: 3px 6px; justify-content: center; cursor: pointer">
+                <Upload :size="10" /> 3:4
+                <input type="file" accept="image/*" style="display: none" @change="onUploadCharFile(ch.fileName, $event)" />
+              </label>
             </div>
             <div style="flex: 1">
               <div style="font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 6px">

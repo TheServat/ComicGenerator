@@ -8,10 +8,12 @@ import { SFX_STYLES_20 } from "../../domain/comic/sfxStyles";
 import { MasterPlan, ProjectConfig, VolumeMetadata } from "../../domain/comic/types";
 import { IBookRenderer } from "../../domain/ports/IBookRenderer";
 import { buildEditorScript } from "./editorScript";
+import { getComicFontStyles } from "./fonts";
 import { ICONS } from "./icons";
 import { COMIC_BOOK_CSS } from "./styles";
 import {
   renderBubbleGuidePageHtml,
+  renderColophonPageHtml,
   renderForewordPageHtml,
   renderGlossaryPageHtml,
   renderPageHtml,
@@ -55,6 +57,14 @@ export class ComicHtmlRenderer implements IBookRenderer {
         navLabel,
         pillLabel,
       });
+
+      if (idx === 0 && (config.colophon || config.author)) {
+        renderedItems.push({
+          html: renderColophonPageHtml(config, plan.volumeTitle),
+          navLabel: "شناسنامه کتاب",
+          pillLabel: "شناسنامه",
+        });
+      }
 
       if (idx === 0 && hasForeword) {
         renderedItems.push({
@@ -100,7 +110,7 @@ export class ComicHtmlRenderer implements IBookRenderer {
 <head>
   <meta charset="UTF-8" />
   <title>${config.seriesTitle} - ${plan.volumeTitle}</title>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Lalezar&family=Vazirmatn:wght@500;700;900&display=swap" rel="stylesheet">
+  ${getComicFontStyles()}
   <style>${COMIC_BOOK_CSS}</style>
 </head>
 <body class="editor-mode">
@@ -144,7 +154,9 @@ export class ComicHtmlRenderer implements IBookRenderer {
       <div class="dropdown" id="export-dropdown">
         <button class="btn primary" onclick="toggleExportMenu(event)">${ICONS.download} خروجی و ذخیره ▾</button>
         <div class="dropdown-menu">
-          <button class="dropdown-item" onclick="exportProjectJson()"><span>ذخیره فایل چیدمان (PDF)</span>${ICONS.save}</button>
+          <button class="dropdown-item" onclick="saveLayoutToServer()"><span>ذخیره مستقیم در سرور</span>${ICONS.save}</button>
+          <button class="dropdown-item" onclick="syncMasterPlanToServer()"><span>ثبت دائمی متون در جلد</span>${ICONS.sparkles}</button>
+          <button class="dropdown-item" onclick="exportProjectJson()"><span>ذخیره فایل چیدمان (JSON)</span>${ICONS.save}</button>
           <button class="dropdown-item" onclick="importProjectJson()"><span>بازیابی چیدمان از JSON</span>${ICONS.upload}</button>
           <button class="dropdown-item" onclick="exportStandaloneHtml()"><span>خروجی HTML نهایی</span>${ICONS.download}</button>
           <button class="dropdown-item" onclick="window.print()"><span>چاپ / PDF مرورگر</span>${ICONS.printer}</button>

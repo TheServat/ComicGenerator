@@ -27,11 +27,45 @@ export interface PromptFile {
   content: string;
 }
 
+export interface GlossaryEntry {
+  term: string;
+  category: string;
+  explanation: string;
+}
+
+export interface SeriesVolumeRow {
+  slug: string;
+  issueBadge: string;
+  volumeTitle: string;
+  totalPages: number;
+  expectedPanels: number;
+  generatedPanels: number;
+  completionPct: number;
+  hasMasterPlan: boolean;
+  hasFlowBundle: boolean;
+  hasHtml: boolean;
+}
+
+export interface PanelVersionEntry {
+  versionFile: string;
+  url: string;
+  sizeBytes: number;
+  mtime: string;
+}
+
 export interface ProjectConfig {
   seriesTitle: string;
   issueBadge: string;
   publisherBadge: string;
   priceTag: string;
+  colophon?: {
+    isbn?: string;
+    fipa?: string;
+    edition?: string;
+    illustrator?: string;
+    printRun?: string;
+    copyrightNotice?: string;
+  };
   targetPages: number;
   masterStyle: string;
   negativePrompt: string;
@@ -64,6 +98,7 @@ export interface StatusResponse {
   plan: {
     volumeTitle: string;
     storyGapsFixed: string[];
+    glossary?: GlossaryEntry[];
     pages: {
       sourceFile?: string;
       pageNumber: number;
@@ -75,6 +110,7 @@ export interface StatusResponse {
         aspectRatio: string;
         charactersToTag: string[];
         continuityNote: string;
+        imagePrompt?: string;
         narrationBox?: string;
         sfx?: string;
         speechBubbles: {
