@@ -49,7 +49,12 @@ export class PuppeteerPdfExporter implements IPdfExporter {
 
       const fileUrl = pathToFileURL(path.resolve(params.htmlPath)).href;
       await page.goto(fileUrl, { waitUntil: "networkidle0", timeout: 60000 });
-      await page.evaluate("document.fonts.ready");
+      await page.evaluate(`(async () => {
+        document.body.classList.remove("editor-mode", "show-guides");
+        await document.fonts.ready;
+        const imgs = Array.from(document.querySelectorAll("img"));
+        await Promise.all(imgs.map((img) => img.decode ? img.decode().catch(() => {}) : Promise.resolve()));
+      })()`);
 
       const { widthMm, heightMm } = params.trimSize;
       const targetWidthPx = (widthMm * 96) / 25.4;
@@ -64,13 +69,17 @@ export class PuppeteerPdfExporter implements IPdfExporter {
             margin: 0;
           }
           @media print {
-            html, body {
+            * {
+              -webkit-print-color-adjust: exact !important;
+              print-color-adjust: exact !important;
+            }
+            html, body, body.editor-mode {
               width: ${widthMm}mm;
               margin: 0 !important;
               padding: 0 !important;
-              background: #09090b !important;
+              background: #faf8f4 !important;
             }
-            .studio-bar, .reader-nav, .inspector-bar, .bubble-tools, .panel-add-bar {
+            .studio-bar, .reader-nav, .inspector-rail, .inspector-bar, .toast, .bubble-tools, .panel-add-bar, .tail-handle {
               display: none !important;
             }
             .pages-stage {
@@ -83,9 +92,13 @@ export class PuppeteerPdfExporter implements IPdfExporter {
               height: 1123px !important;
               zoom: ${scale.toFixed(6)};
               margin: 0 auto !important;
+              border-radius: 0 !important;
               box-shadow: none !important;
               page-break-after: always !important;
               break-after: page !important;
+            }
+            .comic-page.foreword-page {
+              display: flex !important;
             }
             .comic-page:last-child {
               page-break-after: auto !important;

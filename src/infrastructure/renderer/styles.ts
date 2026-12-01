@@ -603,12 +603,71 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
 @page { size: 794px 1123px; margin: 0; }
 @media print {
-  body { background: none !important; padding: 0 !important; }
-  .studio-bar, .reader-nav, .inspector-rail, .toast, .bubble-tools, .panel-add-bar, .tail-handle { display: none !important; }
-  .pages-stage { transform: none !important; display: block !important; gap: 0 !important; }
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html, body, body.editor-mode {
+    background: #ffffff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: auto !important;
+  }
+  .studio-bar, .reader-nav, .inspector-rail, .toast, .bubble-tools, .panel-add-bar, .tail-handle {
+    display: none !important;
+  }
+  .pages-stage {
+    transform: none !important;
+    display: block !important;
+    gap: 0 !important;
+  }
   .pages-stage.mode-single .comic-page { display: block !important; }
-  .comic-page { box-shadow: none; margin: 0; }
+  .pages-stage.mode-single .comic-page.foreword-page { display: flex !important; }
+  .comic-page {
+    width: 794px !important;
+    height: 1123px !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    animation: none !important;
+    page-break-after: always !important;
+    break-after: page !important;
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+  .comic-page:last-child {
+    page-break-after: auto !important;
+    break-after: auto !important;
+  }
   .comic-page::after { display: none !important; }
   .draggable { outline: none !important; }
+
+  /* RTL Persian Book Binding Gutter (حاشیه عطف برای صحافی) */
+  .story-page.story-page-odd { padding: 20px 28px 20px 18px !important; }
+  .story-page.story-page-even { padding: 20px 18px 20px 28px !important; }
+
+  /* Press-Safe High-Contrast Typography & Solid Fallbacks (No Blur Artifacts) */
+  .cover-corner-box, .volume-subtitle, .cover-poem-ribbon, .back-cover-center, .poem-scroll, .page-badge {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    background: rgba(10, 12, 18, 0.95) !important;
+  }
+  .series-title, .foreword-title, .back-cover-kicker {
+    background: none !important;
+    -webkit-background-clip: border-box !important;
+    -webkit-text-fill-color: #f5c542 !important;
+    color: #f5c542 !important;
+    text-shadow: 0 4px 0 #120a04 !important;
+    filter: none !important;
+  }
+  .sfx-text {
+    background: none !important;
+    -webkit-background-clip: border-box !important;
+    -webkit-text-fill-color: #f97316 !important;
+    color: #f97316 !important;
+    -webkit-text-stroke: 2px #0e1015 !important;
+    text-shadow: 3px 3px 0 #0e1015 !important;
+    filter: none !important;
+  }
 }
 `;

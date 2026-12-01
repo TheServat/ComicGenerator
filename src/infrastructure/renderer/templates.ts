@@ -213,7 +213,7 @@ export function renderPageHtml(
   const pageSideClass = storyPageNumber % 2 === 0 ? "page-even" : "page-odd";
 
   return `
-  <section class="comic-page">
+  <section class="comic-page story-page story-${pageSideClass}">
     <main class="comic-canvas">
       ${bodyHtml}
       <div class="draggable poem-scroll" data-id="p${page.pageNumber}_poem">
