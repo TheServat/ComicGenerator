@@ -270,6 +270,32 @@ export class ComicHtmlRenderer implements IBookRenderer {
 
   <div id="toast" class="toast"></div>
 
+  <div class="floating-text-bar" id="floating-text-bar" onpointerdown="event.stopPropagation()">
+    <button class="ftb-btn" type="button" onclick="editSelectedText()" title="ویرایش متن">${ICONS.edit}</button>
+    <span class="ftb-sep"></span>
+    <select class="ftb-select" id="ftb-font" onchange="changeSelectedFont(this.value)" title="فونت">
+      <option value="'Vazirmatn', sans-serif">وزیرمتن</option>
+      <option value="'Lalezar', cursive">لاله‌زار</option>
+      <option value="'Amiri', serif">امیری</option>
+    </select>
+    <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', -1)" title="کوچک کردن فونت">A−</button>
+    <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', 1)" title="بزرگ کردن فونت">A+</button>
+    <span class="ftb-sep"></span>
+    <button class="ftb-btn" type="button" onclick="toggleTextStyle('bold')" title="ضخیم"><strong>B</strong></button>
+    <button class="ftb-btn" type="button" onclick="toggleTextStyle('italic')" title="کج"><em>I</em></button>
+    <span class="ftb-sep"></span>
+    <button class="ftb-btn" type="button" data-align="right" onclick="setTextAlign('right')" title="راست‌چین">${ICONS.alignRight}</button>
+    <button class="ftb-btn" type="button" data-align="center" onclick="setTextAlign('center')" title="وسط‌چین">${ICONS.alignCenter}</button>
+    <button class="ftb-btn" type="button" data-align="left" onclick="setTextAlign('left')" title="چپ‌چین">${ICONS.alignLeft}</button>
+    <button class="ftb-btn" type="button" data-align="justify" onclick="setTextAlign('justify')" title="تراز دوطرفه">≡</button>
+    <span class="ftb-sep"></span>
+    <button class="ftb-btn" type="button" onclick="adjustLineHeight(-0.1)" title="کاهش فاصله خط">↕−</button>
+    <button class="ftb-btn" type="button" onclick="adjustLineHeight(0.1)" title="افزایش فاصله خط">↕+</button>
+    <input type="color" class="ftb-color" id="ftb-color" value="#111827" oninput="setTextColor(this.value)" title="رنگ متن" />
+    <span class="ftb-sep"></span>
+    <button class="ftb-btn ftb-danger" type="button" onclick="deleteSelected()" title="حذف">${ICONS.trash}</button>
+  </div>
+
   <script>${buildEditorScript(storageKey)}</script>
 </body>
 </html>`;

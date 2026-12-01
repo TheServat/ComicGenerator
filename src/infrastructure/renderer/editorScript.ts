@@ -131,6 +131,44 @@ function jumpToPage(idx) {
   }
 }
 
+function positionFloatingToolbar(el) {
+  const bar = document.getElementById('floating-text-bar');
+  if (!bar) return;
+  if (!el || currentMode !== 'editor') {
+    bar.classList.remove('visible');
+    return;
+  }
+  bar.classList.add('visible');
+  const rect = el.getBoundingClientRect();
+  const bw = bar.offsetWidth || 380;
+  const bh = bar.offsetHeight || 36;
+  let left = rect.left + rect.width / 2 - bw / 2;
+  left = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
+  let top = rect.top - bh - 12;
+  if (top < 62) top = rect.bottom + 10;
+  bar.style.left = Math.round(left) + 'px';
+  bar.style.top = Math.round(top) + 'px';
+
+  const cs = getComputedStyle(el);
+  const align = cs.textAlign || 'right';
+  bar.querySelectorAll('[data-align]').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.align === align);
+  });
+  const ftbFont = document.getElementById('ftb-font');
+  if (ftbFont && state.elements[el.dataset.id]?.fontFamily) {
+    ftbFont.value = state.elements[el.dataset.id].fontFamily;
+  }
+}
+
+function setTextColor(color) {
+  if (!selectedEl) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  selectedEl.style.color = color;
+  state.elements[id] = { ...(state.elements[id] || {}), color };
+  saveState();
+}
+
 function selectElement(el) {
   if (selectedEl) selectedEl.classList.remove('selected');
   selectedEl = el;
@@ -181,9 +219,11 @@ function selectElement(el) {
       if (bubbleSec) bubbleSec.style.display = 'none';
       if (sfxSec) sfxSec.style.display = 'none';
     }
+    positionFloatingToolbar(el);
   } else {
     if (emptyRail) emptyRail.style.display = 'flex';
     if (selRail) selRail.style.display = 'none';
+    positionFloatingToolbar(null);
   }
 }
 
@@ -193,6 +233,7 @@ function setTextAlign(align) {
   const id = selectedEl.dataset.id;
   selectedEl.style.textAlign = align;
   state.elements[id] = { ...(state.elements[id] || {}), textAlign: align };
+  positionFloatingToolbar(selectedEl);
   saveState();
 }
 
@@ -806,6 +847,7 @@ function bindDraggable(el) {
     if (st.lineHeight) el.style.lineHeight = String(st.lineHeight);
     if (st.borderWidth) el.style.borderWidth = st.borderWidth;
     if (st.opacity) el.style.opacity = st.opacity;
+    if (st.color) el.style.color = st.color;
     if (st.zIndex) el.style.zIndex = st.zIndex;
     if (st.theme) applyThemeToElement(el, st.theme);
     if (st.bubbleType && el.classList.contains('bubble')) {
@@ -1141,6 +1183,7 @@ function bindInlineEditable(el) {
     if (st.fontStyle) el.style.fontStyle = st.fontStyle;
     if (st.lineHeight) el.style.lineHeight = String(st.lineHeight);
     if (st.opacity) el.style.opacity = st.opacity;
+    if (st.color) el.style.color = st.color;
     if (st.html !== undefined) el.innerHTML = st.html;
   }
 
@@ -1176,6 +1219,15 @@ document.querySelectorAll('.panel-slot[data-panel-id]').forEach(bindPanelMediaIn
 document.querySelectorAll('.draggable').forEach(bindDraggable);
 document.querySelectorAll('.inline-editable').forEach(bindInlineEditable);
 restorePageNumbering();
+
+window.addEventListener('scroll', () => { if (selectedEl) positionFloatingToolbar(selectedEl); }, { passive: true });
+window.addEventListener('resize', () => { if (selectedEl) positionFloatingToolbar(selectedEl); });
+document.addEventListener('click', (e) => {
+  if (currentMode !== 'editor' || !selectedEl) return;
+  if (!e.target.closest('.draggable, .inline-editable, .floating-text-bar, .inspector-rail, .studio-bar')) {
+    selectElement(null);
+  }
+});
 
 // Keyboard shortcuts
 document.addEventListener('keydown', (e) => {
@@ -1222,6 +1274,7 @@ function exportStandaloneHtml() {
   clone.querySelector('.reader-nav')?.remove();
   clone.querySelector('.inspector-rail')?.remove();
   clone.querySelector('.toast')?.remove();
+  clone.querySelector('.floating-text-bar')?.remove();
   clone.querySelectorAll('.bubble-tools, .panel-add-bar, .tail-handle').forEach(el => el.remove());
   clone.querySelector('body')?.classList.remove('editor-mode');
   const blob = new Blob(['<!DOCTYPE html>\\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });

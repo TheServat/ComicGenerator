@@ -184,6 +184,41 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+/* Floating Context Typography Toolbar (Notion / Figma style) */
+.floating-text-bar {
+  display: none; position: fixed; top: 0; left: 0; z-index: 10002;
+  background: rgba(15, 17, 25, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 10px;
+  padding: 4px 6px;
+  gap: 3px; align-items: center;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(99, 102, 241, 0.25);
+  backdrop-filter: blur(14px);
+  direction: rtl;
+}
+.floating-text-bar.visible { display: flex; }
+.ftb-btn {
+  background: transparent; color: #e2e8f0; border: none;
+  border-radius: 6px; min-width: 26px; height: 26px; padding: 0 6px;
+  font-size: 11.5px; font-weight: 700; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-family: inherit; transition: background 0.12s ease, color 0.12s ease;
+}
+.ftb-btn:hover { background: rgba(99, 102, 241, 0.28); color: #fff; }
+.ftb-btn.active { background: #6366f1; color: #fff; }
+.ftb-btn.ftb-danger { color: #f87171; }
+.ftb-btn.ftb-danger:hover { background: rgba(239, 68, 68, 0.24); color: #fecaca; }
+.ftb-select {
+  background: #181b28; color: #f8fafc; border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px; height: 26px; padding: 0 6px; font-size: 11px;
+  font-family: inherit; cursor: pointer;
+}
+.ftb-color {
+  width: 24px; height: 24px; border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px; background: transparent; padding: 1px; cursor: pointer;
+}
+.ftb-sep { width: 1px; height: 16px; background: rgba(255, 255, 255, 0.12); margin: 0 2px; }
+
 /* Pages Stage & View Modes */
 .pages-stage {
   display: flex; flex-direction: column; align-items: center; gap: 36px;
@@ -695,7 +730,7 @@ ${generateSfxStylesCss()}
     padding: 0 !important;
     min-height: auto !important;
   }
-  .studio-bar, .reader-nav, .inspector-rail, .toast, .bubble-tools, .panel-add-bar, .tail-handle {
+  .studio-bar, .reader-nav, .inspector-rail, .toast, .floating-text-bar, .bubble-tools, .panel-add-bar, .tail-handle {
     display: none !important;
   }
   .pages-stage {
