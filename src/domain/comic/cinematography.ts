@@ -11,6 +11,7 @@ interface CameraShotSpec {
   label: string;
   directive: string;
   preferredRatios?: AspectRatio[];
+  requiresCharacters?: boolean;
 }
 
 const CAMERA_SHOTS: CameraShotSpec[] = [
@@ -41,6 +42,7 @@ const CAMERA_SHOTS: CameraShotSpec[] = [
     directive:
       "Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting.",
     preferredRatios: ["1:1", "4:3"],
+    requiresCharacters: true,
   },
   {
     id: "over_shoulder_tension",
@@ -48,6 +50,7 @@ const CAMERA_SHOTS: CameraShotSpec[] = [
     directive:
       "Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus.",
     preferredRatios: ["4:3", "16:9", "3:4"],
+    requiresCharacters: true,
   },
   {
     id: "profile_silhouette",
@@ -55,6 +58,7 @@ const CAMERA_SHOTS: CameraShotSpec[] = [
     directive:
       "Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour.",
     preferredRatios: ["1:1", "3:4", "16:9"],
+    requiresCharacters: true,
   },
   {
     id: "worms_eye_towering",
@@ -76,6 +80,7 @@ const CAMERA_SHOTS: CameraShotSpec[] = [
     directive:
       "Three-quarter front-side medium shot at chest level, dynamic body language and crisp environmental storytelling.",
     preferredRatios: ["3:4", "1:1", "4:3"],
+    requiresCharacters: true,
   },
   {
     id: "foreground_frame",
@@ -98,9 +103,9 @@ const LOCATION_CATALOG: LocationTemplate[] = [
   {
     id: "loc_alborz",
     name: "Alborz Sacred Mountain Range",
-    keywords: /alborz|mountain|peak|cliff|valley|snow|ridge|cave|forest|sunrise|dawn/i,
+    keywords: /alborz|mountain|peak|cliff|valley|snow|ridge|cave|forest/i,
     visualAnchor:
-      "Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass.",
+      "Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass.",
     referencePrompt:
       "Master environment concept art reference sheet (no characters, no text, no borders): Iconic Alborz Mountain range of ancient Persia — twin jagged snow-capped granite peaks with a distinctive curved obsidian ridge on the left, sunlit emerald cedar valleys below, golden mist drifting through the central pass, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework.",
   },
@@ -142,11 +147,13 @@ export function selectPanelCameraShot(
   panelIndex: number,
   aspectRatio: AspectRatio,
   previousShotId?: string,
+  hasCharacters = true,
 ): CameraShotSpec {
-  const ratioMatched = CAMERA_SHOTS.filter(
+  const candidates = CAMERA_SHOTS.filter((s) => hasCharacters || !s.requiresCharacters);
+  const ratioMatched = candidates.filter(
     (s) => !s.preferredRatios || s.preferredRatios.includes(aspectRatio),
   );
-  const pool = ratioMatched.length > 0 ? ratioMatched : CAMERA_SHOTS;
+  const pool = ratioMatched.length > 0 ? ratioMatched : candidates;
   const seed = Math.abs(pageNumber * 7 + panelIndex * 3);
   let chosen = pool[seed % pool.length];
   if (previousShotId && chosen.id === previousShotId && pool.length > 1) {
@@ -164,6 +171,12 @@ export function matchPanelLocation(
   continuityNote: string,
 ): LocationTemplate | undefined {
   const haystack = `${imagePrompt} ${continuityNote}`;
+  if (
+    /\b(cosmic|universe|nebula|galaxy|starlight)\b/i.test(haystack) &&
+    !/\b(alborz|mountain|peak|palace|court|damavand)\b/i.test(haystack)
+  ) {
+    return undefined;
+  }
   return LOCATION_CATALOG.find((loc) => loc.keywords.test(haystack));
 }
 
@@ -197,6 +210,7 @@ export function enrichPanelPrompt(
   rawPrompt: string,
   shot: CameraShotSpec,
   location?: LocationTemplate,
+  hasCharacters = true,
 ): string {
   const cleaned = rawPrompt
     .replace(
@@ -205,8 +219,9 @@ export function enrichPanelPrompt(
     )
     .trim();
 
-  const locPart = location ? ` Environment consistency: ${location.visualAnchor}` : "";
-  return `Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: ${shot.label} — ${shot.directive} ${cleaned}${locPart}`;
+  const locPart = location ? ` ${location.visualAnchor}` : "";
+  const headroomPart = hasCharacters ? " Generous headroom above heads and crowns." : "";
+  return `${cleaned} ${shot.directive}${locPart}${headroomPart} Full-bleed borderless graphic novel artwork.`;
 }
 
 /**

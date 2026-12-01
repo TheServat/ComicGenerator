@@ -80,7 +80,7 @@
     {
       "id": "loc_alborz",
       "name": "Alborz Sacred Mountain Range",
-      "visualAnchor": "Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass.",
+      "visualAnchor": "Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass.",
       "referencePrompt": "Master environment concept art reference sheet (no characters, no text, no borders): Iconic Alborz Mountain range of ancient Persia — twin jagged snow-capped granite peaks with a distinctive curved obsidian ridge on the left, sunlit emerald cedar valleys below, golden mist drifting through the central pass, vibrant modern adventure graphic novel art for ages 10-16, crisp ink linework."
     },
     {
@@ -118,7 +118,7 @@
       ],
       "continuityNote": "vol-4 opening splash cover",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Epic graphic novel cover illustration: resolute young King Manuchehr in gleaming gold-and-azure armor raising his banner beside mighty champion Sam, gentle Prince Iraj's radiant memory glowing above elder King Fereydun, with the distant golden silhouette of Simurgh soaring over Mount Alborz. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Epic graphic novel cover illustration: resolute young King Manuchehr in gleaming gold-and-azure armor raising his banner beside mighty champion Sam, gentle Prince Iraj's radiant memory glowing above elder King Fereydun, with the distant golden silhouette of Simurgh soaring over Mount Alborz. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p2_1",
@@ -137,7 +137,7 @@
       ],
       "continuityNote": "Royal Court Fereydun and three grown sons [Page 2/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Elder wise King Fereydun watching his three tall sons practicing archery together in the sunlit Ancient Persian Royal Court. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Elder wise King Fereydun watching his three tall sons practicing archery together in the sunlit Ancient Persian Royal Court. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p2_2",
@@ -156,7 +156,7 @@
       ],
       "continuityNote": "Royal Court Fereydun and three grown sons [Page 2/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Salm aiming ambitiously, Tur drawing his bow fiercely, and gentle Iraj helping a younger page steady his target. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Salm aiming ambitiously, Tur drawing his bow fiercely, and gentle Iraj helping a younger page steady his target. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_1",
@@ -175,7 +175,7 @@
       ],
       "continuityNote": "Royal Court sending envoy to Yemen [Page 3/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Wise envoy Jandal bowing before King Fereydun on the marble terrace. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Wise envoy Jandal bowing before King Fereydun on the marble terrace. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_2",
@@ -194,7 +194,7 @@
       ],
       "continuityNote": "Royal Court sending envoy to Yemen [Page 3/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Jandal riding across sunlit coastal hills toward the ivory towers of Yemen. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Jandal riding across sunlit coastal hills toward the ivory towers of Yemen. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_3",
@@ -213,7 +213,7 @@
       ],
       "continuityNote": "Royal Court sending envoy to Yemen [Page 3/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: High-Angle Bird's-Eye Vista — High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze. King Sarv of Yemen welcoming Jandal warmly in a fragrant courtyard of palm trees. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "King Sarv of Yemen welcoming Jandal warmly in a fragrant courtyard of palm trees. High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p4_1",
@@ -231,7 +231,7 @@
       ],
       "continuityNote": "Yemen palace three princes pass King Sarv's trials [Page 4/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Salm, Tur, and Iraj riding grandly through the arched sandstone gates of Yemen on white chargers. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Salm, Tur, and Iraj riding grandly through the arched sandstone gates of Yemen on white chargers. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p4_2",
@@ -249,7 +249,7 @@
       ],
       "continuityNote": "Yemen palace three princes pass King Sarv's trials [Page 4/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. The three princes solving King Sarv's clever riddles in a candlelit pavilion. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "The three princes solving King Sarv's clever riddles in a candlelit pavilion. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p5_1",
@@ -267,7 +267,7 @@
       ],
       "continuityNote": "Yemen courtyard three princesses welcoming princes [Page 5/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Extreme Low-Angle Hero Shot — Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Festive sunlit Yemen courtyard draped with turquoise tapestries and glowing brass lanterns. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Festive sunlit Yemen courtyard draped with turquoise tapestries and glowing brass lanterns. Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p5_2",
@@ -285,7 +285,7 @@
       ],
       "continuityNote": "Yemen courtyard three princesses welcoming princes [Page 5/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Three noble Yemen princesses smiling graciously from a carved balcony. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Three noble Yemen princesses smiling graciously from a carved balcony. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p5_3",
@@ -303,7 +303,7 @@
       ],
       "continuityNote": "Yemen courtyard three princesses welcoming princes [Page 5/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Musicians playing lutes as golden confetti drifts across the celebration. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Musicians playing lutes as golden confetti drifts across the celebration. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p6_1",
@@ -322,7 +322,7 @@
       ],
       "continuityNote": "Mountain pass Fereydun's dragon illusion test [Page 6/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Dramatic mythic illusion in a misty mountain canyon: a towering shimmering golden-scaled dragon conjured by Fereydun blocking the narrow pass! Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Dramatic mythic illusion in a misty mountain canyon: a towering shimmering golden-scaled dragon conjured by Fereydun blocking the narrow pass! Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p6_2",
@@ -341,7 +341,7 @@
       ],
       "continuityNote": "Mountain pass Fereydun's dragon illusion test [Page 6/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Close-up of eldest son Salm pulling his reins back swiftly to retreat to safety. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Close-up of eldest son Salm pulling his reins back swiftly to retreat to safety. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p6_3",
@@ -360,7 +360,7 @@
       ],
       "continuityNote": "Mountain pass Fereydun's dragon illusion test [Page 6/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Tur narrowing his eyes fiercely and drawing his sword without thinking twice! Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Tur narrowing his eyes fiercely and drawing his sword without thinking twice! Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p7_1",
@@ -377,7 +377,7 @@
       ],
       "continuityNote": "Mountain pass Tur charges and Iraj stands wise [Page 7/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Fiery Tur charging forward recklessly with drawn blade while dust kicks up around his horse. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Fiery Tur charging forward recklessly with drawn blade while dust kicks up around his horse. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p7_2",
@@ -394,7 +394,7 @@
       ],
       "continuityNote": "Mountain pass Tur charges and Iraj stands wise [Page 7/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Calm, brave Iraj stepping gently forward with open hands, radiating fearless dignity and wisdom. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Calm, brave Iraj stepping gently forward with open hands, radiating fearless dignity and wisdom. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p8_1",
@@ -413,7 +413,7 @@
       ],
       "continuityNote": "Royal Court naming Salm Tur and Iraj [Page 8/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Worm's-Eye Monumental Shot — Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Fereydun revealing himself in a swirl of golden mountain mist as the three amazed princes dismount. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Fereydun revealing himself in a swirl of golden mountain mist as the three amazed princes dismount. Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p8_2",
@@ -432,7 +432,7 @@
       ],
       "continuityNote": "Royal Court naming Salm Tur and Iraj [Page 8/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Grand banquet at the Royal Court where Fereydun announces the three names. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Grand banquet at the Royal Court where Fereydun announces the three names. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p8_3",
@@ -451,7 +451,7 @@
       ],
       "continuityNote": "Royal Court naming Salm Tur and Iraj [Page 8/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Smiling Iraj bowing humbly before his father while Salm and Tur watch intently. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Smiling Iraj bowing humbly before his father while Salm and Tur watch intently. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p9_1",
@@ -470,7 +470,7 @@
       ],
       "continuityNote": "Royal Court dividing the world into three realms [Page 9/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. King Fereydun unrolling a huge illuminated golden map of the ancient world before his three sons. Environment consistency: Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting."
+      "prompt": "King Fereydun unrolling a huge illuminated golden map of the ancient world before his three sons. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p9_2",
@@ -489,7 +489,7 @@
       ],
       "continuityNote": "Royal Court dividing the world into three realms [Page 9/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Salm receiving the western scepter, Tur the eastern banner, and Iraj the radiant golden crown of Iran. Environment consistency: Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting."
+      "prompt": "Salm receiving the western scepter, Tur the eastern banner, and Iraj the radiant golden crown of Iran. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_1",
@@ -506,7 +506,7 @@
       ],
       "continuityNote": "Royal Court Iraj studying governance with Fereydun [Page 10/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Sunlit library alcove where elder Fereydun shares ancient justice scrolls with attentive Iraj. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Sunlit library alcove where elder Fereydun shares ancient justice scrolls with attentive Iraj. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_2",
@@ -523,7 +523,7 @@
       ],
       "continuityNote": "Royal Court Iraj studying governance with Fereydun [Page 10/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Young Iraj listening carefully to a farmer's request in the open courtyard. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Young Iraj listening carefully to a farmer's request in the open courtyard. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_3",
@@ -540,7 +540,7 @@
       ],
       "continuityNote": "Royal Court Iraj studying governance with Fereydun [Page 10/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Warm golden light framing father and son in deep mutual respect. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Warm golden light framing father and son in deep mutual respect. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p11_1",
@@ -557,7 +557,7 @@
       ],
       "continuityNote": "Western border envy takes root in Salm [Page 11/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Extreme Low-Angle Hero Shot — Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Salm pacing restlessly on a marble terrace overlooking the western sea as storm clouds gather. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Salm pacing restlessly on a marble terrace overlooking the western sea as storm clouds gather. Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p11_2",
@@ -573,7 +573,7 @@
       ],
       "continuityNote": "Western border envy takes root in Salm [Page 11/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Salm dictating a bitter, cunning letter to his brother Tur in the east."
+      "prompt": "Salm dictating a bitter, cunning letter to his brother Tur in the east. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p11_3",
@@ -589,7 +589,7 @@
       ],
       "continuityNote": "Western border envy takes root in Salm [Page 11/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. A swift messenger riding across arid steppes carrying Salm's sealed scroll to Turan."
+      "prompt": "A swift messenger riding across arid steppes carrying Salm's sealed scroll to Turan. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p12_1",
@@ -605,7 +605,7 @@
       ],
       "continuityNote": "Northern border Tur's restless ambition [Page 12/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Tur riding swiftly across windy golden steppes reviewing ranks of horse-archers."
+      "prompt": "Tur riding swiftly across windy golden steppes reviewing ranks of horse-archers. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p12_2",
@@ -622,7 +622,7 @@
       ],
       "continuityNote": "Northern border Tur's restless ambition [Page 12/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Close-up of Tur's restless eyes staring westward toward the distant snow-capped Alborz peaks. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Close-up of Tur's restless eyes staring westward toward the distant snow-capped Alborz peaks. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p12_3",
@@ -639,7 +639,7 @@
       ],
       "continuityNote": "Northern border Tur's restless ambition [Page 12/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Turanian banners snapping sharply in the cold mountain wind. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Turanian banners snapping sharply in the cold mountain wind. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p13_1",
@@ -656,7 +656,7 @@
       ],
       "continuityNote": "Turan fortress Salm and Tur unite in envy [Page 13/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Salm and Tur meeting inside a stark iron-bannered pavilion on the steppe border. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Salm and Tur meeting inside a stark iron-bannered pavilion on the steppe border. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p13_2",
@@ -673,7 +673,7 @@
       ],
       "continuityNote": "Turan fortress Salm and Tur unite in envy [Page 13/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. The two brothers sealing an ultimatum scroll to send back to Iran's Royal Court. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "The two brothers sealing an ultimatum scroll to send back to Iran's Royal Court. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p14_1",
@@ -690,7 +690,7 @@
       ],
       "continuityNote": "Royal Court Fereydun saddened by elder sons' letter [Page 14/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Worm's-Eye Monumental Shot — Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. White-bearded King Fereydun holding the harsh letter with deep sorrow on the sunlit throne. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "White-bearded King Fereydun holding the harsh letter with deep sorrow on the sunlit throne. Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p14_2",
@@ -707,7 +707,7 @@
       ],
       "continuityNote": "Royal Court Fereydun saddened by elder sons' letter [Page 14/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Gentle Prince Iraj kneeling beside his father's knee with calm, radiant compassion. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Gentle Prince Iraj kneeling beside his father's knee with calm, radiant compassion. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p14_3",
@@ -724,7 +724,7 @@
       ],
       "continuityNote": "Royal Court Fereydun saddened by elder sons' letter [Page 14/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Iraj choosing to leave his armor behind and wear a simple white cloak of peace. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Iraj choosing to leave his armor behind and wear a simple white cloak of peace. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p15_1",
@@ -741,7 +741,7 @@
       ],
       "continuityNote": "Royal Court Iraj sets out unarmed for peace [Page 15/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. King Fereydun embracing beloved Iraj warmly at the palace archway as golden autumn light fades. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "King Fereydun embracing beloved Iraj warmly at the palace archway as golden autumn light fades. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p15_2",
@@ -758,7 +758,7 @@
       ],
       "continuityNote": "Royal Court Iraj sets out unarmed for peace [Page 15/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Iraj riding peacefully along the northern mountain trail with a small unarmed escort. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Iraj riding peacefully along the northern mountain trail with a small unarmed escort. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p16_1",
@@ -774,7 +774,7 @@
       ],
       "continuityNote": "Mountain road Iraj's hopeful journey [Page 16/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Iraj riding gently along a winding sunlit mountain stream lined with blooming wildflowers. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Iraj riding gently along a winding sunlit mountain stream lined with blooming wildflowers. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p16_2",
@@ -790,7 +790,7 @@
       ],
       "continuityNote": "Mountain road Iraj's hopeful journey [Page 16/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. His loyal companions glancing nervously at the approaching distant dust of Tur's army. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "His loyal companions glancing nervously at the approaching distant dust of Tur's army. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p16_3",
@@ -806,7 +806,7 @@
       ],
       "continuityNote": "Mountain road Iraj's hopeful journey [Page 16/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Iraj smiling serenely toward the horizon with unwavering faith in peace. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Iraj smiling serenely toward the horizon with unwavering faith in peace. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p17_1",
@@ -816,7 +816,7 @@
       "fileName": "p17_1.png",
       "aspectRatio": "9:16",
       "cameraAngle": "Extreme Low-Angle Hero Shot",
-      "locationId": "loc_alborz",
+      "locationId": "loc_damavand",
       "charactersToUse": [
         "Iraj",
         "Salm",
@@ -824,7 +824,7 @@
       ],
       "continuityNote": "Border camp soldiers admire Iraj's kindness [Page 17/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Extreme Low-Angle Hero Shot — Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Warm sunrise over the vast tented border camp where curious soldiers bow admiringly as gentle Iraj rides by. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Warm sunrise over the vast tented border camp where curious soldiers bow admiringly as gentle Iraj rides by. Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p17_2",
@@ -842,7 +842,7 @@
       ],
       "continuityNote": "Border camp soldiers admire Iraj's kindness [Page 17/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Salm and Tur watching from their high pavilion with dark, jealous frowns as their own troops cheer Iraj. Environment consistency: Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting."
+      "prompt": "Salm and Tur watching from their high pavilion with dark, jealous frowns as their own troops cheer Iraj. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p17_3",
@@ -859,7 +859,7 @@
       ],
       "continuityNote": "Border camp soldiers admire Iraj's kindness [Page 17/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Close-up of Tur's clenched fist trembling with misplaced envy."
+      "prompt": "Close-up of Tur's clenched fist trembling with misplaced envy. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p18_1",
@@ -877,7 +877,7 @@
       ],
       "continuityNote": "Royal tent Iraj offers to give up the crown for peace [Page 18/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Noble Iraj standing calmly inside the crimson silk pavilion offering his golden circlet peacefully to angry Tur and cold Salm. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Noble Iraj standing calmly inside the crimson silk pavilion offering his golden circlet peacefully to angry Tur and cold Salm. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p18_2",
@@ -895,7 +895,7 @@
       ],
       "continuityNote": "Royal tent Iraj offers to give up the crown for peace [Page 18/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Tur rising furiously from his seat, blinded by rage and refusing to hear reason. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Tur rising furiously from his seat, blinded by rage and refusing to hear reason. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p19_1",
@@ -911,7 +911,7 @@
       ],
       "continuityNote": "Royal Court ominous dream before bad news [Page 19/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Moonlit royal rose garden where sudden autumn gusts scatter pale petals across the stone pool. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Moonlit royal rose garden where sudden autumn gusts scatter pale petals across the stone pool. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p19_2",
@@ -927,7 +927,7 @@
       ],
       "continuityNote": "Royal Court ominous dream before bad news [Page 19/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Elder Fereydun stepping onto the chilly terrace with a heavy, worried heart. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Elder Fereydun stepping onto the chilly terrace with a heavy, worried heart. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p19_3",
@@ -943,7 +943,7 @@
       ],
       "continuityNote": "Royal Court ominous dream before bad news [Page 19/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Dark clouds drifting slowly across the pale crescent moon. Environment consistency: Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting."
+      "prompt": "Dark clouds drifting slowly across the pale crescent moon. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p20_1",
@@ -961,7 +961,7 @@
       ],
       "continuityNote": "Royal tent tragic betrayal of Iraj [Page 20/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Worm's-Eye Monumental Shot — Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Dramatic shadowed silhouette inside the pavilion as storm wind extinguishes the golden lanterns (respectful mythic storytelling, zero graphic imagery). Environment consistency: Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting."
+      "prompt": "Dramatic shadowed silhouette inside the pavilion as storm wind extinguishes the golden lanterns (respectful mythic storytelling, zero graphic imagery). Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p20_2",
@@ -979,7 +979,7 @@
       ],
       "continuityNote": "Royal tent tragic betrayal of Iraj [Page 20/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. A golden dove flying sadly upward out of the dark tent into a weeping twilight sky. Environment consistency: Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting."
+      "prompt": "A golden dove flying sadly upward out of the dark tent into a weeping twilight sky. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p20_3",
@@ -996,7 +996,7 @@
       ],
       "continuityNote": "Royal tent tragic betrayal of Iraj [Page 20/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Salm and Tur turning away coldly as thunder rolls across the plains."
+      "prompt": "Salm and Tur turning away coldly as thunder rolls across the plains. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p21_1",
@@ -1012,7 +1012,7 @@
       ],
       "continuityNote": "Royal Court Fereydun waiting eagerly for Iraj [Page 21/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. King Fereydun standing happily at the flower-decked city gate under crimson-and-gold celebratory banners. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "King Fereydun standing happily at the flower-decked city gate under crimson-and-gold celebratory banners. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p21_2",
@@ -1028,7 +1028,7 @@
       ],
       "continuityNote": "Royal Court Fereydun waiting eagerly for Iraj [Page 21/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. A lone silent rider in black cloaks approaching slowly down the dusty road instead of a joyful retinue. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "A lone silent rider in black cloaks approaching slowly down the dusty road instead of a joyful retinue. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p22_1",
@@ -1044,7 +1044,7 @@
       ],
       "continuityNote": "Royal Court grief of Fereydun [Page 22/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Moving emotional scene: elder King Fereydun kneeling in the rose garden of Iraj, holding his son's abandoned white peace cloak. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Moving emotional scene: elder King Fereydun kneeling in the rose garden of Iraj, holding his son's abandoned white peace cloak. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p22_2",
@@ -1060,7 +1060,7 @@
       ],
       "continuityNote": "Royal Court grief of Fereydun [Page 22/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Loyal Iranian commanders removing their golden helmets in silent solidarity beneath gray rain. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Loyal Iranian commanders removing their golden helmets in silent solidarity beneath gray rain. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p22_3",
@@ -1076,7 +1076,7 @@
       ],
       "continuityNote": "Royal Court grief of Fereydun [Page 22/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Fereydun lifting his tear-filled eyes toward the sky, praying for a righteous heir to restore justice. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Fereydun lifting his tear-filled eyes toward the sky, praying for a righteous heir to restore justice. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p23_1",
@@ -1093,7 +1093,7 @@
       ],
       "continuityNote": "Royal Garden birth of Manuchehr [Page 23/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Sunbeams bursting through the palace garden clouds onto elder Fereydun cradling radiant infant Manuchehr with joyful tears. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Sunbeams bursting through the palace garden clouds onto elder Fereydun cradling radiant infant Manuchehr with joyful tears. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p23_2",
@@ -1110,7 +1110,7 @@
       ],
       "continuityNote": "Royal Garden birth of Manuchehr [Page 23/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. The royal sages smiling warmly around the golden cradle as spring blossoms open again. Environment consistency: Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes."
+      "prompt": "The royal sages smiling warmly around the golden cradle as spring blossoms open again. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p24_1",
@@ -1128,7 +1128,7 @@
       ],
       "continuityNote": "Royal Court Manuchehr trained by great champions [Page 24/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Athletic young Manuchehr sparring skillfully with wooden practice swords against mighty Sam the champion in the sunlit courtyard. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Athletic young Manuchehr sparring skillfully with wooden practice swords against mighty Sam the champion in the sunlit courtyard. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p24_2",
@@ -1146,7 +1146,7 @@
       ],
       "continuityNote": "Royal Court Manuchehr trained by great champions [Page 24/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Close-up of Manuchehr's bright determined eyes and regal brow. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Close-up of Manuchehr's bright determined eyes and regal brow. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p24_3",
@@ -1164,7 +1164,7 @@
       ],
       "continuityNote": "Royal Court Manuchehr trained by great champions [Page 24/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Elder Fereydun watching proudly from the arched balcony above. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Elder Fereydun watching proudly from the arched balcony above. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_1",
@@ -1181,7 +1181,7 @@
       ],
       "continuityNote": "Alborz hills Manuchehr's archery mastery [Page 25/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Young Manuchehr loosing an arrow cleanly from horseback at full gallop across a green Alborz valley. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Young Manuchehr loosing an arrow cleanly from horseback at full gallop across a green Alborz valley. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_2",
@@ -1198,7 +1198,7 @@
       ],
       "continuityNote": "Alborz hills Manuchehr's archery mastery [Page 25/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. The arrow splitting the exact center of a distant wooden target with crisp precision. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "The arrow splitting the exact center of a distant wooden target with crisp precision. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_3",
@@ -1215,7 +1215,7 @@
       ],
       "continuityNote": "Alborz hills Manuchehr's archery mastery [Page 25/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Sam clapping his broad hands in proud approval. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Sam clapping his broad hands in proud approval. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p26_1",
@@ -1232,7 +1232,7 @@
       ],
       "continuityNote": "Royal Court Fereydun crowns Manuchehr [Page 26/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Grand sunlit coronation on the Ancient Persian Royal Court terrace: Fereydun placing the golden crown upon kneeling Manuchehr. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Grand sunlit coronation on the Ancient Persian Royal Court terrace: Fereydun placing the golden crown upon kneeling Manuchehr. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p26_2",
@@ -1249,7 +1249,7 @@
       ],
       "continuityNote": "Royal Court Fereydun crowns Manuchehr [Page 26/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Cheering champions Sam, Qaren, and Shiruy raising their gleaming shields in salute. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Cheering champions Sam, Qaren, and Shiruy raising their gleaming shields in salute. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p27_1",
@@ -1265,7 +1265,7 @@
       ],
       "continuityNote": "Border fortress Salm and Tur hear of Manuchehr [Page 27/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Anxious Salm and Tur reading a scout's report inside their dimly lit border fortress."
+      "prompt": "Anxious Salm and Tur reading a scout's report inside their dimly lit border fortress. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p27_2",
@@ -1282,7 +1282,7 @@
       ],
       "continuityNote": "Border fortress Salm and Tur hear of Manuchehr [Page 27/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Caravans of golden gifts being hurriedly loaded to send to King Fereydun as an apology. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Caravans of golden gifts being hurriedly loaded to send to King Fereydun as an apology. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p27_3",
@@ -1299,7 +1299,7 @@
       ],
       "continuityNote": "Border fortress Salm and Tur hear of Manuchehr [Page 27/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: High-Angle Bird's-Eye Vista — High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze. Storm clouds rolling darkly over the northern steppes. Environment consistency: Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting."
+      "prompt": "Storm clouds rolling darkly over the northern steppes. High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze. Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p28_1",
@@ -1316,7 +1316,7 @@
       ],
       "continuityNote": "Royal Court Fereydun rejects hollow gifts [Page 28/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Dignified elder Fereydun dismissing the trembling envoy before the assembled Iranian heroes. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Dignified elder Fereydun dismissing the trembling envoy before the assembled Iranian heroes. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p28_2",
@@ -1333,7 +1333,7 @@
       ],
       "continuityNote": "Royal Court Fereydun rejects hollow gifts [Page 28/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Young King Manuchehr stepping forward in gleaming gold-and-azure armor, hand resting on his sword hilt. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Young King Manuchehr stepping forward in gleaming gold-and-azure armor, hand resting on his sword hilt. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p29_1",
@@ -1350,7 +1350,7 @@
       ],
       "continuityNote": "Alborz plains mustering the Iranian army [Page 29/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Extreme Low-Angle Hero Shot — Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Epic panoramic muster across the sunlit Alborz plains: Manuchehr, Sam, and thousands of shining cavalry beneath the fluttering Derafsh Kaviani. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Epic panoramic muster across the sunlit Alborz plains: Manuchehr, Sam, and thousands of shining cavalry beneath the fluttering Derafsh Kaviani. Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p29_2",
@@ -1367,7 +1367,7 @@
       ],
       "continuityNote": "Alborz plains mustering the Iranian army [Page 29/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. War-elephants adorned with silk tapestries marching steadily behind the vanguard. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "War-elephants adorned with silk tapestries marching steadily behind the vanguard. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p29_3",
@@ -1384,7 +1384,7 @@
       ],
       "continuityNote": "Alborz plains mustering the Iranian army [Page 29/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Golden sunbeams piercing dramatic morning clouds over the advancing banners. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Golden sunbeams piercing dramatic morning clouds over the advancing banners. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p30_1",
@@ -1400,7 +1400,7 @@
       ],
       "continuityNote": "Northern plains Iranian camp before battle [Page 30/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Manuchehr and Sam studying terrain markers over a glowing bronze brazier inside the command tent."
+      "prompt": "Manuchehr and Sam studying terrain markers over a glowing bronze brazier inside the command tent. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p30_2",
@@ -1417,7 +1417,7 @@
       ],
       "continuityNote": "Northern plains Iranian camp before battle [Page 30/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Iranian scouts silently taking hidden positions along the moonlit ridges above the valley. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Iranian scouts silently taking hidden positions along the moonlit ridges above the valley. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p31_1",
@@ -1434,7 +1434,7 @@
       ],
       "continuityNote": "Valley hills first clash of vanguards [Page 31/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Two vast colorful armies facing each other across a sweeping valley under bright morning clouds. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Two vast colorful armies facing each other across a sweeping valley under bright morning clouds. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p31_2",
@@ -1451,7 +1451,7 @@
       ],
       "continuityNote": "Valley hills first clash of vanguards [Page 31/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Iranian trumpeters sounding long gleaming brass horns from a hilltop. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Iranian trumpeters sounding long gleaming brass horns from a hilltop. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p31_3",
@@ -1468,7 +1468,7 @@
       ],
       "continuityNote": "Valley hills first clash of vanguards [Page 31/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Cavalry banners surging forward like opposing waves. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Cavalry banners surging forward like opposing waves. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p32_1",
@@ -1485,7 +1485,7 @@
       ],
       "continuityNote": "Moonlit valley Tur's night ambush fails [Page 32/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Worm's-Eye Monumental Shot — Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Tur's dark cavalry charging silently through moonlit grass straight into a ring of suddenly blazing Iranian signal torches! Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Tur's dark cavalry charging silently through moonlit grass straight into a ring of suddenly blazing Iranian signal torches! Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p32_2",
@@ -1502,7 +1502,7 @@
       ],
       "continuityNote": "Moonlit valley Tur's night ambush fails [Page 32/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Square close-up of Tur's shocked expression as trumpets sound from all sides. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Square close-up of Tur's shocked expression as trumpets sound from all sides. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p32_3",
@@ -1519,7 +1519,7 @@
       ],
       "continuityNote": "Moonlit valley Tur's night ambush fails [Page 32/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Manuchehr riding out from the golden torchlight straight toward Tur! Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Manuchehr riding out from the golden torchlight straight toward Tur! Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p33_1",
@@ -1536,7 +1536,7 @@
       ],
       "continuityNote": "Battlefield Sam breaking the enemy flank [Page 33/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Mighty Sam swinging his gleaming mace to scatter advancing shields across the sunlit plain. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Mighty Sam swinging his gleaming mace to scatter advancing shields across the sunlit plain. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p33_2",
@@ -1553,7 +1553,7 @@
       ],
       "continuityNote": "Battlefield Sam breaking the enemy flank [Page 33/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Iranian horsemen surging smoothly through the opened gap behind gleaming Derafsh Kaviani. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Iranian horsemen surging smoothly through the opened gap behind gleaming Derafsh Kaviani. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p33_3",
@@ -1570,7 +1570,7 @@
       ],
       "continuityNote": "Battlefield Sam breaking the enemy flank [Page 33/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: High-Angle Bird's-Eye Vista — High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze. Dust clouds rising golden against the bright blue mountain sky. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Dust clouds rising golden against the bright blue mountain sky. High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_1",
@@ -1587,7 +1587,7 @@
       ],
       "continuityNote": "Battlefield duel of Manuchehr and Tur [Page 34/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Dynamic diagonal action: Manuchehr parrying Tur's heavy mace with dazzling horsemanship. Environment consistency: Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes."
+      "prompt": "Dynamic diagonal action: Manuchehr parrying Tur's heavy mace with dazzling horsemanship. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_2",
@@ -1604,7 +1604,7 @@
       ],
       "continuityNote": "Battlefield duel of Manuchehr and Tur [Page 34/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Manuchehr sweeping Tur cleanly from his saddle in a burst of golden dust (epic heroic adventure, clean visuals). Environment consistency: Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes."
+      "prompt": "Manuchehr sweeping Tur cleanly from his saddle in a burst of golden dust (epic heroic adventure, clean visuals). Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_3",
@@ -1621,7 +1621,7 @@
       ],
       "continuityNote": "Battlefield duel of Manuchehr and Tur [Page 34/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Tur's army breaking ranks and retreating rapidly toward Salm's coastal fortress. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Tur's army breaking ranks and retreating rapidly toward Salm's coastal fortress. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p35_1",
@@ -1638,7 +1638,7 @@
       ],
       "continuityNote": "Dawn battlefield victory over Tur's wing [Page 35/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Golden sunrise over the clearing valley as Manuchehr offers a water flask to a humbled young Turanian scout. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Golden sunrise over the clearing valley as Manuchehr offers a water flask to a humbled young Turanian scout. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p35_2",
@@ -1648,14 +1648,14 @@
       "fileName": "p35_2.png",
       "aspectRatio": "4:3",
       "cameraAngle": "Foreground-Framed Depth Shot",
-      "locationId": "loc_alborz",
+      "locationId": "loc_persian_court",
       "charactersToUse": [
         "Manuchehr",
         "Sam"
       ],
       "continuityNote": "Dawn battlefield victory over Tur's wing [Page 35/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Sam nodding with deep pride at the young king's noble chivalry. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Sam nodding with deep pride at the young king's noble chivalry. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p36_1",
@@ -1671,7 +1671,7 @@
       ],
       "continuityNote": "Sea fortress of Alan Salm retreats [Page 36/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Salm galloping furiously along rocky coastal cliffs toward a towering white-stone fortress rising from turquoise sea waves. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Salm galloping furiously along rocky coastal cliffs toward a towering white-stone fortress rising from turquoise sea waves. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p36_2",
@@ -1686,7 +1686,7 @@
       ],
       "continuityNote": "Sea fortress of Alan Salm retreats [Page 36/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Close-up of the massive iron portcullis slamming shut behind Salm's escort."
+      "prompt": "Close-up of the massive iron portcullis slamming shut behind Salm's escort. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p36_3",
@@ -1702,7 +1702,7 @@
       ],
       "continuityNote": "Sea fortress of Alan Salm retreats [Page 36/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Iranian banners appearing on the hills behind them. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Iranian banners appearing on the hills behind them. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p37_1",
@@ -1719,7 +1719,7 @@
       ],
       "continuityNote": "Coastal road pursuing Salm to the sea [Page 37/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Swift Iranian cavalry thundering along sunlit coastal cliffs overlooking sparkling turquoise water. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Swift Iranian cavalry thundering along sunlit coastal cliffs overlooking sparkling turquoise water. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p37_2",
@@ -1735,7 +1735,7 @@
       ],
       "continuityNote": "Coastal road pursuing Salm to the sea [Page 37/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Distant white towers of the Alan Sea Fortress rising out of the misty bay."
+      "prompt": "Distant white towers of the Alan Sea Fortress rising out of the misty bay. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p37_3",
@@ -1751,7 +1751,7 @@
       ],
       "continuityNote": "Coastal road pursuing Salm to the sea [Page 37/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Salm's scouts sounding alarm bells from the seaside ramparts."
+      "prompt": "Salm's scouts sounding alarm bells from the seaside ramparts. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p38_1",
@@ -1767,7 +1767,7 @@
       ],
       "continuityNote": "Coastal hills planning to take the sea fortress [Page 38/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Manuchehr, Sam, and clever Qaren observing the seaside fortress through sunlit coastal mist."
+      "prompt": "Manuchehr, Sam, and clever Qaren observing the seaside fortress through sunlit coastal mist. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p38_2",
@@ -1784,7 +1784,7 @@
       ],
       "continuityNote": "Coastal hills planning to take the sea fortress [Page 38/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Qaren disguising a small swift team with captured banners to reach the fortress gate before sunset. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Qaren disguising a small swift team with captured banners to reach the fortress gate before sunset. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p39_1",
@@ -1800,7 +1800,7 @@
       ],
       "continuityNote": "Sea fortress gates fall at twilight [Page 39/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Bright orange signal fire flaring atop the highest sea-fortress tower against a violet dusk sky."
+      "prompt": "Bright orange signal fire flaring atop the highest sea-fortress tower against a violet dusk sky. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p39_2",
@@ -1816,7 +1816,7 @@
       ],
       "continuityNote": "Sea fortress gates fall at twilight [Page 39/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Manuchehr leading his shining cavalry smoothly through the opened arched gates."
+      "prompt": "Manuchehr leading his shining cavalry smoothly through the opened arched gates. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p39_3",
@@ -1833,7 +1833,7 @@
       ],
       "continuityNote": "Sea fortress gates fall at twilight [Page 39/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: High-Angle Bird's-Eye Vista — High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze. Salm rushing desperately toward the rocky beach trying to reach his waiting ship. Environment consistency: Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes."
+      "prompt": "Salm rushing desperately toward the rocky beach trying to reach his waiting ship. High-angle sweeping aerial camera looking down across the landscape, vast spatial depth and atmospheric haze. Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p40_1",
@@ -1849,7 +1849,7 @@
       ],
       "continuityNote": "Rocky beach final confrontation with Salm [Page 40/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Dramatic sunset standoff on the golden-lit rocky shore: Manuchehr's steed halting before Salm as turquoise waves crash behind them."
+      "prompt": "Dramatic sunset standoff on the golden-lit rocky shore: Manuchehr's steed halting before Salm as turquoise waves crash behind them. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p40_2",
@@ -1866,7 +1866,7 @@
       ],
       "continuityNote": "Rocky beach final confrontation with Salm [Page 40/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Salm dropping his gilded sword onto the wet sand in total defeat as the long shadow of Iraj's betrayal finally ends. Environment consistency: Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting."
+      "prompt": "Salm dropping his gilded sword onto the wet sand in total defeat as the long shadow of Iraj's betrayal finally ends. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Shadow Chasm landmark: cracked dark-basalt volcanic canyon with dramatic jagged obsidian spires, glowing amber-crimson lava rivers far below, and swirling purple-dark shadow mist in heroic mythic-fantasy adventure lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p41_1",
@@ -1883,7 +1883,7 @@
       ],
       "continuityNote": "Coastal plains peace restored to all three realms [Page 41/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Extreme Low-Angle Hero Shot — Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Triumphant column of Iranian heroes riding homeward along sunlit green hills beneath clear skies. Environment consistency: Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes."
+      "prompt": "Triumphant column of Iranian heroes riding homeward along sunlit green hills beneath clear skies. Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p41_2",
@@ -1899,7 +1899,7 @@
       ],
       "continuityNote": "Coastal plains peace restored to all three realms [Page 41/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Villagers greeting Manuchehr with garlands of wild jasmine and joyful cheers."
+      "prompt": "Villagers greeting Manuchehr with garlands of wild jasmine and joyful cheers. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p41_3",
@@ -1916,7 +1916,7 @@
       ],
       "continuityNote": "Coastal plains peace restored to all three realms [Page 41/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Derafsh Kaviani gleaming brilliantly in the crisp mountain wind. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Derafsh Kaviani gleaming brilliantly in the crisp mountain wind. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p42_1",
@@ -1933,7 +1933,7 @@
       ],
       "continuityNote": "Royal Court Fereydun welcomes victorious Manuchehr [Page 42/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Emotional reunion at the sunlit Royal Court gates: elder King Fereydun embracing victorious young King Manuchehr warmly. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Emotional reunion at the sunlit Royal Court gates: elder King Fereydun embracing victorious young King Manuchehr warmly. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p42_2",
@@ -1950,7 +1950,7 @@
       ],
       "continuityNote": "Royal Court Fereydun welcomes victorious Manuchehr [Page 42/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Cheering citizens tossing rose petals from every balcony of the capital. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Cheering citizens tossing rose petals from every balcony of the capital. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p43_1",
@@ -1966,7 +1966,7 @@
       ],
       "continuityNote": "Capital boulevard joyous return parade [Page 43/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Sunlit grand avenue of the Persian capital bursting with colorful silk awnings and smiling families."
+      "prompt": "Sunlit grand avenue of the Persian capital bursting with colorful silk awnings and smiling families. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p43_2",
@@ -1982,7 +1982,7 @@
       ],
       "continuityNote": "Capital boulevard joyous return parade [Page 43/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Children offering baskets of pomegranates and flowers to returning knights."
+      "prompt": "Children offering baskets of pomegranates and flowers to returning knights. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p43_3",
@@ -1999,7 +1999,7 @@
       ],
       "continuityNote": "Capital boulevard joyous return parade [Page 43/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Derafsh Kaviani carried proudly toward the shining limestone palace steps. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Derafsh Kaviani carried proudly toward the shining limestone palace steps. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p44_1",
@@ -2017,7 +2017,7 @@
       ],
       "continuityNote": "Royal Court Fereydun's final testament [Page 44/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Worm's-Eye Monumental Shot — Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Poetic twilight chamber at the Ancient Persian Royal Court: white-bearded Fereydun imparting his final words of wisdom to Manuchehr and loyal Sam. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Poetic twilight chamber at the Ancient Persian Royal Court: white-bearded Fereydun imparting his final words of wisdom to Manuchehr and loyal Sam. Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p44_2",
@@ -2035,7 +2035,7 @@
       ],
       "continuityNote": "Royal Court Fereydun's final testament [Page 44/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Close-up of Sam solemnly placing his hand on his heart in an eternal oath to protect Iran. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Close-up of Sam solemnly placing his hand on his heart in an eternal oath to protect Iran. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p44_3",
@@ -2053,7 +2053,7 @@
       ],
       "continuityNote": "Royal Court Fereydun's final testament [Page 44/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Golden sunset fading peacefully over the distant peaks of Alborz and Damavand. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Golden sunset fading peacefully over the distant peaks of Alborz and Damavand. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p45_1",
@@ -2070,7 +2070,7 @@
       ],
       "continuityNote": "Royal Court honoring Fereydun's 500-year legacy [Page 45/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Solemn, radiant memorial terrace draped in white-and-gold silk under a serene azure sky. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Solemn, radiant memorial terrace draped in white-and-gold silk under a serene azure sky. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p45_2",
@@ -2087,7 +2087,7 @@
       ],
       "continuityNote": "Royal Court honoring Fereydun's 500-year legacy [Page 45/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. King Manuchehr ascending the royal throne firmly flanked by mighty Sam the Pahlavan. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "King Manuchehr ascending the royal throne firmly flanked by mighty Sam the Pahlavan. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p46_1",
@@ -2104,7 +2104,7 @@
       ],
       "continuityNote": "Royal Court Manuchehr's reign of justice begins [Page 46/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Bright sunlit palace plaza where King Manuchehr presents the golden belt of World-Champion (Jahan-Pahlavan) to towering Sam. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Bright sunlit palace plaza where King Manuchehr presents the golden belt of World-Champion (Jahan-Pahlavan) to towering Sam. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p46_2",
@@ -2121,7 +2121,7 @@
       ],
       "continuityNote": "Royal Court Manuchehr's reign of justice begins [Page 46/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Cinematic Side-Tracking Wide — Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Citizens cheering as doves wheel above the limestone columns. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Citizens cheering as doves wheel above the limestone columns. Wide lateral tracking shot capturing full movement across the frame with layered foreground, midground, and distant peaks. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p46_3",
@@ -2138,7 +2138,7 @@
       ],
       "continuityNote": "Royal Court Manuchehr's reign of justice begins [Page 46/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Dynamic Dutch-Angle Action — Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Far away in Zabolestan, a joyous messenger rides out toward Sam's homeland. Environment consistency: Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners."
+      "prompt": "Far away in Zabolestan, a joyous messenger rides out toward Sam's homeland. Tilted 18-degree Dutch-angle dynamic camera with kinetic diagonal motion lines and dramatic foreshortening. Consistent Royal Court landmark: monumental ancient Persian limestone terrace with fluted bull-headed stone columns, glowing bronze fire braziers, carved reliefs, and crimson-and-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p47_1",
@@ -2154,7 +2154,7 @@
       ],
       "continuityNote": "Zabolestan fortress Sam awaits his first child [Page 47/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Warm lantern-lit sandstone fortress of Zabolestan beneath a blanket of shimmering desert stars. Environment consistency: Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes."
+      "prompt": "Warm lantern-lit sandstone fortress of Zabolestan beneath a blanket of shimmering desert stars. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p47_2",
@@ -2170,7 +2170,7 @@
       ],
       "continuityNote": "Zabolestan fortress Sam awaits his first child [Page 47/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Sam pacing joyfully in the rose courtyard as a radiant star shoots across the eastern sky toward Mount Alborz. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Sam pacing joyfully in the rose courtyard as a radiant star shoots across the eastern sky toward Mount Alborz. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p48_1",
@@ -2186,7 +2186,7 @@
       ],
       "continuityNote": "Zabolestan birth of white-haired infant Zal [Page 48/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Glowing chamber in Zabolestan: amazed nurses holding a healthy, radiant baby boy with luminous silver-white hair and bright sparkling eyes."
+      "prompt": "Glowing chamber in Zabolestan: amazed nurses holding a healthy, radiant baby boy with luminous silver-white hair and bright sparkling eyes. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p48_2",
@@ -2202,7 +2202,7 @@
       ],
       "continuityNote": "Zabolestan birth of white-haired infant Zal [Page 48/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Conflicted Sam frowning in misplaced fear of what others might think, turning away hastily."
+      "prompt": "Conflicted Sam frowning in misplaced fear of what others might think, turning away hastily. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p48_3",
@@ -2219,7 +2219,7 @@
       ],
       "continuityNote": "Zabolestan birth of white-haired infant Zal [Page 48/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Close-up of the innocent baby reaching tiny hands toward a warm sunbeam. Environment consistency: Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes."
+      "prompt": "Close-up of the innocent baby reaching tiny hands toward a warm sunbeam. Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Consistent Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak piercing dark storm clouds with a craggy basalt cavern face and wind-swept scree slopes. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p49_1",
@@ -2236,7 +2236,7 @@
       ],
       "continuityNote": "Mount Alborz peak Simurgh rescues baby Zal [Page 49/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Breathtaking mythic spread: the colossal luminous Simurgh with shimmering emerald, gold, and crimson plumage swooping gently down over snow-capped Alborz to lift infant Zal safely in soft talons! Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Breathtaking mythic spread: the colossal luminous Simurgh with shimmering emerald, gold, and crimson plumage swooping gently down over snow-capped Alborz to lift infant Zal safely in soft talons! Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p49_2",
@@ -2253,7 +2253,7 @@
       ],
       "continuityNote": "Mount Alborz peak Simurgh rescues baby Zal [Page 49/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. High above the clouds, Simurgh tucking smiling baby Zal tenderly inside her warm golden-lit nest alongside her eager chicks — setting up Volume 5! Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "High above the clouds, Simurgh tucking smiling baby Zal tenderly inside her warm golden-lit nest alongside her eager chicks — setting up Volume 5! Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p50_1",
@@ -2270,7 +2270,7 @@
       ],
       "continuityNote": "Alborz foothills caravan leaving infant Zal [Page 50/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Worm's-Eye Monumental Shot — Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Golden morning rays warming a soft woven blanket cradling serene white-haired baby Zal on a mossy Alborz meadow. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Golden morning rays warming a soft woven blanket cradling serene white-haired baby Zal on a mossy Alborz meadow. Dramatic worm's-eye view from the earth looking straight up past rocky foreground edges toward towering figures. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p50_2",
@@ -2287,7 +2287,7 @@
       ],
       "continuityNote": "Alborz foothills caravan leaving infant Zal [Page 50/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. A colossal radiant shadow of golden-feathered wings gliding gracefully across the mountain grass above him. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "A colossal radiant shadow of golden-feathered wings gliding gracefully across the mountain grass above him. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p50_3",
@@ -2304,7 +2304,7 @@
       ],
       "continuityNote": "Alborz foothills caravan leaving infant Zal [Page 50/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Intense Macro Close-Up — Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Baby Zal giggling happily as Simurgh descends gently from the clouds. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Baby Zal giggling happily as Simurgh descends gently from the clouds. Tight cinematic close-up framing eyes and expression, shallow depth of field, sharp rim lighting. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p51_1",
@@ -2322,7 +2322,7 @@
       ],
       "continuityNote": "Alborz horizon teaser for Volume 5 [Page 51/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Over-the-Shoulder Depth Shot — Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Regretful Sam gazing up at the distant towering silhouette of Mount Alborz glowing gold at sunset. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Regretful Sam gazing up at the distant towering silhouette of Mount Alborz glowing gold at sunset. Over-the-shoulder perspective framing a blurred foreground silhouette looking toward the focal subject in crisp focus. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p51_2",
@@ -2340,7 +2340,7 @@
       ],
       "continuityNote": "Alborz horizon teaser for Volume 5 [Page 51/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Foreground-Framed Depth Shot — Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. High atop the peak, the majestic silhouette of Simurgh spreading her radiant wings over young white-haired Zal. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "High atop the peak, the majestic silhouette of Simurgh spreading her radiant wings over young white-haired Zal. Camera peering past foreground rock ledges, pine branches, or banners to frame the central scene with deep parallax. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p52_1",
@@ -2349,12 +2349,12 @@
       "panelIndex": 1,
       "fileName": "p52_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Backlit Side-Profile Silhouette",
+      "cameraAngle": "Extreme Low-Angle Hero Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [],
       "continuityNote": "vol-4 collector back cover",
       "chainPreviousPanel": false,
-      "prompt": "Full-bleed single comic panel artwork, edge-to-edge illustration with no borders or margins, generous headroom above character heads and crowns so faces are never cropped at the top edge. Camera: Backlit Side-Profile Silhouette — Dramatic side-profile medium shot backlit by glowing golden sunset or firelight, crisp rim-lit contour. Atmospheric collector's edition back cover artwork (no text, no characters): golden sunset over the twin peaks of Mount Alborz with a luminous phoenix-like Simurgh feather drifting gently down through warm clouds above a peaceful valley. Environment consistency: Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass."
+      "prompt": "Atmospheric collector's edition back cover artwork (no text, no characters): golden sunset over the twin peaks of Mount Alborz with a luminous phoenix-like Simurgh feather drifting gently down through warm clouds above a peaceful valley. Extreme low-angle hero camera looking upward from ground level, towering monumental scale against dramatic sky. Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass. Full-bleed borderless graphic novel artwork."
     }
   ],
   "trailer": {
@@ -2376,7 +2376,7 @@
         ],
         "narrationVoiceover": "نشستند فرزانگان شادکام — گرفتند هر یک ز یاقوت جام",
         "endFrameCue": "At second 9–10, camera pushes rapidly through swirling golden embers and dark storm smoke into a dramatic backlit silhouette of the hero gripping their weapon — hold this exact composition as the bridge frame for Part 2.",
-        "videoPrompt": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a high-budget 2.5D graphic-novel motion trailer. Seconds 0–4: Sweeping aerial drone shot gliding over Consistent Alborz Mountain landmark: twin jagged snow-capped granite peaks with a distinctive curved dark-obsidian ridge on the left, sunlit terraced cedar valleys below, and golden mist drifting through the central pass., mist parting to reveal Fereydun and Iraj. Seconds 5–8: Smooth low-angle push-in as crimson storm clouds gather on the horizon and glowing embers drift past the lens. Seconds 9–10: Camera accelerates through swirling embers into a tense backlit silhouette of Fereydun raising their weapon. Deep orchestral Persian ney and war-drum build-up, zero on-screen text."
+        "videoPrompt": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a high-budget 2.5D graphic-novel motion trailer. Seconds 0–4: Sweeping aerial drone shot gliding over Setting: twin jagged snow-capped granite peaks of Mount Alborz with a curved dark-obsidian ridge on the left, terraced emerald cedar valleys below, and golden mist drifting through the central pass., mist parting to reveal Fereydun and Iraj. Seconds 5–8: Smooth low-angle push-in as crimson storm clouds gather on the horizon and glowing embers drift past the lens. Seconds 9–10: Camera accelerates through swirling embers into a tense backlit silhouette of Fereydun raising their weapon. Deep orchestral Persian ney and war-drum build-up, zero on-screen text."
       },
       {
         "id": "trailer_part_2",

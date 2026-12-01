@@ -25,11 +25,13 @@ export class ExportFlowBundleUseCase {
 
     for (const page of targetPlan.pages) {
       for (const panel of page.panels) {
+        const hasCharacters = panel.charactersToTag.length > 0;
         const shot = selectPanelCameraShot(
           page.pageNumber,
           panel.panelIndex,
           panel.aspectRatio,
           previousShotId,
+          hasCharacters,
         );
         previousShotId = shot.id;
         const loc = matchPanelLocation(panel.imagePrompt, panel.continuityNote);
@@ -46,7 +48,7 @@ export class ExportFlowBundleUseCase {
           charactersToUse: panel.charactersToTag,
           continuityNote: panel.continuityNote,
           chainPreviousPanel: panel.chainPreviousPanel ?? panel.panelIndex > 1,
-          prompt: enrichPanelPrompt(panel.imagePrompt, shot, loc),
+          prompt: enrichPanelPrompt(panel.imagePrompt, shot, loc, hasCharacters),
         });
       }
     }
