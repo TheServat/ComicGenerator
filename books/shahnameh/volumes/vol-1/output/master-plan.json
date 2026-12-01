@@ -2847,7 +2847,8 @@
           "fileName": "p44_3.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
-            "Black Demon (Div)"
+            "Black Demon (Div)",
+            "King Hushang"
           ],
           "continuityNote": "Black Demon swinging basalt club furiously [Page 44/62, Panel 3]",
           "imagePrompt": "The Black Demon roaring wildly and swinging his massive basalt club in a wide arc that Hushang vaults clean over with blinding agility.",
@@ -2856,7 +2857,7 @@
           "speechBubbles": [
             {
               "speaker": "Black Demon (Div)",
-              "text": "چگونه این‌همه سریع می‌جهی، پسرک؟!",
+              "text": "چگونه از چنگالِ گرزِ سنگینم این‌گونه سریع می‌جهی، پسرکِ گستاخ؟!",
               "type": "villain",
               "position": "top-right",
               "tailDirection": "left"

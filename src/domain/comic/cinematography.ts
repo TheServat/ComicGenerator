@@ -448,7 +448,7 @@ export function buildBookTrailerSpec(
         "00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.",
       endFrameCue:
         "Storm clouds break into golden sunrise (0.5s smooth crossfade into Act 8 finale).",
-      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.88)}.png). ${styleLead} Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, ${successor} and ${hero} leading the charge with luminous energy trails (heroic adventure tone, zero gore). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and ${antagonist}'s shadows dissolve. ${audioRule("rushing wind and crackling light energy")}`,
+      videoPrompt: `Animate from the uploaded start keyframe panel (${startPanelAt(0.88)}.png). ${styleLead} Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, ${successor} and ${hero} leading the charge with luminous energy trails (heroic mythic adventure tone for young readers). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and ${antagonist}'s shadows dissolve. ${audioRule("rushing wind and crackling light energy")}`,
     },
     {
       id: "trailer_part_8",
