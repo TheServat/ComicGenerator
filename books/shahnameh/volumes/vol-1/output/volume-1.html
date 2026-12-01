@@ -188,19 +188,25 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-/* Floating Context Typography Toolbar (Notion / Figma style) */
+/* Floating Context Typography & Bubble Toolbar (Notion / Figma style) */
 .floating-text-bar {
   display: none; position: fixed; top: 0; left: 0; z-index: 10002;
   background: rgba(15, 17, 25, 0.96);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 10px;
-  padding: 4px 6px;
-  gap: 3px; align-items: center;
+  padding: 5px 7px;
+  flex-direction: column; gap: 5px;
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(99, 102, 241, 0.25);
   backdrop-filter: blur(14px);
   direction: rtl;
+  max-width: calc(100vw - 24px);
 }
 .floating-text-bar.visible { display: flex; }
+.ftb-row { display: flex; align-items: center; gap: 3px; flex-wrap: wrap; }
+.ftb-bubble-row, .ftb-sfx-row {
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
 .ftb-btn {
   background: transparent; color: #e2e8f0; border: none;
   border-radius: 6px; min-width: 26px; height: 26px; padding: 0 6px;
@@ -5525,29 +5531,155 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <div id="toast" class="toast"></div>
 
   <div class="floating-text-bar" id="floating-text-bar" onpointerdown="event.stopPropagation()">
-    <button class="ftb-btn" type="button" onclick="editSelectedText()" title="ویرایش متن"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>
-    <span class="ftb-sep"></span>
-    <select class="ftb-select" id="ftb-font" onchange="changeSelectedFont(this.value)" title="فونت">
-      <option value="'Vazirmatn', sans-serif">وزیرمتن</option>
-      <option value="'Lalezar', cursive">لاله‌زار</option>
-      <option value="'Amiri', serif">امیری</option>
-    </select>
-    <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', -1)" title="کوچک کردن فونت">A−</button>
-    <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', 1)" title="بزرگ کردن فونت">A+</button>
-    <span class="ftb-sep"></span>
-    <button class="ftb-btn" type="button" onclick="toggleTextStyle('bold')" title="ضخیم"><strong>B</strong></button>
-    <button class="ftb-btn" type="button" onclick="toggleTextStyle('italic')" title="کج"><em>I</em></button>
-    <span class="ftb-sep"></span>
-    <button class="ftb-btn" type="button" data-align="right" onclick="setTextAlign('right')" title="راست‌چین"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="21" x2="3" y1="6" y2="6"/><line x1="21" x2="9" y1="12" y2="12"/><line x1="21" x2="7" y1="18" y2="18"/></svg></button>
-    <button class="ftb-btn" type="button" data-align="center" onclick="setTextAlign('center')" title="وسط‌چین"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="21" x2="3" y1="6" y2="6"/><line x1="17" x2="7" y1="12" y2="12"/><line x1="19" x2="5" y1="18" y2="18"/></svg></button>
-    <button class="ftb-btn" type="button" data-align="left" onclick="setTextAlign('left')" title="چپ‌چین"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="21" x2="3" y1="6" y2="6"/><line x1="15" x2="3" y1="12" y2="12"/><line x1="17" x2="3" y1="18" y2="18"/></svg></button>
-    <button class="ftb-btn" type="button" data-align="justify" onclick="setTextAlign('justify')" title="تراز دوطرفه">≡</button>
-    <span class="ftb-sep"></span>
-    <button class="ftb-btn" type="button" onclick="adjustLineHeight(-0.1)" title="کاهش فاصله خط">↕−</button>
-    <button class="ftb-btn" type="button" onclick="adjustLineHeight(0.1)" title="افزایش فاصله خط">↕+</button>
-    <input type="color" class="ftb-color" id="ftb-color" value="#111827" oninput="setTextColor(this.value)" title="رنگ متن" />
-    <span class="ftb-sep"></span>
-    <button class="ftb-btn ftb-danger" type="button" onclick="deleteSelected()" title="حذف"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg></button>
+    <div class="ftb-row">
+      <button class="ftb-btn" type="button" onclick="editSelectedText()" title="ویرایش متن"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></button>
+      <span class="ftb-sep"></span>
+      <select class="ftb-select" id="ftb-font" onchange="changeSelectedFont(this.value)" title="فونت">
+        <option value="'Vazirmatn', sans-serif">وزیرمتن</option>
+        <option value="'Lalezar', cursive">لاله‌زار</option>
+        <option value="'Amiri', serif">امیری</option>
+      </select>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', -1)" title="کوچک کردن فونت">A−</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', 1)" title="بزرگ کردن فونت">A+</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="toggleTextStyle('bold')" title="ضخیم"><strong>B</strong></button>
+      <button class="ftb-btn" type="button" onclick="toggleTextStyle('italic')" title="کج"><em>I</em></button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" data-align="right" onclick="setTextAlign('right')" title="راست‌چین"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="21" x2="3" y1="6" y2="6"/><line x1="21" x2="9" y1="12" y2="12"/><line x1="21" x2="7" y1="18" y2="18"/></svg></button>
+      <button class="ftb-btn" type="button" data-align="center" onclick="setTextAlign('center')" title="وسط‌چین"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="21" x2="3" y1="6" y2="6"/><line x1="17" x2="7" y1="12" y2="12"/><line x1="19" x2="5" y1="18" y2="18"/></svg></button>
+      <button class="ftb-btn" type="button" data-align="left" onclick="setTextAlign('left')" title="چپ‌چین"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><line x1="21" x2="3" y1="6" y2="6"/><line x1="15" x2="3" y1="12" y2="12"/><line x1="17" x2="3" y1="18" y2="18"/></svg></button>
+      <button class="ftb-btn" type="button" data-align="justify" onclick="setTextAlign('justify')" title="تراز دوطرفه">≡</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="adjustLineHeight(-0.1)" title="کاهش فاصله خط">↕−</button>
+      <button class="ftb-btn" type="button" onclick="adjustLineHeight(0.1)" title="افزایش فاصله خط">↕+</button>
+      <input type="color" class="ftb-color" id="ftb-color" value="#111827" oninput="setTextColor(this.value)" title="رنگ متن" />
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn ftb-danger" type="button" onclick="deleteSelected()" title="حذف"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg></button>
+    </div>
+
+    <div class="ftb-row ftb-bubble-row" id="ftb-bubble-row" style="display:none">
+      <select class="ftb-select" id="ftb-bubble-type" onchange="changeSelectedType(this.value)" title="نوع حباب (۱۰ حالت)">
+        <option value="speech">گفتار</option>
+        <option value="shout">فریاد</option>
+        <option value="thought">اندیشه</option>
+        <option value="whisper">نجوا</option>
+        <option value="royal">فرمانِ</option>
+        <option value="magic">پیامِ</option>
+        <option value="villain">سخنِ</option>
+        <option value="fear">هراس</option>
+        <option value="telepathy">پژواک</option>
+        <option value="narration">راوی</option>
+      </select>
+      <select class="ftb-select" id="ftb-bubble-shape" onchange="changeSelectedShape(this.value)" title="شکل حباب (۴۰ مدل)">
+        <option value="">شکل: پیش‌فرض</option>
+        <option value="squircle_soft">1. ابری نرم کتابی (پیش‌فرض)</option>
+        <option value="pill_smooth">2. کپسولی صاف</option>
+        <option value="oval_generous">3. بیضی عریض امن</option>
+        <option value="pebble_organic">4. سنگ‌ریزه طبیعی</option>
+        <option value="cushion_pillow">5. بالشتی نرم</option>
+        <option value="rounded_rect_clean">6. مستطیل گوشه‌گرد مدرن</option>
+        <option value="double_soft">7. دوحاشیه لطیف</option>
+        <option value="arch_dome">8. طاقِ نرم بالا</option>
+        <option value="cloud_fluffy_12">9. ابر پفکی ۱۲ موج</option>
+        <option value="cloud_fluffy_16">10. ابر پفکی ۱۶ موج</option>
+        <option value="cloud_gentle_8">11. ابر لطیف ۸ موج</option>
+        <option value="petal_scallop">12. گلبرگی ظریف</option>
+        <option value="mist_wavy">13. مهِ مواج رویایی</option>
+        <option value="starlight_cloud">14. ابر ستاره‌ای</option>
+        <option value="burst_14">15. انفجار حماسی ۱۴ شاخه</option>
+        <option value="burst_20">16. انفجار تند ۲۰ شاخه</option>
+        <option value="jagged_flash">17. برقِ تیز</option>
+        <option value="thunder_spike">18. صاعقه دندانه‌دار</option>
+        <option value="impact_asym">19. ضربه نامتقارن</option>
+        <option value="star_roar">20. ستاره غرش</option>
+        <option value="shockwave_box">21. موجِ انفجار</option>
+        <option value="zigzag_shout">22. زیگزاگ خشم</option>
+        <option value="persian_cartouche">23. کتیبه ایرانی</option>
+        <option value="plaque_notched">24. لوح گوشه‌بریده</option>
+        <option value="royal_scroll">25. طومار شاهی</option>
+        <option value="chamfer_octagon">26. هشت‌ضلعی برش‌خورده</option>
+        <option value="diamond_frame">27. قاب الماسی</option>
+        <option value="crest_shield">28. سپر پهلوانی</option>
+        <option value="pill_dashed">29. کپسولی خط‌چین نجوا</option>
+        <option value="tremble_wave">30. لرزانِ هراس</option>
+        <option value="ghost_ripple">31. موجِ شبح‌وار</option>
+        <option value="jagged_dark">32. دندانه‌دارِ اهریمنی</option>
+        <option value="shadow_drip">33. سایه چکنده</option>
+        <option value="dotted_soft">34. نقطه‌چین آرام</option>
+        <option value="celestial_aura">35. هالهٔ سروش</option>
+        <option value="echo_double">36. پژواک دوحلقه‌ای</option>
+        <option value="sunburst_soft">37. خورشید نرم</option>
+        <option value="magic_rune">38. قابِ افسون</option>
+        <option value="electric_pill">39. الکتریکی پرانرژی</option>
+        <option value="cosmic_crest">40. تاجِ کیهانی</option>
+      </select>
+      <select class="ftb-select" id="ftb-bubble-border" onchange="changeSelectedBorder(this.value)" title="خط دور (ساده + ۲۰ مدل نامنظم)">
+        <option value="simple">خط دور: ساده</option>
+        <option value="ink_quill">1. قلم‌نی خوشنویسی (لرزش ظریف)</option>
+        <option value="hand_sketch">2. طراحی دستی مدادی</option>
+        <option value="brush_calligraphy">3. قلم‌موی مرکب ایرانی</option>
+        <option value="charcoal_rough">4. ذغال و کنتهٔ زبر</option>
+        <option value="fine_liner_wobble">5. راپید دست‌کشیدهٔ لطیف</option>
+        <option value="watercolor_edge">6. حاشیهٔ آبرنگی نرم</option>
+        <option value="parchment_deckle">7. لبهٔ کاغذ دست‌ساز کهن</option>
+        <option value="woodblock_carve">8. حکاکی چوب و چاپ سنتی</option>
+        <option value="pastel_soft">9. پاستل گچی لطیف</option>
+        <option value="oil_impasto">10. رنگ‌روغن بافت‌دار</option>
+        <option value="double_sketch">11. دوخطیِ اسکیس آزاد</option>
+        <option value="broken_ink">12. مرکبِ مقطع و هنری</option>
+        <option value="stitched_thread">13. کوک‌دوزیِ نامنظم</option>
+        <option value="bead_dots">14. نقطه‌چینِ مرواریدی نامنظم</option>
+        <option value="wave_ribbon">15. موجِ ابریشمی روان</option>
+        <option value="manga_speed_ink">16. مرکبِ پرشتاب مانگا</option>
+        <option value="stone_chisel">17. تراشِ سنگِ کتیبه</option>
+        <option value="flame_flicker">18. لرزشِ شعلهٔ آتش</option>
+        <option value="frost_crystal">19. بلورِ یخ و تگرگ</option>
+        <option value="royal_double_gold">20. دوقابِ دست‌کشیدهٔ شاهانه</option>
+      </select>
+      <select class="ftb-select" id="ftb-bubble-tail" onchange="changeSelectedTail(this.value)" title="جهت فلش">
+        <option value="tail-bottom-right">پایین-راست</option>
+        <option value="tail-bottom-left">پایین-چپ</option>
+        <option value="tail-top-right">بالا-راست</option>
+        <option value="tail-top-left">بالا-چپ</option>
+        <option value="tail-none">بدون فلش</option>
+      </select>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="adjustBubbleScale(-0.08)" title="کوچکتر کردن حباب">−</button>
+      <button class="ftb-btn" type="button" id="ftb-scale-lbl" onclick="resetBubbleScale()" title="اندازه ۱۰۰٪">۱۰۰٪</button>
+      <button class="ftb-btn" type="button" onclick="adjustBubbleScale(0.08)" title="بزرگتر کردن حباب">+</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('maxWidth', -20)" title="کاهش عرض">↔−</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('maxWidth', 20)" title="افزایش عرض">↔+</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('rotate', -3)" title="چرخش چپ"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('rotate', 3)" title="چرخش راست"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></button>
+    </div>
+
+    <div class="ftb-row ftb-sfx-row" id="ftb-sfx-row" style="display:none">
+      <select class="ftb-select" id="ftb-sfx-style" onchange="changeSelectedSfxStyle(this.value)" title="سبک افکت صوتی (۲۰ مدل)">
+        <option value="fire_roar">1. شعلهٔ خشمگین — آتش و انفجار</option>
+        <option value="epic_boom">2. انفجار سهمگین سه‌بعدی — آتش و انفجار</option>
+        <option value="dragon_flame">3. گدازهٔ اژدها — آتش و انفجار</option>
+        <option value="golden_flash">4. جرقهٔ طلایی — آتش و انفجار</option>
+        <option value="thunder_crack">5. صاعقهٔ الکتریکی — رعد و ضربه</option>
+        <option value="sword_clash">6. چکاچک فولاد — حماسه و فلز</option>
+        <option value="iron_forge">7. پتک و سندان آهنگر — حماسه و فلز</option>
+        <option value="earth_quake">8. لرزشِ صخره و کوه — رعد و ضربه</option>
+        <option value="stone_smash">9. خُردشدنِ سنگ — رعد و ضربه</option>
+        <option value="magic_sparkle">10. هالهٔ سروش و نور — جادو و نور</option>
+        <option value="mystic_echo">11. پژواکِ فیروزه‌ای — جادو و نور</option>
+        <option value="dark_void">12. غُرّشِ اهریمنی — تاریکی و دیو</option>
+        <option value="shadow_hiss">13. فِس‌فِسِ مار و سایه — تاریکی و دیو</option>
+        <option value="wind_whoosh">14. هوهوی تندباد — طبیعت و باد</option>
+        <option value="water_splash">15. شُرشُر و موجِ آب — طبیعت و باد</option>
+        <option value="ice_shatter">16. شکستِ یخ و بلور — طبیعت و باد</option>
+        <option value="arrow_zip">17. سوتِ تیر و سرعت — رعد و ضربه</option>
+        <option value="hoof_gallop">18. تاخت و کوبشِ سُم — حماسه و فلز</option>
+        <option value="royal_trumpet">19. شیپورِ شاهانه و پیروزی — حماسه و فلز</option>
+        <option value="bell_chime">20. زنگِ سپیده‌دم و آرامش — جادو و نور</option>
+      </select>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('rotate', -3)" title="چرخش چپ"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('rotate', 3)" title="چرخش راست"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg></button>
+    </div>
   </div>
 
   <script>
@@ -5678,9 +5810,44 @@ function positionFloatingToolbar(el) {
     return;
   }
   bar.classList.add('visible');
+  const bubbleRow = document.getElementById('ftb-bubble-row');
+  const sfxRow = document.getElementById('ftb-sfx-row');
+  const st = state.elements[el.dataset.id] || {};
+  if (el.classList.contains('bubble')) {
+    if (bubbleRow) bubbleRow.style.display = 'flex';
+    if (sfxRow) sfxRow.style.display = 'none';
+    const foundType = ALL_BUBBLE_CLASSES.find(c => el.classList.contains(c))?.replace('bubble-', '') || 'speech';
+    const ftbType = document.getElementById('ftb-bubble-type');
+    if (ftbType) ftbType.value = foundType;
+    const ftbShape = document.getElementById('ftb-bubble-shape');
+    if (ftbShape) ftbShape.value = st.bubbleShape || '';
+    const ftbBorder = document.getElementById('ftb-bubble-border');
+    if (ftbBorder) ftbBorder.value = st.bubbleBorder || 'simple';
+    const tails = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none'];
+    const foundTail = tails.find(t => el.classList.contains(t))
+      || (el.classList.contains('tail-left') ? 'tail-bottom-left' : 'tail-bottom-right');
+    const ftbTail = document.getElementById('ftb-bubble-tail');
+    if (ftbTail) ftbTail.value = foundTail;
+    const ftbScale = document.getElementById('ftb-scale-lbl');
+    if (ftbScale) ftbScale.textContent = Math.round((st.scale || 1) * 100).toLocaleString('fa-IR') + '٪';
+  } else if (el.classList.contains('sfx-text')) {
+    if (bubbleRow) bubbleRow.style.display = 'none';
+    if (sfxRow) sfxRow.style.display = 'flex';
+    const foundSfx =
+      st.sfxStyle ||
+      el.dataset.sfxStyle ||
+      ALL_SFX_CLASSES.find(c => el.classList.contains(c))?.replace('sfx-style-', '') ||
+      'fire_roar';
+    const ftbSfx = document.getElementById('ftb-sfx-style');
+    if (ftbSfx) ftbSfx.value = foundSfx;
+  } else {
+    if (bubbleRow) bubbleRow.style.display = 'none';
+    if (sfxRow) sfxRow.style.display = 'none';
+  }
+
   const rect = el.getBoundingClientRect();
-  const bw = bar.offsetWidth || 380;
-  const bh = bar.offsetHeight || 36;
+  const bw = bar.offsetWidth || 440;
+  const bh = bar.offsetHeight || 72;
   let left = rect.left + rect.width / 2 - bw / 2;
   left = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
   let top = rect.top - bh - 12;
@@ -5694,8 +5861,8 @@ function positionFloatingToolbar(el) {
     btn.classList.toggle('active', btn.dataset.align === align);
   });
   const ftbFont = document.getElementById('ftb-font');
-  if (ftbFont && state.elements[el.dataset.id]?.fontFamily) {
-    ftbFont.value = state.elements[el.dataset.id].fontFamily;
+  if (ftbFont && st.fontFamily) {
+    ftbFont.value = st.fontFamily;
   }
 }
 
@@ -6234,6 +6401,8 @@ function adjustBubbleScale(delta) {
   state.elements[id] = { ...(state.elements[id] || {}), scale: next };
   const lbl = document.getElementById('insp-bubble-scale-lbl');
   if (lbl) lbl.textContent = Math.round(next * 100).toLocaleString('fa-IR') + '٪';
+  const flbl = document.getElementById('ftb-scale-lbl');
+  if (flbl) flbl.textContent = Math.round(next * 100).toLocaleString('fa-IR') + '٪';
   saveState();
 }
 
@@ -6246,6 +6415,8 @@ function resetBubbleScale() {
   state.elements[id] = { ...(state.elements[id] || {}), scale: 1 };
   const lbl = document.getElementById('insp-bubble-scale-lbl');
   if (lbl) lbl.textContent = '۱۰۰٪';
+  const flbl = document.getElementById('ftb-scale-lbl');
+  if (flbl) flbl.textContent = '۱۰۰٪';
   saveState();
 }
 

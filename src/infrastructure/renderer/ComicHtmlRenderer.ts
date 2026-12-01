@@ -271,29 +271,69 @@ export class ComicHtmlRenderer implements IBookRenderer {
   <div id="toast" class="toast"></div>
 
   <div class="floating-text-bar" id="floating-text-bar" onpointerdown="event.stopPropagation()">
-    <button class="ftb-btn" type="button" onclick="editSelectedText()" title="ویرایش متن">${ICONS.edit}</button>
-    <span class="ftb-sep"></span>
-    <select class="ftb-select" id="ftb-font" onchange="changeSelectedFont(this.value)" title="فونت">
-      <option value="'Vazirmatn', sans-serif">وزیرمتن</option>
-      <option value="'Lalezar', cursive">لاله‌زار</option>
-      <option value="'Amiri', serif">امیری</option>
-    </select>
-    <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', -1)" title="کوچک کردن فونت">A−</button>
-    <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', 1)" title="بزرگ کردن فونت">A+</button>
-    <span class="ftb-sep"></span>
-    <button class="ftb-btn" type="button" onclick="toggleTextStyle('bold')" title="ضخیم"><strong>B</strong></button>
-    <button class="ftb-btn" type="button" onclick="toggleTextStyle('italic')" title="کج"><em>I</em></button>
-    <span class="ftb-sep"></span>
-    <button class="ftb-btn" type="button" data-align="right" onclick="setTextAlign('right')" title="راست‌چین">${ICONS.alignRight}</button>
-    <button class="ftb-btn" type="button" data-align="center" onclick="setTextAlign('center')" title="وسط‌چین">${ICONS.alignCenter}</button>
-    <button class="ftb-btn" type="button" data-align="left" onclick="setTextAlign('left')" title="چپ‌چین">${ICONS.alignLeft}</button>
-    <button class="ftb-btn" type="button" data-align="justify" onclick="setTextAlign('justify')" title="تراز دوطرفه">≡</button>
-    <span class="ftb-sep"></span>
-    <button class="ftb-btn" type="button" onclick="adjustLineHeight(-0.1)" title="کاهش فاصله خط">↕−</button>
-    <button class="ftb-btn" type="button" onclick="adjustLineHeight(0.1)" title="افزایش فاصله خط">↕+</button>
-    <input type="color" class="ftb-color" id="ftb-color" value="#111827" oninput="setTextColor(this.value)" title="رنگ متن" />
-    <span class="ftb-sep"></span>
-    <button class="ftb-btn ftb-danger" type="button" onclick="deleteSelected()" title="حذف">${ICONS.trash}</button>
+    <div class="ftb-row">
+      <button class="ftb-btn" type="button" onclick="editSelectedText()" title="ویرایش متن">${ICONS.edit}</button>
+      <span class="ftb-sep"></span>
+      <select class="ftb-select" id="ftb-font" onchange="changeSelectedFont(this.value)" title="فونت">
+        <option value="'Vazirmatn', sans-serif">وزیرمتن</option>
+        <option value="'Lalezar', cursive">لاله‌زار</option>
+        <option value="'Amiri', serif">امیری</option>
+      </select>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', -1)" title="کوچک کردن فونت">A−</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('fontSize', 1)" title="بزرگ کردن فونت">A+</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="toggleTextStyle('bold')" title="ضخیم"><strong>B</strong></button>
+      <button class="ftb-btn" type="button" onclick="toggleTextStyle('italic')" title="کج"><em>I</em></button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" data-align="right" onclick="setTextAlign('right')" title="راست‌چین">${ICONS.alignRight}</button>
+      <button class="ftb-btn" type="button" data-align="center" onclick="setTextAlign('center')" title="وسط‌چین">${ICONS.alignCenter}</button>
+      <button class="ftb-btn" type="button" data-align="left" onclick="setTextAlign('left')" title="چپ‌چین">${ICONS.alignLeft}</button>
+      <button class="ftb-btn" type="button" data-align="justify" onclick="setTextAlign('justify')" title="تراز دوطرفه">≡</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="adjustLineHeight(-0.1)" title="کاهش فاصله خط">↕−</button>
+      <button class="ftb-btn" type="button" onclick="adjustLineHeight(0.1)" title="افزایش فاصله خط">↕+</button>
+      <input type="color" class="ftb-color" id="ftb-color" value="#111827" oninput="setTextColor(this.value)" title="رنگ متن" />
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn ftb-danger" type="button" onclick="deleteSelected()" title="حذف">${ICONS.trash}</button>
+    </div>
+
+    <div class="ftb-row ftb-bubble-row" id="ftb-bubble-row" style="display:none">
+      <select class="ftb-select" id="ftb-bubble-type" onchange="changeSelectedType(this.value)" title="نوع حباب (۱۰ حالت)">
+        ${BUBBLE_TYPES_META.map((bt) => `<option value="${bt.type}">${bt.labelFa.split(" ")[0]}</option>`).join("\n        ")}
+      </select>
+      <select class="ftb-select" id="ftb-bubble-shape" onchange="changeSelectedShape(this.value)" title="شکل حباب (۴۰ مدل)">
+        <option value="">شکل: پیش‌فرض</option>
+        ${BUBBLE_SHAPES_40.map((s) => `<option value="${s.id}">${s.index}. ${s.nameFa}</option>`).join("\n        ")}
+      </select>
+      <select class="ftb-select" id="ftb-bubble-border" onchange="changeSelectedBorder(this.value)" title="خط دور (ساده + ۲۰ مدل نامنظم)">
+        <option value="simple">خط دور: ساده</option>
+        ${BUBBLE_BORDERS_20.map((b) => `<option value="${b.id}">${b.index}. ${b.nameFa}</option>`).join("\n        ")}
+      </select>
+      <select class="ftb-select" id="ftb-bubble-tail" onchange="changeSelectedTail(this.value)" title="جهت فلش">
+        <option value="tail-bottom-right">پایین-راست</option>
+        <option value="tail-bottom-left">پایین-چپ</option>
+        <option value="tail-top-right">بالا-راست</option>
+        <option value="tail-top-left">بالا-چپ</option>
+        <option value="tail-none">بدون فلش</option>
+      </select>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="adjustBubbleScale(-0.08)" title="کوچکتر کردن حباب">−</button>
+      <button class="ftb-btn" type="button" id="ftb-scale-lbl" onclick="resetBubbleScale()" title="اندازه ۱۰۰٪">۱۰۰٪</button>
+      <button class="ftb-btn" type="button" onclick="adjustBubbleScale(0.08)" title="بزرگتر کردن حباب">+</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('maxWidth', -20)" title="کاهش عرض">↔−</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('maxWidth', 20)" title="افزایش عرض">↔+</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('rotate', -3)" title="چرخش چپ">${ICONS.rotateCcw}</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('rotate', 3)" title="چرخش راست">${ICONS.rotateCw}</button>
+    </div>
+
+    <div class="ftb-row ftb-sfx-row" id="ftb-sfx-row" style="display:none">
+      <select class="ftb-select" id="ftb-sfx-style" onchange="changeSelectedSfxStyle(this.value)" title="سبک افکت صوتی (۲۰ مدل)">
+        ${SFX_STYLES_20.map((s) => `<option value="${s.id}">${s.index}. ${s.nameFa} — ${s.category}</option>`).join("\n        ")}
+      </select>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('rotate', -3)" title="چرخش چپ">${ICONS.rotateCcw}</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelected('rotate', 3)" title="چرخش راست">${ICONS.rotateCw}</button>
+    </div>
   </div>
 
   <script>${buildEditorScript(storageKey)}</script>

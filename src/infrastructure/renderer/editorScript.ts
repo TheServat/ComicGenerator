@@ -139,9 +139,44 @@ function positionFloatingToolbar(el) {
     return;
   }
   bar.classList.add('visible');
+  const bubbleRow = document.getElementById('ftb-bubble-row');
+  const sfxRow = document.getElementById('ftb-sfx-row');
+  const st = state.elements[el.dataset.id] || {};
+  if (el.classList.contains('bubble')) {
+    if (bubbleRow) bubbleRow.style.display = 'flex';
+    if (sfxRow) sfxRow.style.display = 'none';
+    const foundType = ALL_BUBBLE_CLASSES.find(c => el.classList.contains(c))?.replace('bubble-', '') || 'speech';
+    const ftbType = document.getElementById('ftb-bubble-type');
+    if (ftbType) ftbType.value = foundType;
+    const ftbShape = document.getElementById('ftb-bubble-shape');
+    if (ftbShape) ftbShape.value = st.bubbleShape || '';
+    const ftbBorder = document.getElementById('ftb-bubble-border');
+    if (ftbBorder) ftbBorder.value = st.bubbleBorder || 'simple';
+    const tails = ['tail-bottom-right', 'tail-bottom-left', 'tail-top-right', 'tail-top-left', 'tail-none'];
+    const foundTail = tails.find(t => el.classList.contains(t))
+      || (el.classList.contains('tail-left') ? 'tail-bottom-left' : 'tail-bottom-right');
+    const ftbTail = document.getElementById('ftb-bubble-tail');
+    if (ftbTail) ftbTail.value = foundTail;
+    const ftbScale = document.getElementById('ftb-scale-lbl');
+    if (ftbScale) ftbScale.textContent = Math.round((st.scale || 1) * 100).toLocaleString('fa-IR') + '٪';
+  } else if (el.classList.contains('sfx-text')) {
+    if (bubbleRow) bubbleRow.style.display = 'none';
+    if (sfxRow) sfxRow.style.display = 'flex';
+    const foundSfx =
+      st.sfxStyle ||
+      el.dataset.sfxStyle ||
+      ALL_SFX_CLASSES.find(c => el.classList.contains(c))?.replace('sfx-style-', '') ||
+      'fire_roar';
+    const ftbSfx = document.getElementById('ftb-sfx-style');
+    if (ftbSfx) ftbSfx.value = foundSfx;
+  } else {
+    if (bubbleRow) bubbleRow.style.display = 'none';
+    if (sfxRow) sfxRow.style.display = 'none';
+  }
+
   const rect = el.getBoundingClientRect();
-  const bw = bar.offsetWidth || 380;
-  const bh = bar.offsetHeight || 36;
+  const bw = bar.offsetWidth || 440;
+  const bh = bar.offsetHeight || 72;
   let left = rect.left + rect.width / 2 - bw / 2;
   left = Math.max(12, Math.min(window.innerWidth - bw - 12, left));
   let top = rect.top - bh - 12;
@@ -155,8 +190,8 @@ function positionFloatingToolbar(el) {
     btn.classList.toggle('active', btn.dataset.align === align);
   });
   const ftbFont = document.getElementById('ftb-font');
-  if (ftbFont && state.elements[el.dataset.id]?.fontFamily) {
-    ftbFont.value = state.elements[el.dataset.id].fontFamily;
+  if (ftbFont && st.fontFamily) {
+    ftbFont.value = st.fontFamily;
   }
 }
 
@@ -695,6 +730,8 @@ function adjustBubbleScale(delta) {
   state.elements[id] = { ...(state.elements[id] || {}), scale: next };
   const lbl = document.getElementById('insp-bubble-scale-lbl');
   if (lbl) lbl.textContent = Math.round(next * 100).toLocaleString('fa-IR') + '٪';
+  const flbl = document.getElementById('ftb-scale-lbl');
+  if (flbl) flbl.textContent = Math.round(next * 100).toLocaleString('fa-IR') + '٪';
   saveState();
 }
 
@@ -707,6 +744,8 @@ function resetBubbleScale() {
   state.elements[id] = { ...(state.elements[id] || {}), scale: 1 };
   const lbl = document.getElementById('insp-bubble-scale-lbl');
   if (lbl) lbl.textContent = '۱۰۰٪';
+  const flbl = document.getElementById('ftb-scale-lbl');
+  if (flbl) flbl.textContent = '۱۰۰٪';
   saveState();
 }
 

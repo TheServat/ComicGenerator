@@ -184,19 +184,25 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-/* Floating Context Typography Toolbar (Notion / Figma style) */
+/* Floating Context Typography & Bubble Toolbar (Notion / Figma style) */
 .floating-text-bar {
   display: none; position: fixed; top: 0; left: 0; z-index: 10002;
   background: rgba(15, 17, 25, 0.96);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 10px;
-  padding: 4px 6px;
-  gap: 3px; align-items: center;
+  padding: 5px 7px;
+  flex-direction: column; gap: 5px;
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(99, 102, 241, 0.25);
   backdrop-filter: blur(14px);
   direction: rtl;
+  max-width: calc(100vw - 24px);
 }
 .floating-text-bar.visible { display: flex; }
+.ftb-row { display: flex; align-items: center; gap: 3px; flex-wrap: wrap; }
+.ftb-bubble-row, .ftb-sfx-row {
+  padding-top: 5px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
 .ftb-btn {
   background: transparent; color: #e2e8f0; border: none;
   border-radius: 6px; min-width: 26px; height: 26px; padding: 0 6px;
