@@ -1,5 +1,10 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
+import {
+  BUBBLE_SHAPES_40,
+  BUBBLE_TYPES_META,
+  buildBubbleShapeSvgPath,
+} from "../src/domain/comic/bubbleShapes";
 import { buildCharacterPrompts } from "../src/domain/comic/characterPrompts";
 import {
   buildBookTrailerSpec,
@@ -204,5 +209,29 @@ describe("Comic Domain - Cinematography, Locations & 2x10s Trailer", () => {
     assert.equal(trailer.clips[0].durationSeconds, 10);
     assert.equal(trailer.clips[1].durationSeconds, 10);
     assert.equal(trailer.clips[1].continuesFrom, "trailer_part_1");
+  });
+});
+
+describe("Comic Domain - Bubble Types & 40 SVG Shapes", () => {
+  it("provides 10 distinct bubble types and 40 unique SVG bubble shapes with safe expanded paths", () => {
+    assert.equal(BUBBLE_TYPES_META.length, 10);
+    assert.equal(BUBBLE_SHAPES_40.length, 40);
+
+    const uniqueShapeIds = new Set(BUBBLE_SHAPES_40.map((s) => s.id));
+    assert.equal(uniqueShapeIds.size, 40);
+
+    for (const meta of BUBBLE_TYPES_META) {
+      assert.ok(
+        uniqueShapeIds.has(meta.defaultShapeId),
+        `Missing default shape ${meta.defaultShapeId}`,
+      );
+    }
+
+    for (const shape of BUBBLE_SHAPES_40) {
+      const pathD = buildBubbleShapeSvgPath(shape.id, 240, 110);
+      assert.ok(pathD.startsWith("M "), `Shape ${shape.id} must produce valid SVG path`);
+      assert.ok(pathD.endsWith("Z"), `Shape ${shape.id} must close SVG path`);
+      assert.ok(!pathD.includes("NaN"), `Shape ${shape.id} must not contain NaN`);
+    }
   });
 });

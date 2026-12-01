@@ -34,6 +34,16 @@ import {
 } from "lucide-vue-next";
 import { api } from "../api";
 import type { StatusResponse } from "../types";
+import {
+  BUBBLE_SHAPES_40,
+  BUBBLE_TYPES_META,
+  buildBubbleShapeSvgPath,
+} from "../../../src/domain/comic/bubbleShapes";
+import type { BubbleType } from "../../../src/domain/comic/types";
+
+function getBubbleTypeMeta(type: BubbleType) {
+  return BUBBLE_TYPES_META.find((m) => m.type === type) || BUBBLE_TYPES_META[0];
+}
 
 const props = defineProps<{
   statusData: StatusResponse;
@@ -59,7 +69,8 @@ interface ElementStyle {
   opacity?: string;
   zIndex?: number;
   theme?: string;
-  bubbleType?: "speech" | "shout" | "thought" | "whisper";
+  bubbleType?: BubbleType;
+  bubbleShape?: string;
   tail?: string;
   tailBaseX?: number;
   tailBaseY?: number;
@@ -392,34 +403,43 @@ function startDragTailHandle(
   window.addEventListener("pointerup", onUp);
 }
 
+const bubbleSizes = reactive<Record<string, { w: number; h: number }>>({});
+
+function measureBubble(id: string, el: HTMLElement | null) {
+  if (!el) return;
+  const w = el.offsetWidth;
+  const h = el.offsetHeight;
+  if (!w || !h) return;
+  const prev = bubbleSizes[id];
+  if (!prev || Math.abs(prev.w - w) > 1 || Math.abs(prev.h - h) > 1) {
+    bubbleSizes[id] = { w, h };
+  }
+}
+
 function getBubbleSvgParts(id: string, defaultType: string, defaultTailDir: string) {
   const st = getElStyle(id);
-  const bType = st.bubbleType || defaultType;
-  const tailClass = st.tail || (defaultTailDir === "left" ? "tail-bottom-left" : "tail-bottom-right");
-  const w = st.maxWidth || 200;
-  const h = 68;
+  const bType = (st.bubbleType || defaultType || "speech") as BubbleType;
+  const meta = getBubbleTypeMeta(bType);
+  const shapeId = st.bubbleShape || meta.defaultShapeId;
+  const tailClass =
+    st.tail ||
+    (bType === "narration"
+      ? "tail-none"
+      : defaultTailDir === "left"
+        ? "tail-bottom-left"
+        : "tail-bottom-right");
+  const measured = bubbleSizes[id];
+  const w = measured?.w || st.maxWidth || 210;
+  const h = measured?.h || 74;
   const cx = w / 2;
   const cy = h / 2;
 
-  const fill =
-    (st.theme && THEME_PRESETS[st.theme]?.bg) ||
-    (bType === "shout"
-      ? "#fffbeb"
-      : bType === "thought"
-        ? "rgba(248,250,252,0.95)"
-        : bType === "whisper"
-          ? "rgba(241,245,249,0.93)"
-          : "rgba(255,255,255,0.95)");
-  const isThought = bType === "thought";
-  const isShout = bType === "shout";
-  const isWhisper = bType === "whisper";
-  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : isShout ? 1.8 : 1.1;
-  const strokeColor = isShout
-    ? "#dc2626"
-    : isWhisper
-      ? "rgba(71,85,105,0.45)"
-      : "rgba(15,23,42,0.22)";
-  const shadowColor = isShout ? "rgba(185,28,28,0.32)" : "rgba(15,23,42,0.24)";
+  const fill = (st.theme && THEME_PRESETS[st.theme]?.bg) || meta.fill;
+  const isThought = Boolean(meta.thoughtDots);
+  const isDashed = Boolean(meta.dashed);
+  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : meta.borderWidth;
+  const strokeColor = meta.stroke;
+  const shapePathD = buildBubbleShapeSvgPath(shapeId, w, h);
 
   let bx = st.tailBaseX;
   let by = st.tailBaseY;
@@ -435,41 +455,47 @@ function getBubbleSvgParts(id: string, defaultType: string, defaultTailDir: stri
       tx = Math.round(w * 0.84);
     }
     if (tailClass.includes("top")) {
-      by = 2;
-      ty = -24;
+      by = -6;
+      ty = -30;
     } else {
-      by = h - 2;
-      ty = h + 24;
+      by = h + 6;
+      ty = h + 30;
     }
   }
 
   const dx = tx - cx;
   const dy = ty - cy;
   const len = Math.hypot(dx, dy) || 1;
-  const px = (-dy / len) * 11;
-  const py = (dx / len) * 11;
-  const abx = cx + (bx - cx) * 0.65;
-  const aby = cy + (by - cy) * 0.65;
-  const tailPts = `${(abx + px).toFixed(1)},${(aby + py).toFixed(1)} ${tx.toFixed(1)},${ty.toFixed(1)} ${(abx - px).toFixed(1)},${(aby - py).toFixed(1)}`;
-  const shadowPts = `${(abx + px + 4).toFixed(1)},${(aby + py + 5).toFixed(1)} ${(tx + 4).toFixed(1)},${(ty + 5).toFixed(1)} ${(abx - px + 4).toFixed(1)},${(aby - py + 5).toFixed(1)}`;
+  const px = (-dy / len) * 10;
+  const py = (dx / len) * 10;
+  const abx = cx + (bx - cx) * 0.76;
+  const aby = cy + (by - cy) * 0.76;
+  const mx = (abx + tx) * 0.5;
+  const my = (aby + ty) * 0.5;
+  const bend = (bx < cx ? -1 : 1) * Math.min(10, len * 0.12);
+  const cpx = mx + (-dy / len) * bend;
+  const cpy = my + (dx / len) * bend;
+  const tailPathD =
+    `M ${(abx + px).toFixed(1)},${(aby + py).toFixed(1)} ` +
+    `Q ${(cpx + px * 0.32).toFixed(1)},${(cpy + py * 0.32).toFixed(1)} ${tx.toFixed(1)},${ty.toFixed(1)} ` +
+    `Q ${(cpx - px * 0.32).toFixed(1)},${(cpy - py * 0.32).toFixed(1)} ${(abx - px).toFixed(1)},${(aby - py).toFixed(1)} Z`;
 
   return {
     bType,
+    shapeId,
+    shapePathD,
     tailClass,
     hasTail: tailClass !== "tail-none",
     fill,
     isThought,
-    isShout,
-    isWhisper,
+    isDashed,
     borderW,
     strokeColor,
-    shadowColor,
     bx,
     by,
     tx,
     ty,
-    tailPts,
-    shadowPts,
+    tailPathD,
     c1x: bx + (tx - bx) * 0.35,
     c1y: by + (ty - by) * 0.35,
     c2x: bx + (tx - bx) * 0.72,
@@ -811,23 +837,27 @@ onBeforeUnmount(() => {
           </div>
 
           <div v-if="selectedKind === 'bubble'" class="ve-card">
-            <div class="ve-card-title"><MessageSquare :size="14" /> نوع حباب و فلش</div>
+            <div class="ve-card-title"><MessageSquare :size="14" /> نوع حباب (۱۰ حالت) و ۴۰ شکل</div>
             <div class="ve-page-grid" style="grid-template-columns: repeat(2, 1fr)">
               <button
-                v-for="bt in ([
-                  { k: 'speech', l: 'گفتار' },
-                  { k: 'shout', l: 'فریاد' },
-                  { k: 'thought', l: 'فکر' },
-                  { k: 'whisper', l: 'نجوا' },
-                ] as const)"
-                :key="bt.k"
+                v-for="bt in BUBBLE_TYPES_META"
+                :key="bt.type"
                 class="ve-chip"
-                :class="{ active: (getElStyle(selectedId).bubbleType || 'speech') === bt.k }"
-                @click="updateElStyle(selectedId, { bubbleType: bt.k })"
+                :class="{ active: (getElStyle(selectedId).bubbleType || 'speech') === bt.type }"
+                @click="updateElStyle(selectedId, { bubbleType: bt.type, bubbleShape: bt.defaultShapeId })"
               >
-                {{ bt.l }}
+                {{ bt.labelFa }}
               </button>
             </div>
+            <select
+              class="ve-select"
+              :value="getElStyle(selectedId).bubbleShape || getBubbleTypeMeta((getElStyle(selectedId).bubbleType || 'speech') as BubbleType).defaultShapeId"
+              @change="updateElStyle(selectedId, { bubbleShape: ($event.target as HTMLSelectElement).value })"
+            >
+              <option v-for="sh in BUBBLE_SHAPES_40" :key="sh.id" :value="sh.id">
+                {{ sh.index }}. {{ sh.nameFa }} ({{ sh.category }})
+              </option>
+            </select>
             <select
               class="ve-select"
               :value="getElStyle(selectedId).tail || 'tail-bottom-right'"
@@ -1001,6 +1031,7 @@ onBeforeUnmount(() => {
                     <div
                       v-for="(b, bIdx) in panel.speechBubbles"
                       :key="bIdx"
+                      :ref="(el) => measureBubble(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, el as HTMLElement | null)"
                       class="draggable bubble"
                       :class="[
                         `bubble-${getElStyle(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`).bubbleType || b.type}`,
@@ -1013,17 +1044,29 @@ onBeforeUnmount(() => {
                     >
                       <svg class="bubble-tail-svg" aria-hidden="true">
                         <template v-for="svgInfo in [getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection)]" :key="1">
-                          <rect v-if="svgInfo.isShout" x="0" y="0" width="100%" height="100%" rx="10" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" />
-                          <ellipse v-else cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" :stroke-dasharray="svgInfo.isWhisper ? '5 4' : undefined" />
-                          <polygon v-if="svgInfo.hasTail && !svgInfo.isThought" :points="svgInfo.tailPts" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" stroke-linejoin="round" />
+                          <path
+                            :d="svgInfo.shapePathD"
+                            :fill="svgInfo.strokeColor"
+                            :stroke="svgInfo.strokeColor"
+                            :stroke-width="svgInfo.borderW * 2"
+                            stroke-linejoin="round"
+                            :stroke-dasharray="svgInfo.isDashed ? '5 4' : undefined"
+                          />
+                          <path
+                            v-if="svgInfo.hasTail && !svgInfo.isThought"
+                            :d="svgInfo.tailPathD"
+                            :fill="svgInfo.strokeColor"
+                            :stroke="svgInfo.strokeColor"
+                            :stroke-width="svgInfo.borderW * 2"
+                            stroke-linejoin="round"
+                          />
 
-                          <rect v-if="svgInfo.isShout" x="0" y="0" width="100%" height="100%" rx="10" :fill="svgInfo.fill" />
-                          <ellipse v-else cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.fill" />
-                          <polygon v-if="svgInfo.hasTail && !svgInfo.isThought" :points="svgInfo.tailPts" :fill="svgInfo.fill" />
+                          <path :d="svgInfo.shapePathD" :fill="svgInfo.fill" />
+                          <path v-if="svgInfo.hasTail && !svgInfo.isThought" :d="svgInfo.tailPathD" :fill="svgInfo.fill" />
 
                           <template v-if="svgInfo.hasTail && svgInfo.isThought">
-                            <circle :cx="svgInfo.c1x" :cy="svgInfo.c1y" r="6" :fill="svgInfo.fill" stroke="#111" stroke-width="2.5" />
-                            <circle :cx="svgInfo.c2x" :cy="svgInfo.c2y" r="4" :fill="svgInfo.fill" stroke="#111" stroke-width="2" />
+                            <circle :cx="svgInfo.c1x" :cy="svgInfo.c1y" r="6" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.6" />
+                            <circle :cx="svgInfo.c2x" :cy="svgInfo.c2y" r="4" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.4" />
                           </template>
                         </template>
                       </svg>
@@ -1058,6 +1101,7 @@ onBeforeUnmount(() => {
                     <div
                       v-for="item in editorState.added[`p${page.pageNumber}_${panel.panelIndex}`] || []"
                       :key="item.id"
+                      :ref="(el) => item.kind === 'bubble' && measureBubble(item.id, el as HTMLElement | null)"
                       class="draggable"
                       :class="[
                         item.kind === 'bubble' ? `bubble bubble-${getElStyle(item.id).bubbleType || 'speech'} pos-top-right` : item.kind === 'narration' ? 'narration-box' : 'sfx-text',
@@ -1069,10 +1113,28 @@ onBeforeUnmount(() => {
                     >
                       <svg v-if="item.kind === 'bubble'" class="bubble-tail-svg" aria-hidden="true">
                         <template v-for="svgInfo in [getBubbleSvgParts(item.id, 'speech', 'right')]" :key="1">
-                          <ellipse cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" />
-                          <polygon v-if="svgInfo.hasTail" :points="svgInfo.tailPts" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" stroke-linejoin="round" />
-                          <ellipse cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.fill" />
-                          <polygon v-if="svgInfo.hasTail" :points="svgInfo.tailPts" :fill="svgInfo.fill" />
+                          <path
+                            :d="svgInfo.shapePathD"
+                            :fill="svgInfo.strokeColor"
+                            :stroke="svgInfo.strokeColor"
+                            :stroke-width="svgInfo.borderW * 2"
+                            stroke-linejoin="round"
+                            :stroke-dasharray="svgInfo.isDashed ? '5 4' : undefined"
+                          />
+                          <path
+                            v-if="svgInfo.hasTail && !svgInfo.isThought"
+                            :d="svgInfo.tailPathD"
+                            :fill="svgInfo.strokeColor"
+                            :stroke="svgInfo.strokeColor"
+                            :stroke-width="svgInfo.borderW * 2"
+                            stroke-linejoin="round"
+                          />
+                          <path :d="svgInfo.shapePathD" :fill="svgInfo.fill" />
+                          <path v-if="svgInfo.hasTail && !svgInfo.isThought" :d="svgInfo.tailPathD" :fill="svgInfo.fill" />
+                          <template v-if="svgInfo.hasTail && svgInfo.isThought">
+                            <circle :cx="svgInfo.c1x" :cy="svgInfo.c1y" r="6" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.6" />
+                            <circle :cx="svgInfo.c2x" :cy="svgInfo.c2y" r="4" :fill="svgInfo.fill" :stroke="svgInfo.strokeColor" stroke-width="1.4" />
+                          </template>
                         </template>
                       </svg>
                       <template v-if="item.kind === 'bubble' && getBubbleSvgParts(item.id, 'speech', 'right').hasTail">
@@ -1237,28 +1299,35 @@ onBeforeUnmount(() => {
 .mini-btn { background: transparent; color: #e2e8f0; border: none; border-radius: 4px; padding: 3px 6px; font-size: 10.5px; cursor: pointer; display: inline-flex; align-items: center; gap: 3px; font-family: inherit; }
 .mini-btn:hover, .mini-btn.active { background: rgba(99,102,241,0.35); color: #fff; }
 
-.layout-bleed-merge { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
-.bleed-top, .bleed-bottom { position: relative; width: 100%; height: 100%; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 18px rgba(10,12,18,0.14); }
+.layout-bleed-merge { position: relative; width: 100%; height: 100%; background: #0e1015; border: 2px solid #18181b; border-radius: 6px; overflow: hidden; box-shadow: 0 10px 26px rgba(10,12,18,0.18); }
+.layout-bleed-merge .panel-slot { background: transparent; }
+.bleed-top { position: absolute; top: 0; left: 0; right: 0; height: 53%; z-index: 2; }
+.bleed-top .panel-media-wrap {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 82%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 82%, transparent 100%);
+}
+.bleed-bottom { position: absolute; bottom: 0; left: 0; right: 0; height: 53%; z-index: 1; }
+.bleed-bottom .panel-img { object-position: 50% 24%; }
 .layout-cinematic-inset { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 67.5% 31%; gap: 1.5%; }
-.inset-bg, .inset-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
-.inset-overlay { position: absolute; top: 43%; left: 26px; width: 240px; height: 240px; border: 3px solid #0e1015; border-radius: 6px; outline: 5px solid #faf8f4; box-shadow: 0 16px 36px rgba(0,0,0,0.68); z-index: 15; transform: rotate(-1.5deg); }
-.layout-diagonal-action { position: relative; width: 100%; height: 100%; background: #0e1015; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; }
+.inset-bg, .inset-bottom { border: 2px solid #18181b; border-radius: 6px; box-shadow: 0 8px 20px rgba(10,12,18,0.16); }
+.inset-overlay { position: absolute; top: 41%; left: 24px; width: 242px; height: 242px; border: 2.5px solid #d97706; border-radius: 10px; outline: 5px solid #faf8f4; box-shadow: 0 18px 40px rgba(0,0,0,0.62); z-index: 15; transform: rotate(-1.6deg); }
+.layout-diagonal-action { position: relative; width: 100%; height: 100%; background: #faf8f4; border-radius: 6px; overflow: hidden; }
 .layout-diagonal-action .panel-slot { background: transparent; }
-.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 36%; }
-.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 98%); z-index: 3; }
-.diag-2 { position: absolute; top: 32%; left: 0; right: 0; height: 37%; }
-.diag-2 .panel-media-wrap { clip-path: polygon(0 10%, 100% 0, 100% 98%, 0 88%); z-index: 2; }
-.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 36%; }
-.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%); z-index: 1; }
+.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 37%; }
+.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 85%, 0 98%); z-index: 3; }
+.diag-2 { position: absolute; top: 31%; left: 0; right: 0; height: 38.5%; }
+.diag-2 .panel-media-wrap { clip-path: polygon(0 13%, 100% 0, 100% 98%, 0 85%); z-index: 2; }
+.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 36.5%; }
+.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 13%, 100% 100%, 0 100%); z-index: 1; }
 .diag-2 .pos-top-left, .diag-2 .pos-top-right, .diag-3 .pos-top-left, .diag-3 .pos-top-right { top: 28px; }
 .layout-asymmetric-story { width: 100%; height: 100%; display: grid; grid-template-columns: 44.5% 54%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
-.asym-tall { grid-row: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
-.asym-top, .asym-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
+.asym-tall, .asym-top, .asym-bottom { border: 2px solid #18181b; border-radius: 6px; box-shadow: 0 8px 18px rgba(10,12,18,0.14); }
+.asym-tall { grid-row: 1 / 3; }
 .layout-grid-quad { width: 100%; height: 100%; display: grid; grid-template-columns: 49.25% 49.25%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
-.quad-cell { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
+.quad-cell { border: 2px solid #18181b; border-radius: 6px; box-shadow: 0 8px 18px rgba(10,12,18,0.14); }
 .layout-manga-five { width: 100%; height: 100%; display: grid; grid-template-columns: 49.25% 49.25%; grid-template-rows: 30.5% 34% 32.5%; gap: 1.5%; }
-.manga-banner { grid-column: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
-.manga-cell { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
+.manga-banner { grid-column: 1 / 3; border: 2px solid #18181b; border-radius: 6px; box-shadow: 0 8px 18px rgba(10,12,18,0.14); }
+.manga-cell { border: 2px solid #18181b; border-radius: 6px; box-shadow: 0 8px 18px rgba(10,12,18,0.14); }
 
 .cover-corner-box { position: absolute; top: 22px; right: 22px; z-index: 25; width: 84px; background: rgba(10,12,18,0.86); border: 1px solid rgba(217,179,82,0.55); border-radius: 10px; box-shadow: 0 10px 28px rgba(0,0,0,0.65); backdrop-filter: blur(12px); text-align: center; color: #f8fafc; padding: 7px 6px; }
 .cover-corner-box .pub { font-size: 9.5px; font-weight: 700; color: #cbd5e1; border-bottom: 1px solid rgba(217,179,82,0.28); padding-bottom: 4px; }
@@ -1279,7 +1348,19 @@ onBeforeUnmount(() => {
 .bubble { position: absolute; max-width: 295px; min-width: 120px; padding: 14px 20px; text-align: center; font-size: 12.6px; line-height: 1.62; font-weight: 700; color: #111; }
 .bubble .editable { position: relative; z-index: 4; }
 .bubble-tail-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; filter: drop-shadow(0 6px 16px rgba(15,23,42,0.24)); }
+.bubble-shout { color: #991b1b; font-weight: 900; }
 .bubble-shout .bubble-tail-svg { filter: drop-shadow(0 5px 14px rgba(185,28,28,0.32)); }
+.bubble-thought { color: #334155; font-style: italic; }
+.bubble-whisper { color: #475569; font-size: 11.4px; font-weight: 600; }
+.bubble-royal { color: #78350f; font-weight: 800; }
+.bubble-royal .bubble-tail-svg { filter: drop-shadow(0 6px 16px rgba(180,83,9,0.28)); }
+.bubble-magic { color: #4c1d95; font-weight: 800; }
+.bubble-magic .bubble-tail-svg { filter: drop-shadow(0 6px 18px rgba(124,58,237,0.3)); }
+.bubble-villain { color: #fecdd3; font-weight: 800; }
+.bubble-villain .bubble-tail-svg { filter: drop-shadow(0 8px 20px rgba(15,23,42,0.65)); }
+.bubble-fear { color: #1e293b; font-weight: 700; }
+.bubble-telepathy { color: #0c4a6e; font-style: italic; font-weight: 700; }
+.bubble-narration { color: #27272a; font-weight: 700; }
 .tail-handle { display: none; position: absolute; width: 13px; height: 13px; border-radius: 50%; border: 2px solid #fff; z-index: 70; transform: translate(-50%, -50%); cursor: crosshair; box-shadow: 0 2px 6px rgba(0,0,0,0.7); }
 .tail-handle-base { background: #6366f1; }
 .tail-handle-tip { background: #f59e0b; }

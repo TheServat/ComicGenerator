@@ -1,0 +1,361 @@
+import { BubbleType } from "./types";
+
+export interface BubbleTypeMeta {
+  type: BubbleType;
+  labelFa: string;
+  descriptionFa: string;
+  sampleTextFa: string;
+  defaultShapeId: string;
+  fill: string;
+  stroke: string;
+  textColor: string;
+  borderWidth: number;
+  dashed?: boolean;
+  thoughtDots?: boolean;
+}
+
+export interface BubbleShapeMeta {
+  id: string;
+  index: number;
+  nameFa: string;
+  category: string;
+}
+
+export const BUBBLE_TYPES_META: BubbleTypeMeta[] = [
+  {
+    type: "speech",
+    labelFa: "گفتار (دیالوگ عادی)",
+    descriptionFa: "سخنِ روزمره و گفتگوی آرام میان شخصیت‌ها در جریان داستان.",
+    sampleTextFa: "بیایید با هم راهِ روشنایی را بسازیم!",
+    defaultShapeId: "squircle_soft",
+    fill: "rgba(255,255,255,0.96)",
+    stroke: "rgba(15,23,42,0.22)",
+    textColor: "#111827",
+    borderWidth: 1.2,
+  },
+  {
+    type: "shout",
+    labelFa: "فریاد و نبرد",
+    descriptionFa: "فریادهای حماسی، هشدارهای فوری و لحظه‌های اوجِ نبرد.",
+    sampleTextFa: "ای دیوِ تاریکی، یک گام جلوتر نخواهی آمد!",
+    defaultShapeId: "burst_14",
+    fill: "#fffbeb",
+    stroke: "#dc2626",
+    textColor: "#7f1d1d",
+    borderWidth: 2,
+  },
+  {
+    type: "thought",
+    labelFa: "اندیشه و فکر",
+    descriptionFa: "گفتگوی درونیِ شخصیت با خودش که دیگران آن را نمی‌شنوند.",
+    sampleTextFa: "آیا این آرامش برای همیشه پایدار خواهد ماند؟",
+    defaultShapeId: "cloud_fluffy_12",
+    fill: "rgba(248,250,252,0.96)",
+    stroke: "rgba(71,85,105,0.38)",
+    textColor: "#1e293b",
+    borderWidth: 1.3,
+    thoughtDots: true,
+  },
+  {
+    type: "whisper",
+    labelFa: "نجوا و راز",
+    descriptionFa: "سخنِ آهسته، پچ‌پچِ محرمانه یا آخرین کلماتِ آرام و احساسی.",
+    sampleTextFa: "آرام‌تر… سایه‌ای در تنگهٔ شمال کمین کرده است…",
+    defaultShapeId: "pill_dashed",
+    fill: "rgba(241,245,249,0.94)",
+    stroke: "rgba(100,116,139,0.55)",
+    textColor: "#334155",
+    borderWidth: 1.4,
+    dashed: true,
+  },
+  {
+    type: "royal",
+    labelFa: "فرمانِ شاهانه و پندِ خرد",
+    descriptionFa: "سخنانِ رسمی پادشاهان، پیمان‌های بزرگ و پندهای ماندگارِ خرد.",
+    sampleTextFa: "از امروز داد و مهربانی قانونِ این سرزمین است!",
+    defaultShapeId: "persian_cartouche",
+    fill: "rgba(255,251,235,0.97)",
+    stroke: "#b45309",
+    textColor: "#451a03",
+    borderWidth: 1.8,
+  },
+  {
+    type: "magic",
+    labelFa: "پیامِ سروش و جادوی نور",
+    descriptionFa: "سخنِ فرشته سروش، سیمرغ و الهام‌های آسمانی و شگفت‌انگیز.",
+    sampleTextFa: "برخیز ای شاه! نورِ یزدان پشتیبانِ توست!",
+    defaultShapeId: "celestial_aura",
+    fill: "rgba(239,246,255,0.96)",
+    stroke: "#2563eb",
+    textColor: "#1e3a8a",
+    borderWidth: 1.7,
+  },
+  {
+    type: "villain",
+    labelFa: "سخنِ اهریمن و تاریکی",
+    descriptionFa: "توطئه، تهدید و خروشِ اهریمن، دیوِ سیاه و ضحاک.",
+    sampleTextFa: "این آرامش و نور را به خاکستر تبدیل خواهم کرد!",
+    defaultShapeId: "jagged_dark",
+    fill: "rgba(24,18,36,0.95)",
+    stroke: "#a855f7",
+    textColor: "#f3e8ff",
+    borderWidth: 1.8,
+  },
+  {
+    type: "fear",
+    labelFa: "هراس و شگفتی",
+    descriptionFa: "لحظه‌های ترس، غافلگیری ناگهانی و بهتِ شخصیت‌ها.",
+    sampleTextFa: "وای… آن دو چشمِ سرخ میانِ صخره‌ها چیست؟!",
+    defaultShapeId: "tremble_wave",
+    fill: "rgba(236,254,255,0.96)",
+    stroke: "#0891b2",
+    textColor: "#164e63",
+    borderWidth: 1.6,
+  },
+  {
+    type: "telepathy",
+    labelFa: "پژواک و ندای دوردست",
+    descriptionFa: "صدایی که از دوردست، کوهستان یا درونِ خواب به گوش می‌رسد.",
+    sampleTextFa: "ای فرزندِ البرز… سرنوشت تو را فرا می‌خواند…",
+    defaultShapeId: "echo_double",
+    fill: "rgba(245,243,255,0.96)",
+    stroke: "#6d28d9",
+    textColor: "#3b0764",
+    borderWidth: 1.5,
+  },
+  {
+    type: "narration",
+    labelFa: "راوی و معرفی شخصیت",
+    descriptionFa: "توضیحِ راوی برای پیوند صحنه‌ها و معرفی کاملِ قهرمانانِ داستان.",
+    sampleTextFa: "در سپیده‌دمِ آفرینش، نورِ خرد جهان را روشن کرد.",
+    defaultShapeId: "plaque_notched",
+    fill: "rgba(255,253,248,0.97)",
+    stroke: "#d97706",
+    textColor: "#18181b",
+    borderWidth: 1.6,
+  },
+];
+
+export const BUBBLE_SHAPES_40: BubbleShapeMeta[] = [
+  // 1-8: Soft Storybook & Classic
+  { id: "squircle_soft", index: 1, nameFa: "ابری نرم کتابی (پیش‌فرض)", category: "کلاسیک" },
+  { id: "pill_smooth", index: 2, nameFa: "کپسولی صاف", category: "کلاسیک" },
+  { id: "oval_generous", index: 3, nameFa: "بیضی عریض امن", category: "کلاسیک" },
+  { id: "pebble_organic", index: 4, nameFa: "سنگ‌ریزه طبیعی", category: "کلاسیک" },
+  { id: "cushion_pillow", index: 5, nameFa: "بالشتی نرم", category: "کلاسیک" },
+  { id: "rounded_rect_clean", index: 6, nameFa: "مستطیل گوشه‌گرد مدرن", category: "کلاسیک" },
+  { id: "double_soft", index: 7, nameFa: "دوحاشیه لطیف", category: "کلاسیک" },
+  { id: "arch_dome", index: 8, nameFa: "طاقِ نرم بالا", category: "کلاسیک" },
+  // 9-14: Clouds & Dream
+  { id: "cloud_fluffy_12", index: 9, nameFa: "ابر پفکی ۱۲ موج", category: "فکر و رویا" },
+  { id: "cloud_fluffy_16", index: 10, nameFa: "ابر پفکی ۱۶ موج", category: "فکر و رویا" },
+  { id: "cloud_gentle_8", index: 11, nameFa: "ابر لطیف ۸ موج", category: "فکر و رویا" },
+  { id: "petal_scallop", index: 12, nameFa: "گلبرگی ظریف", category: "فکر و رویا" },
+  { id: "mist_wavy", index: 13, nameFa: "مهِ مواج رویایی", category: "فکر و رویا" },
+  { id: "starlight_cloud", index: 14, nameFa: "ابر ستاره‌ای", category: "فکر و رویا" },
+  // 15-22: Action & Shout
+  { id: "burst_14", index: 15, nameFa: "انفجار حماسی ۱۴ شاخه", category: "اکشن و فریاد" },
+  { id: "burst_20", index: 16, nameFa: "انفجار تند ۲۰ شاخه", category: "اکشن و فریاد" },
+  { id: "jagged_flash", index: 17, nameFa: "برقِ تیز", category: "اکشن و فریاد" },
+  { id: "thunder_spike", index: 18, nameFa: "صاعقه دندانه‌دار", category: "اکشن و فریاد" },
+  { id: "impact_asym", index: 19, nameFa: "ضربه نامتقارن", category: "اکشن و فریاد" },
+  { id: "star_roar", index: 20, nameFa: "ستاره غرش", category: "اکشن و فریاد" },
+  { id: "shockwave_box", index: 21, nameFa: "موجِ انفجار", category: "اکشن و فریاد" },
+  { id: "zigzag_shout", index: 22, nameFa: "زیگزاگ خشم", category: "اکشن و فریاد" },
+  // 23-28: Persian Royal & Editorial
+  { id: "persian_cartouche", index: 23, nameFa: "کتیبه ایرانی", category: "شاهانه و حماسی" },
+  { id: "plaque_notched", index: 24, nameFa: "لوح گوشه‌بریده", category: "شاهانه و حماسی" },
+  { id: "royal_scroll", index: 25, nameFa: "طومار شاهی", category: "شاهانه و حماسی" },
+  { id: "chamfer_octagon", index: 26, nameFa: "هشت‌ضلعی برش‌خورده", category: "شاهانه و حماسی" },
+  { id: "diamond_frame", index: 27, nameFa: "قاب الماسی", category: "شاهانه و حماسی" },
+  { id: "crest_shield", index: 28, nameFa: "سپر پهلوانی", category: "شاهانه و حماسی" },
+  // 29-34: Whisper, Fear & Shadow
+  { id: "pill_dashed", index: 29, nameFa: "کپسولی خط‌چین نجوا", category: "نجوا و هراس" },
+  { id: "tremble_wave", index: 30, nameFa: "لرزانِ هراس", category: "نجوا و هراس" },
+  { id: "ghost_ripple", index: 31, nameFa: "موجِ شبح‌وار", category: "نجوا و هراس" },
+  { id: "jagged_dark", index: 32, nameFa: "دندانه‌دارِ اهریمنی", category: "نجوا و هراس" },
+  { id: "shadow_drip", index: 33, nameFa: "سایه چکنده", category: "نجوا و هراس" },
+  { id: "dotted_soft", index: 34, nameFa: "نقطه‌چین آرام", category: "نجوا و هراس" },
+  // 35-40: Magic, Cosmic & Echo
+  { id: "celestial_aura", index: 35, nameFa: "هالهٔ سروش", category: "جادو و پژواک" },
+  { id: "echo_double", index: 36, nameFa: "پژواک دوحلقه‌ای", category: "جادو و پژواک" },
+  { id: "sunburst_soft", index: 37, nameFa: "خورشید نرم", category: "جادو و پژواک" },
+  { id: "magic_rune", index: 38, nameFa: "قابِ افسون", category: "جادو و پژواک" },
+  { id: "electric_pill", index: 39, nameFa: "الکتریکی پرانرژی", category: "جادو و پژواک" },
+  { id: "cosmic_crest", index: 40, nameFa: "تاجِ کیهانی", category: "جادو و پژواک" },
+];
+
+/**
+ * Generates a safe SVG path string for any of the 40 bubble shapes around box (w x h)
+ * with generous outer padding (padX, padY) so multi-line Persian text NEVER clips outside!
+ */
+export function buildBubbleShapeSvgPath(shapeId: string, w: number, h: number): string {
+  const padX = 14;
+  const padY = 10;
+  const x0 = -padX;
+  const y0 = -padY;
+  const bw = w + padX * 2;
+  const bh = h + padY * 2;
+  const cx = w / 2;
+  const cy = h / 2;
+  const rx = bw / 2;
+  const ry = bh / 2;
+
+  const polyPath = (pts: [number, number][]) =>
+    "M " + pts.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(" L ") + " Z";
+
+  const roundedRect = (x: number, y: number, rw: number, rh: number, r: number) => {
+    const cr = Math.min(r, rw / 2, rh / 2);
+    return `M ${x + cr},${y} L ${x + rw - cr},${y} Q ${x + rw},${y} ${x + rw},${y + cr} L ${x + rw},${y + rh - cr} Q ${x + rw},${y + rh} ${x + rw - cr},${y + rh} L ${x + cr},${y + rh} Q ${x},${y + rh} ${x},${y + rh - cr} L ${x},${y + cr} Q ${x},${y} ${x + cr},${y} Z`;
+  };
+
+  const superEllipse = (exp: number, steps = 48, rxMul = 1, ryMul = 1) => {
+    const pts: [number, number][] = [];
+    for (let i = 0; i < steps; i++) {
+      const a = (i / steps) * Math.PI * 2;
+      const ca = Math.cos(a);
+      const sa = Math.sin(a);
+      const px = cx + Math.sign(ca) * Math.pow(Math.abs(ca), 2 / exp) * rx * rxMul;
+      const py = cy + Math.sign(sa) * Math.pow(Math.abs(sa), 2 / exp) * ry * ryMul;
+      pts.push([px, py]);
+    }
+    return polyPath(pts);
+  };
+
+  const radialWave = (lobes: number, amp: number, sharp = false, exp = 2.8) => {
+    const steps = lobes * (sharp ? 2 : 6);
+    const pts: [number, number][] = [];
+    for (let i = 0; i < steps; i++) {
+      const a = (i / steps) * Math.PI * 2;
+      const ca = Math.cos(a);
+      const sa = Math.sin(a);
+      const baseX = Math.sign(ca) * Math.pow(Math.abs(ca), 2 / exp) * rx;
+      const baseY = Math.sign(sa) * Math.pow(Math.abs(sa), 2 / exp) * ry;
+      const wave = sharp
+        ? i % 2 === 0
+          ? 1 + amp
+          : 1 - amp * 0.35
+        : 1 + Math.abs(Math.sin((a * lobes) / 2)) * amp;
+      pts.push([cx + baseX * wave, cy + baseY * wave]);
+    }
+    return polyPath(pts);
+  };
+
+  switch (shapeId) {
+    case "squircle_soft":
+      return superEllipse(3.4);
+    case "pill_smooth":
+    case "pill_dashed":
+    case "dotted_soft":
+      return roundedRect(x0, y0, bw, bh, Math.min(34, bh / 2));
+    case "oval_generous":
+      return superEllipse(2.5, 48, 1.08, 1.1);
+    case "pebble_organic":
+      return superEllipse(3.0, 48, 1.04, 1.03);
+    case "cushion_pillow":
+      return superEllipse(4.2, 48, 1.02, 1.02);
+    case "rounded_rect_clean":
+    case "double_soft":
+    case "echo_double":
+      return roundedRect(x0, y0, bw, bh, 18);
+    case "arch_dome":
+      return `M ${x0},${y0 + bh - 14} L ${x0},${y0 + 26} Q ${x0},${y0 - 4} ${cx},${y0 - 4} Q ${x0 + bw},${y0 - 4} ${x0 + bw},${y0 + 26} L ${x0 + bw},${y0 + bh - 14} Q ${x0 + bw},${y0 + bh} ${x0 + bw - 14},${y0 + bh} L ${x0 + 14},${y0 + bh} Q ${x0},${y0 + bh} ${x0},${y0 + bh - 14} Z`;
+    case "cloud_fluffy_12":
+      return radialWave(12, 0.11, false, 3.2);
+    case "cloud_fluffy_16":
+      return radialWave(16, 0.09, false, 3.4);
+    case "cloud_gentle_8":
+      return radialWave(8, 0.1, false, 3.0);
+    case "petal_scallop":
+      return radialWave(14, 0.08, false, 3.6);
+    case "mist_wavy":
+      return radialWave(10, 0.07, false, 2.8);
+    case "starlight_cloud":
+      return radialWave(18, 0.1, false, 3.3);
+    case "burst_14":
+      return radialWave(14, 0.16, true, 3.4);
+    case "burst_20":
+      return radialWave(20, 0.15, true, 3.6);
+    case "jagged_flash":
+      return radialWave(16, 0.18, true, 3.0);
+    case "thunder_spike":
+      return radialWave(12, 0.19, true, 3.2);
+    case "impact_asym":
+      return radialWave(15, 0.17, true, 3.1);
+    case "star_roar":
+      return radialWave(10, 0.18, true, 2.9);
+    case "shockwave_box":
+      return radialWave(24, 0.11, true, 4.0);
+    case "zigzag_shout":
+      return radialWave(22, 0.13, true, 3.8);
+    case "persian_cartouche":
+      return `M ${x0 + 20},${y0} L ${x0 + bw - 20},${y0} Q ${x0 + bw},${y0 + bh * 0.25} ${x0 + bw + 6},${cy} Q ${x0 + bw},${y0 + bh * 0.75} ${x0 + bw - 20},${y0 + bh} L ${x0 + 20},${y0 + bh} Q ${x0},${y0 + bh * 0.75} ${x0 - 6},${cy} Q ${x0},${y0 + bh * 0.25} ${x0 + 20},${y0} Z`;
+    case "plaque_notched": {
+      const n = 12;
+      return `M ${x0 + n},${y0} L ${x0 + bw - n},${y0} Q ${x0 + bw - n},${y0 + n} ${x0 + bw},${y0 + n} L ${x0 + bw},${y0 + bh - n} Q ${x0 + bw - n},${y0 + bh - n} ${x0 + bw - n},${y0 + bh} L ${x0 + n},${y0 + bh} Q ${x0 + n},${y0 + bh - n} ${x0},${y0 + bh - n} L ${x0},${y0 + n} Q ${x0 + n},${y0 + n} ${x0 + n},${y0} Z`;
+    }
+    case "royal_scroll":
+      return roundedRect(x0 - 4, y0, bw + 8, bh, 12);
+    case "chamfer_octagon": {
+      const c = 16;
+      return polyPath([
+        [x0 + c, y0],
+        [x0 + bw - c, y0],
+        [x0 + bw, y0 + c],
+        [x0 + bw, y0 + bh - c],
+        [x0 + bw - c, y0 + bh],
+        [x0 + c, y0 + bh],
+        [x0, y0 + bh - c],
+        [x0, y0 + c],
+      ]);
+    }
+    case "diamond_frame": {
+      const c = 22;
+      return polyPath([
+        [cx, y0 - 6],
+        [x0 + bw - c, y0 + 4],
+        [x0 + bw + 4, cy],
+        [x0 + bw - c, y0 + bh - 4],
+        [cx, y0 + bh + 6],
+        [x0 + c, y0 + bh - 4],
+        [x0 - 4, cy],
+        [x0 + c, y0 + 4],
+      ]);
+    }
+    case "crest_shield":
+      return `M ${x0 + 16},${y0} L ${x0 + bw - 16},${y0} Q ${x0 + bw},${y0} ${x0 + bw},${y0 + 18} L ${x0 + bw},${y0 + bh - 22} Q ${x0 + bw},${y0 + bh} ${cx},${y0 + bh + 8} Q ${x0},${y0 + bh} ${x0},${y0 + bh - 22} L ${x0},${y0 + 18} Q ${x0},${y0} ${x0 + 16},${y0} Z`;
+    case "tremble_wave":
+      return radialWave(22, 0.06, false, 3.6);
+    case "ghost_ripple":
+      return radialWave(14, 0.07, false, 3.0);
+    case "jagged_dark":
+      return radialWave(18, 0.14, true, 3.5);
+    case "shadow_drip":
+      return radialWave(12, 0.09, false, 3.5);
+    case "celestial_aura":
+      return radialWave(16, 0.06, false, 3.4);
+    case "sunburst_soft":
+      return radialWave(24, 0.08, false, 3.2);
+    case "magic_rune":
+      return polyPath([
+        [x0 + 14, y0],
+        [cx, y0 - 5],
+        [x0 + bw - 14, y0],
+        [x0 + bw, y0 + 14],
+        [x0 + bw + 5, cy],
+        [x0 + bw, y0 + bh - 14],
+        [x0 + bw - 14, y0 + bh],
+        [cx, y0 + bh + 5],
+        [x0 + 14, y0 + bh],
+        [x0, y0 + bh - 14],
+        [x0 - 5, cy],
+        [x0, y0 + 14],
+      ]);
+    case "electric_pill":
+      return radialWave(26, 0.09, true, 3.9);
+    case "cosmic_crest":
+      return radialWave(8, 0.09, false, 3.3);
+    default:
+      return superEllipse(3.4);
+  }
+}

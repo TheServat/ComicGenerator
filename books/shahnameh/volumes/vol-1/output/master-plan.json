@@ -591,7 +591,7 @@
             {
               "speaker": "King Keyumars",
               "text": "در برابرِ آسمان و همهٔ شما پیمان می‌بندم که این تاج را برای برتری‌جویی نخواهم؛ بلکه تا نفس دارم پناهِ بی‌پناهان و یاورِ راستی و آرامش باشم!",
-              "type": "speech",
+              "type": "fear",
               "position": "top-left",
               "tailDirection": "right"
             }
@@ -1096,7 +1096,7 @@
             {
               "speaker": "Prince Siamak",
               "text": "بامداد بخیر پدرِ گرامی! از سپیده‌دم تمامِ گردنه‌ها و چشمه‌های شمالِ البرز را گشتم؛ هیچ خطری در راه نیست و کوهسار در آرامشِ کامل به سر می‌برد!",
-              "type": "speech",
+              "type": "fear",
               "position": "top-left",
               "tailDirection": "right"
             },
@@ -1311,7 +1311,7 @@
             {
               "speaker": "Ahriman",
               "text": "بس است این همه نور و خنده… نوبتِ سایه‌ها فرا رسیده!",
-              "type": "whisper",
+              "type": "villain",
               "position": "top-right",
               "tailDirection": "left"
             }
@@ -1372,7 +1372,7 @@
             {
               "speaker": "Ahriman",
               "text": "کیومرث جهان را روشن کرده و جانوران را با خود یار نموده؟ این شکوه را در هم می‌کوبم!",
-              "type": "shout",
+              "type": "villain",
               "position": "top-left",
               "tailDirection": "right"
             }
@@ -1433,7 +1433,7 @@
             {
               "speaker": "Ahriman",
               "text": "برخیز ای فرزندِ توفان! وقتِ تاختن به تختِ کیومرث است!",
-              "type": "shout",
+              "type": "villain",
               "position": "bottom-right",
               "tailDirection": "left"
             }
@@ -1495,14 +1495,14 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "فرمان بده پدر! کدام قله را زیرِ پا له کنم؟",
-              "type": "shout",
+              "type": "villain",
               "position": "bottom-left",
               "tailDirection": "right"
             },
             {
               "speaker": "Ahriman",
               "text": "به سوی البرز بتاز! تاجِ کیومرث و بختِ سیامک را از میان بردار!",
-              "type": "shout",
+              "type": "villain",
               "position": "top-right",
               "tailDirection": "left"
             }
@@ -1536,7 +1536,7 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "نامِ سیامک و کیومرث همهٔ کوه‌ها را پر کرده… امشب خاموشش می‌کنم!",
-              "type": "shout",
+              "type": "villain",
               "position": "bottom-right",
               "tailDirection": "left"
             }
@@ -1558,7 +1558,7 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "ای سپاهِ سایه! به سوی البرز بتازید!",
-              "type": "shout",
+              "type": "villain",
               "position": "bottom-left",
               "tailDirection": "right"
             }
@@ -1617,7 +1617,7 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "هیچ نگهبانی بیدار نیست! این پیروزی از آنِ ماست!",
-              "type": "speech",
+              "type": "villain",
               "position": "top-left",
               "tailDirection": "right"
             }
@@ -1747,14 +1747,14 @@
             {
               "speaker": "Prince Siamak",
               "text": "ای پیکِ روشنایی! چه خطری سرزمینِ ما را تهدید می‌کند؟ هیچ سایه‌ای را یارایِ شکستنِ آرامشِ البرز نیست!",
-              "type": "speech",
+              "type": "fear",
               "position": "bottom-left",
               "tailDirection": "right"
             },
             {
               "speaker": "Soroush",
               "text": "گوش بسپار سیامک! رازی هولناک در دلِ این شب پنهان است!",
-              "type": "shout",
+              "type": "magic",
               "position": "top-right",
               "tailDirection": "left"
             }
@@ -1788,7 +1788,7 @@
             {
               "speaker": "Soroush",
               "text": "پسرِ اهریمن با سپاهی سیاه قصدِ تاج و جانِ پدرت را کرده است!",
-              "type": "shout",
+              "type": "magic",
               "position": "bottom-right",
               "tailDirection": "left"
             }
@@ -1940,7 +1940,7 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "هاهاها! پسرِ کیومرث با پوستِ پلنگ و نیزهٔ چوبی به جنگِ من آمده؟!",
-              "type": "shout",
+              "type": "villain",
               "position": "top-left",
               "tailDirection": "right"
             }
@@ -2011,7 +2011,7 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "چه سرعت و جسارتی! اما نیرویِ من چون کوه است!",
-              "type": "shout",
+              "type": "villain",
               "position": "bottom-right",
               "tailDirection": "left"
             }
@@ -2082,7 +2082,7 @@
             {
               "speaker": "Ahriman",
               "text": "کارش را تمام کن فرزندم! بگذار البرز در اندوه فرو برود!",
-              "type": "whisper",
+              "type": "villain",
               "position": "bottom-left",
               "tailDirection": "right"
             }
@@ -2152,7 +2152,7 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "کارِ ما اینجا تمام شد… بگذار کیومرث در اندوه بسوزد!",
-              "type": "speech",
+              "type": "villain",
               "position": "top-right",
               "tailDirection": "left"
             }
@@ -2221,7 +2221,7 @@
             {
               "speaker": "King Keyumars",
               "text": "آه سیامکِ من… بی‌تو این تاج و تخت دیگر چه معنایی دارد؟",
-              "type": "speech",
+              "type": "royal",
               "position": "bottom-right",
               "tailDirection": "left"
             }
@@ -2395,7 +2395,7 @@
             {
               "speaker": "Soroush",
               "text": "برخیز ای کیومرث! به فرمانِ دادگر، سپاه بساز و سایهٔ دیوِ سیاه را از زمین بزدا!",
-              "type": "shout",
+              "type": "magic",
               "position": "top-right",
               "tailDirection": "left"
             }
@@ -2760,7 +2760,7 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "چه هیاهویی است؟! شیران و پریانِ آسمان هم به جنگِ من آمده‌اند؟!",
-              "type": "shout",
+              "type": "villain",
               "position": "top-left",
               "tailDirection": "right"
             }
@@ -2857,7 +2857,7 @@
             {
               "speaker": "Black Demon (Div)",
               "text": "چگونه این‌همه سریع می‌جهی، پسرک؟!",
-              "type": "shout",
+              "type": "villain",
               "position": "top-right",
               "tailDirection": "left"
             }
@@ -2991,7 +2991,7 @@
             {
               "speaker": "King Hushang",
               "text": "عهد می‌بندم راهِ خرد و دادگریِ تو را روشن‌تر از همیشه ادامه دهم!",
-              "type": "speech",
+              "type": "royal",
               "position": "top-left",
               "tailDirection": "right"
             }
@@ -3578,7 +3578,7 @@
             {
               "speaker": "King Hushang",
               "text": "یادَت هست آن سنگ‌های سخت را، طهمورث؟ آتش کلیدِ گشودنِ آن‌ها بود!",
-              "type": "speech",
+              "type": "royal",
               "position": "top-left",
               "tailDirection": "right"
             }
@@ -3809,7 +3809,7 @@
             {
               "speaker": "King Hushang",
               "text": "ببین پسرم… آتش، آهن، آب و کشتزار؛ این چهار ستونِ آبادانیِ ایران‌اند!",
-              "type": "speech",
+              "type": "royal",
               "position": "bottom-right",
               "tailDirection": "left"
             }

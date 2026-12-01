@@ -1,9 +1,10 @@
+import { BUBBLE_SHAPES_40, BUBBLE_TYPES_META } from "../../domain/comic/bubbleShapes";
 import { MasterPlan, ProjectConfig, VolumeMetadata } from "../../domain/comic/types";
 import { IBookRenderer } from "../../domain/ports/IBookRenderer";
 import { buildEditorScript } from "./editorScript";
 import { ICONS } from "./icons";
 import { COMIC_BOOK_CSS } from "./styles";
-import { renderForewordPageHtml, renderPageHtml } from "./templates";
+import { renderBubbleGuidePageHtml, renderForewordPageHtml, renderPageHtml } from "./templates";
 
 export class ComicHtmlRenderer implements IBookRenderer {
   render(
@@ -41,6 +42,11 @@ export class ComicHtmlRenderer implements IBookRenderer {
           html: renderForewordPageHtml(config, plan.volumeTitle),
           navLabel: config.foreword?.title || "سرآغاز",
           pillLabel: config.foreword?.title || "سرآغاز",
+        });
+        renderedItems.push({
+          html: renderBubbleGuidePageHtml(config),
+          navLabel: "راهنمای حباب‌ها",
+          pillLabel: "راهنما",
         });
       }
     });
@@ -171,13 +177,14 @@ export class ComicHtmlRenderer implements IBookRenderer {
       </div>
 
       <div class="rail-section" id="rail-bubble-section">
-        <div class="rail-title"><span class="rail-title-label">${ICONS.message} نوع حباب و فلش</span></div>
+        <div class="rail-title"><span class="rail-title-label">${ICONS.message} نوع و شکل حباب (۱۰ نوع / ۴۰ مدل)</span></div>
         <div class="chip-grid" id="insp-bubble-chips">
-          <button class="chip-btn" data-type="speech" onclick="changeSelectedType('speech')">گفتار</button>
-          <button class="chip-btn" data-type="shout" onclick="changeSelectedType('shout')">فریاد</button>
-          <button class="chip-btn" data-type="thought" onclick="changeSelectedType('thought')">فکر</button>
-          <button class="chip-btn" data-type="whisper" onclick="changeSelectedType('whisper')">نجوا</button>
+          ${BUBBLE_TYPES_META.map((bt) => `<button class="chip-btn" data-type="${bt.type}" onclick="changeSelectedType('${bt.type}')">${bt.labelFa.split(" ")[0]}</button>`).join("\n          ")}
         </div>
+        <select id="insp-bubble-shape" class="select-input" onchange="changeSelectedShape(this.value)" title="انتخاب از میان ۴۰ مدل حباب">
+          <option value="">شکل حباب: پیش‌فرض نوع</option>
+          ${BUBBLE_SHAPES_40.map((s) => `<option value="${s.id}">${s.index}. ${s.nameFa} (${s.category})</option>`).join("\n          ")}
+        </select>
         <select id="insp-tail-dir" class="select-input" onchange="changeSelectedTail(this.value)">
           <option value="tail-bottom-right">فلش پایین-راست</option>
           <option value="tail-bottom-left">فلش پایین-چپ</option>

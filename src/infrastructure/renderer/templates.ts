@@ -1,3 +1,4 @@
+import { BUBBLE_TYPES_META, buildBubbleShapeSvgPath } from "../../domain/comic/bubbleShapes";
 import { ComicPage, ComicPanel, ProjectConfig } from "../../domain/comic/types";
 import { ICONS } from "./icons";
 
@@ -104,6 +105,44 @@ export function renderForewordPageHtml(config: ProjectConfig, volumeTitle: strin
         <div class="foreword-author-label">با مهر و آرزوی روزهای روشن</div>
         <div class="foreword-author-name">${fw.authorName}</div>
         <div class="foreword-meta">${volumeTitle} — ${config.publisherBadge}</div>
+      </div>
+    </div>
+  </section>`;
+}
+
+export function renderBubbleGuidePageHtml(config: ProjectConfig): string {
+  const cardsHtml = BUBBLE_TYPES_META.map((item) => {
+    const pathD = buildBubbleShapeSvgPath(item.defaultShapeId, 240, 56);
+    const dash = item.dashed ? ' stroke-dasharray="5 4"' : "";
+    const dots = item.thoughtDots
+      ? `<circle cx="196" cy="74" r="5" fill="${item.fill}" stroke="${item.stroke}" stroke-width="1.3" /><circle cx="208" cy="83" r="3.2" fill="${item.fill}" stroke="${item.stroke}" stroke-width="1.2" />`
+      : "";
+    return `
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="${pathD}" fill="${item.fill}" stroke="${item.stroke}" stroke-width="${item.borderWidth}"${dash} stroke-linejoin="round" />
+            ${dots}
+          </svg>
+          <span class="guide-sample" style="color:${item.textColor}">${item.sampleTextFa}</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">${item.labelFa}</div>
+          <div class="guide-desc">${item.descriptionFa}</div>
+        </div>
+      </div>`;
+  }).join("\n");
+
+  return `
+  <section class="comic-page guide-page">
+    <div class="guide-frame">
+      <div class="guide-header">
+        <div class="foreword-kicker">${config.seriesTitle} • راهنمای مطالعه</div>
+        <h2 class="guide-title">راهنمای حباب‌ها و لحنِ گفتگوها</h2>
+        <p class="guide-sub">در این کتاب هر شکل و رنگِ حباب، احساس و لحنِ گوینده را نشان می‌دهد تا داستان را زنده‌تر حس کنی:</p>
+      </div>
+      <div class="guide-grid">
+        ${cardsHtml}
       </div>
     </div>
   </section>`;

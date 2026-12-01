@@ -415,6 +415,54 @@ body.show-guides .comic-page::after {
 }
 .foreword-meta { font-size: 11.5px; color: #94a3b8; margin-top: 2px; }
 
+/* Collector's Bubble & Reading Guide Page */
+.guide-page {
+  background:
+    radial-gradient(ellipse 85% 55% at 50% 0%, rgba(99, 102, 241, 0.14), transparent 65%),
+    linear-gradient(180deg, #0c101a 0%, #121726 55%, #0a0d15 100%);
+  padding: 28px;
+  display: flex; align-items: stretch; justify-content: center;
+}
+.guide-frame {
+  width: 100%; height: 100%;
+  border: 1.5px solid rgba(217, 179, 82, 0.45);
+  border-radius: 16px;
+  background: rgba(15, 19, 30, 0.78);
+  padding: 26px 28px 22px;
+  display: flex; flex-direction: column; gap: 14px;
+  color: #f1f5f9;
+}
+.guide-header { text-align: center; }
+.guide-title {
+  font-family: 'Lalezar', cursive; font-size: 36px; line-height: 1.1;
+  background: linear-gradient(180deg, #fff8dc 0%, #f5c542 55%, #c98612 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+}
+.guide-sub { font-size: 13px; color: #cbd5e1; margin-top: 4px; }
+.guide-grid {
+  flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 14px;
+  align-content: start;
+}
+.guide-card {
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(217, 179, 82, 0.2);
+  border-radius: 12px; padding: 10px 12px;
+  display: flex; flex-direction: column; gap: 6px;
+}
+.guide-preview {
+  position: relative; height: 76px; display: flex; align-items: center; justify-content: center;
+}
+.guide-svg {
+  position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.35));
+}
+.guide-sample {
+  position: relative; z-index: 2; font-size: 11px; font-weight: 700;
+  text-align: center; max-width: 78%; line-height: 1.45;
+}
+.guide-name { font-size: 12.5px; font-weight: 800; color: #fde68a; }
+.guide-desc { font-size: 11px; color: #cbd5e1; line-height: 1.5; }
+
 /* Inner Comic Canvas & Panels */
 .comic-canvas { position: relative; width: 100%; height: 100%; }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
@@ -446,48 +494,61 @@ body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
 }
 .mini-add-btn:hover { background: rgba(59, 130, 246, 0.28); color: #fff; }
 
-/* Layouts — Modern Sleek Ink Framing (Head-Safe, Zero Overlap) */
+/* Layouts — Modern Prestige Artistic Framing & Seamless Blending */
 .layout-bleed-merge {
   position: relative; width: 100%; height: 100%;
-  display: grid; grid-template-rows: 49.25% 49.25%; gap: 1.5%;
+  border: 2px solid #0e1015; border-radius: 6px; overflow: hidden;
+  background: #0e1015;
+  box-shadow: 0 10px 26px rgba(10, 12, 18, 0.18);
 }
-.bleed-top, .bleed-bottom {
-  position: relative; width: 100%; height: 100%;
-  border: 2.5px solid #0e1015; border-radius: 4px;
-  box-shadow: 0 6px 18px rgba(10, 12, 18, 0.14);
+.layout-bleed-merge .panel-slot { background: transparent; }
+.bleed-top { position: absolute; top: 0; left: 0; right: 0; height: 53%; }
+.bleed-top .panel-media-wrap {
+  z-index: 2;
+  -webkit-mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 82%, transparent 100%);
 }
-.bleed-top .panel-media-wrap, .bleed-bottom .panel-media-wrap { border-radius: 2px; }
+.bleed-bottom { position: absolute; bottom: 0; left: 0; right: 0; height: 53%; }
+.bleed-bottom .panel-media-wrap { z-index: 1; }
+.bleed-bottom .panel-img { object-position: 50% 24%; }
 
 .layout-cinematic-inset { position: relative; width: 100%; height: 100%; display: grid; grid-template-rows: 67.5% 31%; gap: 1.5%; }
-.inset-bg, .inset-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
-.inset-bg .panel-media-wrap, .inset-bottom .panel-media-wrap { border-radius: 2px; }
-.inset-overlay {
-  position: absolute; top: 43%; left: 26px; width: 240px; height: 240px;
-  border: 3px solid #0e1015; border-radius: 6px; outline: 5px solid #faf8f4;
-  box-shadow: 0 16px 36px rgba(0,0,0,0.68); z-index: 15; transform: rotate(-1.5deg);
+.inset-bg, .inset-bottom {
+  border: 2px solid #0e1015; border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(10, 12, 18, 0.16);
 }
-.inset-overlay .panel-media-wrap { border-radius: 3px; }
+.inset-bg .panel-media-wrap, .inset-bottom .panel-media-wrap { border-radius: 4px; }
+.inset-overlay {
+  position: absolute; top: 42%; left: 24px; width: 246px; height: 246px;
+  border: 2.5px solid #d4af37; border-radius: 10px;
+  outline: 6px solid #faf8f4;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.62); z-index: 15; transform: rotate(-2deg);
+}
+.inset-overlay .panel-media-wrap { border-radius: 7px; }
 
-.layout-diagonal { position: relative; width: 100%; height: 100%; background: #0e1015; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 18px rgba(10, 12, 18, 0.16); }
+.layout-diagonal { position: relative; width: 100%; height: 100%; background: #faf8f4; border: 2px solid #0e1015; border-radius: 6px; overflow: hidden; box-shadow: 0 10px 24px rgba(10, 12, 18, 0.16); }
 .layout-diagonal .panel-slot { background: transparent; }
-.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 36%; }
-.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 98%); z-index: 3; }
-.diag-2 { position: absolute; top: 32%; left: 0; right: 0; height: 37%; }
-.diag-2 .panel-media-wrap { clip-path: polygon(0 10%, 100% 0, 100% 98%, 0 88%); z-index: 2; }
-.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 36%; }
-.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%); z-index: 1; }
+.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 37%; }
+.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 87%, 0 98%); z-index: 3; }
+.diag-2 { position: absolute; top: 31.5%; left: 0; right: 0; height: 38%; }
+.diag-2 .panel-media-wrap { clip-path: polygon(0 11%, 100% 0, 100% 98%, 0 87%); z-index: 2; }
+.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 37%; }
+.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 11%, 100% 100%, 0 100%); z-index: 1; }
 .diag-2 .pos-top-left, .diag-2 .pos-top-right, .diag-3 .pos-top-left, .diag-3 .pos-top-right { top: 28px; }
 
 .layout-asymmetric { width: 100%; height: 100%; display: grid; grid-template-columns: 44.5% 54%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
-.asym-tall { grid-row: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
-.asym-top, .asym-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
+.asym-tall { grid-row: 1 / 3; border: 2px solid #0e1015; border-radius: 6px; box-shadow: 0 8px 20px rgba(10, 12, 18, 0.15); }
+.asym-top, .asym-bottom { border: 2px solid #0e1015; border-radius: 6px; box-shadow: 0 8px 20px rgba(10, 12, 18, 0.15); }
+.asym-tall .panel-media-wrap, .asym-top .panel-media-wrap, .asym-bottom .panel-media-wrap { border-radius: 4px; }
 
 .layout-grid-quad { width: 100%; height: 100%; display: grid; grid-template-columns: 49.25% 49.25%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
-.quad-cell { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
+.quad-cell { border: 2px solid #0e1015; border-radius: 6px; box-shadow: 0 8px 20px rgba(10, 12, 18, 0.15); }
+.quad-cell .panel-media-wrap { border-radius: 4px; }
 
 .layout-manga-five { width: 100%; height: 100%; display: grid; grid-template-columns: 49.25% 49.25%; grid-template-rows: 30.5% 34% 32.5%; gap: 1.5%; }
-.manga-banner { grid-column: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
-.manga-cell { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
+.manga-banner { grid-column: 1 / 3; border: 2px solid #0e1015; border-radius: 6px; box-shadow: 0 8px 20px rgba(10, 12, 18, 0.15); }
+.manga-cell { border: 2px solid #0e1015; border-radius: 6px; box-shadow: 0 8px 20px rgba(10, 12, 18, 0.15); }
+.manga-banner .panel-media-wrap, .manga-cell .panel-media-wrap { border-radius: 4px; }
 
 /* Draggable Elements */
 .draggable { user-select: none; z-index: 40; }
@@ -512,14 +573,20 @@ body.editor-mode .draggable.selected { outline: 2px solid #3b82f6; outline-offse
   font-size: 12.6px; line-height: 1.72; font-weight: 700; color: #18181b;
 }
 
-/* Speech Bubbles & Unified 2-Pass SVG Bubble+Tail */
+/* Speech Bubbles & Safe Expanded SVG Bubble+Tail (40 Shapes, 10 Types, Zero Text Overflow) */
 .bubble {
   position: absolute; max-width: 295px; min-width: 120px;
-  background: transparent !important; color: #111; border: none !important;
-  padding: 14px 20px; text-align: center;
-  font-size: 12.6px; line-height: 1.62; font-weight: 700;
+  background: transparent !important; color: #111827; border: none !important;
+  padding: 16px 22px; text-align: center;
+  font-size: 12.5px; line-height: 1.65; font-weight: 700;
   box-shadow: none !important;
 }
+.bubble-royal { color: #451a03; }
+.bubble-magic { color: #1e3a8a; }
+.bubble-villain { color: #f3e8ff; }
+.bubble-fear { color: #164e63; }
+.bubble-telepathy { color: #3b0764; font-style: italic; }
+.bubble-narration { color: #18181b; text-align: right; }
 .bubble .editable { position: relative; z-index: 4; }
 .bubble-tail-svg {
   position: absolute; top: 0; left: 0; width: 100%; height: 100%;
@@ -628,7 +695,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     gap: 0 !important;
   }
   .pages-stage.mode-single .comic-page { display: block !important; }
-  .pages-stage.mode-single .comic-page.foreword-page { display: flex !important; }
+  .pages-stage.mode-single .comic-page.foreword-page,
+  .pages-stage.mode-single .comic-page.guide-page { display: flex !important; }
   .comic-page {
     width: 794px !important;
     height: 1123px !important;
@@ -701,7 +769,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <button class="seg-btn" data-view="spread" onclick="setViewLayout('spread', this)">دوصفحه</button>
       </div>
       <select class="select-input" onchange="jumpToPage(this.value)" title="پرش به صفحه">
-        <option value="0">جلد</option><option value="1">سرآغاز</option><option value="2">صفحه ۱</option><option value="3">صفحه ۲</option><option value="4">صفحه ۳</option><option value="5">صفحه ۴</option><option value="6">صفحه ۵</option><option value="7">صفحه ۶</option><option value="8">صفحه ۷</option><option value="9">صفحه ۸</option><option value="10">صفحه ۹</option><option value="11">صفحه ۱۰</option><option value="12">صفحه ۱۱</option><option value="13">صفحه ۱۲</option><option value="14">صفحه ۱۳</option><option value="15">صفحه ۱۴</option><option value="16">صفحه ۱۵</option><option value="17">صفحه ۱۶</option><option value="18">صفحه ۱۷</option><option value="19">صفحه ۱۸</option><option value="20">صفحه ۱۹</option><option value="21">صفحه ۲۰</option><option value="22">صفحه ۲۱</option><option value="23">صفحه ۲۲</option><option value="24">صفحه ۲۳</option><option value="25">صفحه ۲۴</option><option value="26">صفحه ۲۵</option><option value="27">صفحه ۲۶</option><option value="28">صفحه ۲۷</option><option value="29">صفحه ۲۸</option><option value="30">صفحه ۲۹</option><option value="31">صفحه ۳۰</option><option value="32">صفحه ۳۱</option><option value="33">صفحه ۳۲</option><option value="34">صفحه ۳۳</option><option value="35">صفحه ۳۴</option><option value="36">صفحه ۳۵</option><option value="37">صفحه ۳۶</option><option value="38">صفحه ۳۷</option><option value="39">صفحه ۳۸</option><option value="40">صفحه ۳۹</option><option value="41">صفحه ۴۰</option><option value="42">صفحه ۴۱</option><option value="43">صفحه ۴۲</option><option value="44">صفحه ۴۳</option><option value="45">صفحه ۴۴</option><option value="46">صفحه ۴۵</option><option value="47">صفحه ۴۶</option><option value="48">صفحه ۴۷</option><option value="49">صفحه ۴۸</option><option value="50">صفحه ۴۹</option><option value="51">صفحه ۵۰</option><option value="52">صفحه ۵۱</option><option value="53">صفحه ۵۲</option><option value="54">صفحه ۵۳</option><option value="55">صفحه ۵۴</option><option value="56">صفحه ۵۵</option><option value="57">صفحه ۵۶</option><option value="58">صفحه ۵۷</option><option value="59">صفحه ۵۸</option><option value="60">صفحه ۵۹</option><option value="61">صفحه ۶۰</option><option value="62">انتها</option>
+        <option value="0">جلد</option><option value="1">سرآغاز</option><option value="2">راهنمای حباب‌ها</option><option value="3">صفحه ۱</option><option value="4">صفحه ۲</option><option value="5">صفحه ۳</option><option value="6">صفحه ۴</option><option value="7">صفحه ۵</option><option value="8">صفحه ۶</option><option value="9">صفحه ۷</option><option value="10">صفحه ۸</option><option value="11">صفحه ۹</option><option value="12">صفحه ۱۰</option><option value="13">صفحه ۱۱</option><option value="14">صفحه ۱۲</option><option value="15">صفحه ۱۳</option><option value="16">صفحه ۱۴</option><option value="17">صفحه ۱۵</option><option value="18">صفحه ۱۶</option><option value="19">صفحه ۱۷</option><option value="20">صفحه ۱۸</option><option value="21">صفحه ۱۹</option><option value="22">صفحه ۲۰</option><option value="23">صفحه ۲۱</option><option value="24">صفحه ۲۲</option><option value="25">صفحه ۲۳</option><option value="26">صفحه ۲۴</option><option value="27">صفحه ۲۵</option><option value="28">صفحه ۲۶</option><option value="29">صفحه ۲۷</option><option value="30">صفحه ۲۸</option><option value="31">صفحه ۲۹</option><option value="32">صفحه ۳۰</option><option value="33">صفحه ۳۱</option><option value="34">صفحه ۳۲</option><option value="35">صفحه ۳۳</option><option value="36">صفحه ۳۴</option><option value="37">صفحه ۳۵</option><option value="38">صفحه ۳۶</option><option value="39">صفحه ۳۷</option><option value="40">صفحه ۳۸</option><option value="41">صفحه ۳۹</option><option value="42">صفحه ۴۰</option><option value="43">صفحه ۴۱</option><option value="44">صفحه ۴۲</option><option value="45">صفحه ۴۳</option><option value="46">صفحه ۴۴</option><option value="47">صفحه ۴۵</option><option value="48">صفحه ۴۶</option><option value="49">صفحه ۴۷</option><option value="50">صفحه ۴۸</option><option value="51">صفحه ۴۹</option><option value="52">صفحه ۵۰</option><option value="53">صفحه ۵۱</option><option value="54">صفحه ۵۲</option><option value="55">صفحه ۵۳</option><option value="56">صفحه ۵۴</option><option value="57">صفحه ۵۵</option><option value="58">صفحه ۵۶</option><option value="59">صفحه ۵۷</option><option value="60">صفحه ۵۸</option><option value="61">صفحه ۵۹</option><option value="62">صفحه ۶۰</option><option value="63">انتها</option>
       </select>
       <select class="select-input" onchange="setZoom(this.value)" title="بزرگنمایی">
         <option value="0.75">75%</option>
@@ -732,7 +800,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <div class="rail-section">
         <div class="rail-title"><span class="rail-title-label"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> ناوبری صفحات (۶۲)</span></div>
         <div class="chip-grid" style="grid-template-columns:repeat(4,1fr)">
-          <button class="chip-btn" onclick="jumpToPage(0)">جلد</button><button class="chip-btn" onclick="jumpToPage(1)">سرآغاز</button><button class="chip-btn" onclick="jumpToPage(2)">۱</button><button class="chip-btn" onclick="jumpToPage(3)">۲</button><button class="chip-btn" onclick="jumpToPage(4)">۳</button><button class="chip-btn" onclick="jumpToPage(5)">۴</button><button class="chip-btn" onclick="jumpToPage(6)">۵</button><button class="chip-btn" onclick="jumpToPage(7)">۶</button><button class="chip-btn" onclick="jumpToPage(8)">۷</button><button class="chip-btn" onclick="jumpToPage(9)">۸</button><button class="chip-btn" onclick="jumpToPage(10)">۹</button><button class="chip-btn" onclick="jumpToPage(11)">۱۰</button><button class="chip-btn" onclick="jumpToPage(12)">۱۱</button><button class="chip-btn" onclick="jumpToPage(13)">۱۲</button><button class="chip-btn" onclick="jumpToPage(14)">۱۳</button><button class="chip-btn" onclick="jumpToPage(15)">۱۴</button><button class="chip-btn" onclick="jumpToPage(16)">۱۵</button><button class="chip-btn" onclick="jumpToPage(17)">۱۶</button><button class="chip-btn" onclick="jumpToPage(18)">۱۷</button><button class="chip-btn" onclick="jumpToPage(19)">۱۸</button><button class="chip-btn" onclick="jumpToPage(20)">۱۹</button><button class="chip-btn" onclick="jumpToPage(21)">۲۰</button><button class="chip-btn" onclick="jumpToPage(22)">۲۱</button><button class="chip-btn" onclick="jumpToPage(23)">۲۲</button><button class="chip-btn" onclick="jumpToPage(24)">۲۳</button><button class="chip-btn" onclick="jumpToPage(25)">۲۴</button><button class="chip-btn" onclick="jumpToPage(26)">۲۵</button><button class="chip-btn" onclick="jumpToPage(27)">۲۶</button><button class="chip-btn" onclick="jumpToPage(28)">۲۷</button><button class="chip-btn" onclick="jumpToPage(29)">۲۸</button><button class="chip-btn" onclick="jumpToPage(30)">۲۹</button><button class="chip-btn" onclick="jumpToPage(31)">۳۰</button><button class="chip-btn" onclick="jumpToPage(32)">۳۱</button><button class="chip-btn" onclick="jumpToPage(33)">۳۲</button><button class="chip-btn" onclick="jumpToPage(34)">۳۳</button><button class="chip-btn" onclick="jumpToPage(35)">۳۴</button><button class="chip-btn" onclick="jumpToPage(36)">۳۵</button><button class="chip-btn" onclick="jumpToPage(37)">۳۶</button><button class="chip-btn" onclick="jumpToPage(38)">۳۷</button><button class="chip-btn" onclick="jumpToPage(39)">۳۸</button><button class="chip-btn" onclick="jumpToPage(40)">۳۹</button><button class="chip-btn" onclick="jumpToPage(41)">۴۰</button><button class="chip-btn" onclick="jumpToPage(42)">۴۱</button><button class="chip-btn" onclick="jumpToPage(43)">۴۲</button><button class="chip-btn" onclick="jumpToPage(44)">۴۳</button><button class="chip-btn" onclick="jumpToPage(45)">۴۴</button><button class="chip-btn" onclick="jumpToPage(46)">۴۵</button><button class="chip-btn" onclick="jumpToPage(47)">۴۶</button><button class="chip-btn" onclick="jumpToPage(48)">۴۷</button><button class="chip-btn" onclick="jumpToPage(49)">۴۸</button><button class="chip-btn" onclick="jumpToPage(50)">۴۹</button><button class="chip-btn" onclick="jumpToPage(51)">۵۰</button><button class="chip-btn" onclick="jumpToPage(52)">۵۱</button><button class="chip-btn" onclick="jumpToPage(53)">۵۲</button><button class="chip-btn" onclick="jumpToPage(54)">۵۳</button><button class="chip-btn" onclick="jumpToPage(55)">۵۴</button><button class="chip-btn" onclick="jumpToPage(56)">۵۵</button><button class="chip-btn" onclick="jumpToPage(57)">۵۶</button><button class="chip-btn" onclick="jumpToPage(58)">۵۷</button><button class="chip-btn" onclick="jumpToPage(59)">۵۸</button><button class="chip-btn" onclick="jumpToPage(60)">۵۹</button><button class="chip-btn" onclick="jumpToPage(61)">۶۰</button><button class="chip-btn" onclick="jumpToPage(62)">انتها</button>
+          <button class="chip-btn" onclick="jumpToPage(0)">جلد</button><button class="chip-btn" onclick="jumpToPage(1)">سرآغاز</button><button class="chip-btn" onclick="jumpToPage(2)">راهنما</button><button class="chip-btn" onclick="jumpToPage(3)">۱</button><button class="chip-btn" onclick="jumpToPage(4)">۲</button><button class="chip-btn" onclick="jumpToPage(5)">۳</button><button class="chip-btn" onclick="jumpToPage(6)">۴</button><button class="chip-btn" onclick="jumpToPage(7)">۵</button><button class="chip-btn" onclick="jumpToPage(8)">۶</button><button class="chip-btn" onclick="jumpToPage(9)">۷</button><button class="chip-btn" onclick="jumpToPage(10)">۸</button><button class="chip-btn" onclick="jumpToPage(11)">۹</button><button class="chip-btn" onclick="jumpToPage(12)">۱۰</button><button class="chip-btn" onclick="jumpToPage(13)">۱۱</button><button class="chip-btn" onclick="jumpToPage(14)">۱۲</button><button class="chip-btn" onclick="jumpToPage(15)">۱۳</button><button class="chip-btn" onclick="jumpToPage(16)">۱۴</button><button class="chip-btn" onclick="jumpToPage(17)">۱۵</button><button class="chip-btn" onclick="jumpToPage(18)">۱۶</button><button class="chip-btn" onclick="jumpToPage(19)">۱۷</button><button class="chip-btn" onclick="jumpToPage(20)">۱۸</button><button class="chip-btn" onclick="jumpToPage(21)">۱۹</button><button class="chip-btn" onclick="jumpToPage(22)">۲۰</button><button class="chip-btn" onclick="jumpToPage(23)">۲۱</button><button class="chip-btn" onclick="jumpToPage(24)">۲۲</button><button class="chip-btn" onclick="jumpToPage(25)">۲۳</button><button class="chip-btn" onclick="jumpToPage(26)">۲۴</button><button class="chip-btn" onclick="jumpToPage(27)">۲۵</button><button class="chip-btn" onclick="jumpToPage(28)">۲۶</button><button class="chip-btn" onclick="jumpToPage(29)">۲۷</button><button class="chip-btn" onclick="jumpToPage(30)">۲۸</button><button class="chip-btn" onclick="jumpToPage(31)">۲۹</button><button class="chip-btn" onclick="jumpToPage(32)">۳۰</button><button class="chip-btn" onclick="jumpToPage(33)">۳۱</button><button class="chip-btn" onclick="jumpToPage(34)">۳۲</button><button class="chip-btn" onclick="jumpToPage(35)">۳۳</button><button class="chip-btn" onclick="jumpToPage(36)">۳۴</button><button class="chip-btn" onclick="jumpToPage(37)">۳۵</button><button class="chip-btn" onclick="jumpToPage(38)">۳۶</button><button class="chip-btn" onclick="jumpToPage(39)">۳۷</button><button class="chip-btn" onclick="jumpToPage(40)">۳۸</button><button class="chip-btn" onclick="jumpToPage(41)">۳۹</button><button class="chip-btn" onclick="jumpToPage(42)">۴۰</button><button class="chip-btn" onclick="jumpToPage(43)">۴۱</button><button class="chip-btn" onclick="jumpToPage(44)">۴۲</button><button class="chip-btn" onclick="jumpToPage(45)">۴۳</button><button class="chip-btn" onclick="jumpToPage(46)">۴۴</button><button class="chip-btn" onclick="jumpToPage(47)">۴۵</button><button class="chip-btn" onclick="jumpToPage(48)">۴۶</button><button class="chip-btn" onclick="jumpToPage(49)">۴۷</button><button class="chip-btn" onclick="jumpToPage(50)">۴۸</button><button class="chip-btn" onclick="jumpToPage(51)">۴۹</button><button class="chip-btn" onclick="jumpToPage(52)">۵۰</button><button class="chip-btn" onclick="jumpToPage(53)">۵۱</button><button class="chip-btn" onclick="jumpToPage(54)">۵۲</button><button class="chip-btn" onclick="jumpToPage(55)">۵۳</button><button class="chip-btn" onclick="jumpToPage(56)">۵۴</button><button class="chip-btn" onclick="jumpToPage(57)">۵۵</button><button class="chip-btn" onclick="jumpToPage(58)">۵۶</button><button class="chip-btn" onclick="jumpToPage(59)">۵۷</button><button class="chip-btn" onclick="jumpToPage(60)">۵۸</button><button class="chip-btn" onclick="jumpToPage(61)">۵۹</button><button class="chip-btn" onclick="jumpToPage(62)">۶۰</button><button class="chip-btn" onclick="jumpToPage(63)">انتها</button>
         </div>
       </div>
       <div class="rail-section">
@@ -773,13 +841,62 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       </div>
 
       <div class="rail-section" id="rail-bubble-section">
-        <div class="rail-title"><span class="rail-title-label"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> نوع حباب و فلش</span></div>
+        <div class="rail-title"><span class="rail-title-label"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> نوع و شکل حباب (۱۰ نوع / ۴۰ مدل)</span></div>
         <div class="chip-grid" id="insp-bubble-chips">
           <button class="chip-btn" data-type="speech" onclick="changeSelectedType('speech')">گفتار</button>
           <button class="chip-btn" data-type="shout" onclick="changeSelectedType('shout')">فریاد</button>
-          <button class="chip-btn" data-type="thought" onclick="changeSelectedType('thought')">فکر</button>
+          <button class="chip-btn" data-type="thought" onclick="changeSelectedType('thought')">اندیشه</button>
           <button class="chip-btn" data-type="whisper" onclick="changeSelectedType('whisper')">نجوا</button>
+          <button class="chip-btn" data-type="royal" onclick="changeSelectedType('royal')">فرمانِ</button>
+          <button class="chip-btn" data-type="magic" onclick="changeSelectedType('magic')">پیامِ</button>
+          <button class="chip-btn" data-type="villain" onclick="changeSelectedType('villain')">سخنِ</button>
+          <button class="chip-btn" data-type="fear" onclick="changeSelectedType('fear')">هراس</button>
+          <button class="chip-btn" data-type="telepathy" onclick="changeSelectedType('telepathy')">پژواک</button>
+          <button class="chip-btn" data-type="narration" onclick="changeSelectedType('narration')">راوی</button>
         </div>
+        <select id="insp-bubble-shape" class="select-input" onchange="changeSelectedShape(this.value)" title="انتخاب از میان ۴۰ مدل حباب">
+          <option value="">شکل حباب: پیش‌فرض نوع</option>
+          <option value="squircle_soft">1. ابری نرم کتابی (پیش‌فرض) (کلاسیک)</option>
+          <option value="pill_smooth">2. کپسولی صاف (کلاسیک)</option>
+          <option value="oval_generous">3. بیضی عریض امن (کلاسیک)</option>
+          <option value="pebble_organic">4. سنگ‌ریزه طبیعی (کلاسیک)</option>
+          <option value="cushion_pillow">5. بالشتی نرم (کلاسیک)</option>
+          <option value="rounded_rect_clean">6. مستطیل گوشه‌گرد مدرن (کلاسیک)</option>
+          <option value="double_soft">7. دوحاشیه لطیف (کلاسیک)</option>
+          <option value="arch_dome">8. طاقِ نرم بالا (کلاسیک)</option>
+          <option value="cloud_fluffy_12">9. ابر پفکی ۱۲ موج (فکر و رویا)</option>
+          <option value="cloud_fluffy_16">10. ابر پفکی ۱۶ موج (فکر و رویا)</option>
+          <option value="cloud_gentle_8">11. ابر لطیف ۸ موج (فکر و رویا)</option>
+          <option value="petal_scallop">12. گلبرگی ظریف (فکر و رویا)</option>
+          <option value="mist_wavy">13. مهِ مواج رویایی (فکر و رویا)</option>
+          <option value="starlight_cloud">14. ابر ستاره‌ای (فکر و رویا)</option>
+          <option value="burst_14">15. انفجار حماسی ۱۴ شاخه (اکشن و فریاد)</option>
+          <option value="burst_20">16. انفجار تند ۲۰ شاخه (اکشن و فریاد)</option>
+          <option value="jagged_flash">17. برقِ تیز (اکشن و فریاد)</option>
+          <option value="thunder_spike">18. صاعقه دندانه‌دار (اکشن و فریاد)</option>
+          <option value="impact_asym">19. ضربه نامتقارن (اکشن و فریاد)</option>
+          <option value="star_roar">20. ستاره غرش (اکشن و فریاد)</option>
+          <option value="shockwave_box">21. موجِ انفجار (اکشن و فریاد)</option>
+          <option value="zigzag_shout">22. زیگزاگ خشم (اکشن و فریاد)</option>
+          <option value="persian_cartouche">23. کتیبه ایرانی (شاهانه و حماسی)</option>
+          <option value="plaque_notched">24. لوح گوشه‌بریده (شاهانه و حماسی)</option>
+          <option value="royal_scroll">25. طومار شاهی (شاهانه و حماسی)</option>
+          <option value="chamfer_octagon">26. هشت‌ضلعی برش‌خورده (شاهانه و حماسی)</option>
+          <option value="diamond_frame">27. قاب الماسی (شاهانه و حماسی)</option>
+          <option value="crest_shield">28. سپر پهلوانی (شاهانه و حماسی)</option>
+          <option value="pill_dashed">29. کپسولی خط‌چین نجوا (نجوا و هراس)</option>
+          <option value="tremble_wave">30. لرزانِ هراس (نجوا و هراس)</option>
+          <option value="ghost_ripple">31. موجِ شبح‌وار (نجوا و هراس)</option>
+          <option value="jagged_dark">32. دندانه‌دارِ اهریمنی (نجوا و هراس)</option>
+          <option value="shadow_drip">33. سایه چکنده (نجوا و هراس)</option>
+          <option value="dotted_soft">34. نقطه‌چین آرام (نجوا و هراس)</option>
+          <option value="celestial_aura">35. هالهٔ سروش (جادو و پژواک)</option>
+          <option value="echo_double">36. پژواک دوحلقه‌ای (جادو و پژواک)</option>
+          <option value="sunburst_soft">37. خورشید نرم (جادو و پژواک)</option>
+          <option value="magic_rune">38. قابِ افسون (جادو و پژواک)</option>
+          <option value="electric_pill">39. الکتریکی پرانرژی (جادو و پژواک)</option>
+          <option value="cosmic_crest">40. تاجِ کیهانی (جادو و پژواک)</option>
+        </select>
         <select id="insp-tail-dir" class="select-input" onchange="changeSelectedTail(this.value)">
           <option value="tail-bottom-right">فلش پایین-راست</option>
           <option value="tail-bottom-left">فلش پایین-چپ</option>
@@ -875,6 +992,158 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <div class="foreword-author-label">با مهر و آرزوی روزهای روشن</div>
         <div class="foreword-author-name">سجاد ثروت‌جو</div>
         <div class="foreword-meta">جلد اول: سپیده‌دم پادشاهی و پیدایش آتش — نشر اسطوره</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comic-page guide-page">
+    <div class="guide-frame">
+      <div class="guide-header">
+        <div class="foreword-kicker">شاهنامه • راهنمای مطالعه</div>
+        <h2 class="guide-title">راهنمای حباب‌ها و لحنِ گفتگوها</h2>
+        <p class="guide-sub">در این کتاب هر شکل و رنگِ حباب، احساس و لحنِ گوینده را نشان می‌دهد تا داستان را زنده‌تر حس کنی:</p>
+      </div>
+      <div class="guide-grid">
+        
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 254.0,28.0 L 253.3,39.5 L 251.3,45.2 L 247.9,49.6 L 243.1,53.3 L 236.9,56.4 L 229.3,59.0 L 220.1,61.2 L 209.1,62.9 L 196.2,64.3 L 180.5,65.2 L 160.5,65.8 L 120.0,66.0 L 79.5,65.8 L 59.5,65.2 L 43.8,64.3 L 30.9,62.9 L 19.9,61.2 L 10.7,59.0 L 3.1,56.4 L -3.1,53.3 L -7.9,49.6 L -11.3,45.2 L -13.3,39.5 L -14.0,28.0 L -13.3,16.5 L -11.3,10.8 L -7.9,6.4 L -3.1,2.7 L 3.1,-0.4 L 10.7,-3.0 L 19.9,-5.2 L 30.9,-6.9 L 43.8,-8.3 L 59.5,-9.2 L 79.5,-9.8 L 120.0,-10.0 L 160.5,-9.8 L 180.5,-9.2 L 196.2,-8.3 L 209.1,-6.9 L 220.1,-5.2 L 229.3,-3.0 L 236.9,-0.4 L 243.1,2.7 L 247.9,6.4 L 251.3,10.8 L 253.3,16.5 Z" fill="rgba(255,255,255,0.96)" stroke="rgba(15,23,42,0.22)" stroke-width="1.2" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#111827">بیایید با هم راهِ روشنایی را بسازیم!</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">گفتار (دیالوگ عادی)</div>
+          <div class="guide-desc">سخنِ روزمره و گفتگوی آرام میان شخصیت‌ها در جریان داستان.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 275.4,28.0 L 244.6,42.8 L 266.2,55.0 L 229.4,55.2 L 237.7,66.1 L 197.4,61.7 L 184.2,71.4 L 120.0,63.9 L 55.8,71.4 L 42.6,61.7 L 2.3,66.1 L 10.6,55.2 L -26.2,55.0 L -4.6,42.8 L -35.4,28.0 L -4.6,13.2 L -26.2,1.0 L 10.6,0.8 L 2.3,-10.1 L 42.6,-5.7 L 55.8,-15.4 L 120.0,-7.9 L 184.2,-15.4 L 197.4,-5.7 L 237.7,-10.1 L 229.4,0.8 L 266.2,1.0 L 244.6,13.2 Z" fill="#fffbeb" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#7f1d1d">ای دیوِ تاریکی، یک گام جلوتر نخواهی آمد!</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">فریاد و نبرد</div>
+          <div class="guide-desc">فریادهای حماسی، هشدارهای فوری و لحظه‌های اوجِ نبرد.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 254.0,28.0 L 261.0,36.7 L 265.4,41.9 L 265.6,46.1 L 261.2,49.3 L 252.9,51.4 L 242.5,52.6 L 244.8,56.3 L 244.2,59.6 L 239.8,62.0 L 231.3,63.2 L 219.9,63.4 L 206.9,62.7 L 202.5,65.7 L 195.1,68.0 L 183.9,69.3 L 169.1,69.2 L 150.8,68.0 L 120.0,66.0 L 89.2,68.0 L 70.9,69.2 L 56.1,69.3 L 44.9,68.0 L 37.5,65.7 L 33.1,62.7 L 20.1,63.4 L 8.7,63.2 L 0.2,62.0 L -4.2,59.6 L -4.8,56.3 L -2.5,52.6 L -12.9,51.4 L -21.2,49.3 L -25.6,46.1 L -25.4,41.9 L -21.0,36.7 L -14.0,28.0 L -21.0,19.3 L -25.4,14.1 L -25.6,9.9 L -21.2,6.7 L -12.9,4.6 L -2.5,3.4 L -4.8,-0.3 L -4.2,-3.6 L 0.2,-6.0 L 8.7,-7.2 L 20.1,-7.4 L 33.1,-6.7 L 37.5,-9.7 L 44.9,-12.0 L 56.1,-13.3 L 70.9,-13.2 L 89.2,-12.0 L 120.0,-10.0 L 150.8,-12.0 L 169.1,-13.2 L 183.9,-13.3 L 195.1,-12.0 L 202.5,-9.7 L 206.9,-6.7 L 219.9,-7.4 L 231.3,-7.2 L 239.8,-6.0 L 244.2,-3.6 L 244.8,-0.3 L 242.5,3.4 L 252.9,4.6 L 261.2,6.7 L 265.6,9.9 L 265.4,14.1 L 261.0,19.3 Z" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.3" stroke-linejoin="round" />
+            <circle cx="196" cy="74" r="5" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.3" /><circle cx="208" cy="83" r="3.2" fill="rgba(248,250,252,0.96)" stroke="rgba(71,85,105,0.38)" stroke-width="1.2" />
+          </svg>
+          <span class="guide-sample" style="color:#1e293b">آیا این آرامش برای همیشه پایدار خواهد ماند؟</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">اندیشه و فکر</div>
+          <div class="guide-desc">گفتگوی درونیِ شخصیت با خودش که دیگران آن را نمی‌شنوند.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 20,-10 L 220,-10 Q 254,-10 254,24 L 254,32 Q 254,66 220,66 L 20,66 Q -14,66 -14,32 L -14,24 Q -14,-10 20,-10 Z" fill="rgba(241,245,249,0.94)" stroke="rgba(100,116,139,0.55)" stroke-width="1.4" stroke-dasharray="5 4" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#334155">آرام‌تر… سایه‌ای در تنگهٔ شمال کمین کرده است…</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">نجوا و راز</div>
+          <div class="guide-desc">سخنِ آهسته، پچ‌پچِ محرمانه یا آخرین کلماتِ آرام و احساسی.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 6,-10 L 234,-10 Q 254,9 260,28 Q 254,47 234,66 L 6,66 Q -14,47 -20,28 Q -14,9 6,-10 Z" fill="rgba(255,251,235,0.97)" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#451a03">از امروز داد و مهربانی قانونِ این سرزمین است!</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">فرمانِ شاهانه و پندِ خرد</div>
+          <div class="guide-desc">سخنانِ رسمی پادشاهان، پیمان‌های بزرگ و پندهای ماندگارِ خرد.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 254.0,28.0 L 257.8,35.9 L 260.3,40.1 L 260.4,43.4 L 258.1,46.1 L 253.7,48.1 L 247.9,49.6 L 249.5,52.2 L 249.5,54.6 L 247.4,56.5 L 243.0,57.9 L 236.7,58.6 L 229.3,59.0 L 228.0,61.1 L 225.3,62.9 L 220.5,64.1 L 213.8,64.7 L 205.4,64.7 L 196.2,64.3 L 190.8,65.9 L 183.7,67.2 L 174.3,67.8 L 162.6,67.8 L 147.7,67.1 L 120.0,66.0 L 92.3,67.1 L 77.4,67.8 L 65.7,67.8 L 56.3,67.2 L 49.2,65.9 L 43.8,64.3 L 34.6,64.7 L 26.2,64.7 L 19.5,64.1 L 14.7,62.9 L 12.0,61.1 L 10.7,59.0 L 3.3,58.6 L -3.0,57.9 L -7.4,56.5 L -9.5,54.6 L -9.5,52.2 L -7.9,49.6 L -13.7,48.1 L -18.1,46.1 L -20.4,43.4 L -20.3,40.1 L -17.8,35.9 L -14.0,28.0 L -17.8,20.1 L -20.3,15.9 L -20.4,12.6 L -18.1,9.9 L -13.7,7.9 L -7.9,6.4 L -9.5,3.8 L -9.5,1.4 L -7.4,-0.5 L -3.0,-1.9 L 3.3,-2.6 L 10.7,-3.0 L 12.0,-5.1 L 14.7,-6.9 L 19.5,-8.1 L 26.2,-8.7 L 34.6,-8.7 L 43.8,-8.3 L 49.2,-9.9 L 56.3,-11.2 L 65.7,-11.8 L 77.4,-11.8 L 92.3,-11.1 L 120.0,-10.0 L 147.7,-11.1 L 162.6,-11.8 L 174.3,-11.8 L 183.7,-11.2 L 190.8,-9.9 L 196.2,-8.3 L 205.4,-8.7 L 213.8,-8.7 L 220.5,-8.1 L 225.3,-6.9 L 228.0,-5.1 L 229.3,-3.0 L 236.7,-2.6 L 243.0,-1.9 L 247.4,-0.5 L 249.5,1.4 L 249.5,3.8 L 247.9,6.4 L 253.7,7.9 L 258.1,9.9 L 260.4,12.6 L 260.3,15.9 L 257.8,20.1 Z" fill="rgba(239,246,255,0.96)" stroke="#2563eb" stroke-width="1.7" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#1e3a8a">برخیز ای شاه! نورِ یزدان پشتیبانِ توست!</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">پیامِ سروش و جادوی نور</div>
+          <div class="guide-desc">سخنِ فرشته سروش، سیمرغ و الهام‌های آسمانی و شگفت‌انگیز.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 272.8,28.0 L 246.3,41.3 L 267.4,51.5 L 237.4,52.3 L 251.2,61.7 L 219.0,59.0 L 222.8,67.9 L 189.0,62.9 L 176.2,70.9 L 120.0,64.1 L 63.8,70.9 L 51.0,62.9 L 17.2,67.9 L 21.0,59.0 L -11.2,61.7 L 2.6,52.3 L -27.4,51.5 L -6.3,41.3 L -32.8,28.0 L -6.3,14.7 L -27.4,4.5 L 2.6,3.7 L -11.2,-5.7 L 21.0,-3.0 L 17.2,-11.9 L 51.0,-6.9 L 63.8,-14.9 L 120.0,-8.1 L 176.2,-14.9 L 189.0,-6.9 L 222.8,-11.9 L 219.0,-3.0 L 251.2,-5.7 L 237.4,3.7 L 267.4,4.5 L 246.3,14.7 Z" fill="rgba(24,18,36,0.95)" stroke="#a855f7" stroke-width="1.8" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#f3e8ff">این آرامش و نور را به خاکستر تبدیل خواهم کرد!</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">سخنِ اهریمن و تاریکی</div>
+          <div class="guide-desc">توطئه، تهدید و خروشِ اهریمن، دیوِ سیاه و ضحاک.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 254.0,28.0 L 257.9,35.2 L 260.6,38.8 L 261.2,41.6 L 259.5,43.9 L 255.8,45.5 L 251.0,46.8 L 253.7,49.0 L 255.3,51.1 L 254.8,52.7 L 252.0,53.9 L 247.4,54.6 L 241.7,55.0 L 243.2,56.9 L 243.3,58.6 L 241.6,59.8 L 237.8,60.5 L 232.3,60.7 L 225.9,60.5 L 225.7,62.2 L 224.2,63.7 L 220.9,64.6 L 215.9,64.9 L 209.5,64.7 L 202.3,64.1 L 199.6,65.6 L 195.8,66.7 L 190.3,67.4 L 183.2,67.3 L 174.7,66.7 L 165.4,65.8 L 157.3,67.0 L 146.0,67.9 L 120.0,68.3 L 94.0,67.9 L 82.7,67.0 L 74.6,65.8 L 65.3,66.7 L 56.8,67.3 L 49.7,67.4 L 44.2,66.7 L 40.4,65.6 L 37.7,64.1 L 30.5,64.7 L 24.1,64.9 L 19.1,64.6 L 15.8,63.7 L 14.3,62.2 L 14.1,60.5 L 7.7,60.7 L 2.2,60.5 L -1.6,59.8 L -3.3,58.6 L -3.2,56.9 L -1.7,55.0 L -7.4,54.6 L -12.0,53.9 L -14.8,52.7 L -15.3,51.1 L -13.7,49.0 L -11.0,46.8 L -15.8,45.5 L -19.5,43.9 L -21.2,41.6 L -20.6,38.8 L -17.9,35.2 L -14.0,28.0 L -17.9,20.8 L -20.6,17.2 L -21.2,14.4 L -19.5,12.1 L -15.8,10.5 L -11.0,9.2 L -13.7,7.0 L -15.3,4.9 L -14.8,3.3 L -12.0,2.1 L -7.4,1.4 L -1.7,1.0 L -3.2,-0.9 L -3.3,-2.6 L -1.6,-3.8 L 2.2,-4.5 L 7.7,-4.7 L 14.1,-4.5 L 14.3,-6.2 L 15.8,-7.7 L 19.1,-8.6 L 24.1,-8.9 L 30.5,-8.7 L 37.7,-8.1 L 40.4,-9.6 L 44.2,-10.7 L 49.7,-11.4 L 56.8,-11.3 L 65.3,-10.7 L 74.6,-9.8 L 82.7,-11.0 L 94.0,-11.9 L 120.0,-12.3 L 146.0,-11.9 L 157.3,-11.0 L 165.4,-9.8 L 174.7,-10.7 L 183.2,-11.3 L 190.3,-11.4 L 195.8,-10.7 L 199.6,-9.6 L 202.3,-8.1 L 209.5,-8.7 L 215.9,-8.9 L 220.9,-8.6 L 224.2,-7.7 L 225.7,-6.2 L 225.9,-4.5 L 232.3,-4.7 L 237.8,-4.5 L 241.6,-3.8 L 243.3,-2.6 L 243.2,-0.9 L 241.7,1.0 L 247.4,1.4 L 252.0,2.1 L 254.8,3.3 L 255.3,4.9 L 253.7,7.0 L 251.0,9.2 L 255.8,10.5 L 259.5,12.1 L 261.2,14.4 L 260.6,17.2 L 257.9,20.8 Z" fill="rgba(236,254,255,0.96)" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#164e63">وای… آن دو چشمِ سرخ میانِ صخره‌ها چیست؟!</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">هراس و شگفتی</div>
+          <div class="guide-desc">لحظه‌های ترس، غافلگیری ناگهانی و بهتِ شخصیت‌ها.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M 4,-10 L 236,-10 Q 254,-10 254,8 L 254,48 Q 254,66 236,66 L 4,66 Q -14,66 -14,48 L -14,8 Q -14,-10 4,-10 Z" fill="rgba(245,243,255,0.96)" stroke="#6d28d9" stroke-width="1.5" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#3b0764">ای فرزندِ البرز… سرنوشت تو را فرا می‌خواند…</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">پژواک و ندای دوردست</div>
+          <div class="guide-desc">صدایی که از دوردست، کوهستان یا درونِ خواب به گوش می‌رسد.</div>
+        </div>
+      </div>
+
+      <div class="guide-card">
+        <div class="guide-preview">
+          <svg class="guide-svg" viewBox="-26 -20 292 106" aria-hidden="true">
+            <path d="M -2,-10 L 242,-10 Q 242,2 254,2 L 254,54 Q 242,54 242,66 L -2,66 Q -2,54 -14,54 L -14,2 Q -2,2 -2,-10 Z" fill="rgba(255,253,248,0.97)" stroke="#d97706" stroke-width="1.6" stroke-linejoin="round" />
+            
+          </svg>
+          <span class="guide-sample" style="color:#18181b">در سپیده‌دمِ آفرینش، نورِ خرد جهان را روشن کرد.</span>
+        </div>
+        <div class="guide-info">
+          <div class="guide-name">راوی و معرفی شخصیت</div>
+          <div class="guide-desc">توضیحِ راوی برای پیوند صحنه‌ها و معرفی کاملِ قهرمانانِ داستان.</div>
+        </div>
+      </div>
       </div>
     </div>
   </section>
@@ -1423,7 +1692,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p9_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p9_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-speech pos-top-left tail-right" data-id="p9_b3_0">
+      <div class="draggable bubble bubble-fear pos-top-left tail-right" data-id="p9_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -1964,7 +2233,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p17_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p17_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-speech pos-top-left tail-right" data-id="p17_b3_0">
+      <div class="draggable bubble bubble-fear pos-top-left tail-right" data-id="p17_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2196,7 +2465,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p20_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p20_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-whisper pos-top-right tail-left" data-id="p20_b3_0">
+      <div class="draggable bubble bubble-villain pos-top-right tail-left" data-id="p20_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2264,7 +2533,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p21_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p21_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-shout pos-top-left tail-right" data-id="p21_b3_0">
+      <div class="draggable bubble bubble-villain pos-top-left tail-right" data-id="p21_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2332,7 +2601,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p22_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p22_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-shout pos-bottom-right tail-left" data-id="p22_b3_0">
+      <div class="draggable bubble bubble-villain pos-bottom-right tail-left" data-id="p22_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2400,7 +2669,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p23_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p23_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-shout pos-bottom-left tail-right" data-id="p23_b3_0">
+      <div class="draggable bubble bubble-villain pos-bottom-left tail-right" data-id="p23_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2409,7 +2678,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <div class="editable" contenteditable="false">فرمان بده پدر! کدام قله را زیرِ پا له کنم؟</div>
       </div>
 
-      <div class="draggable bubble bubble-shout pos-top-right tail-left" data-id="p23_b3_1">
+      <div class="draggable bubble bubble-villain pos-top-right tail-left" data-id="p23_b3_1">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2446,7 +2715,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">از بختِ بلند و محبوبیتِ سیامک، جهان به چشمِ دیوِ سیاه تیره شده بود و آتشِ کین در سینه‌اش زبانه می‌کشید.</div>
        </div>
-      <div class="draggable bubble bubble-shout pos-bottom-right tail-left" data-id="p24_b1_0">
+      <div class="draggable bubble bubble-villain pos-bottom-right tail-left" data-id="p24_b1_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2467,7 +2736,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p24_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p24_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-shout pos-bottom-left tail-right" data-id="p24_b2_0">
+      <div class="draggable bubble bubble-villain pos-bottom-left tail-right" data-id="p24_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2535,7 +2804,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p25_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p25_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-speech pos-top-left tail-right" data-id="p25_b3_0">
+      <div class="draggable bubble bubble-villain pos-top-left tail-right" data-id="p25_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2674,7 +2943,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p27_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p27_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-speech pos-bottom-left tail-right" data-id="p27_b3_0">
+      <div class="draggable bubble bubble-fear pos-bottom-left tail-right" data-id="p27_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2683,7 +2952,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <div class="editable" contenteditable="false">ای پیکِ روشنایی! چه خطری سرزمینِ ما را تهدید می‌کند؟ هیچ سایه‌ای را یارایِ شکستنِ آرامشِ البرز نیست!</div>
       </div>
 
-      <div class="draggable bubble bubble-shout pos-top-right tail-left" data-id="p27_b3_1">
+      <div class="draggable bubble bubble-magic pos-top-right tail-left" data-id="p27_b3_1">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2720,7 +2989,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">سروش تمامِ توطئهٔ اهریمن و تاختنِ دیوِ سیاه به سوی تختِ کیومرث را یک‌به‌یک برای شاهزاده فاش کرد.</div>
        </div>
-      <div class="draggable bubble bubble-shout pos-bottom-right tail-left" data-id="p28_b1_0">
+      <div class="draggable bubble bubble-magic pos-bottom-right tail-left" data-id="p28_b1_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2880,7 +3149,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p30_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p30_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-shout pos-top-left tail-right" data-id="p30_b2_0">
+      <div class="draggable bubble bubble-villain pos-top-left tail-right" data-id="p30_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -2956,7 +3225,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p31_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p31_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-shout pos-bottom-right tail-left" data-id="p31_b2_0">
+      <div class="draggable bubble bubble-villain pos-bottom-right tail-left" data-id="p31_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -3032,7 +3301,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p32_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p32_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-whisper pos-bottom-left tail-right" data-id="p32_b2_0">
+      <div class="draggable bubble bubble-villain pos-bottom-left tail-right" data-id="p32_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -3108,7 +3377,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p33_2')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p33_2')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-speech pos-top-right tail-left" data-id="p33_b2_0">
+      <div class="draggable bubble bubble-villain pos-top-right tail-left" data-id="p33_b2_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -3184,7 +3453,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p34_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p34_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-speech pos-bottom-right tail-left" data-id="p34_b3_0">
+      <div class="draggable bubble bubble-royal pos-bottom-right tail-left" data-id="p34_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -3381,7 +3650,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">سروشِ خجسته درود فرستاد و گفت: «دیگر بس است اندوه! هوش بازآور، سپاه بساز و زمین را از ستمِ دیو پاک کن!»</div>
        </div>
-      <div class="draggable bubble bubble-shout pos-top-right tail-left" data-id="p38_b1_0">
+      <div class="draggable bubble bubble-magic pos-top-right tail-left" data-id="p38_b1_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -3763,7 +4032,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">دیوِ سیاه با ترس و هراس از دیدنِ این سپاهِ باشکوه به میدان آمد و گردِ نبرد تا آسمان بالا رفت!</div>
        </div>
-      <div class="draggable bubble bubble-shout pos-top-left tail-right" data-id="p43_b1_0">
+      <div class="draggable bubble bubble-villain pos-top-left tail-right" data-id="p43_b1_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -3865,7 +4134,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p44_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p44_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-shout pos-top-right tail-left" data-id="p44_b3_0">
+      <div class="draggable bubble bubble-villain pos-top-right tail-left" data-id="p44_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -4014,7 +4283,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <div class="editable" contenteditable="false">جهان چون افسانه‌ای گذراست هوشنگ… جز نامِ نیک و آبادانی چیزی نمی‌ماند.</div>
       </div>
 
-      <div class="draggable bubble bubble-speech pos-top-left tail-right" data-id="p46_b1_1">
+      <div class="draggable bubble bubble-royal pos-top-left tail-right" data-id="p46_b1_1">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -4652,7 +4921,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
          </div>
          <div class="editable" contenteditable="false">به یاریِ آتش، رازِ سنگ‌های تیره گشوده شد! هوشنگ نخستین کوره را ساخت و آهنِ آبگون را از دلِ سنگِ خارا بیرون کشید.</div>
        </div>
-      <div class="draggable bubble bubble-speech pos-top-left tail-right" data-id="p55_b1_0">
+      <div class="draggable bubble bubble-royal pos-top-left tail-right" data-id="p55_b1_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -4906,7 +5175,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     <button class="mini-add-btn cam" type="button" onclick="cyclePanelFilter('p58_3')" title="فیلتر رنگ پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg></button>
     <button class="mini-add-btn cam" type="button" onclick="resetPanelImage('p58_3')" title="ریست تصویر پنل"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
   </div>
-      <div class="draggable bubble bubble-speech pos-bottom-right tail-left" data-id="p58_b3_0">
+      <div class="draggable bubble bubble-royal pos-bottom-right tail-left" data-id="p58_b3_0">
         <div class="bubble-tools" title="ابزار حباب">
           <button class="tool-btn edit-btn" type="button" title="ویرایش متن">✏️</button>
           <button class="tool-btn flip-btn" type="button" title="چرخش فلش">⇄</button>
@@ -5135,6 +5404,9 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
 
   <script>
 const STORAGE_KEY = "comic_studio_v2_شاهنامه_جلد اول: سپیده‌دم پادشاهی و پیدایش آتش";
+const BUBBLE_TYPES_MAP = {"speech":{"type":"speech","labelFa":"گفتار (دیالوگ عادی)","descriptionFa":"سخنِ روزمره و گفتگوی آرام میان شخصیت‌ها در جریان داستان.","sampleTextFa":"بیایید با هم راهِ روشنایی را بسازیم!","defaultShapeId":"squircle_soft","fill":"rgba(255,255,255,0.96)","stroke":"rgba(15,23,42,0.22)","textColor":"#111827","borderWidth":1.2},"shout":{"type":"shout","labelFa":"فریاد و نبرد","descriptionFa":"فریادهای حماسی، هشدارهای فوری و لحظه‌های اوجِ نبرد.","sampleTextFa":"ای دیوِ تاریکی، یک گام جلوتر نخواهی آمد!","defaultShapeId":"burst_14","fill":"#fffbeb","stroke":"#dc2626","textColor":"#7f1d1d","borderWidth":2},"thought":{"type":"thought","labelFa":"اندیشه و فکر","descriptionFa":"گفتگوی درونیِ شخصیت با خودش که دیگران آن را نمی‌شنوند.","sampleTextFa":"آیا این آرامش برای همیشه پایدار خواهد ماند؟","defaultShapeId":"cloud_fluffy_12","fill":"rgba(248,250,252,0.96)","stroke":"rgba(71,85,105,0.38)","textColor":"#1e293b","borderWidth":1.3,"thoughtDots":true},"whisper":{"type":"whisper","labelFa":"نجوا و راز","descriptionFa":"سخنِ آهسته، پچ‌پچِ محرمانه یا آخرین کلماتِ آرام و احساسی.","sampleTextFa":"آرام‌تر… سایه‌ای در تنگهٔ شمال کمین کرده است…","defaultShapeId":"pill_dashed","fill":"rgba(241,245,249,0.94)","stroke":"rgba(100,116,139,0.55)","textColor":"#334155","borderWidth":1.4,"dashed":true},"royal":{"type":"royal","labelFa":"فرمانِ شاهانه و پندِ خرد","descriptionFa":"سخنانِ رسمی پادشاهان، پیمان‌های بزرگ و پندهای ماندگارِ خرد.","sampleTextFa":"از امروز داد و مهربانی قانونِ این سرزمین است!","defaultShapeId":"persian_cartouche","fill":"rgba(255,251,235,0.97)","stroke":"#b45309","textColor":"#451a03","borderWidth":1.8},"magic":{"type":"magic","labelFa":"پیامِ سروش و جادوی نور","descriptionFa":"سخنِ فرشته سروش، سیمرغ و الهام‌های آسمانی و شگفت‌انگیز.","sampleTextFa":"برخیز ای شاه! نورِ یزدان پشتیبانِ توست!","defaultShapeId":"celestial_aura","fill":"rgba(239,246,255,0.96)","stroke":"#2563eb","textColor":"#1e3a8a","borderWidth":1.7},"villain":{"type":"villain","labelFa":"سخنِ اهریمن و تاریکی","descriptionFa":"توطئه، تهدید و خروشِ اهریمن، دیوِ سیاه و ضحاک.","sampleTextFa":"این آرامش و نور را به خاکستر تبدیل خواهم کرد!","defaultShapeId":"jagged_dark","fill":"rgba(24,18,36,0.95)","stroke":"#a855f7","textColor":"#f3e8ff","borderWidth":1.8},"fear":{"type":"fear","labelFa":"هراس و شگفتی","descriptionFa":"لحظه‌های ترس، غافلگیری ناگهانی و بهتِ شخصیت‌ها.","sampleTextFa":"وای… آن دو چشمِ سرخ میانِ صخره‌ها چیست؟!","defaultShapeId":"tremble_wave","fill":"rgba(236,254,255,0.96)","stroke":"#0891b2","textColor":"#164e63","borderWidth":1.6},"telepathy":{"type":"telepathy","labelFa":"پژواک و ندای دوردست","descriptionFa":"صدایی که از دوردست، کوهستان یا درونِ خواب به گوش می‌رسد.","sampleTextFa":"ای فرزندِ البرز… سرنوشت تو را فرا می‌خواند…","defaultShapeId":"echo_double","fill":"rgba(245,243,255,0.96)","stroke":"#6d28d9","textColor":"#3b0764","borderWidth":1.5},"narration":{"type":"narration","labelFa":"راوی و معرفی شخصیت","descriptionFa":"توضیحِ راوی برای پیوند صحنه‌ها و معرفی کاملِ قهرمانانِ داستان.","sampleTextFa":"در سپیده‌دمِ آفرینش، نورِ خرد جهان را روشن کرد.","defaultShapeId":"plaque_notched","fill":"rgba(255,253,248,0.97)","stroke":"#d97706","textColor":"#18181b","borderWidth":1.6}};
+const ALL_BUBBLE_CLASSES = ["bubble-speech","bubble-shout","bubble-thought","bubble-whisper","bubble-royal","bubble-magic","bubble-villain","bubble-fear","bubble-telepathy","bubble-narration"];
+function buildBubbleShapeSvgPath(shapeId,w,h){const padX=14;const padY=10;const x0=-padX;const y0=-padY;const bw=w+padX*2;const bh=h+padY*2;const cx=w/2;const cy=h/2;const rx=bw/2;const ry=bh/2;const polyPath=__name(pts=>"M "+pts.map(([x,y])=>`${x.toFixed(1)},${y.toFixed(1)}`).join(" L ")+" Z","polyPath");const roundedRect=__name((x,y,rw,rh,r)=>{const cr=Math.min(r,rw/2,rh/2);return`M ${x+cr},${y} L ${x+rw-cr},${y} Q ${x+rw},${y} ${x+rw},${y+cr} L ${x+rw},${y+rh-cr} Q ${x+rw},${y+rh} ${x+rw-cr},${y+rh} L ${x+cr},${y+rh} Q ${x},${y+rh} ${x},${y+rh-cr} L ${x},${y+cr} Q ${x},${y} ${x+cr},${y} Z`},"roundedRect");const superEllipse=__name((exp,steps=48,rxMul=1,ryMul=1)=>{const pts=[];for(let i=0;i<steps;i++){const a=i/steps*Math.PI*2;const ca=Math.cos(a);const sa=Math.sin(a);const px=cx+Math.sign(ca)*Math.pow(Math.abs(ca),2/exp)*rx*rxMul;const py=cy+Math.sign(sa)*Math.pow(Math.abs(sa),2/exp)*ry*ryMul;pts.push([px,py])}return polyPath(pts)},"superEllipse");const radialWave=__name((lobes,amp,sharp=false,exp=2.8)=>{const steps=lobes*(sharp?2:6);const pts=[];for(let i=0;i<steps;i++){const a=i/steps*Math.PI*2;const ca=Math.cos(a);const sa=Math.sin(a);const baseX=Math.sign(ca)*Math.pow(Math.abs(ca),2/exp)*rx;const baseY=Math.sign(sa)*Math.pow(Math.abs(sa),2/exp)*ry;const wave=sharp?i%2===0?1+amp:1-amp*.35:1+Math.abs(Math.sin(a*lobes/2))*amp;pts.push([cx+baseX*wave,cy+baseY*wave])}return polyPath(pts)},"radialWave");switch(shapeId){case"squircle_soft":return superEllipse(3.4);case"pill_smooth":case"pill_dashed":case"dotted_soft":return roundedRect(x0,y0,bw,bh,Math.min(34,bh/2));case"oval_generous":return superEllipse(2.5,48,1.08,1.1);case"pebble_organic":return superEllipse(3,48,1.04,1.03);case"cushion_pillow":return superEllipse(4.2,48,1.02,1.02);case"rounded_rect_clean":case"double_soft":case"echo_double":return roundedRect(x0,y0,bw,bh,18);case"arch_dome":return`M ${x0},${y0+bh-14} L ${x0},${y0+26} Q ${x0},${y0-4} ${cx},${y0-4} Q ${x0+bw},${y0-4} ${x0+bw},${y0+26} L ${x0+bw},${y0+bh-14} Q ${x0+bw},${y0+bh} ${x0+bw-14},${y0+bh} L ${x0+14},${y0+bh} Q ${x0},${y0+bh} ${x0},${y0+bh-14} Z`;case"cloud_fluffy_12":return radialWave(12,.11,false,3.2);case"cloud_fluffy_16":return radialWave(16,.09,false,3.4);case"cloud_gentle_8":return radialWave(8,.1,false,3);case"petal_scallop":return radialWave(14,.08,false,3.6);case"mist_wavy":return radialWave(10,.07,false,2.8);case"starlight_cloud":return radialWave(18,.1,false,3.3);case"burst_14":return radialWave(14,.16,true,3.4);case"burst_20":return radialWave(20,.15,true,3.6);case"jagged_flash":return radialWave(16,.18,true,3);case"thunder_spike":return radialWave(12,.19,true,3.2);case"impact_asym":return radialWave(15,.17,true,3.1);case"star_roar":return radialWave(10,.18,true,2.9);case"shockwave_box":return radialWave(24,.11,true,4);case"zigzag_shout":return radialWave(22,.13,true,3.8);case"persian_cartouche":return`M ${x0+20},${y0} L ${x0+bw-20},${y0} Q ${x0+bw},${y0+bh*.25} ${x0+bw+6},${cy} Q ${x0+bw},${y0+bh*.75} ${x0+bw-20},${y0+bh} L ${x0+20},${y0+bh} Q ${x0},${y0+bh*.75} ${x0-6},${cy} Q ${x0},${y0+bh*.25} ${x0+20},${y0} Z`;case"plaque_notched":{const n=12;return`M ${x0+n},${y0} L ${x0+bw-n},${y0} Q ${x0+bw-n},${y0+n} ${x0+bw},${y0+n} L ${x0+bw},${y0+bh-n} Q ${x0+bw-n},${y0+bh-n} ${x0+bw-n},${y0+bh} L ${x0+n},${y0+bh} Q ${x0+n},${y0+bh-n} ${x0},${y0+bh-n} L ${x0},${y0+n} Q ${x0+n},${y0+n} ${x0+n},${y0} Z`}case"royal_scroll":return roundedRect(x0-4,y0,bw+8,bh,12);case"chamfer_octagon":{const c=16;return polyPath([[x0+c,y0],[x0+bw-c,y0],[x0+bw,y0+c],[x0+bw,y0+bh-c],[x0+bw-c,y0+bh],[x0+c,y0+bh],[x0,y0+bh-c],[x0,y0+c]])}case"diamond_frame":{const c=22;return polyPath([[cx,y0-6],[x0+bw-c,y0+4],[x0+bw+4,cy],[x0+bw-c,y0+bh-4],[cx,y0+bh+6],[x0+c,y0+bh-4],[x0-4,cy],[x0+c,y0+4]])}case"crest_shield":return`M ${x0+16},${y0} L ${x0+bw-16},${y0} Q ${x0+bw},${y0} ${x0+bw},${y0+18} L ${x0+bw},${y0+bh-22} Q ${x0+bw},${y0+bh} ${cx},${y0+bh+8} Q ${x0},${y0+bh} ${x0},${y0+bh-22} L ${x0},${y0+18} Q ${x0},${y0} ${x0+16},${y0} Z`;case"tremble_wave":return radialWave(22,.06,false,3.6);case"ghost_ripple":return radialWave(14,.07,false,3);case"jagged_dark":return radialWave(18,.14,true,3.5);case"shadow_drip":return radialWave(12,.09,false,3.5);case"celestial_aura":return radialWave(16,.06,false,3.4);case"sunburst_soft":return radialWave(24,.08,false,3.2);case"magic_rune":return polyPath([[x0+14,y0],[cx,y0-5],[x0+bw-14,y0],[x0+bw,y0+14],[x0+bw+5,cy],[x0+bw,y0+bh-14],[x0+bw-14,y0+bh],[cx,y0+bh+5],[x0+14,y0+bh],[x0,y0+bh-14],[x0-5,cy],[x0,y0+14]]);case"electric_pill":return radialWave(26,.09,true,3.9);case"cosmic_crest":return radialWave(8,.09,false,3.3);default:return superEllipse(3.4)}}
 const UNDO_KEY = STORAGE_KEY + '_undo';
 const REDO_KEY = STORAGE_KEY + '_redo';
 let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"elements":{},"added":{},"images":{}}');
@@ -5532,25 +5804,29 @@ function renderBubbleTail(el) {
   const tx = st.tailTipX !== undefined ? st.tailTipX : parseFloat(el.dataset.tailTipX);
   const ty = st.tailTipY !== undefined ? st.tailTipY : parseFloat(el.dataset.tailTipY);
 
-  const fill = getBubbleFill(el);
-  const isThought = el.classList.contains('bubble-thought');
-  const isShout = el.classList.contains('bubble-shout');
-  const isWhisper = el.classList.contains('bubble-whisper');
+  const activeType = ALL_BUBBLE_CLASSES.find(c => el.classList.contains(c))?.replace('bubble-', '') || 'speech';
+  const typeMeta = BUBBLE_TYPES_MAP[activeType] || BUBBLE_TYPES_MAP.speech;
+  const fill = (st.theme && st.theme !== 'default') ? getBubbleFill(el) : typeMeta.fill;
+  const isThought = Boolean(typeMeta.thoughtDots);
+  const isDashed = Boolean(typeMeta.dashed) || st.bubbleShape === 'pill_dashed' || st.bubbleShape === 'dotted_soft';
   const hasTail = !el.classList.contains('tail-none') && ![bx, by, tx, ty].some(v => Number.isNaN(v));
 
-  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : (isShout ? 1.8 : 1.1);
-  const strokeColor = isShout ? '#dc2626' : isWhisper ? 'rgba(71,85,105,0.45)' : 'rgba(15,23,42,0.22)';
-  const dashAttr = isWhisper ? ' stroke-dasharray="5 4"' : '';
+  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : typeMeta.borderWidth;
+  const strokeColor = typeMeta.stroke;
+  const dashAttr = isDashed ? ' stroke-dasharray="5 4"' : '';
+  const shapeId = st.bubbleShape || typeMeta.defaultShapeId || 'squircle_soft';
+  const shapePathD = buildBubbleShapeSvgPath(shapeId, w, h);
 
-  // Shape helper for unified 2-pass SVG bubble body (soft drop-shadow via CSS filter — zero extra line under stretched tails!)
+  if (!st.theme || st.theme === 'default') {
+    el.style.color = typeMeta.textColor;
+  }
+
+  // Safe expanded 40-shape SVG bubble body (padX=14, padY=10 => zero text overflow!)
   const shapeTag = (mode) => {
     const sw = mode === 'stroke' ? borderW * 2 : 0;
     const sc = mode === 'stroke' ? strokeColor : 'none';
     const fl = mode === 'fill' ? fill : strokeColor;
-    if (isShout) {
-      return '<rect x="0" y="0" width="' + w + '" height="' + h + '" rx="10" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" />';
-    }
-    return '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + cx + '" ry="' + cy + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '"' + (mode === 'stroke' ? dashAttr : '') + ' />';
+    return '<path d="' + shapePathD + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" stroke-linejoin="round"' + (mode === 'stroke' ? dashAttr : '') + ' />';
   };
 
   let tailStroke = '';
@@ -5685,7 +5961,7 @@ function changeSelectedType(newType) {
   if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
   pushUndo();
   const id = selectedEl.dataset.id;
-  selectedEl.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
+  selectedEl.classList.remove(...ALL_BUBBLE_CLASSES);
   selectedEl.classList.add('bubble-' + newType);
   document.querySelectorAll('#insp-bubble-chips .chip-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.type === newType);
@@ -5694,6 +5970,16 @@ function changeSelectedType(newType) {
   renderBubbleTail(selectedEl);
   saveState();
   showToast('نوع حباب تغییر یافت');
+}
+
+function changeSelectedShape(shapeId) {
+  if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  state.elements[id] = { ...(state.elements[id] || {}), bubbleShape: shapeId || undefined };
+  renderBubbleTail(selectedEl);
+  saveState();
+  showToast('شکل حباب تغییر یافت');
 }
 
 function changeSelectedTail(newTail) {

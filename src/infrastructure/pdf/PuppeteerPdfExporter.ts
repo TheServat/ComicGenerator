@@ -97,7 +97,8 @@ export class PuppeteerPdfExporter implements IPdfExporter {
               page-break-after: always !important;
               break-after: page !important;
             }
-            .comic-page.foreword-page {
+            .comic-page.foreword-page,
+            .comic-page.guide-page {
               display: flex !important;
             }
             .comic-page:last-child {

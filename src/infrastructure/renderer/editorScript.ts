@@ -1,6 +1,14 @@
+import { BUBBLE_TYPES_META, buildBubbleShapeSvgPath } from "../../domain/comic/bubbleShapes";
+
 export function buildEditorScript(storageKey: string): string {
+  const bubbleTypesMap: Record<string, (typeof BUBBLE_TYPES_META)[number]> = {};
+  for (const bt of BUBBLE_TYPES_META) bubbleTypesMap[bt.type] = bt;
+
   return `
 const STORAGE_KEY = ${JSON.stringify(storageKey)};
+const BUBBLE_TYPES_MAP = ${JSON.stringify(bubbleTypesMap)};
+const ALL_BUBBLE_CLASSES = ${JSON.stringify(BUBBLE_TYPES_META.map((b) => `bubble-${b.type}`))};
+${buildBubbleShapeSvgPath.toString()}
 const UNDO_KEY = STORAGE_KEY + '_undo';
 const REDO_KEY = STORAGE_KEY + '_redo';
 let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{"elements":{},"added":{},"images":{}}');
@@ -398,25 +406,29 @@ function renderBubbleTail(el) {
   const tx = st.tailTipX !== undefined ? st.tailTipX : parseFloat(el.dataset.tailTipX);
   const ty = st.tailTipY !== undefined ? st.tailTipY : parseFloat(el.dataset.tailTipY);
 
-  const fill = getBubbleFill(el);
-  const isThought = el.classList.contains('bubble-thought');
-  const isShout = el.classList.contains('bubble-shout');
-  const isWhisper = el.classList.contains('bubble-whisper');
+  const activeType = ALL_BUBBLE_CLASSES.find(c => el.classList.contains(c))?.replace('bubble-', '') || 'speech';
+  const typeMeta = BUBBLE_TYPES_MAP[activeType] || BUBBLE_TYPES_MAP.speech;
+  const fill = (st.theme && st.theme !== 'default') ? getBubbleFill(el) : typeMeta.fill;
+  const isThought = Boolean(typeMeta.thoughtDots);
+  const isDashed = Boolean(typeMeta.dashed) || st.bubbleShape === 'pill_dashed' || st.bubbleShape === 'dotted_soft';
   const hasTail = !el.classList.contains('tail-none') && ![bx, by, tx, ty].some(v => Number.isNaN(v));
 
-  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : (isShout ? 1.8 : 1.1);
-  const strokeColor = isShout ? '#dc2626' : isWhisper ? 'rgba(71,85,105,0.45)' : 'rgba(15,23,42,0.22)';
-  const dashAttr = isWhisper ? ' stroke-dasharray="5 4"' : '';
+  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : typeMeta.borderWidth;
+  const strokeColor = typeMeta.stroke;
+  const dashAttr = isDashed ? ' stroke-dasharray="5 4"' : '';
+  const shapeId = st.bubbleShape || typeMeta.defaultShapeId || 'squircle_soft';
+  const shapePathD = buildBubbleShapeSvgPath(shapeId, w, h);
 
-  // Shape helper for unified 2-pass SVG bubble body (soft drop-shadow via CSS filter — zero extra line under stretched tails!)
+  if (!st.theme || st.theme === 'default') {
+    el.style.color = typeMeta.textColor;
+  }
+
+  // Safe expanded 40-shape SVG bubble body (padX=14, padY=10 => zero text overflow!)
   const shapeTag = (mode) => {
     const sw = mode === 'stroke' ? borderW * 2 : 0;
     const sc = mode === 'stroke' ? strokeColor : 'none';
     const fl = mode === 'fill' ? fill : strokeColor;
-    if (isShout) {
-      return '<rect x="0" y="0" width="' + w + '" height="' + h + '" rx="10" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" />';
-    }
-    return '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + cx + '" ry="' + cy + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '"' + (mode === 'stroke' ? dashAttr : '') + ' />';
+    return '<path d="' + shapePathD + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" stroke-linejoin="round"' + (mode === 'stroke' ? dashAttr : '') + ' />';
   };
 
   let tailStroke = '';
@@ -551,7 +563,7 @@ function changeSelectedType(newType) {
   if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
   pushUndo();
   const id = selectedEl.dataset.id;
-  selectedEl.classList.remove('bubble-speech', 'bubble-shout', 'bubble-thought', 'bubble-whisper');
+  selectedEl.classList.remove(...ALL_BUBBLE_CLASSES);
   selectedEl.classList.add('bubble-' + newType);
   document.querySelectorAll('#insp-bubble-chips .chip-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.type === newType);
@@ -560,6 +572,16 @@ function changeSelectedType(newType) {
   renderBubbleTail(selectedEl);
   saveState();
   showToast('نوع حباب تغییر یافت');
+}
+
+function changeSelectedShape(shapeId) {
+  if (!selectedEl || !selectedEl.classList.contains('bubble')) return;
+  pushUndo();
+  const id = selectedEl.dataset.id;
+  state.elements[id] = { ...(state.elements[id] || {}), bubbleShape: shapeId || undefined };
+  renderBubbleTail(selectedEl);
+  saveState();
+  showToast('شکل حباب تغییر یافت');
 }
 
 function changeSelectedTail(newTail) {

@@ -9,7 +9,17 @@ export type LayoutType =
   | "grid_quad"
   | "manga_five";
 
-export type BubbleType = "speech" | "shout" | "thought" | "whisper";
+export type BubbleType =
+  | "speech"
+  | "shout"
+  | "thought"
+  | "whisper"
+  | "royal"
+  | "magic"
+  | "villain"
+  | "fear"
+  | "telepathy"
+  | "narration";
 
 export type BubblePosition = "top-right" | "top-left" | "bottom-right" | "bottom-left";
 
