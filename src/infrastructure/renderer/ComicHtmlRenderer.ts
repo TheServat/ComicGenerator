@@ -300,6 +300,7 @@ export class ComicHtmlRenderer implements IBookRenderer {
     <button class="btn" onclick="stepGuidedPanel(-1)">▶ پنل قبل</button>
     <span id="guided-counter">پنل ۱</span>
     <button class="btn" onclick="stepGuidedPanel(1)">پنل بعد ◀</button>
+    <button id="btn-guided-audio" class="btn" onclick="toggleGuidedAudio()">صدای راوی</button>
     <button class="btn danger" onclick="toggleGuidedView()">خروج</button>
   </nav>
 

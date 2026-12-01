@@ -110,15 +110,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p02_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Royal Court Zahhak nightmare [Page 2/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Zahhak jolting awake on his shadowy royal couch as a dramatic visionary beam of moonlight projects the silhouette of a young hero raising a bull-headed mace. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Zahhak jolting awake on his shadowy royal couch as a dramatic visionary beam of moonlight projects the silhouette of a young hero raising a bull-headed mace. Natural foreground elements framing the central scene for deep parallax. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p2_2",
@@ -126,15 +126,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p02_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Royal Court Zahhak nightmare [Page 2/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Frightened palace attendants rushing into the echoing stone chamber holding flickering bronze torches. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Frightened palace attendants rushing into the echoing stone chamber holding flickering bronze torches. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_1",
@@ -175,7 +175,7 @@
       "panelIndex": 3,
       "fileName": "p03_3.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Zahhak"
@@ -238,15 +238,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p05_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Alborz meadow birth of Fereydun [Page 5/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Sunlit emerald mountain pasture in Alborz where brave mother Faranak cradles young Fereydun beside the legendary multicolored cow Birmayeh. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Sunlit emerald mountain pasture in Alborz where brave mother Faranak cradles young Fereydun beside the legendary multicolored cow Birmayeh. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p5_2",
@@ -254,7 +254,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 2,
       "fileName": "p05_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -270,15 +270,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 3,
       "fileName": "p05_3.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Alborz meadow birth of Fereydun [Page 5/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Birmayeh grazing peacefully among wildflowers under towering snow-capped Alborz peaks. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Curved dark-obsidian ridge visible on the left side of Alborz. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Birmayeh grazing peacefully among wildflowers under towering snow-capped Alborz peaks. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Curved dark-obsidian ridge visible on the left side of Alborz. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p5_4",
@@ -286,7 +286,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 4,
       "fileName": "p05_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -319,7 +319,7 @@
       "panelIndex": 2,
       "fileName": "p06_2.png",
       "aspectRatio": "16:9",
-      "cameraAngle": "High-Angle Sweeping Vista",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
@@ -350,15 +350,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p07_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Alborz foothills Zahhak's scouts searching [Page 7/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Armored scouts riding rapidly across dusty trails questioning silent villagers. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Armored scouts riding rapidly across dusty trails questioning silent villagers. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p7_2",
@@ -366,15 +366,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p07_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Alborz foothills Zahhak's scouts searching [Page 7/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "A loyal shepherd deliberately pointing the searchers down the wrong canyon path to protect Fereydun. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "A loyal shepherd deliberately pointing the searchers down the wrong canyon path to protect Fereydun. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p8_1",
@@ -497,15 +497,15 @@
       "layoutType": "manga_five",
       "panelIndex": 2,
       "fileName": "p10_2.png",
-      "aspectRatio": "3:4",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "1:1",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Alborz peak Fereydun learning sword and wisdom [Page 10/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Fereydun leaping agilely across a rushing mountain stream using a long wooden quarterstaff. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Fereydun leaping agilely across a rushing mountain stream using a long wooden quarterstaff. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_3",
@@ -513,15 +513,15 @@
       "layoutType": "manga_five",
       "panelIndex": 3,
       "fileName": "p10_3.png",
-      "aspectRatio": "3:4",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "1:1",
+      "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Alborz peak Fereydun learning sword and wisdom [Page 10/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Golden eagle circling approvingly overhead in the clear mountain sky. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Golden eagle circling approvingly overhead in the clear mountain sky. Three-quarter medium framing capturing expressive posture and environmental context. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_4",
@@ -529,15 +529,15 @@
       "layoutType": "manga_five",
       "panelIndex": 4,
       "fileName": "p10_4.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Three-Quarter Dramatic Medium",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Alborz peak Fereydun learning sword and wisdom [Page 10/52, Panel 4]",
       "chainPreviousPanel": true,
-      "prompt": "Young Fereydun balancing gracefully on a narrow mossy rock pillar, practicing disciplined sword forms against the brisk mountain breeze. Three-quarter medium framing capturing expressive posture and environmental context. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Young Fereydun balancing gracefully on a narrow mossy rock pillar, practicing disciplined sword forms against the brisk mountain breeze. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_5",
@@ -545,7 +545,7 @@
       "layoutType": "manga_five",
       "panelIndex": 5,
       "fileName": "p10_5.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -561,7 +561,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p11_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -577,7 +577,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p11_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -641,14 +641,14 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p13_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "charactersToUse": [
         "Kaveh the Blacksmith"
       ],
       "continuityNote": "City forge Kaveh's heartache [Page 13/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Kaveh standing solemnly inside his glowing blacksmith shop holding his heavy iron hammer tightly. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Kaveh standing solemnly inside his glowing blacksmith shop holding his heavy iron hammer tightly. Wide lateral composition with layered foreground, midground, and distant horizon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p13_2",
@@ -656,15 +656,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p13_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_damavand",
       "charactersToUse": [
         "Kaveh the Blacksmith"
       ],
       "continuityNote": "City forge Kaveh's heartache [Page 13/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Neighbors looking on with hushed sympathy as Kaveh strides determinedly toward the royal plaza. Natural foreground elements framing the central scene for deep parallax. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Neighbors looking on with hushed sympathy as Kaveh strides determinedly toward the royal plaza. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p14_1",
@@ -723,8 +723,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p15_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Kaveh the Blacksmith",
@@ -732,7 +732,7 @@
       ],
       "continuityNote": "Royal Court nobles stunned by Kaveh's bravery [Page 15/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Courtiers lowering their eyes in shame as Kaveh's bold voice rings across the limestone columns. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Fluted bull-headed limestone columns and bronze braziers of the Royal Court. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Courtiers lowering their eyes in shame as Kaveh's bold voice rings across the limestone columns. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Fluted bull-headed limestone columns and bronze braziers of the Royal Court. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p15_2",
@@ -740,8 +740,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p15_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Kaveh the Blacksmith",
@@ -749,7 +749,7 @@
       ],
       "continuityNote": "Royal Court nobles stunned by Kaveh's bravery [Page 15/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Zahhak shifting uneasily on his throne, sensing for the first time that his wall of fear is cracking. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Zahhak shifting uneasily on his throne, sensing for the first time that his wall of fear is cracking. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p16_1",
@@ -808,7 +808,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p17_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -825,8 +825,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p17_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Kaveh the Blacksmith",
@@ -842,15 +842,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p18_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_damavand",
       "charactersToUse": [
         "Kaveh the Blacksmith"
       ],
       "continuityNote": "City plaza birth of Derafsh Kaviani [Page 18/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Legendary sweeping graphic-novel panorama: Kaveh the Blacksmith raising his leather apron high on a tall spear in the sunlit city square as hundreds of townspeople rush to join him! Over-the-shoulder framing with soft foreground depth leading to the focal subject. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Legendary sweeping graphic-novel panorama: Kaveh the Blacksmith raising his leather apron high on a tall spear in the sunlit city square as hundreds of townspeople rush to join him! Dramatic side-profile composition with crisp backlit rim-lighting. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p18_2",
@@ -858,8 +858,8 @@
       "layoutType": "grid_quad",
       "panelIndex": 2,
       "fileName": "p18_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "charactersToUse": [
         "Kaveh the Blacksmith"
       ],
@@ -873,15 +873,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 3,
       "fileName": "p18_3.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_damavand",
       "charactersToUse": [
         "Kaveh the Blacksmith"
       ],
       "continuityNote": "City plaza birth of Derafsh Kaviani [Page 18/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Artisans, bakers, and youths grabbing wooden staffs and cheering Kaveh's rallying cry. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Artisans, bakers, and youths grabbing wooden staffs and cheering Kaveh's rallying cry. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p18_4",
@@ -889,7 +889,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 4,
       "fileName": "p18_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -953,8 +953,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p20_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Kaveh the Blacksmith",
@@ -962,7 +962,7 @@
       ],
       "continuityNote": "Alborz road villagers greeting the freedom march [Page 20/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Winding column of smiling volunteers marching along sunlit terraced hills beneath the fluttering leather banner. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Winding column of smiling volunteers marching along sunlit terraced hills beneath the fluttering leather banner. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p20_2",
@@ -970,8 +970,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p20_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Kaveh the Blacksmith",
@@ -979,7 +979,7 @@
       ],
       "continuityNote": "Alborz road villagers greeting the freedom march [Page 20/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Village elders offering fresh apples and clay water jugs to the marching youths. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Village elders offering fresh apples and clay water jugs to the marching youths. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p21_1",
@@ -1038,8 +1038,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p22_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun",
@@ -1047,7 +1047,7 @@
       ],
       "continuityNote": "Alborz camp decorating the Derafsh Kaviani [Page 22/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Artisans stitching shimmering gold-and-violet silk ribbons onto Kaveh's leather apron banner. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Artisans stitching shimmering gold-and-violet silk ribbons onto Kaveh's leather apron banner. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p22_2",
@@ -1055,8 +1055,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p22_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "charactersToUse": [
         "Fereydun",
         "Kaveh the Blacksmith"
@@ -1121,15 +1121,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p24_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Mountain camp brothers Kiyanush and Pormayeh [Page 24/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Fereydun clasping wrists in brotherhood with Kiyanush and Pormayeh beside a crackling camp brazier. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Fereydun clasping wrists in brotherhood with Kiyanush and Pormayeh beside a crackling camp brazier. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p24_2",
@@ -1137,15 +1137,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p24_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Mountain camp brothers Kiyanush and Pormayeh [Page 24/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Hundreds of mountain horses being saddled neatly across the moonlit valley. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Hundreds of mountain horses being saddled neatly across the moonlit valley. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_1",
@@ -1204,8 +1204,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p26_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun",
@@ -1213,7 +1213,7 @@
       ],
       "continuityNote": "Alborz pass army sets out at dawn [Page 26/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Panoramic dawn view of Fereydun's vast heroic army riding down golden sunlit mountain passes with Derafsh Kaviani leading the front. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Panoramic dawn view of Fereydun's vast heroic army riding down golden sunlit mountain passes with Derafsh Kaviani leading the front. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p26_2",
@@ -1221,8 +1221,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p26_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun",
@@ -1230,7 +1230,7 @@
       ],
       "continuityNote": "Alborz pass army sets out at dawn [Page 26/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Drummers beating resonant war-drums atop rocky outcrops as eagles soar overhead. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Drummers beating resonant war-drums atop rocky outcrops as eagles soar overhead. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p27_1",
@@ -1255,7 +1255,7 @@
       "panelIndex": 2,
       "fileName": "p27_2.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
@@ -1286,15 +1286,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p28_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Mountain trail Fereydun tests his resolve [Page 28/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Dramatic moonlit action: a huge rolling boulder halted safely inches from the camp by a brilliant golden flash of Fereydun's royal aura! Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dramatic moonlit action: a huge rolling boulder halted safely inches from the camp by a brilliant golden flash of Fereydun's royal aura! Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p28_2",
@@ -1302,15 +1302,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p28_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Mountain trail Fereydun tests his resolve [Page 28/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Awakened warriors gazing in awe at their fearless young leader. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Awakened warriors gazing in awe at their fearless young leader. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p29_1",
@@ -1352,7 +1352,7 @@
       "panelIndex": 3,
       "fileName": "p29_3.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -1360,7 +1360,7 @@
       ],
       "continuityNote": "Western plains approaching the Arvand River [Page 29/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Wide view of the fast-flowing turquoise Arvand River sparkling under dramatic clouds as Fereydun measures the crossing point fearlessly. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Wide view of the fast-flowing turquoise Arvand River sparkling under dramatic clouds as Fereydun measures the crossing point fearlessly. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p30_1",
@@ -1385,8 +1385,8 @@
       "layoutType": "manga_five",
       "panelIndex": 2,
       "fileName": "p30_2.png",
-      "aspectRatio": "3:4",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "1:1",
+      "cameraAngle": "Expressive Close-Up",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -1394,7 +1394,7 @@
       ],
       "continuityNote": "Arvand River crossing [Page 30/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Kaveh holding the Derafsh Kaviani high above the white spray as the entire heroic cavalry crosses triumphantly behind Fereydun. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Kaveh holding the Derafsh Kaviani high above the white spray as the entire heroic cavalry crosses triumphantly behind Fereydun. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p30_3",
@@ -1402,15 +1402,15 @@
       "layoutType": "manga_five",
       "panelIndex": 3,
       "fileName": "p30_3.png",
-      "aspectRatio": "3:4",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "1:1",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "charactersToUse": [
         "Fereydun",
         "Kaveh the Blacksmith"
       ],
       "continuityNote": "Arvand River crossing [Page 30/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "The victorious army emerging dry-hearted and energized onto the western bank under golden sunbeams. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "The victorious army emerging dry-hearted and energized onto the western bank under golden sunbeams. Dramatic side-profile composition with crisp backlit rim-lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p30_4",
@@ -1418,7 +1418,7 @@
       "layoutType": "manga_five",
       "panelIndex": 4,
       "fileName": "p30_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_damavand",
       "charactersToUse": [
@@ -1435,7 +1435,7 @@
       "layoutType": "manga_five",
       "panelIndex": 5,
       "fileName": "p30_5.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1452,15 +1452,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p31_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Western bank citizens welcoming Fereydun [Page 31/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Joyful citizens tossing rose petals from sandstone rooftops onto Fereydun's passing white steed. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Joyful citizens tossing rose petals from sandstone rooftops onto Fereydun's passing white steed. Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p31_2",
@@ -1468,15 +1468,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p31_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Western bank citizens welcoming Fereydun [Page 31/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Children running alongside Kaveh's banner waving olive branches. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Children running alongside Kaveh's banner waving olive branches. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p32_1",
@@ -1519,7 +1519,7 @@
       "panelIndex": 3,
       "fileName": "p32_3.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_damavand",
       "charactersToUse": [
         "Fereydun",
@@ -1527,7 +1527,7 @@
       ],
       "continuityNote": "Approach to Zahhak fortress [Page 32/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Startled outer-wall sentries dropping their iron halberds as the massive bronze fortress doors swing wide into the sunlit plaza. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Startled outer-wall sentries dropping their iron halberds as the massive bronze fortress doors swing wide into the sunlit plaza. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p33_1",
@@ -1535,15 +1535,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p33_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_damavand",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Outer walls of Zahhak fortress [Page 33/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Fortress guards lowering their spears peacefully along the battlements as golden sunlight breaks through the clouds. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Fortress guards lowering their spears peacefully along the battlements as golden sunlight breaks through the clouds. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p33_2",
@@ -1551,15 +1551,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p33_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Outer walls of Zahhak fortress [Page 33/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Fereydun riding calmly through the wide-open bronze arches into the great courtyard. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Fereydun riding calmly through the wide-open bronze arches into the great courtyard. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_1",
@@ -1568,14 +1568,14 @@
       "panelIndex": 1,
       "fileName": "p34_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Backlit Side-Profile Shot",
+      "cameraAngle": "Ground-Level Upward Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Royal Court breaking Zahhak's dark talismans [Page 34/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Fereydun shattering glowing purple shadow totems inside the grand hall with bright golden sparks. Dramatic side-profile composition with crisp backlit rim-lighting. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Fereydun shattering glowing purple shadow totems inside the grand hall with bright golden sparks. Dramatic ground-level upward angle emphasizing towering vertical scale. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_2",
@@ -1584,7 +1584,7 @@
       "panelIndex": 2,
       "fileName": "p34_2.png",
       "aspectRatio": "1:1",
-      "cameraAngle": "Three-Quarter Dramatic Medium",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
@@ -1615,15 +1615,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p35_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Royal Court freeing the prisoners [Page 35/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Kaveh smashing heavy iron chains on wooden dungeon doors with his blacksmith hammer. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Kaveh smashing heavy iron chains on wooden dungeon doors with his blacksmith hammer. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p35_2",
@@ -1631,7 +1631,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 2,
       "fileName": "p35_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1647,15 +1647,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 3,
       "fileName": "p35_3.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun"
       ],
       "continuityNote": "Royal Court freeing the prisoners [Page 35/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Warm rays of sun illuminating the freed courtyard like a brand new morning. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Warm rays of sun illuminating the freed courtyard like a brand new morning. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p35_4",
@@ -1663,7 +1663,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 4,
       "fileName": "p35_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1679,15 +1679,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p36_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Mountain road Zahhak hears of Fereydun [Page 36/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Furious Zahhak spurring his dark armored steed across dusty mountain trails beneath crackling storm clouds. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Furious Zahhak spurring his dark armored steed across dusty mountain trails beneath crackling storm clouds. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p36_2",
@@ -1695,15 +1695,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p36_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Mountain road Zahhak hears of Fereydun [Page 36/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Zahhak's scout Kondrow warning him breathlessly of the massive cheering crowd rallying behind Fereydun. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Zahhak's scout Kondrow warning him breathlessly of the massive cheering crowd rallying behind Fereydun. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p37_1",
@@ -1759,15 +1759,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p38_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [
         "Zahhak",
         "Fereydun"
       ],
       "continuityNote": "City streets citizens defending their freed city [Page 38/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Crowded sunlit rooftops filled with brave citizens holding torches and banners blocking the narrow avenues. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Crowded sunlit rooftops filled with brave citizens holding torches and banners blocking the narrow avenues. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p38_2",
@@ -1775,8 +1775,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p38_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_damavand",
       "charactersToUse": [
         "Zahhak",
@@ -1784,7 +1784,7 @@
       ],
       "continuityNote": "City streets citizens defending their freed city [Page 38/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Zahhak's demoralized troops halting in confusion at the sight of the united city. Natural foreground elements framing the central scene for deep parallax. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Zahhak's demoralized troops halting in confusion at the sight of the united city. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Mount Damavand landmark: colossal solitary snow-crowned conical volcanic peak with craggy basalt cliffs. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p39_1",
@@ -1860,8 +1860,8 @@
       "layoutType": "manga_five",
       "panelIndex": 2,
       "fileName": "p40_2.png",
-      "aspectRatio": "3:4",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "1:1",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -1869,7 +1869,7 @@
       ],
       "continuityNote": "Royal Court Zahhak sneaks back at night [Page 40/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Fereydun blocking Zahhak's dark blade cleanly with his gleaming bronze Ox-Head Mace, showering bright sparks across the marble terrace! Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Fereydun blocking Zahhak's dark blade cleanly with his gleaming bronze Ox-Head Mace, showering bright sparks across the marble terrace! Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p40_3",
@@ -1877,8 +1877,8 @@
       "layoutType": "manga_five",
       "panelIndex": 3,
       "fileName": "p40_3.png",
-      "aspectRatio": "3:4",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "1:1",
+      "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Fereydun",
@@ -1886,7 +1886,7 @@
       ],
       "continuityNote": "Royal Court Zahhak sneaks back at night [Page 40/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Citizens watching from surrounding rooftops as golden light and dark shadow clash above the city! Over-the-shoulder framing with soft foreground depth leading to the focal subject. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Citizens watching from surrounding rooftops as golden light and dark shadow clash above the city! Three-quarter medium framing capturing expressive posture and environmental context. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p40_4",
@@ -1894,8 +1894,8 @@
       "layoutType": "manga_five",
       "panelIndex": 4,
       "fileName": "p40_4.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Three-Quarter Dramatic Medium",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -1903,7 +1903,7 @@
       ],
       "continuityNote": "Royal Court Zahhak sneaks back at night [Page 40/52, Panel 4]",
       "chainPreviousPanel": true,
-      "prompt": "Bright golden sparks cascading over the carved limestone balustrade as Fereydun forces Zahhak back step by step. Three-quarter medium framing capturing expressive posture and environmental context. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Bright golden sparks cascading over the carved limestone balustrade as Fereydun forces Zahhak back step by step. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p40_5",
@@ -1911,7 +1911,7 @@
       "layoutType": "manga_five",
       "panelIndex": 5,
       "fileName": "p40_5.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1928,7 +1928,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p41_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
@@ -1945,7 +1945,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p41_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
@@ -1980,7 +1980,7 @@
       "panelIndex": 2,
       "fileName": "p42_2.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -2013,8 +2013,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p43_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -2022,7 +2022,7 @@
       ],
       "continuityNote": "Royal Court Soroush stops final blow [Page 43/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Radiant silver-winged Soroush descending in dazzling golden light between victorious Fereydun and defeated Zahhak. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Radiant silver-winged Soroush descending in dazzling golden light between victorious Fereydun and defeated Zahhak. Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p43_2",
@@ -2030,8 +2030,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p43_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Fereydun",
@@ -2098,8 +2098,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p45_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Fereydun",
@@ -2108,7 +2108,7 @@
       ],
       "continuityNote": "Mount Damavand march to the volcanic peak [Page 45/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Monumental wide vista of Mount Damavand rising white and majestic above a sea of clouds as Fereydun's procession winds up the rocky slope. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Monumental wide vista of Mount Damavand rising white and majestic above a sea of clouds as Fereydun's procession winds up the rocky slope. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p45_2",
@@ -2116,8 +2116,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p45_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun",
@@ -2126,7 +2126,7 @@
       ],
       "continuityNote": "Mount Damavand march to the volcanic peak [Page 45/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Fereydun guiding the chained Zahhak toward the towering dark basalt cavern mouth carved into Damavand's craggy flank. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Fereydun guiding the chained Zahhak toward the towering dark basalt cavern mouth carved into Damavand's craggy flank. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p46_1",
@@ -2185,7 +2185,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p47_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -2202,8 +2202,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p47_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "charactersToUse": [
         "Fereydun",
         "Zahhak"
@@ -2266,8 +2266,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p49_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -2275,7 +2275,7 @@
       ],
       "continuityNote": "Royal Court Festival of Mehregan & Fereydun coronation [Page 49/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Glorious panoramic celebration at the sunlit Ancient Persian Royal Court: Fereydun crowned in golden autumn sunlight as Kaveh waves the radiant jeweled Derafsh Kaviani. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Glorious panoramic celebration at the sunlit Ancient Persian Royal Court: Fereydun crowned in golden autumn sunlight as Kaveh waves the radiant jeweled Derafsh Kaviani. Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p49_2",
@@ -2283,8 +2283,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p49_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -2292,7 +2292,7 @@
       ],
       "continuityNote": "Royal Court Festival of Mehregan & Fereydun coronation [Page 49/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Children, elders, and families dancing with pomegranates, flowers, and lanterns in the joyous First Festival of Mehregan! Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Children, elders, and families dancing with pomegranates, flowers, and lanterns in the joyous First Festival of Mehregan! Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p50_1",
@@ -2351,8 +2351,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p51_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Fereydun",
@@ -2362,7 +2362,7 @@
       ],
       "continuityNote": "Royal Court Fereydun's three young sons teaser [Page 51/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Warm sunset family portrait on the Royal Court terrace: proud King Fereydun with his three young sons Salm, Tur, and gentle Iraj looking out over the peaceful kingdom. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Warm sunset family portrait on the Royal Court terrace: proud King Fereydun with his three young sons Salm, Tur, and gentle Iraj looking out over the peaceful kingdom. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p51_2",
@@ -2370,8 +2370,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p51_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Fereydun",
@@ -2381,7 +2381,7 @@
       ],
       "continuityNote": "Royal Court Fereydun's three young sons teaser [Page 51/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Dramatic closing panel hinting at Volume 4: the golden sun setting over three distant mountain horizons. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dramatic closing panel hinting at Volume 4: the golden sun setting over three distant mountain horizons. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p52_1",
@@ -2390,50 +2390,184 @@
       "panelIndex": 1,
       "fileName": "p52_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Low-Angle Monumental Shot",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [],
       "continuityNote": "vol-3 collector back cover",
       "chainPreviousPanel": false,
-      "prompt": "Atmospheric collector's edition back cover artwork (no text, no characters): majestic snow-crowned Mount Damavand rising into a starry turquoise-and-gold Persian autumn sky with the glowing silhouette of Derafsh Kaviani fluttering atop a sunlit ridge. Low-angle upward perspective emphasizing heroic scale and depth. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Full-bleed borderless graphic novel artwork."
+      "prompt": "Atmospheric collector's edition back cover artwork (no text, no characters): majestic snow-crowned Mount Damavand rising into a starry turquoise-and-gold Persian autumn sky with the glowing silhouette of Derafsh Kaviani fluttering atop a sunlit ridge. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Full-bleed borderless graphic novel artwork."
     }
   ],
   "trailer": {
-    "title": "شاهنامه — جلد سوم: قیام کاوه آهنگر و پیروزی فریدون بر ضحاک (Official Book Trailer)",
-    "totalDurationSeconds": 20,
+    "title": "شاهنامه — جلد سوم: قیام کاوه آهنگر و پیروزی فریدون بر ضحاک (Official 64s Cinema Trailer)",
+    "totalDurationSeconds": 64,
     "aspectRatio": "16:9",
+    "visualContinuityLock": "Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.",
+    "flowSceneBuilderGuide": "HOW TO PREVENT ARTIFICIAL CUTS & BROKEN AUDIO: 1) VISUAL LOCK: In Google Flow, use 'Frames to Video' and upload each clip's exact `startFramePanelId` PNG (from output/panels/) + Character Ingredients so lighting, faces, and art style stay 100% identical across all 8 clips. 2) AUDIO LOCK: Every clip prompt forbids Veo from generating music/speech (subtle ambient only). Instead, generate ONE continuous 64s soundtrack using `audioProduction.masterMusicPrompt` (Google Lyria / MusicFX / Suno) and ONE continuous 64s Persian voiceover using `audioProduction.masterVoiceoverScript` (Gemini TTS / ElevenLabs / studio). 3) FINAL FUSION: Combine the 8 clips (0.4s crossfades) + 1 continuous music track + 1 continuous VO in CapCut/Premiere or with `audioProduction.ffmpegAssemblyTemplate`.",
+    "audioProduction": {
+      "strategy": "Never rely on Veo's per-clip 8s auto-music. Generate 8 visually-locked Frames-to-Video clips (ambient SFX only), lay ONE continuous 64s orchestral soundtrack underneath, and ONE continuous 64s Persian voiceover on top so audio never resets at 8s boundaries.",
+      "masterMusicPrompt": "64-second continuous cinematic Persian epic orchestral trailer soundtrack (100% seamless single track, no abrupt restarts, 96 BPM accelerating to 118 BPM, D minor to D major heroic resolution): 00:00–00:08: Haunting solo Persian ney flute over deep atmospheric sub-bass drone. 00:08–00:16: Warm santur arpeggios and emotional kamancheh strings enter with noble wonder. 00:16–00:24: Sudden deep cinematic brass braaam, dark cello ostinato, rumbling volcanic low percussion. 00:24–00:32: Ethereal shimmering choir chord pierces the darkness, joined by tense heartbeat daf pulses. 00:32–00:40: Driving Persian daf and tombak war-drums build momentum under soaring strings. 00:40–00:48: Explosive brass fanfare, blazing cymbal swell, heroic rhythmic energy. 00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at maximum emotional climax. 00:56–01:04: Grand resonant gong hit resolving into a warm triumphant santur chord and clean 2-second fade-out.",
+      "masterVoiceoverScript": "# Continuous 64-Second Persian Narrator Voiceover (record/generate as ONE single audio track so voice tone & acoustics never break)\n[00:01–00:08] (آرام، اسطوره‌ای و پرشکوه): «شده بر بدی دست دیوان دراز — به نیکی نرفتی سخن جز به راز»\n[00:09–00:15] (گرم و امیدوار): «در سپیده‌دمِ جهان، بر فرازِ البرزِ سپیدپوش، نخستین پادشاهیِ داد و دوستی آغاز شد…»\n[00:17–00:23] (تیره، بم و رازآلود): «اما در ژرفای تاریکی، حسدِ اهریمن بیدار شد تا نورِ جهان را خاموش کند!»\n[00:25–00:31] (نورانی و پرهیجان): «تا آنکه فرشتهٔ سروش از آسمان فرود آمد و زنگِ خطر را به صدا درآورد…»\n[00:33–00:39] (استوار و حماسی): «سوگند بر قلهٔ کوه بسته شد؛ نبردِ روشنایی و تاریکی آغاز گردید!»\n[00:41–00:48] (پرشتاب و پرانرژی): «جرقه‌ای از دلِ سنگ جهید… و آتش، هدیهٔ جاودانِ خرد، شب را شکافت!»\n[00:49–00:55] (اوج حماسی): «چو شب گردش روز پرگار زد — فروزنده را مهره در قار زد»\n[00:57–01:03] (باوقار و ماندگار): «شاهنامه — جلد سوم: قیام کاوه آهنگر و پیروزی فریدون بر ضحاک. حماسهٔ جاودانِ ایران، این‌بار به شکلی که هرگز ندیده‌اید!»",
+      "ffmpegAssemblyTemplate": "# Step 1: Concatenate 8 Veo clips with smooth 0.4s cinematic crossfades (strip Veo's choppy audio)\n# Step 2: Mix ONE continuous 64s master_music.mp3 (at 38% volume) + ONE continuous 64s master_vo.mp3 (at 100%)\nffmpeg -i clip1.mp4 -i clip2.mp4 -i clip3.mp4 -i clip4.mp4 -i clip5.mp4 -i clip6.mp4 -i clip7.mp4 -i clip8.mp4 -i master_music.mp3 -i master_vo.mp3 -filter_complex \"[0:v][1:v]xfade=transition=fade:duration=0.4:offset=7.6[v1];[v1][2:v]xfade=transition=fade:duration=0.4:offset=15.2[v2];[v2][3:v]xfade=transition=fade:duration=0.4:offset=22.8[v3];[v3][4:v]xfade=transition=fade:duration=0.4:offset=30.4[v4];[v4][5:v]xfade=transition=fade:duration=0.4:offset=38.0[v5];[v5][6:v]xfade=transition=fade:duration=0.4:offset=45.6[v6];[v6][7:v]xfade=transition=fade:duration=0.4:offset=53.2[vout];[8:a]volume=0.38[bgm];[9:a]volume=1.0[vo];[bgm][vo]amix=inputs=2:duration=longest:normalize=0[aout]\" -map \"[vout]\" -map \"[aout]\" -c:v libx264 -pix_fmt yuv420p -crf 18 -c:a aac -b:a 192k trailer_64s_master.mp4"
+    },
+    "masterVideoPrompt": "64-SECOND SEAMLESS GRAPHIC NOVEL TRAILER — شاهنامه: جلد سوم: قیام کاوه آهنگر و پیروزی فریدون بر ضحاک (16:9, 8 x 8s Frames-to-Video Google Flow Veo 3 sequence + 1 continuous 64s music track + 1 continuous 64s Persian VO).\nVisual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.\n[Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz] StartFrame: p02_2.png | Characters: Zahhak | AmbientSFX: soft high-altitude mountain wind and distant eagle cry\n[Act 2 (00:08–00:16): The Golden Age & Heroes] StartFrame: p09_3.png | Characters: Zahhak, Kaveh the Blacksmith | AmbientSFX: gentle mountain breeze, rustling cedar leaves, warm distant hearth\n[Act 3 (00:16–00:24): Awakening of the Shadow] StartFrame: p16_2.png | Characters: Zahhak | AmbientSFX: deep cavern rumble, crackling volcanic ash, distant low thunder\n[Act 4 (00:24–00:32): The Celestial Warning] StartFrame: p22_2.png | Characters: Kaveh the Blacksmith | AmbientSFX: shimmering celestial wind chime, rushing storm gusts\n[Act 5 (00:32–00:40): Storm & Sacred Oath] StartFrame: p31_1.png | Characters: Zahhak, Fereydun | AmbientSFX: whipping mountain storm wind, flapping banners, distant thunder roll\n[Act 6 (00:40–00:48): The Spark of Fire & Courage] StartFrame: p38_2.png | Characters: Fereydun, Zahhak | AmbientSFX: sharp flint-stone strike, explosive whoosh of roaring golden flames\n[Act 7 (00:48–00:56): Grand Epic Climax] StartFrame: p45_1.png | Characters: Zahhak, Fereydun | AmbientSFX: whoosh of heroic energy, breaking storm clouds, triumphant wind rush\n[Act 8 (00:56–01:04): Iconic Finale & Title Reveal] StartFrame: p01_1.png | Characters: Zahhak, Fereydun | AmbientSFX: gentle triumphant breeze and soft shimmering golden embers\nEnd Title Card Overlay (added in edit at 01:01–01:04): شاهنامه — جلد سوم: قیام کاوه آهنگر و پیروزی فریدون بر ضحاک (جلد سوم).",
     "clips": [
       {
         "id": "trailer_part_1",
         "partNumber": 1,
-        "durationSeconds": 10,
+        "durationSeconds": 8,
         "aspectRatio": "16:9",
-        "title": "Part 1 (0–10s): World & Rising Shadow",
-        "startFramePanelId": "p1_1",
-        "locationId": "loc_alborz",
-        "charactersToUse": [
-          "Zahhak",
-          "Kaveh the Blacksmith"
-        ],
-        "narrationVoiceover": "شده بر بدی دست دیوان دراز — به نیکی نرفتی سخن جز به راز",
-        "endFrameCue": "At second 9–10, camera pushes rapidly through swirling golden embers and dark storm smoke into a dramatic backlit silhouette of the hero gripping their weapon — hold this exact composition as the bridge frame for Part 2.",
-        "videoPrompt": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a high-budget 2.5D graphic-novel motion trailer. Seconds 0–4: Sweeping aerial drone shot gliding over Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below., mist parting to reveal Zahhak and Kaveh the Blacksmith. Seconds 5–8: Smooth low-angle push-in as crimson storm clouds gather on the horizon and glowing embers drift past the lens. Seconds 9–10: Camera accelerates through swirling embers into a tense backlit silhouette of Zahhak raising their weapon. Deep orchestral Persian ney and war-drum build-up, zero on-screen text."
-      },
-      {
-        "id": "trailer_part_2",
-        "partNumber": 2,
-        "durationSeconds": 10,
-        "aspectRatio": "16:9",
-        "title": "Part 2 (10–20s): Clash & Title Reveal",
-        "continuesFrom": "trailer_part_1",
+        "title": "Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p02_2",
         "locationId": "loc_alborz",
         "charactersToUse": [
           "Zahhak"
         ],
+        "narrationVoiceover": "شده بر بدی دست دیوان دراز — به نیکی نرفتی سخن جز به راز",
+        "ambientSfxCue": "soft high-altitude mountain wind and distant eagle cry",
+        "musicCue": "00:00–00:08: Solo haunting Persian ney flute over deep cosmic sub-bass swell.",
+        "endFrameCue": "Smooth slow forward glide into golden mist (clean 0.4s dissolve out into Act 2).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p02_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Slow sweeping aerial drone glide parting sapphire dawn clouds over Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below.. Seconds 5–8: Gentle forward push-in through drifting amber mist as sunbeams illuminate the terraced cedar valleys below. Audio: subtle diegetic ambient sound only (soft high-altitude mountain wind and distant birds) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_2",
+        "partNumber": 2,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 2 (00:08–00:16): The Golden Age & Heroes",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p09_3",
+        "continuesFrom": "trailer_part_1",
+        "locationId": "loc_persian_court",
+        "charactersToUse": [
+          "Zahhak",
+          "Kaveh the Blacksmith"
+        ],
+        "narrationVoiceover": "لب موبدان خشک و رخساره تر — زبان پر ز گفتار با یکدگر",
+        "ambientSfxCue": "gentle mountain breeze, rustling cedar leaves, warm distant hearth",
+        "musicCue": "00:08–00:16: Warm santur arpeggios and kamancheh strings join the ney with noble wonder.",
+        "endFrameCue": "Slow orbit behind hero looking toward darkening horizon (motivated cut on bass hit into Act 3).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p09_3.png) with identical golden-hour lighting to Act 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Subtle living-illustration camera drift across the sunlit terrace where Zahhak and Kaveh the Blacksmith stand in radiant harmony, cloaks and hair swaying naturally in the breeze. Seconds 5–8: Slow heroic arc-shot around Zahhak's noble profile as a distant dark cloud creeps across the far sky. Audio: subtle diegetic ambient sound only (gentle breeze and soft cloth rustle) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_3",
+        "partNumber": 3,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 3 (00:16–00:24): Awakening of the Shadow",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p16_2",
+        "continuesFrom": "trailer_part_2",
+        "locationId": "loc_ahriman_chasm",
+        "charactersToUse": [
+          "Zahhak"
+        ],
+        "narrationVoiceover": "همه هر چه دید اندر او چارپای — بیفگند و زیشان بپرداخت جای",
+        "ambientSfxCue": "deep cavern rumble, crackling volcanic ash, distant low thunder",
+        "musicCue": "00:16–00:24: Sudden low brass braaam, rumbling volcanic bass, and ominous percussion.",
+        "endFrameCue": "Tight push-in on glowing crimson eyes piercing dark smoke (clean flash-cut into Act 4).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p16_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Slow descending tracking shot through rising crimson-violet embers in Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. as Zahhak looms out of shadow. Seconds 5–8: Tense slow push-in toward Zahhak's glowing eyes igniting with dark resolve. Audio: subtle diegetic ambient sound only (deep subterranean rumble and crackling embers) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_4",
+        "partNumber": 4,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 4 (00:24–00:32): The Celestial Warning",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p22_2",
+        "continuesFrom": "trailer_part_3",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Kaveh the Blacksmith"
+        ],
+        "narrationVoiceover": "خروشید و برجست لرزان ز جای — بدرّید و بسپرد محضر به پای",
+        "ambientSfxCue": "shimmering celestial wind chime, rushing storm gusts",
+        "musicCue": "00:24–00:32: Ethereal choir shimmer breaking the dark bass, followed by tense heartbeat drums.",
+        "endFrameCue": "Luminous starlight particles drift across foreground lens (0.4s light-wipe dissolve into Act 5).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p22_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as Kaveh the Blacksmith appears before Kaveh the Blacksmith on a windswept ridge, robes and luminous aura gently billowing. Seconds 5–8: Emotional medium push-in as Kaveh the Blacksmith steels their gaze while glowing starlight particles drift past the camera. Audio: subtle diegetic ambient sound only (shimmering wind and soft celestial chime) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_5",
+        "partNumber": 5,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 5 (00:32–00:40): Storm & Sacred Oath",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p31_1",
+        "continuesFrom": "trailer_part_4",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Zahhak",
+          "Fereydun"
+        ],
+        "narrationVoiceover": "ببستند یارانش یکسر کمر — همیدون به دریا نهادند سر",
+        "ambientSfxCue": "whipping mountain storm wind, flapping banners, distant thunder roll",
+        "musicCue": "00:32–00:40: Driving Persian daf and tombak war-drums accelerate beneath soaring cello ostinato.",
+        "endFrameCue": "Hero steps forward into amber torchlight (rhythmic cut on drum impact into Act 6).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p31_1.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Low-angle slow push-in on Zahhak and Fereydun standing resolute against whipping wind and distant lightning, banners snapping heroically. Seconds 5–8: Intense medium close-up as Fereydun raises their chin in a solemn oath, eyes reflecting warm amber torchlight. Audio: subtle diegetic ambient sound only (whipping storm wind and snapping fabric banners) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_6",
+        "partNumber": 6,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 6 (00:40–00:48): The Spark of Fire & Courage",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p38_2",
+        "continuesFrom": "trailer_part_5",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Fereydun",
+          "Zahhak"
+        ],
+        "narrationVoiceover": "که او داشتی گنج و تخت و سرای — شگفتی به دلسوزگی کدخدای",
+        "ambientSfxCue": "sharp flint-stone strike, explosive whoosh of roaring golden flames",
+        "musicCue": "00:40–00:48: Explosive orchestral brass fanfare with blazing cymbal swell.",
+        "endFrameCue": "Golden fire wave sweeps across frame (clean flame-wipe transition into Act 7).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p38_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Dynamic slow-motion burst as Fereydun leaps into action amid rocky crags, a dazzling shower of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Swirling ribbons of luminous golden fire push back the encroaching dark mist of Zahhak. Audio: subtle diegetic ambient sound only (sharp flint spark strike and roaring fire whoosh) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_7",
+        "partNumber": 7,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 7 (00:48–00:56): Grand Epic Climax",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p45_1",
+        "continuesFrom": "trailer_part_6",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Zahhak",
+          "Fereydun"
+        ],
+        "narrationVoiceover": "چو شب گردش روز پرگار زد — فروزنده را مهره در قار زد",
+        "ambientSfxCue": "whoosh of heroic energy, breaking storm clouds, triumphant wind rush",
+        "musicCue": "00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.",
+        "endFrameCue": "Storm clouds break into golden sunrise (0.5s smooth crossfade into Act 8 finale).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p45_1.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, Fereydun and Zahhak leading the charge with luminous energy trails (heroic mythic adventure tone for young readers). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and Zahhak's shadows dissolve. Audio: subtle diegetic ambient sound only (rushing wind and crackling light energy) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_8",
+        "partNumber": 8,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 8 (00:56–01:04): Iconic Finale & Title Reveal",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p01_1",
+        "continuesFrom": "trailer_part_7",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Zahhak",
+          "Fereydun"
+        ],
         "narrationVoiceover": "همی راند از این گونه تا شیرخوان — جهان را چو این بشنوی پیر خوان",
+        "ambientSfxCue": "gentle triumphant breeze and soft shimmering golden embers",
+        "musicCue": "00:56–01:04: Resonant Persian santur and solitary deep gong fading into a warm heroic chord.",
         "endTitleCard": "شاهنامه | جلد سوم: قیام کاوه آهنگر و پیروزی فریدون بر ضحاک",
-        "endFrameCue": "At second 8–10, embers clear into a rich dark obsidian backdrop for the metallic-gold book title card reveal.",
-        "videoPrompt": "Seamless direct continuation from the final silhouette frame of Part 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a dynamic graphic-novel motion trailer. Seconds 0–3: Explosive Dutch-angle whip-pan from the silhouette into a kinetic clash of light and shadow featuring Zahhak, sparks and ink-style energy trails flying across the screen. Seconds 4–7: Intense macro close-up on Zahhak's determined eyes reflecting golden fire, pulling back into an epic hero pose atop the ridge. Seconds 8–10: Blazing embers sweep across the frame and fade into a sleek dark obsidian finish ready for the book title overlay. Thundering epic Persian percussion crescendo ending on a resonant chime."
+        "endFrameCue": "Golden embers drift upward into a clean dark obsidian backdrop (01:01–01:04) for the metallic-gold book title card.",
+        "videoPrompt": "Animate from the uploaded cover artwork (p49_2.png or p01_1.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Majestic slow pull-back revealing Zahhak and Fereydun standing victorious atop the sunlit twin peaks of Alborz Sacred Mountain Range, golden banners and embers rising into a clear sapphire sky. Seconds 5–8: Camera tilts gently upward into drifting golden sparks that darken smoothly into a sleek obsidian finish ready for the book title overlay. Audio: subtle diegetic ambient sound only (soft triumphant mountain breeze) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       }
     ]
   }

@@ -123,4 +123,9 @@ export const api = {
       missingCount: number;
       missing: { fileName: string; pageNumber: number }[];
     }>("/api/missing-panels"),
+  exportDigital: (raw = false) =>
+    request<{ ok: boolean; files: string[]; summary: string }>("/api/export-digital", {
+      method: "POST",
+      body: JSON.stringify({ raw }),
+    }),
 };

@@ -12,6 +12,11 @@ const LAYOUT_SPECS = {
 };
 
 const NEGATIVE_LEAK_RE = /\b(blood|gore|gory|corpse|severed|decapitat\w*|nude|nudity)\b/i;
+const ZWNJ_SPACE_RE = /(?:^|\s)(می|نمی)\s+[آ-ی]{2,}|[آ-ی]{2,}\s+ها(?:ی|یی)?(?=\s|[.،!؟]|$)/u;
+const SEASON_RE = /\b(spring|summer|autumn|fall|winter|subterranean|volcanic|dawn|snow)\b/i;
+const CLOTHING_RE = /\b(robes?|armor|cape|cloak|tunic|crown|pelts?|apron|scale-mail|sash|garments?)\b/i;
+const POSITION_RE = /\b(foreground|midground|background|left|right|center|flanked|semicircle)\b/i;
+const FACING_RE = /\b(facing|profile|gaze|three-quarter|looking|viewed from)\b/i;
 
 function verifyVolume(bookSlug, volumeSlug) {
   const outDir = path.resolve("books", bookSlug, "volumes", volumeSlug, "output");
@@ -35,6 +40,11 @@ function verifyVolume(bookSlug, volumeSlug) {
   let totalNar = 0;
   let totalBub = 0;
   let consecutiveSameLayout = 0;
+  let zwnjIssues = 0;
+  let seasonHits = 0;
+  let clothingHits = 0;
+  let positionHits = 0;
+  let facingHits = 0;
 
   if (plan.pages.length < 52) {
     issues.push(`Expected at least 52 pages (50 story + cover + back-cover), got ${plan.pages.length}`);
@@ -79,6 +89,10 @@ function verifyVolume(bookSlug, volumeSlug) {
       }
 
       prompts.add(pan.imagePrompt);
+      if (SEASON_RE.test(pan.imagePrompt)) seasonHits++;
+      if (CLOTHING_RE.test(pan.imagePrompt)) clothingHits++;
+      if (POSITION_RE.test(pan.imagePrompt)) positionHits++;
+      if (FACING_RE.test(pan.imagePrompt)) facingHits++;
       if (NEGATIVE_LEAK_RE.test(pan.imagePrompt)) {
         issues.push(`Negative-word leakage in ${pan.fileName}`);
       }
@@ -89,10 +103,12 @@ function verifyVolume(bookSlug, volumeSlug) {
       if (pan.narrationBox) {
         totalNar++;
         nars.add(pan.narrationBox);
+        if (ZWNJ_SPACE_RE.test(pan.narrationBox)) zwnjIssues++;
       }
       for (const b of pan.speechBubbles || []) {
         totalBub++;
         bubs.add(b.text);
+        if (ZWNJ_SPACE_RE.test(b.text)) zwnjIssues++;
       }
       for (const ch of pan.charactersToTag || []) {
         if (!validChars.has(ch)) {
@@ -132,6 +148,14 @@ function verifyVolume(bookSlug, volumeSlug) {
     poems: `${poems.size}/${plan.pages.length}`,
     narrations: `${nars.size}/${totalNar}`,
     bubbles: `${bubs.size}/${totalBub}`,
+    glossary: Array.isArray(plan.glossary) ? plan.glossary.length : 0,
+    zwnjIssues,
+    stagingPct: {
+      season: totalPanels > 0 ? Math.round((seasonHits / totalPanels) * 100) : 0,
+      clothing: totalPanels > 0 ? Math.round((clothingHits / totalPanels) * 100) : 0,
+      position: totalPanels > 0 ? Math.round((positionHits / totalPanels) * 100) : 0,
+      facing: totalPanels > 0 ? Math.round((facingHits / totalPanels) * 100) : 0,
+    },
     chars2Part: `${bundle.characters.length}/${bundle.characters.length}`,
     locations: bundle.locations.length,
     trailerClips: bundle.trailer?.clips?.length || 0,

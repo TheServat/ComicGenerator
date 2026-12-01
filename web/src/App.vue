@@ -259,6 +259,13 @@ async function fetchMissingPanels() {
   });
 }
 
+async function exportDigitalNow() {
+  await runAction("Rendering Webtoon, CBZ, EPUB3 & Social slides...", async () => {
+    const res = await api.exportDigital(false);
+    notify(`Digital export ready: ${res.files.join(", ")}`);
+  });
+}
+
 async function onImportZipFile(ev: Event) {
   const input = ev.target as HTMLInputElement;
   const file = input.files?.[0];
@@ -561,6 +568,9 @@ onMounted(refreshAll);
               </label>
               <button class="btn" :disabled="loading" @click="fetchMissingPanels">
                 Check Missing Panels
+              </button>
+              <button class="btn" :disabled="loading" @click="exportDigitalNow">
+                Export Digital (CBZ/EPUB3)
               </button>
             </div>
             <div v-if="missingReport" class="subtitle">

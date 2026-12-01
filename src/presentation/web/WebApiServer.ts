@@ -810,6 +810,27 @@ export class WebApiServer {
       return;
     }
 
+    if (method === "POST" && pathname === "/api/export-digital") {
+      const body = await readBody(req);
+      const { bookSlug, volumeSlug } = this.deps.repo.getActiveSelection();
+      const { outputDir } = this.deps.repo.getPaths();
+      const scriptArgs = [
+        path.join(process.cwd(), "scripts", "export-digital.mjs"),
+        bookSlug,
+        volumeSlug,
+      ];
+      if (body?.raw) scriptArgs.push("--raw");
+      const out = execFileSync("node", scriptArgs, { encoding: "utf-8" });
+      const files = [
+        "webtoon.html",
+        "social-slides.json",
+        `${volumeSlug}.cbz`,
+        `${volumeSlug}.epub`,
+      ].filter((f) => fs.existsSync(path.join(outputDir, f)));
+      sendJson(res, 200, { ok: true, files, summary: out.trim() });
+      return;
+    }
+
     if (method === "POST" && pathname === "/api/pdf") {
       const body = await readBody(req);
       let trim: PdfTrimSize;

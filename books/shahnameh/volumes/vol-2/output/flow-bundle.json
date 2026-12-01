@@ -118,15 +118,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p02_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Tahmuras"
       ],
       "continuityNote": "Ancient Persian Royal Court coronation [Page 2/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "King Tahmuras stepping onto the sunlit limestone terrace of the Ancient Persian Royal Court, golden crown gleaming against morning clouds over Alborz. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "King Tahmuras stepping onto the sunlit limestone terrace of the Ancient Persian Royal Court, golden crown gleaming against morning clouds over Alborz. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p2_2",
@@ -134,15 +134,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p02_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Tahmuras"
       ],
       "continuityNote": "Ancient Persian Royal Court coronation [Page 2/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Cheering citizens waving crimson-and-gold silk banners as King Tahmuras raises his coiled golden lasso in a bold heroic vow. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Cheering citizens waving crimson-and-gold silk banners as King Tahmuras raises his coiled golden lasso in a bold heroic vow. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_1",
@@ -245,7 +245,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p05_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -261,7 +261,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p05_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -430,8 +430,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p09_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Tahmuras",
@@ -439,7 +439,7 @@
       ],
       "continuityNote": "Alborz sky riding bound Ahriman [Page 9/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Mythic graphic-novel spread: King Tahmuras triumphantly riding a subdued shadowy winged steed form of Ahriman high above the clouds of Alborz. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Mythic graphic-novel spread: King Tahmuras triumphantly riding a subdued shadowy winged steed form of Ahriman high above the clouds of Alborz. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p9_2",
@@ -447,8 +447,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p09_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Tahmuras",
@@ -456,7 +456,7 @@
       ],
       "continuityNote": "Alborz sky riding bound Ahriman [Page 9/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Villagers far below looking up at the golden sky in sheer amazement, cheering the name 'Tahmuras the Demon-Binder!' Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Villagers far below looking up at the golden sky in sheer amazement, cheering the name 'Tahmuras the Demon-Binder!' Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_1",
@@ -608,8 +608,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p13_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Tahmuras",
@@ -617,7 +617,7 @@
       ],
       "continuityNote": "Royal Court passing legacy to Jamshid [Page 13/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Elder King Tahmuras placing the royal crown gently upon tall, radiant young King Jamshid under a golden sunset arch. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Elder King Tahmuras placing the royal crown gently upon tall, radiant young King Jamshid under a golden sunset arch. Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p13_2",
@@ -625,8 +625,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p13_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Tahmuras",
@@ -634,7 +634,7 @@
       ],
       "continuityNote": "Royal Court passing legacy to Jamshid [Page 13/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Young King Jamshid standing proudly at the palace balustrade gazing out over a flourishing kingdom ready for a new era. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Young King Jamshid standing proudly at the palace balustrade gazing out over a flourishing kingdom ready for a new era. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p14_1",
@@ -642,15 +642,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p14_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Tahmuras"
       ],
       "continuityNote": "Alborz pastures domesticating herds [Page 14/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Sunlit alpine pastures of Alborz filled with white sheep and wooden fences built by cheerful shepherds. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Sunlit alpine pastures of Alborz filled with white sheep and wooden fences built by cheerful shepherds. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p14_2",
@@ -658,7 +658,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 2,
       "fileName": "p14_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -674,15 +674,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 3,
       "fileName": "p14_3.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Tahmuras"
       ],
       "continuityNote": "Alborz pastures domesticating herds [Page 14/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "King Tahmuras inspecting a lush green hillside orchard with Shidasp. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "King Tahmuras inspecting a lush green hillside orchard with Shidasp. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p14_4",
@@ -690,7 +690,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 4,
       "fileName": "p14_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -706,15 +706,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p15_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Tahmuras"
       ],
       "continuityNote": "Alborz lookout spotting shadow scouts [Page 15/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Mountain watchmen pointing urgently from a snow-dusted crag toward faint purple flares rising in the northern gorge. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Mountain watchmen pointing urgently from a snow-dusted crag toward faint purple flares rising in the northern gorge. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p15_2",
@@ -722,15 +722,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p15_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Tahmuras"
       ],
       "continuityNote": "Alborz lookout spotting shadow scouts [Page 15/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "King Tahmuras strapping on his bronze scale armor and coiling his glowing golden lasso by torchlight. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "King Tahmuras strapping on his bronze scale armor and coiling his glowing golden lasso by torchlight. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p16_1",
@@ -755,7 +755,7 @@
       "panelIndex": 2,
       "fileName": "p16_2.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Tahmuras"
@@ -786,15 +786,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p17_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Ancient Persian Royal Court Jamshid enthroned [Page 17/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Heroic vertical portrait of King Jamshid on his jeweled turquoise-and-gold throne, sunbeams streaming through bull-headed limestone columns. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Heroic vertical portrait of King Jamshid on his jeweled turquoise-and-gold throne, sunbeams streaming through bull-headed limestone columns. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p17_2",
@@ -802,7 +802,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p17_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -818,15 +818,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p18_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Forge crafting armor and weapons [Page 18/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Glowing royal smithy where master smiths quench gleaming steel helmets in steaming stone troughs under Jamshid's supervision. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Glowing royal smithy where master smiths quench gleaming steel helmets in steaming stone troughs under Jamshid's supervision. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p18_2",
@@ -834,8 +834,8 @@
       "layoutType": "grid_quad",
       "panelIndex": 2,
       "fileName": "p18_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "charactersToUse": [
         "King Jamshid"
       ],
@@ -849,15 +849,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 3,
       "fileName": "p18_3.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Forge crafting armor and weapons [Page 18/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Young guards testing balanced shields and bows in a sunlit training courtyard. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Young guards testing balanced shields and bows in a sunlit training courtyard. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p18_4",
@@ -865,7 +865,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 4,
       "fileName": "p18_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -881,15 +881,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p19_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Textile Hall silk and linen [Page 19/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Vibrant sunlit bazaar filled with cascading bolts of emerald, sapphire, crimson, and gold silk swaying in the breeze. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Vibrant sunlit bazaar filled with cascading bolts of emerald, sapphire, crimson, and gold silk swaying in the breeze. Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p19_2",
@@ -897,15 +897,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p19_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Textile Hall silk and linen [Page 19/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Joyful weavers presenting shimmering embroidered robes to King Jamshid on the palace steps. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Joyful weavers presenting shimmering embroidered robes to King Jamshid on the palace steps. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p20_1",
@@ -1009,14 +1009,14 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p22_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Persian Sea ships and jewels [Page 22/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Sleek wooden Persian sailing ships with crimson-and-gold sails gliding across sparkling turquoise waves under billowing white clouds. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Sleek wooden Persian sailing ships with crimson-and-gold sails gliding across sparkling turquoise waves under billowing white clouds. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p22_2",
@@ -1024,14 +1024,14 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p22_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Persian Sea ships and jewels [Page 22/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Royal healers and jewelers presenting glowing turquoise gems, saffron, and healing herbs in carved alabaster bowls. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Royal healers and jewelers presenting glowing turquoise gems, saffron, and healing herbs in carved alabaster bowls. Wide lateral composition with layered foreground, midground, and distant horizon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p23_1",
@@ -1055,8 +1055,8 @@
       "layoutType": "manga_five",
       "panelIndex": 2,
       "fileName": "p23_2.png",
-      "aspectRatio": "3:4",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "1:1",
+      "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
@@ -1071,8 +1071,8 @@
       "layoutType": "manga_five",
       "panelIndex": 3,
       "fileName": "p23_3.png",
-      "aspectRatio": "3:4",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "1:1",
+      "cameraAngle": "Expressive Close-Up",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
@@ -1087,7 +1087,7 @@
       "layoutType": "manga_five",
       "panelIndex": 4,
       "fileName": "p23_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -1103,7 +1103,7 @@
       "layoutType": "manga_five",
       "panelIndex": 5,
       "fileName": "p23_5.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -1119,15 +1119,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p24_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Court three hundred years of peace [Page 24/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Golden aerial panorama of thriving terraced cities, sparkling aqueducts, lush green orchards, and bustling marketplaces below Alborz. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Golden aerial panorama of thriving terraced cities, sparkling aqueducts, lush green orchards, and bustling marketplaces below Alborz. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p24_2",
@@ -1135,15 +1135,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p24_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Court three hundred years of peace [Page 24/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "King Jamshid standing alone on the highest balcony, a subtle shadow of excessive pride creeping into his expression. Natural foreground elements framing the central scene for deep parallax. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "King Jamshid standing alone on the highest balcony, a subtle shadow of excessive pride creeping into his expression. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_1",
@@ -1152,14 +1152,14 @@
       "panelIndex": 1,
       "fileName": "p25_1.png",
       "aspectRatio": "9:16",
-      "cameraAngle": "Low-Angle Monumental Shot",
+      "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Court pride creeps into Jamshid [Page 25/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Dramatic low-angle vertical shot of King Jamshid looking down haughtily from his towering throne as the sky behind the columns turns cool overcast gray. Low-angle upward perspective emphasizing heroic scale and depth. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dramatic low-angle vertical shot of King Jamshid looking down haughtily from his towering throne as the sky behind the columns turns cool overcast gray. Three-quarter medium framing capturing expressive posture and environmental context. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_2",
@@ -1184,7 +1184,7 @@
       "panelIndex": 3,
       "fileName": "p25_3.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
@@ -1247,15 +1247,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p27_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Court unrest spreads across land [Page 27/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Noble commanders riding away from the misty palace gates on horseback under a heavy gray sky. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Noble commanders riding away from the misty palace gates on horseback under a heavy gray sky. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p27_2",
@@ -1263,15 +1263,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p27_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Court unrest spreads across land [Page 27/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "King Jamshid sitting lonely on his vast empty terrace as autumn leaves blow across the silent stone floor. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "King Jamshid sitting lonely on his vast empty terrace as autumn leaves blow across the silent stone floor. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p28_1",
@@ -1280,14 +1280,14 @@
       "panelIndex": 1,
       "fileName": "p28_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Backlit Side-Profile Shot",
+      "cameraAngle": "Ground-Level Upward Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Court mining turquoise and rubies [Page 28/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Bright lantern-lit mountain quarry where miners carefully lift shimmering blue turquoise veins from pale rock. Dramatic side-profile composition with crisp backlit rim-lighting. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Bright lantern-lit mountain quarry where miners carefully lift shimmering blue turquoise veins from pale rock. Dramatic ground-level upward angle emphasizing towering vertical scale. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p28_2",
@@ -1296,7 +1296,7 @@
       "panelIndex": 2,
       "fileName": "p28_2.png",
       "aspectRatio": "1:1",
-      "cameraAngle": "Three-Quarter Dramatic Medium",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
@@ -1327,7 +1327,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p29_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "charactersToUse": [
         "King Jamshid"
@@ -1342,7 +1342,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p29_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -1454,15 +1454,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p32_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Court Jamshid assembly of pride [Page 32/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "King Jamshid standing imperiously atop the grand steps looking down at a silent, uneasy hall of nobles and sages. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "King Jamshid standing imperiously atop the grand steps looking down at a silent, uneasy hall of nobles and sages. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p32_2",
@@ -1470,15 +1470,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p32_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid"
       ],
       "continuityNote": "Royal Court Jamshid assembly of pride [Page 32/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "A white-bearded sage stepping back with a troubled frown as dark clouds gather outside the tall windows. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "A white-bearded sage stepping back with a troubled frown as dark clouds gather outside the tall windows. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p33_1",
@@ -1584,7 +1584,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p35_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
@@ -1601,7 +1601,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p35_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1618,8 +1618,8 @@
       "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p36_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zahhak",
@@ -1627,7 +1627,7 @@
       ],
       "continuityNote": "Banquet hall Iblis as royal chef [Page 36/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Disguised Iblis presenting gleaming golden covered trays of aromatic royal dishes in a lavish torch-lit dining hall. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Disguised Iblis presenting gleaming golden covered trays of aromatic royal dishes in a lavish torch-lit dining hall. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p36_2",
@@ -1635,7 +1635,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 2,
       "fileName": "p36_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1652,8 +1652,8 @@
       "layoutType": "grid_quad",
       "panelIndex": 3,
       "fileName": "p36_3.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zahhak",
@@ -1661,7 +1661,7 @@
       ],
       "continuityNote": "Banquet hall Iblis as royal chef [Page 36/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Iblis bowing smoothly with a hidden wicked glint in his eyes. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Iblis bowing smoothly with a hidden wicked glint in his eyes. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p36_4",
@@ -1669,7 +1669,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 4,
       "fileName": "p36_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1737,8 +1737,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p38_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Zahhak",
@@ -1746,7 +1746,7 @@
       ],
       "continuityNote": "Dark chamber Iblis disguised as physician [Page 38/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Troubled Zahhak sitting in a shadowed candle-lit hall with the two restless black serpents coiled over his bronze pauldrons. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Troubled Zahhak sitting in a shadowed candle-lit hall with the two restless black serpents coiled over his bronze pauldrons. Natural foreground elements framing the central scene for deep parallax. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p38_2",
@@ -1754,8 +1754,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p38_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Zahhak",
@@ -1763,7 +1763,7 @@
       ],
       "continuityNote": "Dark chamber Iblis disguised as physician [Page 38/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Iblis disguised in a tall dark physician's hood whispering his sinister counsel while purple shadow wisps curl across the floor. Natural foreground elements framing the central scene for deep parallax. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Iblis disguised in a tall dark physician's hood whispering his sinister counsel while purple shadow wisps curl across the floor. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p39_1",
@@ -1868,7 +1868,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p41_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1884,7 +1884,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p41_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -1948,8 +1948,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p43_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid",
@@ -1957,7 +1957,7 @@
       ],
       "continuityNote": "Eastern sea shore fall of Jamshid [Page 43/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Poetic twilight seascape: weary elder Jamshid standing by rolling misty waves on a rocky eastern shore as Zahhak's distant ships appear on the horizon. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Poetic twilight seascape: weary elder Jamshid standing by rolling misty waves on a rocky eastern shore as Zahhak's distant ships appear on the horizon. Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p43_2",
@@ -1965,8 +1965,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p43_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "King Jamshid",
@@ -1974,7 +1974,7 @@
       ],
       "continuityNote": "Eastern sea shore fall of Jamshid [Page 43/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "A single golden crown resting peacefully on dark coastal rocks as the tide washes gently over the sand (dignified symbolic ending, zero graphic imagery). Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "A single golden crown resting peacefully on dark coastal rocks as the tide washes gently over the sand (dignified symbolic ending, zero graphic imagery). Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p44_1",
@@ -2030,15 +2030,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p45_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Alborz mountain refuge hidden spark of hope [Page 45/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Hopeful mountain campsite hidden high in the sunlit emerald valleys of Alborz where rescued youths gather safely beneath cedar trees. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Hopeful mountain campsite hidden high in the sunlit emerald valleys of Alborz where rescued youths gather safely beneath cedar trees. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p45_2",
@@ -2046,15 +2046,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p45_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Alborz mountain refuge hidden spark of hope [Page 45/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Dramatic closing teaser: sparks flying from a rugged blacksmith's anvil as a leather apron hangs ready — setting up Volume 3: Kaveh & Fereydun! Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dramatic closing teaser: sparks flying from a rugged blacksmith's anvil as a leather apron hangs ready — setting up Volume 3: Kaveh & Fereydun! Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p46_1",
@@ -2063,7 +2063,7 @@
       "panelIndex": 1,
       "fileName": "p46_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Backlit Side-Profile Shot",
+      "cameraAngle": "Ground-Level Upward Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
         "Zahhak",
@@ -2071,7 +2071,7 @@
       ],
       "continuityNote": "Desert night Iblis whispers ambition [Page 46/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Moonlit desert balcony where shadowed Iblis leans near restless Zahhak beneath a crimson crescent moon. Dramatic side-profile composition with crisp backlit rim-lighting. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Moonlit desert balcony where shadowed Iblis leans near restless Zahhak beneath a crimson crescent moon. Dramatic ground-level upward angle emphasizing towering vertical scale. Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p46_2",
@@ -2080,7 +2080,7 @@
       "panelIndex": 2,
       "fileName": "p46_2.png",
       "aspectRatio": "1:1",
-      "cameraAngle": "Three-Quarter Dramatic Medium",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "charactersToUse": [
         "Zahhak",
         "Iblis"
@@ -2112,7 +2112,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p47_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_ahriman_chasm",
       "charactersToUse": [
@@ -2128,7 +2128,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p47_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [
         "Zahhak"
@@ -2191,15 +2191,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 1,
       "fileName": "p49_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Royal Court dark reign begins [Page 49/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Iron-armored guards hanging dark crimson-and-black banners along the once-bright limestone columns. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Iron-armored guards hanging dark crimson-and-black banners along the once-bright limestone columns. Dramatic side-profile composition with crisp backlit rim-lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p49_2",
@@ -2207,7 +2207,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 2,
       "fileName": "p49_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -2223,15 +2223,15 @@
       "layoutType": "grid_quad",
       "panelIndex": 3,
       "fileName": "p49_3.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "aspectRatio": "3:4",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Royal Court dark reign begins [Page 49/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Two quiet sisters, Shahrnaz and Arnavaz, looking out from a high palace window with brave, hopeful eyes. Tight cinematic close-up with shallow depth of field and crisp rim lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Two quiet sisters, Shahrnaz and Arnavaz, looking out from a high palace window with brave, hopeful eyes. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p49_4",
@@ -2239,7 +2239,7 @@
       "layoutType": "grid_quad",
       "panelIndex": 4,
       "fileName": "p49_4.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "3:4",
       "cameraAngle": "Three-Quarter Dramatic Medium",
       "locationId": "loc_alborz",
       "charactersToUse": [
@@ -2255,15 +2255,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p50_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Royal kitchen secret mercy of Armayel and Garmayel [Page 50/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Two brave young cooks in humble linen robes quietly unlocking a moonlit garden postern gate to guide a rescued youth toward the mountain trail. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Two brave young cooks in humble linen robes quietly unlocking a moonlit garden postern gate to guide a rescued youth toward the mountain trail. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p50_2",
@@ -2271,15 +2271,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p50_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zahhak"
       ],
       "continuityNote": "Royal kitchen secret mercy of Armayel and Garmayel [Page 50/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Rescued youths looking back gratefully before climbing swiftly into the protective green woods of Alborz. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Rescued youths looking back gratefully before climbing swiftly into the protective green woods of Alborz. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p51_1",
@@ -2343,41 +2343,175 @@
     }
   ],
   "trailer": {
-    "title": "شاهنامه — جلد دوم: طهمورث دیوبند، جمشید و برآمدن ضحاک (Official Book Trailer)",
-    "totalDurationSeconds": 20,
+    "title": "شاهنامه — جلد دوم: طهمورث دیوبند، جمشید و برآمدن ضحاک (Official 64s Cinema Trailer)",
+    "totalDurationSeconds": 64,
     "aspectRatio": "16:9",
+    "visualContinuityLock": "Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.",
+    "flowSceneBuilderGuide": "HOW TO PREVENT ARTIFICIAL CUTS & BROKEN AUDIO: 1) VISUAL LOCK: In Google Flow, use 'Frames to Video' and upload each clip's exact `startFramePanelId` PNG (from output/panels/) + Character Ingredients so lighting, faces, and art style stay 100% identical across all 8 clips. 2) AUDIO LOCK: Every clip prompt forbids Veo from generating music/speech (subtle ambient only). Instead, generate ONE continuous 64s soundtrack using `audioProduction.masterMusicPrompt` (Google Lyria / MusicFX / Suno) and ONE continuous 64s Persian voiceover using `audioProduction.masterVoiceoverScript` (Gemini TTS / ElevenLabs / studio). 3) FINAL FUSION: Combine the 8 clips (0.4s crossfades) + 1 continuous music track + 1 continuous VO in CapCut/Premiere or with `audioProduction.ffmpegAssemblyTemplate`.",
+    "audioProduction": {
+      "strategy": "Never rely on Veo's per-clip 8s auto-music. Generate 8 visually-locked Frames-to-Video clips (ambient SFX only), lay ONE continuous 64s orchestral soundtrack underneath, and ONE continuous 64s Persian voiceover on top so audio never resets at 8s boundaries.",
+      "masterMusicPrompt": "64-second continuous cinematic Persian epic orchestral trailer soundtrack (100% seamless single track, no abrupt restarts, 96 BPM accelerating to 118 BPM, D minor to D major heroic resolution): 00:00–00:08: Haunting solo Persian ney flute over deep atmospheric sub-bass drone. 00:08–00:16: Warm santur arpeggios and emotional kamancheh strings enter with noble wonder. 00:16–00:24: Sudden deep cinematic brass braaam, dark cello ostinato, rumbling volcanic low percussion. 00:24–00:32: Ethereal shimmering choir chord pierces the darkness, joined by tense heartbeat daf pulses. 00:32–00:40: Driving Persian daf and tombak war-drums build momentum under soaring strings. 00:40–00:48: Explosive brass fanfare, blazing cymbal swell, heroic rhythmic energy. 00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at maximum emotional climax. 00:56–01:04: Grand resonant gong hit resolving into a warm triumphant santur chord and clean 2-second fade-out.",
+      "masterVoiceoverScript": "# Continuous 64-Second Persian Narrator Voiceover (record/generate as ONE single audio track so voice tone & acoustics never break)\n[00:01–00:08] (آرام، اسطوره‌ای و پرشکوه): «پسر بد مر او را یکی هوشمند — گرانمایه طهمورث دیو بند»\n[00:09–00:15] (گرم و امیدوار): «در سپیده‌دمِ جهان، بر فرازِ البرزِ سپیدپوش، نخستین پادشاهیِ داد و دوستی آغاز شد…»\n[00:17–00:23] (تیره، بم و رازآلود): «اما در ژرفای تاریکی، حسدِ اهریمن بیدار شد تا نورِ جهان را خاموش کند!»\n[00:25–00:31] (نورانی و پرهیجان): «تا آنکه فرشتهٔ سروش از آسمان فرود آمد و زنگِ خطر را به صدا درآورد…»\n[00:33–00:39] (استوار و حماسی): «سوگند بر قلهٔ کوه بسته شد؛ نبردِ روشنایی و تاریکی آغاز گردید!»\n[00:41–00:48] (پرشتاب و پرانرژی): «جرقه‌ای از دلِ سنگ جهید… و آتش، هدیهٔ جاودانِ خرد، شب را شکافت!»\n[00:49–00:55] (اوج حماسی): «بدو گفت دارم من این کام تو — بلندی بگیرد از این نام تو»\n[00:57–01:03] (باوقار و ماندگار): «شاهنامه — جلد دوم: طهمورث دیوبند، جمشید و برآمدن ضحاک. حماسهٔ جاودانِ ایران، این‌بار به شکلی که هرگز ندیده‌اید!»",
+      "ffmpegAssemblyTemplate": "# Step 1: Concatenate 8 Veo clips with smooth 0.4s cinematic crossfades (strip Veo's choppy audio)\n# Step 2: Mix ONE continuous 64s master_music.mp3 (at 38% volume) + ONE continuous 64s master_vo.mp3 (at 100%)\nffmpeg -i clip1.mp4 -i clip2.mp4 -i clip3.mp4 -i clip4.mp4 -i clip5.mp4 -i clip6.mp4 -i clip7.mp4 -i clip8.mp4 -i master_music.mp3 -i master_vo.mp3 -filter_complex \"[0:v][1:v]xfade=transition=fade:duration=0.4:offset=7.6[v1];[v1][2:v]xfade=transition=fade:duration=0.4:offset=15.2[v2];[v2][3:v]xfade=transition=fade:duration=0.4:offset=22.8[v3];[v3][4:v]xfade=transition=fade:duration=0.4:offset=30.4[v4];[v4][5:v]xfade=transition=fade:duration=0.4:offset=38.0[v5];[v5][6:v]xfade=transition=fade:duration=0.4:offset=45.6[v6];[v6][7:v]xfade=transition=fade:duration=0.4:offset=53.2[vout];[8:a]volume=0.38[bgm];[9:a]volume=1.0[vo];[bgm][vo]amix=inputs=2:duration=longest:normalize=0[aout]\" -map \"[vout]\" -map \"[aout]\" -c:v libx264 -pix_fmt yuv420p -crf 18 -c:a aac -b:a 192k trailer_64s_master.mp4"
+    },
+    "masterVideoPrompt": "64-SECOND SEAMLESS GRAPHIC NOVEL TRAILER — شاهنامه: جلد دوم: طهمورث دیوبند، جمشید و برآمدن ضحاک (16:9, 8 x 8s Frames-to-Video Google Flow Veo 3 sequence + 1 continuous 64s music track + 1 continuous 64s Persian VO).\nVisual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.\n[Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz] StartFrame: p02_2.png | Characters: Ahriman | AmbientSFX: soft high-altitude mountain wind and distant eagle cry\n[Act 2 (00:08–00:16): The Golden Age & Heroes] StartFrame: p09_2.png | Characters: Ahriman, Black Demon (Div) | AmbientSFX: gentle mountain breeze, rustling cedar leaves, warm distant hearth\n[Act 3 (00:16–00:24): Awakening of the Shadow] StartFrame: p17_2.png | Characters: Ahriman | AmbientSFX: deep cavern rumble, crackling volcanic ash, distant low thunder\n[Act 4 (00:24–00:32): The Celestial Warning] StartFrame: p27_1.png | Characters: Black Demon (Div) | AmbientSFX: shimmering celestial wind chime, rushing storm gusts\n[Act 5 (00:32–00:40): Storm & Sacred Oath] StartFrame: p32_2.png | Characters: Ahriman, King Tahmuras | AmbientSFX: whipping mountain storm wind, flapping banners, distant thunder roll\n[Act 6 (00:40–00:48): The Spark of Fire & Courage] StartFrame: p38_2.png | Characters: King Tahmuras, Ahriman | AmbientSFX: sharp flint-stone strike, explosive whoosh of roaring golden flames\n[Act 7 (00:48–00:56): Grand Epic Climax] StartFrame: p43_2.png | Characters: Ahriman, King Tahmuras | AmbientSFX: whoosh of heroic energy, breaking storm clouds, triumphant wind rush\n[Act 8 (00:56–01:04): Iconic Finale & Title Reveal] StartFrame: p01_1.png | Characters: Ahriman, King Tahmuras | AmbientSFX: gentle triumphant breeze and soft shimmering golden embers\nEnd Title Card Overlay (added in edit at 01:01–01:04): شاهنامه — جلد دوم: طهمورث دیوبند، جمشید و برآمدن ضحاک (جلد دوم).",
     "clips": [
       {
         "id": "trailer_part_1",
         "partNumber": 1,
-        "durationSeconds": 10,
+        "durationSeconds": 8,
         "aspectRatio": "16:9",
-        "title": "Part 1 (0–10s): World & Rising Shadow",
-        "startFramePanelId": "p1_1",
-        "locationId": "loc_alborz",
-        "charactersToUse": [
-          "Ahriman",
-          "Black Demon (Div)"
-        ],
-        "narrationVoiceover": "پسر بد مر او را یکی هوشمند — گرانمایه طهمورث دیو بند",
-        "endFrameCue": "At second 9–10, camera pushes rapidly through swirling golden embers and dark storm smoke into a dramatic backlit silhouette of the hero gripping their weapon — hold this exact composition as the bridge frame for Part 2.",
-        "videoPrompt": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a high-budget 2.5D graphic-novel motion trailer. Seconds 0–4: Sweeping aerial drone shot gliding over Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below., mist parting to reveal Ahriman and Black Demon (Div). Seconds 5–8: Smooth low-angle push-in as crimson storm clouds gather on the horizon and glowing embers drift past the lens. Seconds 9–10: Camera accelerates through swirling embers into a tense backlit silhouette of Ahriman raising their weapon. Deep orchestral Persian ney and war-drum build-up, zero on-screen text."
-      },
-      {
-        "id": "trailer_part_2",
-        "partNumber": 2,
-        "durationSeconds": 10,
-        "aspectRatio": "16:9",
-        "title": "Part 2 (10–20s): Clash & Title Reveal",
-        "continuesFrom": "trailer_part_1",
+        "title": "Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p02_2",
         "locationId": "loc_alborz",
         "charactersToUse": [
           "Ahriman"
         ],
+        "narrationVoiceover": "پسر بد مر او را یکی هوشمند — گرانمایه طهمورث دیو بند",
+        "ambientSfxCue": "soft high-altitude mountain wind and distant eagle cry",
+        "musicCue": "00:00–00:08: Solo haunting Persian ney flute over deep cosmic sub-bass swell.",
+        "endFrameCue": "Smooth slow forward glide into golden mist (clean 0.4s dissolve out into Act 2).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p02_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Slow sweeping aerial drone glide parting sapphire dawn clouds over Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below.. Seconds 5–8: Gentle forward push-in through drifting amber mist as sunbeams illuminate the terraced cedar valleys below. Audio: subtle diegetic ambient sound only (soft high-altitude mountain wind and distant birds) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_2",
+        "partNumber": 2,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 2 (00:08–00:16): The Golden Age & Heroes",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p09_2",
+        "continuesFrom": "trailer_part_1",
+        "locationId": "loc_persian_court",
+        "charactersToUse": [
+          "Ahriman",
+          "Black Demon (Div)"
+        ],
+        "narrationVoiceover": "همه روز بسته ز خوردن دو لب — به پیش جهاندار بر پای شب",
+        "ambientSfxCue": "gentle mountain breeze, rustling cedar leaves, warm distant hearth",
+        "musicCue": "00:08–00:16: Warm santur arpeggios and kamancheh strings join the ney with noble wonder.",
+        "endFrameCue": "Slow orbit behind hero looking toward darkening horizon (motivated cut on bass hit into Act 3).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p09_2.png) with identical golden-hour lighting to Act 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Subtle living-illustration camera drift across the sunlit terrace where Ahriman and Black Demon (Div) stand in radiant harmony, cloaks and hair swaying naturally in the breeze. Seconds 5–8: Slow heroic arc-shot around Ahriman's noble profile as a distant dark cloud creeps across the far sky. Audio: subtle diegetic ambient sound only (gentle breeze and soft cloth rustle) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_3",
+        "partNumber": 3,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 3 (00:16–00:24): Awakening of the Shadow",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p17_2",
+        "continuesFrom": "trailer_part_2",
+        "locationId": "loc_ahriman_chasm",
+        "charactersToUse": [
+          "Ahriman"
+        ],
+        "narrationVoiceover": "نبشتن یکی نه، که نزدیک سی — چه رومی، چه تازی و چه پارسی",
+        "ambientSfxCue": "deep cavern rumble, crackling volcanic ash, distant low thunder",
+        "musicCue": "00:16–00:24: Sudden low brass braaam, rumbling volcanic bass, and ominous percussion.",
+        "endFrameCue": "Tight push-in on glowing crimson eyes piercing dark smoke (clean flash-cut into Act 4).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p17_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Slow descending tracking shot through rising crimson-violet embers in Shadow Chasm setting: cracked dark-basalt canyon with jagged obsidian spires and purple-dark mist. as Ahriman looms out of shadow. Seconds 5–8: Tense slow push-in toward Ahriman's glowing eyes igniting with dark resolve. Audio: subtle diegetic ambient sound only (deep subterranean rumble and crackling embers) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_4",
+        "partNumber": 4,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 4 (00:24–00:32): The Celestial Warning",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p27_1",
+        "continuesFrom": "trailer_part_3",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Black Demon (Div)"
+        ],
+        "narrationVoiceover": "ز خارا گهر جست یک روزگار — همی کرد از او روشنی خواستار",
+        "ambientSfxCue": "shimmering celestial wind chime, rushing storm gusts",
+        "musicCue": "00:24–00:32: Ethereal choir shimmer breaking the dark bass, followed by tense heartbeat drums.",
+        "endFrameCue": "Luminous starlight particles drift across foreground lens (0.4s light-wipe dissolve into Act 5).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p27_1.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as Black Demon (Div) appears before Black Demon (Div) on a windswept ridge, robes and luminous aura gently billowing. Seconds 5–8: Emotional medium push-in as Black Demon (Div) steels their gaze while glowing starlight particles drift past the camera. Audio: subtle diegetic ambient sound only (shimmering wind and soft celestial chime) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_5",
+        "partNumber": 5,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 5 (00:32–00:40): Storm & Sacred Oath",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p32_2",
+        "continuesFrom": "trailer_part_4",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Ahriman",
+          "King Tahmuras"
+        ],
+        "narrationVoiceover": "به شیر آن کسی را که بودی نیاز — بدان خواسته دست بردی فراز",
+        "ambientSfxCue": "whipping mountain storm wind, flapping banners, distant thunder roll",
+        "musicCue": "00:32–00:40: Driving Persian daf and tombak war-drums accelerate beneath soaring cello ostinato.",
+        "endFrameCue": "Hero steps forward into amber torchlight (rhythmic cut on drum impact into Act 6).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p32_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Low-angle slow push-in on Ahriman and King Tahmuras standing resolute against whipping wind and distant lightning, banners snapping heroically. Seconds 5–8: Intense medium close-up as King Tahmuras raises their chin in a solemn oath, eyes reflecting warm amber torchlight. Audio: subtle diegetic ambient sound only (whipping storm wind and snapping fabric banners) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_6",
+        "partNumber": 6,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 6 (00:40–00:48): The Spark of Fire & Courage",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p38_2",
+        "continuesFrom": "trailer_part_5",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "King Tahmuras",
+          "Ahriman"
+        ],
+        "narrationVoiceover": "به سر بر نهاد افسر تازیان — بر ایشان ببخشید سود و زیان",
+        "ambientSfxCue": "sharp flint-stone strike, explosive whoosh of roaring golden flames",
+        "musicCue": "00:40–00:48: Explosive orchestral brass fanfare with blazing cymbal swell.",
+        "endFrameCue": "Golden fire wave sweeps across frame (clean flame-wipe transition into Act 7).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p38_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Dynamic slow-motion burst as King Tahmuras leaps into action amid rocky crags, a dazzling shower of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Swirling ribbons of luminous golden fire push back the encroaching dark mist of Ahriman. Audio: subtle diegetic ambient sound only (sharp flint spark strike and roaring fire whoosh) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_7",
+        "partNumber": 7,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 7 (00:48–00:56): Grand Epic Climax",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p43_2",
+        "continuesFrom": "trailer_part_6",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Ahriman",
+          "King Tahmuras"
+        ],
+        "narrationVoiceover": "بدو گفت دارم من این کام تو — بلندی بگیرد از این نام تو",
+        "ambientSfxCue": "whoosh of heroic energy, breaking storm clouds, triumphant wind rush",
+        "musicCue": "00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.",
+        "endFrameCue": "Storm clouds break into golden sunrise (0.5s smooth crossfade into Act 8 finale).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p43_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, King Tahmuras and Ahriman leading the charge with luminous energy trails (heroic mythic adventure tone for young readers). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and Ahriman's shadows dissolve. Audio: subtle diegetic ambient sound only (rushing wind and crackling light energy) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_8",
+        "partNumber": 8,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 8 (00:56–01:04): Iconic Finale & Title Reveal",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p01_1",
+        "continuesFrom": "trailer_part_7",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Ahriman",
+          "King Tahmuras"
+        ],
         "narrationVoiceover": "به ارّه‌ش سراسر به دو نیم کرد — جهان را از او پاک بی‌بیم کرد",
+        "ambientSfxCue": "gentle triumphant breeze and soft shimmering golden embers",
+        "musicCue": "00:56–01:04: Resonant Persian santur and solitary deep gong fading into a warm heroic chord.",
         "endTitleCard": "شاهنامه | جلد دوم: طهمورث دیوبند، جمشید و برآمدن ضحاک",
-        "endFrameCue": "At second 8–10, embers clear into a rich dark obsidian backdrop for the metallic-gold book title card reveal.",
-        "videoPrompt": "Seamless direct continuation from the final silhouette frame of Part 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a dynamic graphic-novel motion trailer. Seconds 0–3: Explosive Dutch-angle whip-pan from the silhouette into a kinetic clash of light and shadow featuring Ahriman, sparks and ink-style energy trails flying across the screen. Seconds 4–7: Intense macro close-up on Ahriman's determined eyes reflecting golden fire, pulling back into an epic hero pose atop the ridge. Seconds 8–10: Blazing embers sweep across the frame and fade into a sleek dark obsidian finish ready for the book title overlay. Thundering epic Persian percussion crescendo ending on a resonant chime."
+        "endFrameCue": "Golden embers drift upward into a clean dark obsidian backdrop (01:01–01:04) for the metallic-gold book title card.",
+        "videoPrompt": "Animate from the uploaded cover artwork (p50_1.png or p01_1.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Majestic slow pull-back revealing Ahriman and King Tahmuras standing victorious atop the sunlit twin peaks of Alborz Sacred Mountain Range, golden banners and embers rising into a clear sapphire sky. Seconds 5–8: Camera tilts gently upward into drifting golden sparks that darken smoothly into a sleek obsidian finish ready for the book title overlay. Audio: subtle diegetic ambient sound only (soft triumphant mountain breeze) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       }
     ]
   }

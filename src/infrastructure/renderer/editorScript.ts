@@ -37,6 +37,7 @@ let zoomLevel = 1;
 let copiedElementStyle = null;
 let guidedViewActive = false;
 let guidedPanelIdx = 0;
+let guidedAudioEnabled = false;
 
 function syncHistoryStorage() {
   sessionStorage.setItem(UNDO_KEY, JSON.stringify(undoStack));
@@ -534,6 +535,67 @@ function togglePopoutSelected() {
   showToast(nextPop ? 'خروج حباب از کادر پنل فعال شد ✓' : 'حباب به لایه عادی پنل بازگشت');
 }
 
+function stopGuidedSpeech() {
+  if (window.__guidedAudioEl) {
+    window.__guidedAudioEl.pause();
+    window.__guidedAudioEl = null;
+  }
+  if ('speechSynthesis' in window) {
+    window.speechSynthesis.cancel();
+  }
+}
+
+function speakGuidedPanel(slot) {
+  stopGuidedSpeech();
+  if (!guidedAudioEnabled || !slot) return;
+  const panelId = slot.dataset.panelId;
+  if (panelId) {
+    const audio = new Audio('./audio/' + panelId + '.mp3');
+    window.__guidedAudioEl = audio;
+    audio.onerror = () => speakViaTts(slot);
+    audio.play().catch(() => speakViaTts(slot));
+    return;
+  }
+  speakViaTts(slot);
+}
+
+function speakViaTts(slot) {
+  if (!guidedAudioEnabled || !('speechSynthesis' in window)) return;
+  const texts = [];
+  const nar = slot.querySelector('.narration-box .editable');
+  if (nar && nar.textContent.trim()) texts.push(nar.textContent.trim());
+  slot.querySelectorAll('.bubble .editable').forEach(b => {
+    const t = b.textContent.trim();
+    if (t) texts.push(t);
+  });
+  if (!texts.length) {
+    const pagePoem = slot.closest('.comic-page')?.querySelector('.poem-scroll .editable');
+    if (pagePoem && pagePoem.textContent.trim()) texts.push(pagePoem.textContent.trim());
+  }
+  if (!texts.length) return;
+  const utt = new SpeechSynthesisUtterance(texts.join(' . '));
+  utt.lang = 'fa-IR';
+  const voices = window.speechSynthesis.getVoices() || [];
+  const faVoice = voices.find(v => (v.lang || '').toLowerCase().startsWith('fa'));
+  if (faVoice) utt.voice = faVoice;
+  utt.rate = 0.96;
+  window.speechSynthesis.speak(utt);
+}
+
+function toggleGuidedAudio() {
+  guidedAudioEnabled = !guidedAudioEnabled;
+  const btn = document.getElementById('btn-guided-audio');
+  if (btn) btn.classList.toggle('active', guidedAudioEnabled);
+  if (guidedAudioEnabled) {
+    const curSlot = document.querySelector('.panel-slot.guided-focus');
+    if (curSlot) speakGuidedPanel(curSlot);
+    showToast('پخش صوتی / راوی هوشمند فعال شد');
+  } else {
+    stopGuidedSpeech();
+    showToast('پخش صوتی متوقف شد');
+  }
+}
+
 function focusGuidedPanel(idx) {
   const slots = Array.from(document.querySelectorAll('.comic-page .panel-slot'));
   if (!slots.length) return;
@@ -559,6 +621,7 @@ function focusGuidedPanel(idx) {
       slots.length.toLocaleString('fa-IR') +
       (pIdx >= 0 ? ' — صفحه ' + (pIdx + 1).toLocaleString('fa-IR') : '');
   }
+  if (guidedAudioEnabled) speakGuidedPanel(target);
 }
 
 function stepGuidedPanel(delta) {
@@ -579,6 +642,7 @@ function toggleGuidedView() {
     focusGuidedPanel(startIdx);
     showToast('نمای سینمایی پنل‌به‌پنل فعال شد (کلیدهای چپ/راست)');
   } else {
+    stopGuidedSpeech();
     document.querySelectorAll('.panel-slot.guided-focus').forEach((s) => s.classList.remove('guided-focus'));
   }
 }

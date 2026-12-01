@@ -16,6 +16,8 @@
     "pdf": "tsx src/main.ts --pdf",
     "cover-wrap": "tsx src/main.ts --cover-wrap",
     "panels:status": "node scripts/missing-panels.mjs",
+    "qa:panels": "node scripts/qa-panels.mjs",
+    "scaffold:volume": "node scripts/scaffold-volume.mjs",
     "series:dashboard": "node scripts/series-dashboard.mjs",
     "trailer": "node scripts/assemble-trailer.mjs",
     "export:digital": "node scripts/export-digital.mjs",

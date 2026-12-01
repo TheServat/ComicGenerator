@@ -98,8 +98,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p02_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zal",
@@ -107,7 +107,7 @@
       ],
       "continuityNote": "Alborz nest Simurgh raising young Zal [Page 2/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Sunlit cliffside nest of giant luminous Simurgh high atop snow-capped Mount Alborz, young white-haired Zal smiling warmly beneath her iridescent golden-and-emerald wing. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Curved dark-obsidian ridge visible on the left side of Alborz. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Sunlit cliffside nest of giant luminous Simurgh high atop snow-capped Mount Alborz, young white-haired Zal smiling warmly beneath her iridescent golden-and-emerald wing. Natural foreground elements framing the central scene for deep parallax. Curved dark-obsidian ridge visible on the left side of Alborz. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p2_2",
@@ -115,8 +115,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p02_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zal",
@@ -124,7 +124,7 @@
       ],
       "continuityNote": "Alborz nest Simurgh raising young Zal [Page 2/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Simurgh gazing lovingly down at Zal with wise amber eyes as mountain clouds swirl below. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Simurgh gazing lovingly down at Zal with wise amber eyes as mountain clouds swirl below. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p3_1",
@@ -201,7 +201,7 @@
       "panelIndex": 2,
       "fileName": "p04_2.png",
       "aspectRatio": "16:9",
-      "cameraAngle": "Cinematic Wide Tracking Shot",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [
         "Zal",
         "Simurgh"
@@ -233,7 +233,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p05_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "charactersToUse": [
         "Sam"
@@ -248,7 +248,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p05_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [
         "Sam"
@@ -326,7 +326,7 @@
       "panelIndex": 2,
       "fileName": "p07_2.png",
       "aspectRatio": "16:9",
-      "cameraAngle": "Dynamic Tilted Angle",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "charactersToUse": [
         "Sam"
       ],
@@ -356,8 +356,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p08_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zal",
@@ -365,7 +365,7 @@
       ],
       "continuityNote": "Alborz nest Simurgh prepares Zal to meet his father [Page 8/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Emotional sunset atop the Alborz aerie: young Zal leaning affectionately against Simurgh's glowing golden feathers. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Emotional sunset atop the Alborz aerie: young Zal leaning affectionately against Simurgh's glowing golden feathers. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p8_2",
@@ -373,8 +373,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p08_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Zal",
@@ -382,7 +382,7 @@
       ],
       "continuityNote": "Alborz nest Simurgh prepares Zal to meet his father [Page 8/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Simurgh gently plucking one radiant iridescent feather from her own wing to gift to Zal. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Simurgh gently plucking one radiant iridescent feather from her own wing to gift to Zal. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p9_1",
@@ -391,7 +391,7 @@
       "panelIndex": 1,
       "fileName": "p09_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Backlit Side-Profile Shot",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "charactersToUse": [
         "Zal",
         "Simurgh"
@@ -439,8 +439,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p10_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Sam",
@@ -449,7 +449,7 @@
       ],
       "continuityNote": "Alborz ridge reunion of Sam and Zal [Page 10/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Unforgettable emotional reunion on a sunlit Alborz ridge: towering Sam dropping to one knee and embracing silver-haired Zal warmly while giant Simurgh watches proudly overhead. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Unforgettable emotional reunion on a sunlit Alborz ridge: towering Sam dropping to one knee and embracing silver-haired Zal warmly while giant Simurgh watches proudly overhead. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p10_2",
@@ -457,8 +457,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p10_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Sam",
@@ -467,7 +467,7 @@
       ],
       "continuityNote": "Alborz ridge reunion of Sam and Zal [Page 10/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Simurgh letting out a resonant melodic cry before soaring back up into the golden clouds. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Simurgh letting out a resonant melodic cry before soaring back up into the golden clouds. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p11_1",
@@ -631,15 +631,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p14_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [
         "Sam",
         "Zal"
       ],
       "continuityNote": "Zabolestan Zal learns governance and wisdom [Page 14/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Sam handing the golden seal of Zabolestan to confident young Zal atop a sunlit sandstone tower. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Sam handing the golden seal of Zabolestan to confident young Zal atop a sunlit sandstone tower. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p14_2",
@@ -647,15 +647,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p14_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "charactersToUse": [
         "Sam",
         "Zal"
       ],
       "continuityNote": "Zabolestan Zal learns governance and wisdom [Page 14/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Zal inspecting bustling bazaars, libraries, and irrigation channels across his thriving province. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Zal inspecting bustling bazaars, libraries, and irrigation channels across his thriving province. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p15_1",
@@ -754,7 +754,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p17_1.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Over-the-Shoulder Depth Shot",
       "charactersToUse": [
         "Zal"
@@ -769,7 +769,7 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p17_2.png",
-      "aspectRatio": "4:3",
+      "aspectRatio": "16:9",
       "cameraAngle": "Foreground-Framed Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
@@ -881,14 +881,14 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p20_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [
         "Zal"
       ],
       "continuityNote": "Kabul riverbank Zal spots Rudabeh's attendants [Page 20/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Sparkling sunlit riverbank in Kabul where Zal's golden arrow lands deftly in a distant reed, impressing the smiling rose-gatherers. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Sparkling sunlit riverbank in Kabul where Zal's golden arrow lands deftly in a distant reed, impressing the smiling rose-gatherers. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p20_2",
@@ -896,14 +896,14 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p20_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "charactersToUse": [
         "Zal"
       ],
       "continuityNote": "Kabul riverbank Zal spots Rudabeh's attendants [Page 20/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Rudabeh's clever messenger leaning forward to deliver Rudabeh's secret invitation to meet at sunset! Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Rudabeh's clever messenger leaning forward to deliver Rudabeh's secret invitation to meet at sunset! Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p21_1",
@@ -912,7 +912,7 @@
       "panelIndex": 1,
       "fileName": "p21_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Backlit Side-Profile Shot",
+      "cameraAngle": "Low-Angle Monumental Shot",
       "charactersToUse": [
         "Zal"
       ],
@@ -1101,15 +1101,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p25_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "charactersToUse": [
         "Zal",
         "Rudabeh"
       ],
       "continuityNote": "Kabul balcony promising to seek honorable blessing [Page 25/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Zal clasping Rudabeh's hand respectfully beneath the glowing lanterns as dawn tints the eastern mountains pink. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Zal clasping Rudabeh's hand respectfully beneath the glowing lanterns as dawn tints the eastern mountains pink. Wide lateral composition with layered foreground, midground, and distant horizon. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p25_2",
@@ -1117,15 +1117,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p25_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "charactersToUse": [
         "Zal",
         "Rudabeh"
       ],
       "continuityNote": "Kabul balcony promising to seek honorable blessing [Page 25/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Zal riding back to his camp with renewed purpose and joy. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Zal riding back to his camp with renewed purpose and joy. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p26_1",
@@ -1226,8 +1226,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p28_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Sam",
@@ -1235,7 +1235,7 @@
       ],
       "continuityNote": "Royal Court dilemma of Kabul's ancestry [Page 28/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Tense council in the Ancient Persian Royal Court: King Manuchehr questioning Sam while white-bearded astronomers step forward holding glowing star charts. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Tense council in the Ancient Persian Royal Court: King Manuchehr questioning Sam while white-bearded astronomers step forward holding glowing star charts. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p28_2",
@@ -1243,8 +1243,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p28_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Sam",
@@ -1356,8 +1356,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p31_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Sam",
@@ -1365,7 +1365,7 @@
       ],
       "continuityNote": "Border camp Sindokht wins Sam's respect [Page 31/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Queen Sindokht standing fearlessly before mighty Sam's royal pavilion speaking with crystal-clear wisdom. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Queen Sindokht standing fearlessly before mighty Sam's royal pavilion speaking with crystal-clear wisdom. Wide lateral composition with layered foreground, midground, and distant horizon. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p31_2",
@@ -1373,15 +1373,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p31_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "charactersToUse": [
         "Sam",
         "Zal"
       ],
       "continuityNote": "Border camp Sindokht wins Sam's respect [Page 31/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Sam smiling warmly and extending his hand in a firm pact of friendship with Kabul. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Sam smiling warmly and extending his hand in a firm pact of friendship with Kabul. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p32_1",
@@ -1491,8 +1491,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p34_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zal",
@@ -1500,7 +1500,7 @@
       ],
       "continuityNote": "Royal Court Zal's heroic display of archery and horsemanship [Page 34/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Dynamic action: Zal riding at full speed across the Royal Court arena, firing three arrows in rapid succession straight through a gleaming bronze ring! Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Dynamic action: Zal riding at full speed across the Royal Court arena, firing three arrows in rapid succession straight through a gleaming bronze ring! Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p34_2",
@@ -1508,8 +1508,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p34_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zal",
@@ -1517,7 +1517,7 @@
       ],
       "continuityNote": "Royal Court Zal's heroic display of archery and horsemanship [Page 34/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "King Manuchehr rising to cheer and formally blessing the marriage of Zal and Rudabeh! Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "King Manuchehr rising to cheer and formally blessing the marriage of Zal and Rudabeh! Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p35_1",
@@ -1627,8 +1627,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p37_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zal",
@@ -1636,7 +1636,7 @@
       ],
       "continuityNote": "Zabolestan Rudabeh expecting an extraordinary child [Page 37/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Warm sunlit courtyard of Zabolestan palace where gentle Rudabeh rests beside flowering pomegranates while attentive Zal holds her hand. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Warm sunlit courtyard of Zabolestan palace where gentle Rudabeh rests beside flowering pomegranates while attentive Zal holds her hand. Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p37_2",
@@ -1644,8 +1644,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p37_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zal",
@@ -1653,7 +1653,7 @@
       ],
       "continuityNote": "Zabolestan Rudabeh expecting an extraordinary child [Page 37/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Wise palace physicians looking concerned as the delivery proves unusually difficult because the baby is extraordinarily large. Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Wise palace physicians looking concerned as the delivery proves unusually difficult because the baby is extraordinarily large. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p38_1",
@@ -1679,7 +1679,7 @@
       "panelIndex": 2,
       "fileName": "p38_2.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "Expressive Close-Up",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zal",
@@ -1696,7 +1696,7 @@
       "panelIndex": 3,
       "fileName": "p38_3.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Expressive Close-Up",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zal",
@@ -1704,7 +1704,7 @@
       ],
       "continuityNote": "Zabolestan courtyard Zal burns Simurgh's golden feather [Page 38/52, Panel 3]",
       "chainPreviousPanel": true,
-      "prompt": "Suddenly the sky darkens with a majestic rush of giant luminous wings! Tight cinematic close-up with shallow depth of field and crisp rim lighting. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Suddenly the sky darkens with a majestic rush of giant luminous wings! Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p39_1",
@@ -1712,8 +1712,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p39_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Zal",
@@ -1721,7 +1721,7 @@
       ],
       "continuityNote": "Zabolestan terrace Simurgh descends with miraculous wisdom [Page 39/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Awe-inspiring scene: giant radiant Simurgh landing gently on the marble balustrade of Zabolestan, illuminating the entire palace with warm golden light. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Awe-inspiring scene: giant radiant Simurgh landing gently on the marble balustrade of Zabolestan, illuminating the entire palace with warm golden light. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p39_2",
@@ -1729,15 +1729,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p39_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "charactersToUse": [
         "Zal",
         "Simurgh"
       ],
       "continuityNote": "Zabolestan terrace Simurgh descends with miraculous wisdom [Page 39/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Simurgh handing Zal a glowing healing mountain herb and guiding the master physician with calm ancient medical wisdom. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Simurgh handing Zal a glowing healing mountain herb and guiding the master physician with calm ancient medical wisdom. Dramatic side-profile composition with crisp backlit rim-lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p40_1",
@@ -1763,7 +1763,7 @@
       "panelIndex": 2,
       "fileName": "p40_2.png",
       "aspectRatio": "16:9",
-      "cameraAngle": "Cinematic Wide Tracking Shot",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "charactersToUse": [
         "Zal",
         "Rudabeh",
@@ -1844,8 +1844,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p42_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "charactersToUse": [
         "Sam",
         "Zal",
@@ -1853,7 +1853,7 @@
       ],
       "continuityNote": "Zabolestan Sam sees his extraordinary grandson [Page 42/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Delighted grandfather Sam lifting beaming young Rostam high toward the sunny ceiling while Zal and Rudabeh laugh warmly. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Delighted grandfather Sam lifting beaming young Rostam high toward the sunny ceiling while Zal and Rudabeh laugh warmly. Dramatic side-profile composition with crisp backlit rim-lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p42_2",
@@ -1861,8 +1861,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p42_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "charactersToUse": [
         "Sam",
         "Zal",
@@ -1870,7 +1870,7 @@
       ],
       "continuityNote": "Zabolestan Sam sees his extraordinary grandson [Page 42/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Silk portrait of baby Rostam painted by royal artists and sent as joyful news across the provinces. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Silk portrait of baby Rostam painted by royal artists and sent as joyful news across the provinces. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p43_1",
@@ -1946,14 +1946,14 @@
       "panelIndex": 2,
       "fileName": "p44_2.png",
       "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "cameraAngle": "Over-the-Shoulder Depth Shot",
       "charactersToUse": [
         "Young Rostam",
         "Zal"
       ],
       "continuityNote": "Zabolestan Young Rostam grows swiftly [Page 44/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Wide-eyed village kids cheering for their friendly young hero. Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Wide-eyed village kids cheering for their friendly young hero. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p44_3",
@@ -1994,7 +1994,7 @@
       "panelIndex": 2,
       "fileName": "p45_2.png",
       "aspectRatio": "1:1",
-      "cameraAngle": "Expressive Close-Up",
+      "cameraAngle": "Three-Quarter Dramatic Medium",
       "charactersToUse": [
         "Young Rostam",
         "Sam"
@@ -2025,14 +2025,14 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p46_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Dynamic Tilted Angle",
       "charactersToUse": [
         "Young Rostam"
       ],
       "continuityNote": "Zabolestan night the white elephant breaks free! [Page 46/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Moonlit chaos in the Zabolestan plaza: a massive trumpeting white war-elephant rampaging past stone fountains as guards scramble clear. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Moonlit chaos in the Zabolestan plaza: a massive trumpeting white war-elephant rampaging past stone fountains as guards scramble clear. Subtle 14-degree tilted Dutch-angle framing adding dramatic momentum. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p46_2",
@@ -2040,15 +2040,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p46_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Cinematic Wide Tracking Shot",
       "locationId": "loc_persian_court",
       "charactersToUse": [
         "Young Rostam"
       ],
       "continuityNote": "Zabolestan night the white elephant breaks free! [Page 46/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Fearless Young Rostam striding out into the courtyard carrying Sam's gleaming bronze mace! Natural foreground elements framing the central scene for deep parallax. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Fearless Young Rostam striding out into the courtyard carrying Sam's gleaming bronze mace! Wide lateral composition with layered foreground, midground, and distant horizon. Persian Royal Court setting: carved limestone terrace with bull-headed columns, bronze braziers, and crimson-gold banners. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p47_1",
@@ -2104,15 +2104,15 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p48_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "charactersToUse": [
         "Young Rostam",
         "Zal"
       ],
       "continuityNote": "Road to Mount Sepand Young Rostam's clever first mission [Page 48/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Zal briefing clever Young Rostam beside a loaded salt-merchant caravan at dawn. Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Zal briefing clever Young Rostam beside a loaded salt-merchant caravan at dawn. Dramatic side-profile composition with crisp backlit rim-lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p48_2",
@@ -2120,8 +2120,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p48_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "locationId": "loc_alborz",
       "charactersToUse": [
         "Young Rostam",
@@ -2129,7 +2129,7 @@
       ],
       "continuityNote": "Road to Mount Sepand Young Rostam's clever first mission [Page 48/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Young Rostam disguised cheerfully in a humble merchant cloak leading camels up the winding mountain trail to Mount Sepand. Natural foreground elements framing the central scene for deep parallax. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Young Rostam disguised cheerfully in a humble merchant cloak leading camels up the winding mountain trail to Mount Sepand. High-angle sweeping perspective with vast spatial depth and atmospheric haze. Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p49_1",
@@ -2231,8 +2231,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 1,
       "fileName": "p51_1.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Over-the-Shoulder Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "High-Angle Sweeping Vista",
       "charactersToUse": [
         "Young Rostam",
         "Zal",
@@ -2240,7 +2240,7 @@
       ],
       "continuityNote": "Zabolestan dawn of the Age of Rostam [Page 51/52, Panel 1]",
       "chainPreviousPanel": false,
-      "prompt": "Grand sunset finale atop the sandstone cliffs of Zabolestan: Young Rostam standing heroically beside proud Zal and radiant Rudabeh, while far above in the golden clouds Simurgh spreads her luminous wings! Over-the-shoulder framing with soft foreground depth leading to the focal subject. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Grand sunset finale atop the sandstone cliffs of Zabolestan: Young Rostam standing heroically beside proud Zal and radiant Rudabeh, while far above in the golden clouds Simurgh spreads her luminous wings! High-angle sweeping perspective with vast spatial depth and atmospheric haze. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p51_2",
@@ -2248,8 +2248,8 @@
       "layoutType": "bleed_merge",
       "panelIndex": 2,
       "fileName": "p51_2.png",
-      "aspectRatio": "4:3",
-      "cameraAngle": "Foreground-Framed Depth Shot",
+      "aspectRatio": "16:9",
+      "cameraAngle": "Backlit Side-Profile Shot",
       "charactersToUse": [
         "Young Rostam",
         "Zal",
@@ -2257,7 +2257,7 @@
       ],
       "continuityNote": "Zabolestan dawn of the Age of Rostam [Page 51/52, Panel 2]",
       "chainPreviousPanel": true,
-      "prompt": "Epic teaser silhouette of a wild, chestnut-and-gold dappled stallion (Rakhsh) galloping across a distant sunlit plain — setting up Volume 6! Natural foreground elements framing the central scene for deep parallax. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
+      "prompt": "Epic teaser silhouette of a wild, chestnut-and-gold dappled stallion (Rakhsh) galloping across a distant sunlit plain — setting up Volume 6! Dramatic side-profile composition with crisp backlit rim-lighting. Generous headroom above heads and crowns. Full-bleed borderless graphic novel artwork."
     },
     {
       "id": "p52_1",
@@ -2266,51 +2266,185 @@
       "panelIndex": 1,
       "fileName": "p52_1.png",
       "aspectRatio": "3:4",
-      "cameraAngle": "Low-Angle Monumental Shot",
+      "cameraAngle": "Foreground-Framed Depth Shot",
       "charactersToUse": [],
       "continuityNote": "vol-5 collector back cover",
       "chainPreviousPanel": false,
-      "prompt": "Atmospheric collector's edition back cover artwork (no text, no characters): radiant golden Simurgh feather floating gently above sunlit Zabolestan towers and distant Mount Alborz peaks under a deep indigo Persian starry sky. Low-angle upward perspective emphasizing heroic scale and depth. Full-bleed borderless graphic novel artwork."
+      "prompt": "Atmospheric collector's edition back cover artwork (no text, no characters): radiant golden Simurgh feather floating gently above sunlit Zabolestan towers and distant Mount Alborz peaks under a deep indigo Persian starry sky. Natural foreground elements framing the central scene for deep parallax. Full-bleed borderless graphic novel artwork."
     }
   ],
   "trailer": {
-    "title": "شاهنامه — جلد پنجم: زال و سیمرغ، مهر رودابه و زایش رستم (Official Book Trailer)",
-    "totalDurationSeconds": 20,
+    "title": "شاهنامه — جلد پنجم: زال و سیمرغ، مهر رودابه و زایش رستم (Official 64s Cinema Trailer)",
+    "totalDurationSeconds": 64,
     "aspectRatio": "16:9",
+    "visualContinuityLock": "Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.",
+    "flowSceneBuilderGuide": "HOW TO PREVENT ARTIFICIAL CUTS & BROKEN AUDIO: 1) VISUAL LOCK: In Google Flow, use 'Frames to Video' and upload each clip's exact `startFramePanelId` PNG (from output/panels/) + Character Ingredients so lighting, faces, and art style stay 100% identical across all 8 clips. 2) AUDIO LOCK: Every clip prompt forbids Veo from generating music/speech (subtle ambient only). Instead, generate ONE continuous 64s soundtrack using `audioProduction.masterMusicPrompt` (Google Lyria / MusicFX / Suno) and ONE continuous 64s Persian voiceover using `audioProduction.masterVoiceoverScript` (Gemini TTS / ElevenLabs / studio). 3) FINAL FUSION: Combine the 8 clips (0.4s crossfades) + 1 continuous music track + 1 continuous VO in CapCut/Premiere or with `audioProduction.ffmpegAssemblyTemplate`.",
+    "audioProduction": {
+      "strategy": "Never rely on Veo's per-clip 8s auto-music. Generate 8 visually-locked Frames-to-Video clips (ambient SFX only), lay ONE continuous 64s orchestral soundtrack underneath, and ONE continuous 64s Persian voiceover on top so audio never resets at 8s boundaries.",
+      "masterMusicPrompt": "64-second continuous cinematic Persian epic orchestral trailer soundtrack (100% seamless single track, no abrupt restarts, 96 BPM accelerating to 118 BPM, D minor to D major heroic resolution): 00:00–00:08: Haunting solo Persian ney flute over deep atmospheric sub-bass drone. 00:08–00:16: Warm santur arpeggios and emotional kamancheh strings enter with noble wonder. 00:16–00:24: Sudden deep cinematic brass braaam, dark cello ostinato, rumbling volcanic low percussion. 00:24–00:32: Ethereal shimmering choir chord pierces the darkness, joined by tense heartbeat daf pulses. 00:32–00:40: Driving Persian daf and tombak war-drums build momentum under soaring strings. 00:40–00:48: Explosive brass fanfare, blazing cymbal swell, heroic rhythmic energy. 00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at maximum emotional climax. 00:56–01:04: Grand resonant gong hit resolving into a warm triumphant santur chord and clean 2-second fade-out.",
+      "masterVoiceoverScript": "# Continuous 64-Second Persian Narrator Voiceover (record/generate as ONE single audio track so voice tone & acoustics never break)\n[00:01–00:08] (آرام، اسطوره‌ای و پرشکوه): «تو را پاک یزدان نگه‌دار باد — دلت شادمان بخت بیدار باد»\n[00:09–00:15] (گرم و امیدوار): «در سپیده‌دمِ جهان، بر فرازِ البرزِ سپیدپوش، نخستین پادشاهیِ داد و دوستی آغاز شد…»\n[00:17–00:23] (تیره، بم و رازآلود): «اما در ژرفای تاریکی، حسدِ اهریمن بیدار شد تا نورِ جهان را خاموش کند!»\n[00:25–00:31] (نورانی و پرهیجان): «تا آنکه فرشتهٔ سروش از آسمان فرود آمد و زنگِ خطر را به صدا درآورد…»\n[00:33–00:39] (استوار و حماسی): «سوگند بر قلهٔ کوه بسته شد؛ نبردِ روشنایی و تاریکی آغاز گردید!»\n[00:41–00:48] (پرشتاب و پرانرژی): «جرقه‌ای از دلِ سنگ جهید… و آتش، هدیهٔ جاودانِ خرد، شب را شکافت!»\n[00:49–00:55] (اوج حماسی): «فرستاده در پیش او باد گشت — به زیر اندرش چرمه پولاد گشت»\n[00:57–01:03] (باوقار و ماندگار): «شاهنامه — جلد پنجم: زال و سیمرغ، مهر رودابه و زایش رستم. حماسهٔ جاودانِ ایران، این‌بار به شکلی که هرگز ندیده‌اید!»",
+      "ffmpegAssemblyTemplate": "# Step 1: Concatenate 8 Veo clips with smooth 0.4s cinematic crossfades (strip Veo's choppy audio)\n# Step 2: Mix ONE continuous 64s master_music.mp3 (at 38% volume) + ONE continuous 64s master_vo.mp3 (at 100%)\nffmpeg -i clip1.mp4 -i clip2.mp4 -i clip3.mp4 -i clip4.mp4 -i clip5.mp4 -i clip6.mp4 -i clip7.mp4 -i clip8.mp4 -i master_music.mp3 -i master_vo.mp3 -filter_complex \"[0:v][1:v]xfade=transition=fade:duration=0.4:offset=7.6[v1];[v1][2:v]xfade=transition=fade:duration=0.4:offset=15.2[v2];[v2][3:v]xfade=transition=fade:duration=0.4:offset=22.8[v3];[v3][4:v]xfade=transition=fade:duration=0.4:offset=30.4[v4];[v4][5:v]xfade=transition=fade:duration=0.4:offset=38.0[v5];[v5][6:v]xfade=transition=fade:duration=0.4:offset=45.6[v6];[v6][7:v]xfade=transition=fade:duration=0.4:offset=53.2[vout];[8:a]volume=0.38[bgm];[9:a]volume=1.0[vo];[bgm][vo]amix=inputs=2:duration=longest:normalize=0[aout]\" -map \"[vout]\" -map \"[aout]\" -c:v libx264 -pix_fmt yuv420p -crf 18 -c:a aac -b:a 192k trailer_64s_master.mp4"
+    },
+    "masterVideoPrompt": "64-SECOND SEAMLESS GRAPHIC NOVEL TRAILER — شاهنامه: جلد پنجم: زال و سیمرغ، مهر رودابه و زایش رستم (16:9, 8 x 8s Frames-to-Video Google Flow Veo 3 sequence + 1 continuous 64s music track + 1 continuous 64s Persian VO).\nVisual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders.\n[Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz] StartFrame: p02_2.png | Characters: Manuchehr | AmbientSFX: soft high-altitude mountain wind and distant eagle cry\n[Act 2 (00:08–00:16): The Golden Age & Heroes] StartFrame: p07_3.png | Characters: Manuchehr, Sam | AmbientSFX: gentle mountain breeze, rustling cedar leaves, warm distant hearth\n[Act 3 (00:16–00:24): Awakening of the Shadow] StartFrame: p15_3.png | Characters: the shadow force | AmbientSFX: deep cavern rumble, crackling volcanic ash, distant low thunder\n[Act 4 (00:24–00:32): The Celestial Warning] StartFrame: p21_3.png | Characters: Simurgh, Sam | AmbientSFX: shimmering celestial wind chime, rushing storm gusts\n[Act 5 (00:32–00:40): Storm & Sacred Oath] StartFrame: p30_3.png | Characters: Manuchehr, Zal | AmbientSFX: whipping mountain storm wind, flapping banners, distant thunder roll\n[Act 6 (00:40–00:48): The Spark of Fire & Courage] StartFrame: p39_2.png | Characters: Zal, the shadow force | AmbientSFX: sharp flint-stone strike, explosive whoosh of roaring golden flames\n[Act 7 (00:48–00:56): Grand Epic Climax] StartFrame: p45_3.png | Characters: Manuchehr, Zal, the shadow force | AmbientSFX: whoosh of heroic energy, breaking storm clouds, triumphant wind rush\n[Act 8 (00:56–01:04): Iconic Finale & Title Reveal] StartFrame: p01_1.png | Characters: Manuchehr, Zal | AmbientSFX: gentle triumphant breeze and soft shimmering golden embers\nEnd Title Card Overlay (added in edit at 01:01–01:04): شاهنامه — جلد پنجم: زال و سیمرغ، مهر رودابه و زایش رستم (جلد پنجم).",
     "clips": [
       {
         "id": "trailer_part_1",
         "partNumber": 1,
-        "durationSeconds": 10,
+        "durationSeconds": 8,
         "aspectRatio": "16:9",
-        "title": "Part 1 (0–10s): World & Rising Shadow",
-        "startFramePanelId": "p1_1",
+        "title": "Act 1 (00:00–00:08): Cosmic Dawn & Ancient Alborz",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p02_2",
         "locationId": "loc_alborz",
         "charactersToUse": [
-          "Manuchehr",
-          "Sam"
+          "Manuchehr"
         ],
         "narrationVoiceover": "تو را پاک یزدان نگه‌دار باد — دلت شادمان بخت بیدار باد",
-        "endFrameCue": "At second 9–10, camera pushes rapidly through swirling golden embers and dark storm smoke into a dramatic backlit silhouette of the hero gripping their weapon — hold this exact composition as the bridge frame for Part 2.",
-        "videoPrompt": "Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a high-budget 2.5D graphic-novel motion trailer. Seconds 0–4: Sweeping aerial drone shot gliding over Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below., mist parting to reveal Manuchehr and Sam. Seconds 5–8: Smooth low-angle push-in as crimson storm clouds gather on the horizon and glowing embers drift past the lens. Seconds 9–10: Camera accelerates through swirling embers into a tense backlit silhouette of Manuchehr raising their weapon. Deep orchestral Persian ney and war-drum build-up, zero on-screen text."
+        "ambientSfxCue": "soft high-altitude mountain wind and distant eagle cry",
+        "musicCue": "00:00–00:08: Solo haunting Persian ney flute over deep cosmic sub-bass swell.",
+        "endFrameCue": "Smooth slow forward glide into golden mist (clean 0.4s dissolve out into Act 2).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p02_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Slow sweeping aerial drone glide parting sapphire dawn clouds over Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below.. Seconds 5–8: Gentle forward push-in through drifting amber mist as sunbeams illuminate the terraced cedar valleys below. Audio: subtle diegetic ambient sound only (soft high-altitude mountain wind and distant birds) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       },
       {
         "id": "trailer_part_2",
         "partNumber": 2,
-        "durationSeconds": 10,
+        "durationSeconds": 8,
         "aspectRatio": "16:9",
-        "title": "Part 2 (10–20s): Clash & Title Reveal",
+        "title": "Act 2 (00:08–00:16): The Golden Age & Heroes",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p07_3",
         "continuesFrom": "trailer_part_1",
+        "locationId": "loc_persian_court",
+        "charactersToUse": [
+          "Manuchehr",
+          "Sam"
+        ],
+        "narrationVoiceover": "سراپای کودک همی بنگرید — همی تاج و تخت کئی را سزید",
+        "ambientSfxCue": "gentle mountain breeze, rustling cedar leaves, warm distant hearth",
+        "musicCue": "00:08–00:16: Warm santur arpeggios and kamancheh strings join the ney with noble wonder.",
+        "endFrameCue": "Slow orbit behind hero looking toward darkening horizon (motivated cut on bass hit into Act 3).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p07_3.png) with identical golden-hour lighting to Act 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Subtle living-illustration camera drift across the sunlit terrace where Manuchehr and Sam stand in radiant harmony, cloaks and hair swaying naturally in the breeze. Seconds 5–8: Slow heroic arc-shot around Manuchehr's noble profile as a distant dark cloud creeps across the far sky. Audio: subtle diegetic ambient sound only (gentle breeze and soft cloth rustle) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_3",
+        "partNumber": 3,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 3 (00:16–00:24): Awakening of the Shadow",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p15_3",
+        "continuesFrom": "trailer_part_2",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "the shadow force"
+        ],
+        "narrationVoiceover": "کلید در گنج‌ها پیش تو است — دلم شاد و غمگین به کم بیش تو است",
+        "ambientSfxCue": "deep cavern rumble, crackling volcanic ash, distant low thunder",
+        "musicCue": "00:16–00:24: Sudden low brass braaam, rumbling volcanic bass, and ominous percussion.",
+        "endFrameCue": "Tight push-in on glowing crimson eyes piercing dark smoke (clean flash-cut into Act 4).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p15_3.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Slow descending tracking shot through rising crimson-violet embers in Alborz landmark: twin snow-capped peaks with a curved obsidian ridge on the left and terraced cedar valleys below. as the shadow force looms out of shadow. Seconds 5–8: Tense slow push-in toward the shadow force's glowing eyes igniting with dark resolve. Audio: subtle diegetic ambient sound only (deep subterranean rumble and crackling embers) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_4",
+        "partNumber": 4,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 4 (00:24–00:32): The Celestial Warning",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p21_3",
+        "continuesFrom": "trailer_part_3",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Simurgh",
+          "Sam"
+        ],
+        "narrationVoiceover": "دلش گشت پرآتش از مهر زال — از او دور شد خورد و آرام و هال",
+        "ambientSfxCue": "shimmering celestial wind chime, rushing storm gusts",
+        "musicCue": "00:24–00:32: Ethereal choir shimmer breaking the dark bass, followed by tense heartbeat drums.",
+        "endFrameCue": "Luminous starlight particles drift across foreground lens (0.4s light-wipe dissolve into Act 5).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p21_3.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Radiant beam of silver-gold starlight descends through storm clouds as Simurgh appears before Sam on a windswept ridge, robes and luminous aura gently billowing. Seconds 5–8: Emotional medium push-in as Sam steels their gaze while glowing starlight particles drift past the camera. Audio: subtle diegetic ambient sound only (shimmering wind and soft celestial chime) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_5",
+        "partNumber": 5,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 5 (00:32–00:40): Storm & Sacred Oath",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p30_3",
+        "continuesFrom": "trailer_part_4",
         "locationId": "loc_alborz",
         "charactersToUse": [
           "Manuchehr",
-          "Sam",
+          "Zal"
+        ],
+        "narrationVoiceover": "بت آرای چون او نبیند بچین — برو ماه و پروین کنند آفرین",
+        "ambientSfxCue": "whipping mountain storm wind, flapping banners, distant thunder roll",
+        "musicCue": "00:32–00:40: Driving Persian daf and tombak war-drums accelerate beneath soaring cello ostinato.",
+        "endFrameCue": "Hero steps forward into amber torchlight (rhythmic cut on drum impact into Act 6).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p30_3.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Low-angle slow push-in on Manuchehr and Zal standing resolute against whipping wind and distant lightning, banners snapping heroically. Seconds 5–8: Intense medium close-up as Zal raises their chin in a solemn oath, eyes reflecting warm amber torchlight. Audio: subtle diegetic ambient sound only (whipping storm wind and snapping fabric banners) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_6",
+        "partNumber": 6,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 6 (00:40–00:48): The Spark of Fire & Courage",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p39_2",
+        "continuesFrom": "trailer_part_5",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Zal",
+          "the shadow force"
+        ],
+        "narrationVoiceover": "سپهبد فرستاد خواننده را — که خواند بزرگان داننده را",
+        "ambientSfxCue": "sharp flint-stone strike, explosive whoosh of roaring golden flames",
+        "musicCue": "00:40–00:48: Explosive orchestral brass fanfare with blazing cymbal swell.",
+        "endFrameCue": "Golden fire wave sweeps across frame (clean flame-wipe transition into Act 7).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p39_2.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Dynamic slow-motion burst as Zal leaps into action amid rocky crags, a dazzling shower of golden sparks erupting from colliding flint and illuminating the canyon in warm orange light. Seconds 5–8: Swirling ribbons of luminous golden fire push back the encroaching dark mist of the shadow force. Audio: subtle diegetic ambient sound only (sharp flint spark strike and roaring fire whoosh) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_7",
+        "partNumber": 7,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 7 (00:48–00:56): Grand Epic Climax",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p45_3",
+        "continuesFrom": "trailer_part_6",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Manuchehr",
+          "Zal",
+          "the shadow force"
+        ],
+        "narrationVoiceover": "فرستاده در پیش او باد گشت — به زیر اندرش چرمه پولاد گشت",
+        "ambientSfxCue": "whoosh of heroic energy, breaking storm clouds, triumphant wind rush",
+        "musicCue": "00:48–00:56: Full symphonic orchestra, heroic Persian horns, and thundering war-drums at peak crescendo.",
+        "endFrameCue": "Storm clouds break into golden sunrise (0.5s smooth crossfade into Act 8 finale).",
+        "videoPrompt": "Animate from the uploaded start keyframe panel (p45_3.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Sweeping cinematic crane shot over a monumental clash of golden light against swirling dark shadow, Zal and Manuchehr leading the charge with luminous energy trails (heroic mythic adventure tone for young readers). Seconds 5–8: Dark storm clouds part as radiant golden dawn floods the valley and the shadow force's shadows dissolve. Audio: subtle diegetic ambient sound only (rushing wind and crackling light energy) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
+      },
+      {
+        "id": "trailer_part_8",
+        "partNumber": 8,
+        "durationSeconds": 8,
+        "aspectRatio": "16:9",
+        "title": "Act 8 (00:56–01:04): Iconic Finale & Title Reveal",
+        "flowTransitionMode": "frames_to_video",
+        "startFramePanelId": "p01_1",
+        "continuesFrom": "trailer_part_7",
+        "locationId": "loc_alborz",
+        "charactersToUse": [
+          "Manuchehr",
           "Zal"
         ],
         "narrationVoiceover": "بفرمود تا دخترش رفت پیش — همی دست برزد به رخسار خویش",
+        "ambientSfxCue": "gentle triumphant breeze and soft shimmering golden embers",
+        "musicCue": "00:56–01:04: Resonant Persian santur and solitary deep gong fading into a warm heroic chord.",
         "endTitleCard": "شاهنامه | جلد پنجم: زال و سیمرغ، مهر رودابه و زایش رستم",
-        "endFrameCue": "At second 8–10, embers clear into a rich dark obsidian backdrop for the metallic-gold book title card reveal.",
-        "videoPrompt": "Seamless direct continuation from the final silhouette frame of Part 1. Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. animated into a dynamic graphic-novel motion trailer. Seconds 0–3: Explosive Dutch-angle whip-pan from the silhouette into a kinetic clash of light and shadow featuring Manuchehr facing Sam facing Zal, sparks and ink-style energy trails flying across the screen. Seconds 4–7: Intense macro close-up on Manuchehr's determined eyes reflecting golden fire, pulling back into an epic hero pose atop the ridge. Seconds 8–10: Blazing embers sweep across the frame and fade into a sleek dark obsidian finish ready for the book title overlay. Thundering epic Persian percussion crescendo ending on a resonant chime."
+        "endFrameCue": "Golden embers drift upward into a clean dark obsidian backdrop (01:01–01:04) for the metallic-gold book title card.",
+        "videoPrompt": "Animate from the uploaded cover artwork (p49_3.png or p01_1.png). Vibrant modern epic adventure graphic novel art for young readers (ages 10-16), expressive dynamic characters, rich luminous cinematic colors, clean crisp ink outlines, awe-inspiring ancient Persian mythic atmosphere, heroic storytelling energy, dramatic warm-and-cool lighting. Visual Continuity Lock: Identical 2.5D animated graphic-novel style across all 8 clips — warm golden-amber rim lighting, deep sapphire shadows, crisp ink linework, subtle 24fps filmic motion blur, matching 35mm anamorphic lens. Zero on-screen text, zero speech bubbles, zero borders. Seconds 0–4: Majestic slow pull-back revealing Manuchehr and Zal standing victorious atop the sunlit twin peaks of Alborz Sacred Mountain Range, golden banners and embers rising into a clear sapphire sky. Seconds 5–8: Camera tilts gently upward into drifting golden sparks that darken smoothly into a sleek obsidian finish ready for the book title overlay. Audio: subtle diegetic ambient sound only (soft triumphant mountain breeze) — STRICTLY NO background music, NO soundtrack, NO narration, NO speech."
       }
     ]
   }
