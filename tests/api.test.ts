@@ -26,6 +26,18 @@ describe("WebApiServer Integration", () => {
     tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "comic-studio-api-"));
     const repo = new FileSystemComicRepository(tmpDir);
     repo.createBook({ slug: "test-book", seriesTitle: "شاهنامه تستی" });
+    const initCfg = repo.loadProjectConfig();
+    repo.saveProjectConfig({
+      ...initCfg,
+      author: "نویسنده اولیه",
+      foreword: {
+        title: "سرآغاز",
+        subtitle: "زیرعنوان",
+        paragraphs: ["پاراگراف اول"],
+        authorName: "نویسنده اولیه",
+      },
+      colophon: { isbn: "9786008450016", fipa: "111", edition: "چاپ اول" },
+    });
 
     const samplePlan: MasterPlan = {
       volumeTitle: "جلد اول تست",
@@ -193,7 +205,7 @@ describe("WebApiServer Integration", () => {
     assert.equal(dashData.totalVolumes, 1);
     assert.equal(dashData.volumes[0].expectedPanels, 6);
 
-    // 2. Editor save + backup rotation
+    // 2. Editor save + backup rotation + canonical multi-JSON sync
     const save1 = await fetch(`${baseUrl}/api/editor/save`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -203,9 +215,43 @@ describe("WebApiServer Integration", () => {
     const save2 = await fetch(`${baseUrl}/api/editor/save`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ storageKey: "k1", state: { elements: { test: { dx: 5 } } } }),
+      body: JSON.stringify({
+        storageKey: "k1",
+        syncCanonical: true,
+        state: {
+          elements: {
+            test: { dx: 5 },
+            fw_title: { html: "سرآغاز جدید" },
+            col_author: { html: "سجاد ثروت‌جو" },
+            col_isbn: { html: "978-600-8450-99-9" },
+            col_fipa: { html: "۹۹۹" },
+          },
+        },
+        pageLayouts: { 2: "cinematic_inset" },
+      }),
     });
     assert.equal(save2.status, 200);
+    const save2Data = (await save2.json()) as any;
+    assert.ok(save2Data.syncedFiles.includes("comic-layout.json"));
+    assert.ok(save2Data.syncedFiles.includes("master-plan.json"));
+    assert.ok(save2Data.syncedFiles.includes("book.json"));
+    assert.ok(save2Data.syncedFiles.includes("volume.json"));
+
+    const savedBook = JSON.parse(
+      fs.readFileSync(path.join(tmpDir, "books", "test-book", "book.json"), "utf-8"),
+    );
+    assert.equal(savedBook.foreword.title, "سرآغاز جدید");
+    assert.equal(savedBook.author, "سجاد ثروت‌جو");
+    assert.equal(savedBook.colophon.edition, "چاپ اول");
+    const savedVol = JSON.parse(
+      fs.readFileSync(
+        path.join(tmpDir, "books", "test-book", "volumes", "vol-1", "volume.json"),
+        "utf-8",
+      ),
+    );
+    assert.equal(savedVol.colophon.isbn, "978-600-8450-99-9");
+    assert.equal(savedVol.colophon.fipa, "۹۹۹");
+
     const backupsDir = path.join(
       tmpDir,
       "books",

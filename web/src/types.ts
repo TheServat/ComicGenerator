@@ -53,11 +53,21 @@ export interface PanelVersionEntry {
   mtime: string;
 }
 
+export interface BookForeword {
+  title: string;
+  subtitle?: string;
+  paragraphs: string[];
+  quote?: string;
+  authorName: string;
+}
+
 export interface ProjectConfig {
   seriesTitle: string;
   issueBadge: string;
   publisherBadge: string;
   priceTag: string;
+  author?: string;
+  foreword?: BookForeword;
   colophon?: {
     isbn?: string;
     fipa?: string;

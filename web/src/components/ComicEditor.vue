@@ -2,6 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, reactive, ref, watch } from "vue";
 import {
   AlignCenter,
+  AlignJustify,
   AlignLeft,
   AlignRight,
   Bold,
@@ -10,9 +11,12 @@ import {
   ChevronLeft,
   ChevronRight,
   ChevronUp,
+  Contrast,
   Copy,
   Crop,
   Eye,
+  FlipHorizontal,
+  FlipVertical,
   Focus,
   Grid,
   Italic,
@@ -30,16 +34,23 @@ import {
   RotateCcw,
   RotateCw,
   Save,
+  Search,
+  ShieldCheck,
   Sparkles,
+  Sun,
   Trash2,
   Type,
   Undo2,
   Unlock,
+  Upload,
+  Volume2,
+  VolumeX,
   ZoomIn,
   ZoomOut,
 } from "lucide-vue-next";
 import { api } from "../api";
 import type { StatusResponse } from "../types";
+import { buildEan13BarcodeSvg } from "../../../src/domain/comic/barcode";
 import {
   BUBBLE_BORDERS_20,
   BUBBLE_SHAPES_40,
@@ -74,12 +85,13 @@ interface ElementStyle {
   fontSize?: number;
   maxWidth?: number;
   fontFamily?: string;
-  textAlign?: "right" | "center" | "left";
+  textAlign?: "right" | "center" | "left" | "justify";
   fontWeight?: string;
   fontStyle?: string;
   lineHeight?: number;
   borderWidth?: string;
   opacity?: string;
+  color?: string;
   zIndex?: number;
   theme?: string;
   bubbleType?: BubbleType;
@@ -110,8 +122,16 @@ interface ImageTransform {
   py?: number;
   ox?: number;
   oy?: number;
+  rot?: number;
+  flipX?: boolean;
+  flipY?: boolean;
+  brightness?: number;
+  contrast?: number;
   filterIdx?: number;
   fitMode?: "cover" | "contain";
+  frame?: string;
+  overlay?: string;
+  customSrc?: string;
 }
 
 const editorState = reactive<{
@@ -130,6 +150,10 @@ const undoStack = ref<string[]>([]);
 const redoStack = ref<string[]>([]);
 const dirty = ref(false);
 const saving = ref(false);
+const autoSaveEnabled = ref(true);
+const lastSavedFiles = ref<string[]>([]);
+const bleedPdf = ref(false);
+let autoSaveTimer: ReturnType<typeof setTimeout> | null = null;
 
 const mode = ref<"editor" | "reader">("editor");
 const viewMode = ref<"single" | "spread" | "scroll">("single");
@@ -137,19 +161,37 @@ const activePageIdx = ref(0);
 const zoom = ref(0.85);
 const showGuides = ref(false);
 const selectedId = ref<string | null>(null);
-const selectedKind = ref<"bubble" | "narration" | "sfx" | "poem" | "badge" | "cover" | null>(null);
+const selectedKind = ref<
+  "bubble" | "narration" | "sfx" | "poem" | "badge" | "cover" | "special" | null
+>(null);
 const selectedPanelId = ref<string | null>(null);
+const selectedPanelKey = ref<string | null>(null);
+const selectedPanelFileName = ref<string | null>(null);
+const panelCacheBust = reactive<Record<string, number>>({});
+const dropOverPanelKey = ref<string | null>(null);
 const editingId = ref<string | null>(null);
 const panPanelId = ref<string | null>(null);
 const copiedStyle = ref<Partial<ElementStyle> | null>(null);
 const guidedView = ref(false);
 const guidedSlotIdx = ref(0);
+const guidedAudioEnabled = ref(false);
+let activeAudioClip: HTMLAudioElement | null = null;
+
+const showFindReplace = ref(false);
+const findQuery = ref("");
+const replaceQuery = ref("");
+const showPreflight = ref(false);
+const preflightWarnings = ref<{ entryIdx: number; label: string; id?: string; panelKey?: string }[]>(
+  [],
+);
 
 const PANEL_FILTERS = [
   { name: "طبیعی", css: "none" },
   { name: "کنتراست بالا", css: "contrast(1.22) saturate(1.15)" },
-  { name: "قدیمی", css: "sepia(0.45) contrast(1.1)" },
-  { name: "نوآر", css: "grayscale(1) contrast(1.25)" },
+  { name: "سینمایی گرم", css: "sepia(0.18) saturate(1.28) contrast(1.1)" },
+  { name: "سینمایی سرد", css: "saturate(0.85) hue-rotate(-8deg) contrast(1.14)" },
+  { name: "قدیمی و طلایی", css: "sepia(0.45) contrast(1.12) brightness(1.03)" },
+  { name: "سیاه و سفید نوآر", css: "grayscale(1) contrast(1.28)" },
 ];
 
 const THEME_PRESETS: Record<string, { bg: string; color: string }> = {
@@ -167,14 +209,82 @@ const storageKey = computed(
 
 const pages = computed(() => props.statusData.plan?.pages || []);
 
-const visiblePages = computed(() => {
-  if (viewMode.value === "scroll") return pages.value;
+interface BookEntry {
+  key: string;
+  kind: "cover" | "colophon" | "foreword" | "guide" | "story" | "glossary" | "back-cover";
+  navLabel: string;
+  pillLabel: string;
+  page?: any;
+}
+
+const bookEntries = computed<BookEntry[]>(() => {
+  const list: BookEntry[] = [];
+  const cfg = props.statusData.config;
+  const plan = props.statusData.plan;
+  const hasForeword = Boolean(cfg.foreword && cfg.foreword.paragraphs?.length);
+  let storyCounter = 0;
+
+  pages.value.forEach((p: any, idx: number) => {
+    const isBack = p.sourceFile === "99-back-cover.md";
+    const isFront = !isBack && p.layoutType === "splash_cover";
+    if (!isFront && !isBack) storyCounter++;
+
+    if (isBack && plan?.glossary?.length) {
+      list.push({
+        key: "special_glossary",
+        kind: "glossary",
+        navLabel: "واژه‌نامه و اسطوره‌ها",
+        pillLabel: "واژه‌نامه",
+      });
+    }
+
+    list.push({
+      key: `page_${p.pageNumber}`,
+      kind: isBack ? "back-cover" : isFront ? "cover" : "story",
+      navLabel: isBack
+        ? "انتها"
+        : isFront
+          ? "جلد"
+          : `صفحه ${storyCounter.toLocaleString("fa-IR")}`,
+      pillLabel: isBack ? "انتها" : isFront ? "جلد" : storyCounter.toLocaleString("fa-IR"),
+      page: p,
+    });
+
+    if (idx === 0 && (cfg.colophon || cfg.author)) {
+      list.push({
+        key: "special_colophon",
+        kind: "colophon",
+        navLabel: "شناسنامه کتاب",
+        pillLabel: "شناسنامه",
+      });
+    }
+    if (idx === 0 && hasForeword) {
+      list.push({
+        key: "special_foreword",
+        kind: "foreword",
+        navLabel: cfg.foreword?.title || "سرآغاز",
+        pillLabel: cfg.foreword?.title || "سرآغاز",
+      });
+      list.push({
+        key: "special_guide",
+        kind: "guide",
+        navLabel: "راهنمای حباب‌ها",
+        pillLabel: "راهنما",
+      });
+    }
+  });
+
+  return list;
+});
+
+const visibleEntries = computed(() => {
+  if (viewMode.value === "scroll") return bookEntries.value;
   if (viewMode.value === "spread") {
     const start = Math.floor(activePageIdx.value / 2) * 2;
-    return pages.value.slice(start, start + 2);
+    return bookEntries.value.slice(start, start + 2);
   }
-  const p = pages.value[activePageIdx.value];
-  return p ? [p] : [];
+  const e = bookEntries.value[activePageIdx.value];
+  return e ? [e] : [];
 });
 
 function snapshot(): string {
@@ -187,11 +297,20 @@ function snapshot(): string {
   });
 }
 
+function scheduleAutoSave() {
+  if (!autoSaveEnabled.value) return;
+  if (autoSaveTimer) clearTimeout(autoSaveTimer);
+  autoSaveTimer = setTimeout(() => {
+    saveToVolume({ silent: true });
+  }, 750);
+}
+
 function pushUndo(customSnap?: string) {
   undoStack.value.push(customSnap || snapshot());
   if (undoStack.value.length > 50) undoStack.value.shift();
   redoStack.value = [];
   dirty.value = true;
+  scheduleAutoSave();
 }
 
 function restoreSnapshot(raw: string) {
@@ -203,6 +322,7 @@ function restoreSnapshot(raw: string) {
   Object.keys(pageLayouts).forEach((k) => delete pageLayouts[Number(k)]);
   if (parsed.pageLayouts) Object.assign(pageLayouts, parsed.pageLayouts);
   dirty.value = true;
+  scheduleAutoSave();
 }
 
 function undo() {
@@ -246,11 +366,16 @@ async function loadFromServer() {
   }
 }
 
-async function saveToVolume() {
+async function saveToVolume(opts: { silent?: boolean } = {}) {
+  if (autoSaveTimer) {
+    clearTimeout(autoSaveTimer);
+    autoSaveTimer = null;
+  }
   saving.value = true;
   try {
-    await api.saveEditorState({
+    const res = await api.saveEditorState({
       storageKey: storageKey.value,
+      syncCanonical: true,
       state: {
         elements: editorState.elements,
         added: editorState.added,
@@ -260,8 +385,14 @@ async function saveToVolume() {
       pageLayouts: { ...pageLayouts },
     });
     dirty.value = false;
-    emit("notify", "تغییرات با موفقیت در فایل جلد ذخیره شد ✓");
-    emit("saved");
+    lastSavedFiles.value = res.syncedFiles || ["comic-layout.json"];
+    if (!opts.silent) {
+      emit(
+        "notify",
+        `در فایل‌های JSON جلد ذخیره شد (${lastSavedFiles.value.join("، ")}) ✓`,
+      );
+      emit("saved");
+    }
   } catch (err: any) {
     emit("notify", `خطا در ذخیره: ${err.message}`);
   } finally {
@@ -270,27 +401,14 @@ async function saveToVolume() {
 }
 
 async function syncTextsToMasterPlan() {
-  if (dirty.value) await saveToVolume();
-  saving.value = true;
-  try {
-    const res = await api.syncMasterPlan({ state: { elements: editorState.elements } });
-    emit(
-      "notify",
-      `متون ویرایش‌شده در master-plan.json ثبت دائم شد (${res.updatedFields.toLocaleString("fa-IR")} مورد) ✓`,
-    );
-    emit("saved");
-  } catch (err: any) {
-    emit("notify", `خطا در همگام‌سازی: ${err.message}`);
-  } finally {
-    saving.value = false;
-  }
+  await saveToVolume({ silent: false });
 }
 
 async function exportPdfNow() {
-  if (dirty.value) await saveToVolume();
+  if (dirty.value) await saveToVolume({ silent: true });
   saving.value = true;
   try {
-    const res = await api.exportPdf({ key: "us_comic" });
+    const res = await api.exportPdf({ key: "us_comic", bleedMarks: bleedPdf.value });
     emit("notify", `PDF نهایی ساخته شد: ${res.pdfFile}`);
     emit("saved");
   } catch (err: any) {
@@ -307,6 +425,66 @@ function getElStyle(id: string): ElementStyle {
 function updateElStyle(id: string, patch: Partial<ElementStyle>, recordUndo = true) {
   if (recordUndo) pushUndo();
   editorState.elements[id] = { ...(editorState.elements[id] || {}), ...patch };
+  if (!recordUndo) {
+    dirty.value = true;
+    scheduleAutoSave();
+  }
+}
+
+function getSelectedDefaultText(id: string): string {
+  const cached = getElStyle(id).html;
+  if (cached !== undefined) return cached;
+
+  const cfg = props.statusData.config;
+  const plan = props.statusData.plan;
+
+  if (id === "cover_masthead") return `${cfg.seriesTitle} — ${plan?.volumeTitle || ""}`;
+  if (id === "cover_corner") return `${cfg.publisherBadge} / ${cfg.issueBadge} / ${cfg.priceTag}`;
+  if (id === "fw_kicker") return `${cfg.seriesTitle} • ${cfg.issueBadge}`;
+  if (id === "fw_title") return cfg.foreword?.title || "سرآغاز";
+  if (id === "fw_subtitle") return cfg.foreword?.subtitle || "";
+  if (id === "fw_quote") return cfg.foreword?.quote || "";
+  if (id === "fw_author_name") return cfg.foreword?.authorName || "";
+  if (id.startsWith("fw_p_")) {
+    const idx = Number(id.slice(5));
+    return cfg.foreword?.paragraphs?.[idx] || "";
+  }
+  if (id === "col_title") return `${cfg.seriesTitle} — ${plan?.volumeTitle || ""}`;
+  if (id === "col_issue") return cfg.issueBadge;
+  if (id === "col_author") return cfg.author || cfg.foreword?.authorName || "سجاد ثروت‌جو";
+  if (id === "col_illus") return cfg.colophon?.illustrator || "استودیو کمیک شاهنامه";
+  if (id === "col_pub") return cfg.publisherBadge;
+  if (id === "col_edition") return cfg.colophon?.edition || "";
+  if (id === "col_run") return cfg.colophon?.printRun || "";
+  if (id === "col_fipa") return cfg.colophon?.fipa || "";
+  if (id === "col_isbn") return cfg.colophon?.isbn || "";
+  if (id === "col_notice") return cfg.colophon?.copyrightNotice || "";
+  if (id.startsWith("gloss_term_")) {
+    return plan?.glossary?.[Number(id.slice(11))]?.term || "";
+  }
+  if (id.startsWith("gloss_cat_")) {
+    return plan?.glossary?.[Number(id.slice(10))]?.category || "";
+  }
+  if (id.startsWith("gloss_exp_")) {
+    return plan?.glossary?.[Number(id.slice(10))]?.explanation || "";
+  }
+
+  for (const pg of pages.value) {
+    if (id === `p${pg.pageNumber}_poem`) {
+      return `${pg.shahnamehPoem.hemistich1} ❖ ${pg.shahnamehPoem.hemistich2}`;
+    }
+    for (const pan of pg.panels || []) {
+      if (id === `p${pg.pageNumber}_n${pan.panelIndex}`) return pan.narrationBox || "";
+      if (id === `p${pg.pageNumber}_sfx${pan.panelIndex}`) return pan.sfx || "";
+      for (let i = 0; i < (pan.speechBubbles || []).length; i++) {
+        if (id === `p${pg.pageNumber}_b${pan.panelIndex}_${i}`) return pan.speechBubbles[i].text;
+      }
+      const addedList = editorState.added[`p${pg.pageNumber}_${pan.panelIndex}`] || [];
+      const foundAdded = addedList.find((x) => x.id === id);
+      if (foundAdded) return foundAdded.text;
+    }
+  }
+  return "";
 }
 
 function getStoryPageNumber(pageNumber: number): number {
@@ -338,12 +516,24 @@ function onBadgeEditBlur(pageNumber: number, ev: Event) {
   emit("notify", "شماره‌گذاری تمام صفحات به‌روزرسانی شد");
 }
 
+function selectPanel(panelKey: string | null, fileName?: string | null) {
+  selectedPanelKey.value = panelKey;
+  selectedPanelFileName.value = fileName || null;
+  if (panelKey) {
+    selectedId.value = null;
+    selectedKind.value = null;
+    selectedPanelId.value = null;
+  }
+}
+
 function selectElement(
   id: string,
-  kind: "bubble" | "narration" | "sfx" | "poem" | "badge" | "cover",
+  kind: "bubble" | "narration" | "sfx" | "poem" | "badge" | "cover" | "special",
   panelId?: string,
 ) {
   if (mode.value !== "editor") return;
+  selectedPanelKey.value = null;
+  selectedPanelFileName.value = null;
   selectedId.value = id;
   selectedKind.value = kind;
   selectedPanelId.value = panelId || null;
@@ -592,7 +782,7 @@ function getBoxInlineStyle(id: string) {
     lineHeight: st.lineHeight ? String(st.lineHeight) : undefined,
     opacity: st.opacity || undefined,
     zIndex: st.popout ? 95 : st.zIndex || undefined,
-    color: theme?.color || undefined,
+    color: st.color || theme?.color || undefined,
     filter: st.popout ? "drop-shadow(0 12px 24px rgba(0, 0, 0, 0.45))" : undefined,
   };
 }
@@ -607,6 +797,7 @@ function copySelectedStyle() {
     fontWeight: st.fontWeight,
     fontStyle: st.fontStyle,
     lineHeight: st.lineHeight,
+    color: st.color,
     theme: st.theme,
     maxWidth: st.maxWidth,
     bubbleType: st.bubbleType,
@@ -627,6 +818,7 @@ function pasteSelectedStyle() {
     fontWeight: c.fontWeight,
     fontStyle: c.fontStyle,
     lineHeight: c.lineHeight,
+    color: c.color,
     theme: c.theme,
     maxWidth: c.maxWidth,
   };
@@ -657,22 +849,91 @@ function togglePopoutSelected() {
 }
 
 const guidedPanelsList = computed(() => {
-  const res: { pageIdx: number; panelKey: string }[] = [];
-  pages.value.forEach((p: any, pageIdx: number) => {
-    (p.panels || []).forEach((pan: any) => {
-      res.push({ pageIdx, panelKey: `p${p.pageNumber}_${pan.panelIndex}` });
+  const res: { entryIdx: number; panelKey: string; pageNumber: number; panelIndex: number }[] = [];
+  bookEntries.value.forEach((entry, entryIdx) => {
+    if (!entry.page?.panels) return;
+    entry.page.panels.forEach((pan: any) => {
+      res.push({
+        entryIdx,
+        panelKey: `p${entry.page.pageNumber}_${pan.panelIndex}`,
+        pageNumber: entry.page.pageNumber,
+        panelIndex: pan.panelIndex,
+      });
     });
   });
   return res;
 });
+
+function stopGuidedSpeech() {
+  if (activeAudioClip) {
+    activeAudioClip.pause();
+    activeAudioClip = null;
+  }
+  if (typeof window !== "undefined" && "speechSynthesis" in window) {
+    window.speechSynthesis.cancel();
+  }
+}
+
+function speakCurrentGuidedPanel() {
+  stopGuidedSpeech();
+  if (!guidedAudioEnabled.value) return;
+  const item = guidedPanelsList.value[guidedSlotIdx.value];
+  if (!item) return;
+
+  const pg = pages.value.find((p: any) => p.pageNumber === item.pageNumber);
+  const pan = pg?.panels?.find((x: any) => x.panelIndex === item.panelIndex);
+  if (!pg || !pan) return;
+
+  const speakTts = () => {
+    if (!guidedAudioEnabled.value || !("speechSynthesis" in window)) return;
+    const texts: string[] = [];
+    const nar = getElStyle(`p${pg.pageNumber}_n${pan.panelIndex}`).html ?? pan.narrationBox;
+    if (nar?.trim()) texts.push(nar.trim());
+    (pan.speechBubbles || []).forEach((b: any, i: number) => {
+      const txt = getElStyle(`p${pg.pageNumber}_b${pan.panelIndex}_${i}`).html ?? b.text;
+      if (txt?.trim()) texts.push(txt.trim());
+    });
+    if (!texts.length && pg.shahnamehPoem) {
+      texts.push(`${pg.shahnamehPoem.hemistich1} . ${pg.shahnamehPoem.hemistich2}`);
+    }
+    if (!texts.length) return;
+    const utt = new SpeechSynthesisUtterance(texts.join(" . "));
+    utt.lang = "fa-IR";
+    const voices = window.speechSynthesis.getVoices() || [];
+    const faVoice = voices.find((v) => (v.lang || "").toLowerCase().startsWith("fa"));
+    if (faVoice) utt.voice = faVoice;
+    utt.rate = 0.96;
+    window.speechSynthesis.speak(utt);
+  };
+
+  const audio = new Audio(`/media/output/audio/${item.panelKey}.mp3`);
+  activeAudioClip = audio;
+  audio.onerror = speakTts;
+  audio.play().catch(speakTts);
+}
+
+function toggleGuidedAudio() {
+  guidedAudioEnabled.value = !guidedAudioEnabled.value;
+  if (guidedAudioEnabled.value) {
+    speakCurrentGuidedPanel();
+    emit("notify", "پخش صوتی / راوی هوشمند فعال شد");
+  } else {
+    stopGuidedSpeech();
+    emit("notify", "پخش صوتی متوقف شد");
+  }
+}
 
 function toggleGuidedView() {
   guidedView.value = !guidedView.value;
   if (guidedView.value) {
     mode.value = "reader";
     selectedId.value = null;
-    const idx = guidedPanelsList.value.findIndex((item) => item.pageIdx === activePageIdx.value);
+    selectedPanelKey.value = null;
+    const idx = guidedPanelsList.value.findIndex((item) => item.entryIdx === activePageIdx.value);
     guidedSlotIdx.value = idx >= 0 ? idx : 0;
+    if (guidedAudioEnabled.value) speakCurrentGuidedPanel();
+  } else {
+    stopGuidedSpeech();
   }
 }
 
@@ -680,7 +941,8 @@ function stepGuidedPanel(delta: number) {
   const list = guidedPanelsList.value;
   if (!list.length) return;
   guidedSlotIdx.value = Math.max(0, Math.min(list.length - 1, guidedSlotIdx.value + delta));
-  activePageIdx.value = list[guidedSlotIdx.value].pageIdx;
+  activePageIdx.value = list[guidedSlotIdx.value].entryIdx;
+  if (guidedAudioEnabled.value) speakCurrentGuidedPanel();
 }
 
 function addElementToPanel(panelId: string, kind: "bubble" | "narration" | "sfx") {
@@ -704,27 +966,35 @@ function deleteSelected() {
   selectedId.value = null;
 }
 
+function updatePanelTransform(panelId: string, patch: Partial<ImageTransform>, recordUndo = true) {
+  if (recordUndo) pushUndo();
+  editorState.images[panelId] = { ...(editorState.images[panelId] || {}), ...patch };
+  if (!recordUndo) {
+    dirty.value = true;
+    scheduleAutoSave();
+  }
+}
+
 function adjustPanelZoom(panelId: string, delta: number) {
-  pushUndo();
   const cur = editorState.images[panelId]?.scale || 1;
   const next = Math.max(0.4, Math.min(3.0, +(cur + delta).toFixed(2)));
-  editorState.images[panelId] = { ...(editorState.images[panelId] || {}), scale: next };
+  updatePanelTransform(panelId, { scale: next });
+}
+
+function nudgeSelectedPanelImage(panelId: string, dx: number, dy: number) {
+  const cur = editorState.images[panelId] || {};
+  updatePanelTransform(panelId, { px: (cur.px || 0) + dx, py: (cur.py || 0) + dy });
 }
 
 function togglePanelFit(panelId: string) {
-  pushUndo();
   const cur = editorState.images[panelId] || {};
-  editorState.images[panelId] = {
-    ...cur,
-    fitMode: cur.fitMode === "contain" ? "cover" : "contain",
-  };
+  updatePanelTransform(panelId, { fitMode: cur.fitMode === "contain" ? "cover" : "contain" });
 }
 
 function cyclePanelFilter(panelId: string) {
-  pushUndo();
   const cur = editorState.images[panelId]?.filterIdx || 0;
   const next = (cur + 1) % PANEL_FILTERS.length;
-  editorState.images[panelId] = { ...(editorState.images[panelId] || {}), filterIdx: next };
+  updatePanelTransform(panelId, { filterIdx: next });
   emit("notify", `فیلتر پنل: ${PANEL_FILTERS[next].name}`);
 }
 
@@ -733,9 +1003,59 @@ function resetPanelImage(panelId: string) {
   delete editorState.images[panelId];
 }
 
-function startPanPanel(panelId: string, e: PointerEvent) {
+function getPanelFrameOverlayClasses(panelId: string): string[] {
+  const cfg = editorState.images[panelId] || {};
+  const cls: string[] = [];
+  if (cfg.frame && cfg.frame !== "default") cls.push(`frame-${cfg.frame.replace(/_/g, "-")}`);
+  if (cfg.overlay && cfg.overlay !== "none") cls.push(`overlay-${cfg.overlay.replace(/_/g, "-")}`);
+  return cls;
+}
+
+function getPanelImageSrc(fileName: string, panelKey: string): string {
+  const custom = editorState.images[panelKey]?.customSrc;
+  if (custom) return custom;
+  const v = panelCacheBust[fileName];
+  return v ? `/media/panels/${fileName}?t=${v}` : `/media/panels/${fileName}`;
+}
+
+async function uploadPanelArtFile(fileName: string, file: File) {
+  try {
+    const dataUrl = await new Promise<string>((resolve, reject) => {
+      const r = new FileReader();
+      r.onload = () => resolve(String(r.result || ""));
+      r.onerror = () => reject(new Error("خطا در خواندن فایل"));
+      r.readAsDataURL(file);
+    });
+    await api.uploadPanel(fileName, dataUrl);
+    panelCacheBust[fileName] = Date.now();
+    emit("notify", `تصویر پنل ${fileName} جایگزین و در سرور ذخیره شد ✓`);
+    emit("saved");
+  } catch (err: any) {
+    emit("notify", `خطا در آپلود تصویر: ${err.message}`);
+  }
+}
+
+function onPanelFileInputChange(fileName: string, ev: Event) {
+  const input = ev.target as HTMLInputElement;
+  const file = input.files?.[0];
+  if (!file) return;
+  input.value = "";
+  uploadPanelArtFile(fileName, file);
+}
+
+function onPanelDrop(panelKey: string, fileName: string, e: DragEvent) {
+  dropOverPanelKey.value = null;
+  if (mode.value !== "editor") return;
+  const file = e.dataTransfer?.files?.[0];
+  if (!file || !file.type.startsWith("image/")) return;
+  e.preventDefault();
+  uploadPanelArtFile(fileName, file);
+}
+
+function startPanPanel(panelId: string, fileName: string, e: PointerEvent) {
   if (mode.value !== "editor" || e.button !== 0) return;
   e.stopPropagation();
+  selectPanel(panelId, fileName);
   const sx = e.clientX;
   const sy = e.clientY;
   const cur = editorState.images[panelId] || {};
@@ -770,10 +1090,7 @@ function wheelZoomPanel(panelId: string, e: WheelEvent) {
   e.stopPropagation();
   const cur = editorState.images[panelId] || {};
   const next = Math.max(0.4, Math.min(3.0, +((cur.scale || 1) + (e.deltaY < 0 ? 0.08 : -0.08)).toFixed(2)));
-  editorState.images[panelId] = {
-    ...cur,
-    scale: next,
-  };
+  updatePanelTransform(panelId, { scale: next }, false);
 }
 
 function getPanelImgStyle(panelId: string) {
@@ -781,11 +1098,19 @@ function getPanelImgStyle(panelId: string) {
   const fitMode: "cover" | "contain" = cfg.fitMode === "contain" ? "contain" : "cover";
   const ox = cfg.ox !== undefined ? cfg.ox : 50;
   const oy = cfg.oy !== undefined ? cfg.oy : fitMode === "contain" ? 50 : 18;
+  const scale = cfg.scale || 1;
+  const sx = cfg.flipX ? -scale : scale;
+  const sy = cfg.flipY ? -scale : scale;
+  const filterParts: string[] = [];
+  const fCss = PANEL_FILTERS[cfg.filterIdx || 0]?.css;
+  if (fCss && fCss !== "none") filterParts.push(fCss);
+  if (cfg.brightness && cfg.brightness !== 1) filterParts.push(`brightness(${cfg.brightness})`);
+  if (cfg.contrast && cfg.contrast !== 1) filterParts.push(`contrast(${cfg.contrast})`);
   return {
     objectFit: fitMode,
     objectPosition: `${ox}% ${oy}%`,
-    transform: `translate(${cfg.px || 0}px, ${cfg.py || 0}px) scale(${cfg.scale || 1})`,
-    filter: PANEL_FILTERS[cfg.filterIdx || 0]?.css || "none",
+    transform: `translate(${cfg.px || 0}px, ${cfg.py || 0}px) rotate(${cfg.rot || 0}deg) scale(${sx}, ${sy})`,
+    filter: filterParts.length ? filterParts.join(" ") : "none",
   };
 }
 
@@ -796,7 +1121,104 @@ function getPageLayout(page: any): string {
 function setPageLayout(pageNumber: number, nextLayout: string) {
   pushUndo();
   pageLayouts[pageNumber] = nextLayout;
-  emit("notify", "چیدمان صفحه تغییر کرد (با ذخیره اعمال می‌شود)");
+  emit("notify", "چیدمان صفحه تغییر و ذخیره می‌شود ✓");
+}
+
+function runFindReplaceAll() {
+  const q = findQuery.value;
+  if (!q) return;
+  pushUndo();
+  let replaced = 0;
+
+  const replaceInId = (id: string, fallback: string) => {
+    const current = getElStyle(id).html ?? fallback;
+    if (!current.includes(q)) return;
+    editorState.elements[id] = {
+      ...(editorState.elements[id] || {}),
+      html: current.split(q).join(replaceQuery.value),
+    };
+    replaced++;
+  };
+
+  for (const pg of pages.value) {
+    replaceInId(
+      `p${pg.pageNumber}_poem`,
+      `${pg.shahnamehPoem.hemistich1} ❖ ${pg.shahnamehPoem.hemistich2}`,
+    );
+    for (const pan of pg.panels || []) {
+      if (pan.narrationBox) replaceInId(`p${pg.pageNumber}_n${pan.panelIndex}`, pan.narrationBox);
+      if (pan.sfx) replaceInId(`p${pg.pageNumber}_sfx${pan.panelIndex}`, pan.sfx);
+      (pan.speechBubbles || []).forEach((b: any, i: number) =>
+        replaceInId(`p${pg.pageNumber}_b${pan.panelIndex}_${i}`, b.text),
+      );
+      (editorState.added[`p${pg.pageNumber}_${pan.panelIndex}`] || []).forEach((item) =>
+        replaceInId(item.id, item.text),
+      );
+    }
+  }
+  const fw = props.statusData.config.foreword;
+  if (fw) {
+    replaceInId("fw_title", fw.title);
+    if (fw.subtitle) replaceInId("fw_subtitle", fw.subtitle);
+    if (fw.quote) replaceInId("fw_quote", fw.quote);
+    fw.paragraphs.forEach((p, idx) => replaceInId(`fw_p_${idx}`, p));
+  }
+  (props.statusData.plan?.glossary || []).forEach((g, idx) => {
+    replaceInId(`gloss_term_${idx}`, g.term);
+    replaceInId(`gloss_cat_${idx}`, g.category);
+    replaceInId(`gloss_exp_${idx}`, g.explanation);
+  });
+
+  showFindReplace.value = false;
+  emit(
+    "notify",
+    replaced > 0 ? `${replaced.toLocaleString("fa-IR")} متن جایگزین و در JSON ثبت شد ✓` : "عبارتی یافت نشد",
+  );
+  if (replaced > 0) saveToVolume({ silent: true });
+}
+
+function runPrintPreflight() {
+  const issues: { entryIdx: number; label: string; id?: string; panelKey?: string }[] = [];
+  bookEntries.value.forEach((entry, entryIdx) => {
+    if (!entry.page) return;
+    const pg = entry.page;
+    for (const pan of pg.panels || []) {
+      const pKey = `p${pg.pageNumber}_${pan.panelIndex}`;
+      if (!props.statusData.status.generatedPanels.includes(pan.fileName)) {
+        issues.push({
+          entryIdx,
+          label: `${entry.navLabel} (${pan.fileName}): تصویر پنل هنوز تولید نشده است`,
+          panelKey: pKey,
+        });
+      }
+      (pan.speechBubbles || []).forEach((b: any, i: number) => {
+        const id = `p${pg.pageNumber}_b${pan.panelIndex}_${i}`;
+        const st = getElStyle(id);
+        if (st.hidden) return;
+        const txt = (st.html ?? b.text ?? "").trim();
+        if (!txt) {
+          issues.push({ entryIdx, label: `${entry.navLabel}: حباب دیالوگ خالی است`, id });
+        }
+      });
+    }
+  });
+  document.querySelectorAll<HTMLImageElement>(".comic-page .panel-slot .panel-img").forEach((img) => {
+    if (!img.complete || !img.naturalWidth || !img.naturalHeight) return;
+    const slot = img.closest(".panel-slot") as HTMLElement | null;
+    const rect = (slot || img).getBoundingClientRect();
+    if (rect.width <= 0 || rect.height <= 0) return;
+    const effDpi = Math.round(
+      Math.min(img.naturalWidth / (rect.width / 96), img.naturalHeight / (rect.height / 96)),
+    );
+    if (effDpi < 180) {
+      issues.push({
+        entryIdx: activePageIdx.value,
+        label: `تصویر ${img.alt || "پنل"}: رزولوشن چاپی پایین (${effDpi} DPI)`,
+      });
+    }
+  });
+  preflightWarnings.value = issues;
+  showPreflight.value = true;
 }
 
 function onKeyDown(e: KeyboardEvent) {
@@ -810,12 +1232,19 @@ function onKeyDown(e: KeyboardEvent) {
   } else if (e.ctrlKey && e.key.toLowerCase() === "s") {
     e.preventDefault();
     saveToVolume();
+  } else if (e.ctrlKey && e.key.toLowerCase() === "h") {
+    e.preventDefault();
+    showFindReplace.value = true;
   } else if (e.key === "Escape") {
+    showFindReplace.value = false;
+    showPreflight.value = false;
     if (guidedView.value) {
+      stopGuidedSpeech();
       guidedView.value = false;
       return;
     }
     selectedId.value = null;
+    selectedPanelKey.value = null;
     panPanelId.value = null;
   } else if (guidedView.value) {
     if (e.key === "ArrowLeft") {
@@ -848,6 +1277,27 @@ function onKeyDown(e: KeyboardEvent) {
       const st = getElStyle(selectedId.value);
       updateElStyle(selectedId.value, { dx: (st.dx || 0) + dx, dy: (st.dy || 0) + dy });
     }
+  } else if (mode.value === "editor" && selectedPanelKey.value) {
+    const step = e.shiftKey ? 16 : 4;
+    if (e.key === "ArrowRight") {
+      e.preventDefault();
+      nudgeSelectedPanelImage(selectedPanelKey.value, step, 0);
+    } else if (e.key === "ArrowLeft") {
+      e.preventDefault();
+      nudgeSelectedPanelImage(selectedPanelKey.value, -step, 0);
+    } else if (e.key === "ArrowDown") {
+      e.preventDefault();
+      nudgeSelectedPanelImage(selectedPanelKey.value, 0, step);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      nudgeSelectedPanelImage(selectedPanelKey.value, 0, -step);
+    } else if (e.key === "+" || e.key === "=") {
+      e.preventDefault();
+      adjustPanelZoom(selectedPanelKey.value, 0.1);
+    } else if (e.key === "-" || e.key === "_") {
+      e.preventDefault();
+      adjustPanelZoom(selectedPanelKey.value, -0.1);
+    }
   }
 }
 
@@ -867,6 +1317,8 @@ onMounted(() => {
 
 onBeforeUnmount(() => {
   window.removeEventListener("keydown", onKeyDown);
+  if (autoSaveTimer) clearTimeout(autoSaveTimer);
+  stopGuidedSpeech();
 });
 </script>
 
@@ -897,7 +1349,7 @@ onBeforeUnmount(() => {
           <button class="ve-seg-btn" :class="{ active: mode === 'editor' }" @click="mode = 'editor'">
             <PenLine :size="14" /> ویرایشگر
           </button>
-          <button class="ve-seg-btn" :class="{ active: mode === 'reader' }" @click="mode = 'reader'; selectedId = null">
+          <button class="ve-seg-btn" :class="{ active: mode === 'reader' }" @click="mode = 'reader'; selectedId = null; selectedPanelKey = null">
             <Eye :size="14" /> مطالعه
           </button>
         </div>
@@ -913,14 +1365,8 @@ onBeforeUnmount(() => {
         </button>
 
         <select v-model.number="activePageIdx" class="ve-select">
-          <option v-for="(p, idx) in pages" :key="p.pageNumber" :value="idx">
-            {{
-              p.layoutType === "splash_cover"
-                ? "جلد"
-                : p.sourceFile === "99-back-cover.md"
-                  ? "انتها"
-                  : `صفحه ${getStoryPageNumber(p.pageNumber).toLocaleString("fa-IR")}`
-            }}
+          <option v-for="(entry, idx) in bookEntries" :key="entry.key" :value="idx">
+            {{ entry.navLabel }}
           </option>
         </select>
 
@@ -939,20 +1385,37 @@ onBeforeUnmount(() => {
         <button class="ve-btn" :class="{ active: showGuides }" title="خطوط راهنمای چاپ" @click="showGuides = !showGuides">
           <Grid :size="14" />
         </button>
-        <button class="ve-btn" :disabled="saving" @click="exportPdfNow">
-          <Printer :size="14" /> خروجی PDF
+        <button class="ve-btn" title="جستجو و جایگزینی در کل کتاب (Ctrl+H)" @click="showFindReplace = true">
+          <Search :size="14" /> جستجو
         </button>
-        <button class="ve-btn primary" :disabled="saving" @click="saveToVolume">
+        <button class="ve-btn" title="بررسی پیش از چاپ و DPI" @click="runPrintPreflight">
+          <ShieldCheck :size="14" /> بررسی چاپ
+        </button>
+        <label class="ve-check" title="خروجی چاپخانه با ۳ میلی‌متر Bleed و علامت برش">
+          <input type="checkbox" v-model="bleedPdf" /> Bleed 3mm
+        </label>
+        <button class="ve-btn" :disabled="saving" @click="exportPdfNow">
+          <Printer :size="14" /> PDF
+        </button>
+        <button
+          class="ve-btn"
+          :class="{ active: autoSaveEnabled }"
+          title="ذخیره خودکار تمام تغییرات روی فایل‌های JSON"
+          @click="autoSaveEnabled = !autoSaveEnabled"
+        >
+          {{ autoSaveEnabled ? "خودکار ✓" : "دستی" }}
+        </button>
+        <button class="ve-btn primary" :disabled="saving" :title="lastSavedFiles.join(', ')" @click="saveToVolume()">
           <Save :size="14" />
-          {{ saving ? "در حال ذخیره..." : dirty ? "ذخیره در جلد ●" : "ذخیره در جلد" }}
+          {{ saving ? "در حال ذخیره در JSON..." : dirty ? "ذخیره فوری ●" : "ذخیره در JSON ✓" }}
         </button>
         <button
           class="ve-btn"
           :disabled="saving"
-          title="ثبت دائمی متون ویرایش‌شده در master-plan.json و flow-bundle.json"
+          title="ثبت و همگام‌سازی کامل روی master-plan.json، book.json و volume.json"
           @click="syncTextsToMasterPlan"
         >
-          ثبت دائمی متون
+          ثبت نهایی
         </button>
       </div>
     </header>
@@ -960,34 +1423,131 @@ onBeforeUnmount(() => {
     <div class="ve-workspace">
       <!-- Left Docked Inspector Rail -->
       <aside v-if="mode === 'editor'" class="ve-rail rtl">
-        <div v-if="!selectedId" class="ve-rail-stack">
+        <!-- PANEL INSPECTOR -->
+        <div v-if="selectedPanelKey && !selectedId" class="ve-rail-stack">
           <div class="ve-card">
-            <div class="ve-card-title"><Layers :size="14" /> ناوبری صفحات ({{ pages.length.toLocaleString("fa-IR") }})</div>
+            <div class="ve-card-title">
+              <Crop :size="14" /> کنترل تصویر پنل ({{ selectedPanelFileName || selectedPanelKey }})
+            </div>
+            <div class="ve-row">
+              <button class="ve-btn" @click="adjustPanelZoom(selectedPanelKey, -0.1)"><ZoomOut :size="13" /></button>
+              <input
+                type="range"
+                min="0.4"
+                max="3"
+                step="0.05"
+                style="flex: 1"
+                :value="editorState.images[selectedPanelKey]?.scale || 1"
+                @input="updatePanelTransform(selectedPanelKey, { scale: parseFloat(($event.target as HTMLInputElement).value) }, false)"
+              />
+              <button class="ve-btn" @click="adjustPanelZoom(selectedPanelKey, 0.1)"><ZoomIn :size="13" /></button>
+              <button class="ve-btn" style="font-size: 10px" @click="updatePanelTransform(selectedPanelKey, { scale: 1 })">
+                {{ Math.round((editorState.images[selectedPanelKey]?.scale || 1) * 100).toLocaleString("fa-IR") }}٪
+              </button>
+            </div>
+            <div class="ve-row">
+              <button class="ve-btn flex1" @click="nudgeSelectedPanelImage(selectedPanelKey, 12, 0)">راست</button>
+              <button class="ve-btn flex1" @click="nudgeSelectedPanelImage(selectedPanelKey, -12, 0)">چپ</button>
+              <button class="ve-btn flex1" @click="nudgeSelectedPanelImage(selectedPanelKey, 0, -12)">بالا</button>
+              <button class="ve-btn flex1" @click="nudgeSelectedPanelImage(selectedPanelKey, 0, 12)">پایین</button>
+            </div>
+            <div class="ve-row">
+              <button
+                class="ve-btn flex1"
+                :class="{ active: editorState.images[selectedPanelKey]?.fitMode === 'contain' }"
+                @click="togglePanelFit(selectedPanelKey)"
+              >
+                {{ editorState.images[selectedPanelKey]?.fitMode === "contain" ? "پرکردن کادر" : "نمایش کامل" }}
+              </button>
+              <button class="ve-btn" title="چرخش چپ" @click="updatePanelTransform(selectedPanelKey, { rot: (editorState.images[selectedPanelKey]?.rot || 0) - 5 })"><RotateCcw :size="13" /></button>
+              <button class="ve-btn" title="چرخش راست" @click="updatePanelTransform(selectedPanelKey, { rot: (editorState.images[selectedPanelKey]?.rot || 0) + 5 })"><RotateCw :size="13" /></button>
+              <button
+                class="ve-btn"
+                :class="{ active: Boolean(editorState.images[selectedPanelKey]?.flipX) }"
+                title="قرینه افقی"
+                @click="updatePanelTransform(selectedPanelKey, { flipX: !editorState.images[selectedPanelKey]?.flipX })"
+              ><FlipHorizontal :size="13" /></button>
+              <button
+                class="ve-btn"
+                :class="{ active: Boolean(editorState.images[selectedPanelKey]?.flipY) }"
+                title="قرینه عمودی"
+                @click="updatePanelTransform(selectedPanelKey, { flipY: !editorState.images[selectedPanelKey]?.flipY })"
+              ><FlipVertical :size="13" /></button>
+            </div>
+            <div class="ve-row">
+              <Sun :size="13" />
+              <button class="ve-btn flex1" @click="updatePanelTransform(selectedPanelKey, { brightness: Math.max(0.5, +((editorState.images[selectedPanelKey]?.brightness || 1) - 0.1).toFixed(2)) })">نور −</button>
+              <button class="ve-btn flex1" @click="updatePanelTransform(selectedPanelKey, { brightness: Math.min(1.6, +((editorState.images[selectedPanelKey]?.brightness || 1) + 0.1).toFixed(2)) })">نور +</button>
+              <Contrast :size="13" />
+              <button class="ve-btn flex1" @click="updatePanelTransform(selectedPanelKey, { contrast: Math.max(0.6, +((editorState.images[selectedPanelKey]?.contrast || 1) - 0.1).toFixed(2)) })">کنتراست −</button>
+              <button class="ve-btn flex1" @click="updatePanelTransform(selectedPanelKey, { contrast: Math.min(1.7, +((editorState.images[selectedPanelKey]?.contrast || 1) + 0.1).toFixed(2)) })">کنتراست +</button>
+            </div>
+            <select
+              class="ve-select"
+              :value="editorState.images[selectedPanelKey]?.filterIdx || 0"
+              @change="updatePanelTransform(selectedPanelKey, { filterIdx: parseInt(($event.target as HTMLSelectElement).value, 10) || 0 })"
+            >
+              <option v-for="(flt, fIdx) in PANEL_FILTERS" :key="flt.name" :value="fIdx">فیلتر: {{ flt.name }}</option>
+            </select>
+            <select
+              class="ve-select"
+              :value="editorState.images[selectedPanelKey]?.frame || 'default'"
+              @change="updatePanelTransform(selectedPanelKey, { frame: ($event.target as HTMLSelectElement).value === 'default' ? undefined : ($event.target as HTMLSelectElement).value })"
+            >
+              <option value="default">قاب پنل: استاندارد کمیک</option>
+              <option value="borderless">بدون قاب (تمام‌صفحه)</option>
+              <option value="gold">قاب طلایی کلکسیونی</option>
+              <option value="rounded">گوشه گرد نرم</option>
+              <option value="fade_bottom">محوِ پایین</option>
+              <option value="fade_top">محوِ بالا</option>
+              <option value="fade_vignette">محوِ چهارطرف (هاله‌ای)</option>
+            </select>
+            <select
+              class="ve-select"
+              :value="editorState.images[selectedPanelKey]?.overlay || 'none'"
+              @change="updatePanelTransform(selectedPanelKey, { overlay: ($event.target as HTMLSelectElement).value === 'none' ? undefined : ($event.target as HTMLSelectElement).value })"
+            >
+              <option value="none">لایه بصری: بدون افکت</option>
+              <option value="speed_lines">خطوط سرعت اکشن</option>
+              <option value="golden_glow">هالهٔ نور حماسی</option>
+              <option value="halftone">بافت کمیک Halftone</option>
+              <option value="dark_vignette">دود و سایهٔ تاریک</option>
+              <option value="sparks">بارش جرقهٔ طلایی</option>
+            </select>
+            <div class="ve-row">
+              <label v-if="selectedPanelFileName" class="ve-btn primary flex1" style="cursor: pointer">
+                <Upload :size="13" /> جایگزینی تصویر
+                <input type="file" accept="image/*" style="display: none" @change="onPanelFileInputChange(selectedPanelFileName, $event)" />
+              </label>
+              <button class="ve-btn danger" @click="resetPanelImage(selectedPanelKey)">ریست تصویر</button>
+            </div>
+          </div>
+          <button class="ve-btn" @click="selectPanel(null)">بازگشت به ناوبری صفحات</button>
+        </div>
+
+        <!-- EMPTY / PAGE NAVIGATION -->
+        <div v-else-if="!selectedId" class="ve-rail-stack">
+          <div class="ve-card">
+            <div class="ve-card-title"><Layers :size="14" /> ناوبری صفحات ({{ bookEntries.length.toLocaleString("fa-IR") }})</div>
             <div class="ve-page-grid">
               <button
-                v-for="(p, idx) in pages"
-                :key="p.pageNumber"
+                v-for="(entry, idx) in bookEntries"
+                :key="entry.key"
                 class="ve-chip"
                 :class="{ active: activePageIdx === idx }"
                 @click="activePageIdx = idx"
               >
-                {{
-                  p.layoutType === "splash_cover"
-                    ? "جلد"
-                    : p.sourceFile === "99-back-cover.md"
-                      ? "انتها"
-                      : getStoryPageNumber(p.pageNumber).toLocaleString("fa-IR")
-                }}
+                {{ entry.pillLabel }}
               </button>
             </div>
           </div>
 
-          <div v-if="pages[activePageIdx] && pages[activePageIdx].layoutType !== 'splash_cover'" class="ve-card">
+          <div v-if="bookEntries[activePageIdx]?.kind === 'story' && bookEntries[activePageIdx]?.page" class="ve-card">
             <div class="ve-card-title"><BookOpen :size="14" /> چیدمان صفحه فعال</div>
             <select
               class="ve-select"
-              :value="getPageLayout(pages[activePageIdx])"
-              @change="setPageLayout(pages[activePageIdx].pageNumber, ($event.target as HTMLSelectElement).value)"
+              :value="getPageLayout(bookEntries[activePageIdx].page)"
+              @change="setPageLayout(bookEntries[activePageIdx].page.pageNumber, ($event.target as HTMLSelectElement).value)"
             >
               <option value="cinematic_inset">cinematic_inset (۳ پنل)</option>
               <option value="asymmetric_story">asymmetric_story (۳ پنل)</option>
@@ -999,22 +1559,23 @@ onBeforeUnmount(() => {
           </div>
 
           <div class="ve-card">
-            <div class="ve-card-title"><Move :size="14" /> راهنمای سریع</div>
+            <div class="ve-card-title"><Move :size="14" /> ذخیره خودکار در JSON</div>
             <p class="ve-help">
-              • روی هر المان کلیک یا دابل‌کلیک کنید تا متن و استایل آن باز شود.<br />
-              • با دایره آبی (اتصال) و طلایی (نوک) فلش حباب را به کاراکتر وصل کنید.<br />
-              • کلید <strong>Ctrl+S</strong> تغییرات را مستقیم در فایل جلد ذخیره می‌کند.
+              • هر ویرایش متن، جابه‌جایی، پنل یا چیدمان به‌صورت خودکار روی فایل‌های <strong>comic-layout.json</strong>، <strong>master-plan.json</strong>، <strong>book.json</strong> و <strong>volume.json</strong> ذخیره می‌شود.<br />
+              • برای تغییر تصویر هر پنل، روی پنل کلیک کنید یا فایل را مستقیم روی پنل رها (Drag &amp; Drop) کنید.
             </p>
           </div>
         </div>
 
+        <!-- ELEMENT INSPECTOR -->
         <div v-else class="ve-rail-stack">
           <div class="ve-card">
             <div class="ve-card-title"><Type :size="14" /> متن و تایپوگرافی</div>
             <textarea
               v-if="selectedKind !== 'badge'"
               class="ve-textarea"
-              :value="getElStyle(selectedId).html ?? ''"
+              :disabled="Boolean(getElStyle(selectedId).locked)"
+              :value="getSelectedDefaultText(selectedId)"
               placeholder="متن جدید..."
               @input="updateElStyle(selectedId, { html: ($event.target as HTMLTextAreaElement).value })"
             />
@@ -1034,9 +1595,21 @@ onBeforeUnmount(() => {
               <button class="ve-btn" @click="updateElStyle(selectedId, { fontStyle: getElStyle(selectedId).fontStyle === 'italic' ? 'normal' : 'italic' })"><Italic :size="13" /></button>
             </div>
             <div class="ve-row">
-              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { textAlign: 'right' })"><AlignRight :size="13" /></button>
-              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { textAlign: 'center' })"><AlignCenter :size="13" /></button>
-              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { textAlign: 'left' })"><AlignLeft :size="13" /></button>
+              <button class="ve-btn flex1" :class="{ active: getElStyle(selectedId).textAlign === 'right' }" @click="updateElStyle(selectedId, { textAlign: 'right' })"><AlignRight :size="13" /></button>
+              <button class="ve-btn flex1" :class="{ active: getElStyle(selectedId).textAlign === 'center' }" @click="updateElStyle(selectedId, { textAlign: 'center' })"><AlignCenter :size="13" /></button>
+              <button class="ve-btn flex1" :class="{ active: getElStyle(selectedId).textAlign === 'left' }" @click="updateElStyle(selectedId, { textAlign: 'left' })"><AlignLeft :size="13" /></button>
+              <button class="ve-btn flex1" :class="{ active: getElStyle(selectedId).textAlign === 'justify' }" @click="updateElStyle(selectedId, { textAlign: 'justify' })"><AlignJustify :size="13" /></button>
+            </div>
+            <div class="ve-row">
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { lineHeight: Math.max(1.0, +((getElStyle(selectedId).lineHeight || 1.55) - 0.1).toFixed(2)) })">فاصله خط −</button>
+              <button class="ve-btn flex1" @click="updateElStyle(selectedId, { lineHeight: Math.min(2.6, +((getElStyle(selectedId).lineHeight || 1.55) + 0.1).toFixed(2)) })">فاصله خط +</button>
+              <input
+                type="color"
+                class="ve-color-input"
+                :value="getElStyle(selectedId).color || '#111827'"
+                title="رنگ متن"
+                @input="updateElStyle(selectedId, { color: ($event.target as HTMLInputElement).value }, false)"
+              />
             </div>
           </div>
 
@@ -1155,22 +1728,29 @@ onBeforeUnmount(() => {
           :style="{ transform: `scale(${zoom})`, transformOrigin: 'top center' }"
         >
           <section
-            v-for="page in visiblePages"
-            :key="page.pageNumber"
+            v-for="entry in visibleEntries"
+            :key="entry.key"
             class="comic-page"
-            :class="{ 'cover-page': page.layoutType === 'splash_cover' }"
+            :class="{
+              'cover-page': entry.kind === 'cover' || entry.kind === 'back-cover',
+              'back-cover-page': entry.kind === 'back-cover',
+              'colophon-page': entry.kind === 'colophon',
+              'foreword-page': entry.kind === 'foreword',
+              'guide-page': entry.kind === 'guide',
+              'glossary-page': entry.kind === 'glossary',
+            }"
           >
-            <!-- COVER PAGE -->
-            <template v-if="page.layoutType === 'splash_cover' && page.panels[0]">
+            <!-- 1. FRONT COVER -->
+            <template v-if="entry.kind === 'cover' && entry.page?.panels?.[0]">
               <div class="cover-art">
                 <img
-                  v-if="statusData.status.generatedPanels.includes(page.panels[0].fileName)"
-                  :src="`/media/panels/${page.panels[0].fileName}`"
+                  v-if="statusData.status.generatedPanels.includes(entry.page.panels[0].fileName)"
+                  :src="getPanelImageSrc(entry.page.panels[0].fileName, `p${entry.page.pageNumber}_1`)"
                   class="panel-img"
                   draggable="false"
                 />
                 <div v-else class="panel-placeholder">
-                  <span>{{ page.panels[0].fileName }}</span>
+                  <span>{{ entry.page.panels[0].fileName }}</span>
                 </div>
               </div>
               <div
@@ -1195,17 +1775,267 @@ onBeforeUnmount(() => {
               </div>
               <div
                 class="draggable cover-poem-ribbon"
-                :class="{ selected: selectedId === `p${page.pageNumber}_poem` }"
-                :style="getBoxInlineStyle(`p${page.pageNumber}_poem`)"
-                @pointerdown="startDragElement(`p${page.pageNumber}_poem`, 'poem', undefined, $event)"
+                :class="{ selected: selectedId === `p${entry.page.pageNumber}_poem` }"
+                :style="getBoxInlineStyle(`p${entry.page.pageNumber}_poem`)"
+                @pointerdown="startDragElement(`p${entry.page.pageNumber}_poem`, 'poem', undefined, $event)"
               >
-                <span>{{ getElStyle(`p${page.pageNumber}_poem`).html ?? `${page.shahnamehPoem.hemistich1} ❖ ${page.shahnamehPoem.hemistich2}` }}</span>
+                <span>{{ getElStyle(`p${entry.page.pageNumber}_poem`).html ?? `${entry.page.shahnamehPoem.hemistich1} ❖ ${entry.page.shahnamehPoem.hemistich2}` }}</span>
               </div>
             </template>
 
-            <!-- STORY PAGES -->
-            <template v-else>
-              <main class="comic-canvas">
+            <!-- 2. COLLECTOR BACK COVER -->
+            <template v-else-if="entry.kind === 'back-cover' && entry.page?.panels?.[0]">
+              <div class="cover-art">
+                <img
+                  v-if="statusData.status.generatedPanels.includes(entry.page.panels[0].fileName)"
+                  :src="getPanelImageSrc(entry.page.panels[0].fileName, `p${entry.page.pageNumber}_1`)"
+                  class="panel-img"
+                  draggable="false"
+                />
+                <div v-else class="panel-placeholder">
+                  <span>{{ entry.page.panels[0].fileName }}</span>
+                </div>
+              </div>
+              <div
+                class="back-cover-center draggable"
+                :class="{ selected: selectedId === 'back_cover_emblem' }"
+                :style="getBoxInlineStyle('back_cover_emblem')"
+                @pointerdown="startDragElement('back_cover_emblem', 'cover', undefined, $event)"
+              >
+                <span class="back-cover-kicker">{{ statusData.config.seriesTitle }}</span>
+                <div class="back-cover-title">{{ statusData.plan?.volumeTitle }}</div>
+                <div class="back-cover-divider"><span>❖</span></div>
+              </div>
+              <div
+                class="draggable cover-poem-ribbon back-cover-poem"
+                :class="{ selected: selectedId === `p${entry.page.pageNumber}_poem` }"
+                :style="getBoxInlineStyle(`p${entry.page.pageNumber}_poem`)"
+                @pointerdown="startDragElement(`p${entry.page.pageNumber}_poem`, 'poem', undefined, $event)"
+              >
+                <span>{{ getElStyle(`p${entry.page.pageNumber}_poem`).html ?? `${entry.page.shahnamehPoem.hemistich1} ❖ ${entry.page.shahnamehPoem.hemistich2}` }}</span>
+              </div>
+              <div class="back-cover-colophon">
+                <span>{{ statusData.config.publisherBadge }}</span>
+                <span>•</span>
+                <span>{{ statusData.config.issueBadge }}</span>
+              </div>
+            </template>
+
+            <!-- 3. COLLECTOR COLOPHON (شناسنامه کتاب) -->
+            <template v-else-if="entry.kind === 'colophon'">
+              <div class="colophon-frame">
+                <div class="colophon-header">
+                  <div class="foreword-kicker">{{ statusData.config.seriesTitle }} • شناسنامه اثر</div>
+                  <h2
+                    class="colophon-title inline-editable editable"
+                    :class="{ selected: selectedId === 'col_heading' }"
+                    :style="getBoxInlineStyle('col_heading')"
+                    @click.stop="selectElement('col_heading', 'special')"
+                  >
+                    {{ getElStyle('col_heading').html ?? 'شناسنامه و حقوق نشر کتاب' }}
+                  </h2>
+                  <div class="foreword-divider"><span>❖</span></div>
+                </div>
+                <div class="colophon-card">
+                  <div class="colophon-row">
+                    <span class="colophon-label">نام اثر و مجموعه:</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_title' }" @click.stop="selectElement('col_title', 'special')">
+                      {{ getSelectedDefaultText('col_title') }}
+                    </span>
+                  </div>
+                  <div class="colophon-row">
+                    <span class="colophon-label">شماره جلد:</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_issue' }" @click.stop="selectElement('col_issue', 'special')">
+                      {{ getSelectedDefaultText('col_issue') }}
+                    </span>
+                  </div>
+                  <div class="colophon-row">
+                    <span class="colophon-label">نویسنده و بازآفرینی:</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_author' }" @click.stop="selectElement('col_author', 'special')">
+                      {{ getSelectedDefaultText('col_author') }}
+                    </span>
+                  </div>
+                  <div class="colophon-row">
+                    <span class="colophon-label">کارگردانی هنری و تصویرسازی:</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_illus' }" @click.stop="selectElement('col_illus', 'special')">
+                      {{ getSelectedDefaultText('col_illus') }}
+                    </span>
+                  </div>
+                  <div class="colophon-row">
+                    <span class="colophon-label">ناشر:</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_pub' }" @click.stop="selectElement('col_pub', 'special')">
+                      {{ getSelectedDefaultText('col_pub') }}
+                    </span>
+                  </div>
+                  <div class="colophon-row">
+                    <span class="colophon-label">نوبت چاپ و ویرایش:</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_edition' }" @click.stop="selectElement('col_edition', 'special')">
+                      {{ getSelectedDefaultText('col_edition') }}
+                    </span>
+                  </div>
+                  <div class="colophon-row">
+                    <span class="colophon-label">شمارگان:</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_run' }" @click.stop="selectElement('col_run', 'special')">
+                      {{ getSelectedDefaultText('col_run') }}
+                    </span>
+                  </div>
+                  <div class="colophon-row">
+                    <span class="colophon-label">شماره فیپا:</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_fipa' }" @click.stop="selectElement('col_fipa', 'special')">
+                      {{ getSelectedDefaultText('col_fipa') }}
+                    </span>
+                  </div>
+                  <div class="colophon-row">
+                    <span class="colophon-label">شابک (ISBN-13):</span>
+                    <span class="colophon-value inline-editable" :class="{ selected: selectedId === 'col_isbn' }" @click.stop="selectElement('col_isbn', 'special')">
+                      {{ getSelectedDefaultText('col_isbn') }}
+                    </span>
+                  </div>
+                </div>
+                <p
+                  class="colophon-notice inline-editable editable"
+                  :class="{ selected: selectedId === 'col_notice' }"
+                  @click.stop="selectElement('col_notice', 'special')"
+                >
+                  {{ getSelectedDefaultText('col_notice') }}
+                </p>
+                <div class="colophon-bottom">
+                  <div class="colophon-poem">بناهای آباد گردد خراب ❖ ز باران و از تابش آفتاب</div>
+                  <div class="colophon-barcode-box" v-html="buildEan13BarcodeSvg(getSelectedDefaultText('col_isbn'))" />
+                </div>
+              </div>
+            </template>
+
+            <!-- 4. COLLECTOR FOREWORD (سرآغاز) -->
+            <template v-else-if="entry.kind === 'foreword' && statusData.config.foreword">
+              <div class="foreword-frame">
+                <div class="foreword-header">
+                  <div class="foreword-kicker">{{ statusData.config.seriesTitle }} • {{ statusData.config.issueBadge }}</div>
+                  <h2
+                    class="foreword-title inline-editable editable"
+                    :class="{ selected: selectedId === 'fw_title' }"
+                    @click.stop="selectElement('fw_title', 'special')"
+                  >
+                    {{ getSelectedDefaultText('fw_title') }}
+                  </h2>
+                  <div
+                    v-if="statusData.config.foreword.subtitle"
+                    class="foreword-subtitle inline-editable editable"
+                    :class="{ selected: selectedId === 'fw_subtitle' }"
+                    @click.stop="selectElement('fw_subtitle', 'special')"
+                  >
+                    {{ getSelectedDefaultText('fw_subtitle') }}
+                  </div>
+                  <div class="foreword-divider"><span>❖</span></div>
+                </div>
+                <blockquote
+                  v-if="statusData.config.foreword.quote"
+                  class="foreword-quote inline-editable editable"
+                  :class="{ selected: selectedId === 'fw_quote' }"
+                  @click.stop="selectElement('fw_quote', 'special')"
+                >
+                  {{ getSelectedDefaultText('fw_quote') }}
+                </blockquote>
+                <div class="foreword-body">
+                  <p
+                    v-for="(_, fIdx) in statusData.config.foreword.paragraphs"
+                    :key="fIdx"
+                    class="foreword-p inline-editable editable"
+                    :class="{ 'foreword-salutation': fIdx === 0, selected: selectedId === `fw_p_${fIdx}` }"
+                    @click.stop="selectElement(`fw_p_${fIdx}`, 'special')"
+                  >
+                    {{ getSelectedDefaultText(`fw_p_${fIdx}`) }}
+                  </p>
+                </div>
+                <div class="foreword-signature">
+                  <div class="foreword-author-label">با مهر و آرزوی روزهای روشن</div>
+                  <div
+                    class="foreword-author-name inline-editable editable"
+                    :class="{ selected: selectedId === 'fw_author_name' }"
+                    @click.stop="selectElement('fw_author_name', 'special')"
+                  >
+                    {{ getSelectedDefaultText('fw_author_name') }}
+                  </div>
+                  <div class="foreword-meta">{{ statusData.plan?.volumeTitle }} — {{ statusData.config.publisherBadge }}</div>
+                </div>
+              </div>
+            </template>
+
+            <!-- 5. BUBBLE READING GUIDE -->
+            <template v-else-if="entry.kind === 'guide'">
+              <div class="guide-frame">
+                <div class="guide-header">
+                  <div class="foreword-kicker">{{ statusData.config.seriesTitle }} • راهنمای مطالعه</div>
+                  <h2 class="guide-title">راهنمای حباب‌ها و لحنِ گفتگوها</h2>
+                  <p class="guide-sub">در این کتاب هر شکل و رنگِ حباب، احساس و لحنِ گوینده را نشان می‌دهد:</p>
+                </div>
+                <div class="guide-grid">
+                  <div v-for="item in BUBBLE_TYPES_META" :key="item.type" class="guide-card">
+                    <div class="guide-preview">
+                      <svg class="guide-svg" viewBox="-22 -16 312 86" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                        <path
+                          :d="buildBubbleShapeSvgPath(item.defaultShapeId, 268, 48)"
+                          :fill="item.fill"
+                          :stroke="item.stroke"
+                          :stroke-width="item.borderWidth"
+                          :stroke-dasharray="item.dashed ? '5 4' : undefined"
+                          stroke-linejoin="round"
+                        />
+                      </svg>
+                      <span class="guide-sample" :style="{ color: item.textColor }">{{ item.sampleTextFa }}</span>
+                    </div>
+                    <div class="guide-name">{{ item.labelFa }}</div>
+                    <div class="guide-desc">{{ item.descriptionFa }}</div>
+                  </div>
+                </div>
+              </div>
+            </template>
+
+            <!-- 6. COLLECTOR GLOSSARY (واژه‌نامه و اسطوره‌شناسی) -->
+            <template v-else-if="entry.kind === 'glossary' && statusData.plan?.glossary">
+              <div class="glossary-frame">
+                <div class="glossary-header">
+                  <div class="foreword-kicker">{{ statusData.config.seriesTitle }} • پیوست کلکسیونی {{ statusData.plan.volumeTitle }}</div>
+                  <h2 class="glossary-title">واژه‌نامه و اسطوره‌شناسی این جلد</h2>
+                  <p class="glossary-sub">کلیدواژه‌ها، آیین‌ها و نام‌های کهنِ شاهنامه را بشناسید (روی هر کارت برای ویرایش کلیک کنید):</p>
+                </div>
+                <div class="glossary-grid">
+                  <div v-for="(_, gIdx) in statusData.plan.glossary" :key="gIdx" class="glossary-card">
+                    <div class="glossary-card-top">
+                      <h3
+                        class="glossary-term inline-editable editable"
+                        :class="{ selected: selectedId === `gloss_term_${gIdx}` }"
+                        @click.stop="selectElement(`gloss_term_${gIdx}`, 'special')"
+                      >
+                        {{ getSelectedDefaultText(`gloss_term_${gIdx}`) }}
+                      </h3>
+                      <span
+                        class="glossary-cat inline-editable editable"
+                        :class="{ selected: selectedId === `gloss_cat_${gIdx}` }"
+                        @click.stop="selectElement(`gloss_cat_${gIdx}`, 'special')"
+                      >
+                        {{ getSelectedDefaultText(`gloss_cat_${gIdx}`) }}
+                      </span>
+                    </div>
+                    <p
+                      class="glossary-exp inline-editable editable"
+                      :class="{ selected: selectedId === `gloss_exp_${gIdx}` }"
+                      @click.stop="selectElement(`gloss_exp_${gIdx}`, 'special')"
+                    >
+                      {{ getSelectedDefaultText(`gloss_exp_${gIdx}`) }}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </template>
+
+            <!-- 7. STORY PAGES -->
+            <template v-else-if="entry.page">
+              <main
+                v-for="page in [entry.page]"
+                :key="page.pageNumber"
+                class="comic-canvas"
+              >
                 <div :class="`layout-${getPageLayout(page).replace(/_/g, '-')}`">
                   <div
                     v-for="(panel, pIdx) in page.panels"
@@ -1223,20 +2053,27 @@ onBeforeUnmount(() => {
                               : getPageLayout(page) === 'manga_five'
                                 ? pIdx === 0 ? 'manga-banner' : 'manga-cell'
                                 : pIdx === 0 ? 'asym-tall' : pIdx === 1 ? 'asym-top' : 'asym-bottom',
+                      ...getPanelFrameOverlayClasses(`p${page.pageNumber}_${panel.panelIndex}`),
                       {
+                        'panel-selected': selectedPanelKey === `p${page.pageNumber}_${panel.panelIndex}`,
+                        'panel-drop-over': dropOverPanelKey === `p${page.pageNumber}_${panel.panelIndex}`,
                         'guided-focus': guidedView && guidedPanelsList[guidedSlotIdx]?.panelKey === `p${page.pageNumber}_${panel.panelIndex}`,
                       },
                     ]"
+                    @dragover.prevent="mode === 'editor' && (dropOverPanelKey = `p${page.pageNumber}_${panel.panelIndex}`)"
+                    @dragleave="dropOverPanelKey = null"
+                    @drop="onPanelDrop(`p${page.pageNumber}_${panel.panelIndex}`, panel.fileName, $event)"
                   >
                     <div
                       class="panel-media-wrap"
                       :class="{ 'pan-active': panPanelId === `p${page.pageNumber}_${panel.panelIndex}` }"
-                      @pointerdown="startPanPanel(`p${page.pageNumber}_${panel.panelIndex}`, $event)"
+                      @pointerdown="startPanPanel(`p${page.pageNumber}_${panel.panelIndex}`, panel.fileName, $event)"
                       @wheel="wheelZoomPanel(`p${page.pageNumber}_${panel.panelIndex}`, $event)"
                     >
                       <img
                         v-if="statusData.status.generatedPanels.includes(panel.fileName)"
-                        :src="`/media/panels/${panel.fileName}`"
+                        :src="getPanelImageSrc(panel.fileName, `p${page.pageNumber}_${panel.panelIndex}`)"
+                        :alt="panel.fileName"
                         class="panel-img"
                         :style="getPanelImgStyle(`p${page.pageNumber}_${panel.panelIndex}`)"
                         draggable="false"
@@ -1514,19 +2351,70 @@ onBeforeUnmount(() => {
           <button class="ve-btn" :disabled="guidedSlotIdx >= guidedPanelsList.length - 1" @click="stepGuidedPanel(1)">
             پنل بعد <ChevronLeft :size="15" />
           </button>
-          <button class="ve-btn danger" @click="guidedView = false">خروج</button>
+          <button class="ve-btn" :class="{ active: guidedAudioEnabled }" @click="toggleGuidedAudio">
+            <Volume2 v-if="guidedAudioEnabled" :size="14" />
+            <VolumeX v-else :size="14" />
+            صدای راوی
+          </button>
+          <button class="ve-btn danger" @click="toggleGuidedView()">خروج</button>
         </div>
 
-        <div v-else-if="viewMode === 'single' && pages.length" class="ve-pager">
+        <div v-else-if="viewMode === 'single' && bookEntries.length" class="ve-pager">
           <button class="ve-btn" :disabled="activePageIdx <= 0" @click="activePageIdx--">
             <ChevronRight :size="15" /> قبلی
           </button>
-          <span>{{ activePageIdx + 1 }} / {{ pages.length }}</span>
-          <button class="ve-btn" :disabled="activePageIdx >= pages.length - 1" @click="activePageIdx++">
+          <span>{{ activePageIdx + 1 }} / {{ bookEntries.length }}</span>
+          <button class="ve-btn" :disabled="activePageIdx >= bookEntries.length - 1" @click="activePageIdx++">
             بعدی <ChevronLeft :size="15" />
           </button>
         </div>
       </main>
+    </div>
+
+    <!-- Find & Replace Modal -->
+    <div v-if="showFindReplace" class="ve-modal-backdrop" @click.self="showFindReplace = false">
+      <div class="ve-modal rtl">
+        <div class="ve-modal-head">
+          <span>جستجو و جایگزینی در کل کتاب</span>
+          <button class="ve-btn" @click="showFindReplace = false">×</button>
+        </div>
+        <div class="ve-modal-body">
+          <input v-model="findQuery" class="ve-input" type="text" placeholder="عبارت مورد جستجو..." />
+          <input v-model="replaceQuery" class="ve-input" type="text" placeholder="عبارت جایگزین..." />
+          <div class="ve-row">
+            <button class="ve-btn primary flex1" @click="runFindReplaceAll">جایگزینی و ذخیره در JSON</button>
+            <button class="ve-btn" @click="showFindReplace = false">بستن</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Print Preflight Modal -->
+    <div v-if="showPreflight" class="ve-modal-backdrop" @click.self="showPreflight = false">
+      <div class="ve-modal ve-modal-lg rtl">
+        <div class="ve-modal-head">
+          <span>گزارش بررسی پیش از چاپ (Safe Zone &amp; DPI)</span>
+          <button class="ve-btn" @click="showPreflight = false">×</button>
+        </div>
+        <div class="ve-modal-body">
+          <div v-if="preflightWarnings.length === 0" class="ve-preflight-ok">
+            همه صفحات، متون و تصاویر در استاندارد و محدوده امن چاپ قرار دارند ✓
+          </div>
+          <div
+            v-for="(w, wIdx) in preflightWarnings.slice(0, 40)"
+            :key="wIdx"
+            class="ve-preflight-item"
+            @click="
+              activePageIdx = w.entryIdx;
+              showPreflight = false;
+              if (w.panelKey) selectPanel(w.panelKey);
+            "
+          >
+            <span>{{ w.label }}</span>
+            <span style="color: #a5b4fc">پرش ↗</span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </template>
@@ -1680,4 +2568,81 @@ onBeforeUnmount(() => {
 .page-badge { position: absolute; bottom: 11px; z-index: 40; background: rgba(11,13,20,0.9); color: #fde68a; border: 1px solid rgba(217,179,82,0.55); border-radius: 999px; min-width: 32px; height: 26px; padding: 0 10px; display: inline-flex; align-items: center; justify-content: center; font-family: 'Amiri', 'Vazirmatn', serif; font-size: 13.5px; font-weight: 700; box-shadow: 0 4px 14px rgba(0,0,0,0.5); }
 .page-badge.page-even { right: 16px; left: auto; }
 .page-badge.page-odd { left: 16px; right: auto; }
+
+.ve-check { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; color: #cbd5e1; cursor: pointer; }
+.ve-color-input { width: 32px; height: 28px; padding: 1px; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; background: #181b28; cursor: pointer; }
+.ve-input { width: 100%; background: #11131c; color: #f8fafc; border: 1px solid rgba(255,255,255,0.14); border-radius: 7px; padding: 8px 10px; font-family: inherit; font-size: 12.5px; }
+.ve-modal-backdrop { position: fixed; inset: 0; background: rgba(5, 7, 13, 0.72); z-index: 200; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(4px); }
+.ve-modal { width: 420px; max-width: 92vw; background: #10131e; border: 1px solid rgba(255,255,255,0.16); border-radius: 12px; padding: 14px; color: #f8fafc; box-shadow: 0 24px 64px rgba(0,0,0,0.85); }
+.ve-modal-lg { width: 540px; }
+.ve-modal-head { display: flex; justify-content: space-between; align-items: center; font-weight: 700; font-size: 13px; margin-bottom: 12px; }
+.ve-modal-body { display: flex; flex-direction: column; gap: 10px; max-height: 60vh; overflow-y: auto; }
+.ve-preflight-ok { background: rgba(34, 197, 94, 0.14); border: 1px solid rgba(34, 197, 94, 0.4); color: #86efac; padding: 10px; border-radius: 8px; font-size: 12px; }
+.ve-preflight-item { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1); padding: 8px 10px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; font-size: 12px; cursor: pointer; }
+.ve-preflight-item:hover { border-color: #6366f1; }
+
+.ve-stage.view-spread { gap: 6px; }
+.ve-stage.view-spread .comic-page:nth-child(odd) { box-shadow: inset 18px 0 32px -12px rgba(8, 10, 16, 0.55), 0 32px 80px rgba(0,0,0,0.85); }
+.ve-stage.view-spread .comic-page:nth-child(even) { box-shadow: inset -18px 0 32px -12px rgba(8, 10, 16, 0.55), 0 32px 80px rgba(0,0,0,0.85); }
+
+.panel-slot.panel-selected { outline: 2.5px solid #6366f1; outline-offset: -2px; z-index: 25; }
+.panel-slot.panel-drop-over { outline: 3px dashed #22c55e !important; outline-offset: -4px; }
+.panel-slot.frame-borderless { border-color: transparent !important; box-shadow: none !important; }
+.panel-slot.frame-gold { border: 3px solid #d4af37 !important; box-shadow: 0 0 18px rgba(212, 175, 55, 0.45) !important; }
+.panel-slot.frame-rounded, .panel-slot.frame-rounded .panel-media-wrap { border-radius: 18px !important; }
+.panel-slot.frame-fade-bottom .panel-media-wrap { -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 100%); mask-image: linear-gradient(to bottom, #000 72%, transparent 100%); }
+.panel-slot.frame-fade-top .panel-media-wrap { -webkit-mask-image: linear-gradient(to top, #000 72%, transparent 100%); mask-image: linear-gradient(to top, #000 72%, transparent 100%); }
+.panel-slot.frame-fade-vignette .panel-media-wrap { -webkit-mask-image: radial-gradient(ellipse at center, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse at center, #000 62%, transparent 100%); }
+.panel-slot[class*="overlay-"] .panel-media-wrap::after { content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 5; }
+.panel-slot.overlay-speed-lines .panel-media-wrap::after { background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,0.16) 0deg 2deg, transparent 2deg 9deg); mix-blend-mode: overlay; }
+.panel-slot.overlay-golden-glow .panel-media-wrap::after { background: radial-gradient(circle at 50% 35%, rgba(251, 191, 36, 0.34), transparent 65%); mix-blend-mode: screen; }
+.panel-slot.overlay-halftone .panel-media-wrap::after { background-image: radial-gradient(rgba(15, 23, 42, 0.28) 1px, transparent 0); background-size: 5px 5px; }
+.panel-slot.overlay-dark-vignette .panel-media-wrap::after { background: radial-gradient(ellipse at center, transparent 40%, rgba(5, 7, 13, 0.72) 100%); }
+.panel-slot.overlay-sparks .panel-media-wrap::after { background-image: radial-gradient(circle, rgba(253, 224, 71, 0.85) 1.5px, transparent 2px), radial-gradient(circle, rgba(249, 115, 22, 0.75) 1px, transparent 1.5px); background-size: 46px 46px, 29px 29px; background-position: 0 0, 14px 18px; }
+
+.inline-editable { cursor: pointer; border-radius: 4px; }
+.inline-editable:hover { outline: 1px dashed rgba(99,102,241,0.55); outline-offset: 2px; }
+.inline-editable.selected { outline: 2px solid #6366f1; outline-offset: 3px; }
+
+.back-cover-center { position: absolute; top: 38%; left: 50%; transform: translate(-50%, -50%); text-align: center; z-index: 20; width: 72%; padding: 28px 34px; background: rgba(9, 11, 18, 0.82); border: 1.5px solid rgba(217, 179, 82, 0.55); border-radius: 18px; box-shadow: 0 18px 46px rgba(0,0,0,0.75); }
+.back-cover-kicker { display: block; font-family: 'Lalezar', cursive; font-size: 48px; color: #f5c542; line-height: 1.05; }
+.back-cover-title { font-size: 20px; font-weight: 800; color: #f8e7b5; margin-top: 8px; }
+.back-cover-divider { margin-top: 12px; color: #d4af37; }
+.back-cover-poem { bottom: 68px; }
+.back-cover-colophon { position: absolute; bottom: 22px; left: 50%; transform: translateX(-50%); z-index: 20; display: flex; gap: 10px; font-size: 12.5px; color: #cbd5e1; background: rgba(9,11,18,0.85); padding: 5px 18px; border-radius: 999px; border: 1px solid rgba(217,179,82,0.3); }
+
+.colophon-page, .foreword-page, .guide-page, .glossary-page { padding: 28px; display: flex; align-items: stretch; justify-content: center; background: linear-gradient(180deg, #0b0e17 0%, #121726 58%, #090c14 100%); }
+.colophon-frame, .foreword-frame, .guide-frame, .glossary-frame { width: 100%; height: 100%; border: 1.5px solid rgba(217, 179, 82, 0.48); border-radius: 16px; background: rgba(13, 17, 28, 0.86); padding: 28px 34px; display: flex; flex-direction: column; justify-content: space-between; color: #f1f5f9; }
+.foreword-kicker { font-size: 12px; font-weight: 700; color: #d4af37; text-align: center; }
+.foreword-header, .guide-header, .glossary-header, .colophon-header { text-align: center; }
+.foreword-title, .guide-title, .glossary-title, .colophon-title { font-family: 'Lalezar', cursive; font-size: 34px; color: #f5c542; line-height: 1.15; }
+.foreword-subtitle, .guide-sub, .glossary-sub { font-size: 13px; color: #cbd5e1; margin-top: 6px; }
+.foreword-divider { margin-top: 8px; color: #d4af37; }
+.foreword-quote { text-align: center; font-family: 'Amiri', serif; font-size: 20px; color: #fde68a; background: rgba(217,179,82,0.08); border: 1px solid rgba(217,179,82,0.32); border-radius: 999px; padding: 8px 24px; }
+.foreword-body { display: flex; flex-direction: column; gap: 14px; font-size: 15px; line-height: 1.95; color: #e2e8f0; text-align: justify; }
+.foreword-salutation { font-weight: 800; color: #fde68a; }
+.foreword-signature { border-top: 1px solid rgba(217,179,82,0.25); padding-top: 14px; display: flex; flex-direction: column; align-items: flex-end; gap: 3px; }
+.foreword-author-label { font-size: 12px; color: #94a3b8; }
+.foreword-author-name { font-family: 'Amiri', serif; font-size: 24px; font-weight: 700; color: #fbbf24; }
+.foreword-meta { font-size: 11px; color: #94a3b8; }
+
+.colophon-card { border: 1px solid rgba(217,179,82,0.25); border-radius: 12px; background: rgba(255,255,255,0.03); padding: 16px 20px; display: flex; flex-direction: column; gap: 10px; }
+.colophon-row { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px dashed rgba(217,179,82,0.16); padding-bottom: 7px; font-size: 13px; }
+.colophon-row:last-child { border-bottom: none; padding-bottom: 0; }
+.colophon-label { color: #94a3b8; font-weight: 700; }
+.colophon-value { color: #fde68a; font-weight: 700; text-align: left; }
+.colophon-notice { font-size: 12.5px; line-height: 1.8; color: #cbd5e1; border-right: 3px solid #d4af37; background: rgba(217,179,82,0.06); padding: 10px 14px; border-radius: 8px; }
+.colophon-bottom { display: flex; align-items: center; justify-content: space-between; gap: 18px; border-top: 1px solid rgba(217,179,82,0.22); padding-top: 12px; }
+.colophon-poem { font-family: 'Amiri', serif; font-size: 15px; color: #fde68a; flex: 1; }
+.colophon-barcode-box { width: 170px; height: 74px; padding: 4px; background: #fff; border-radius: 6px; border: 1px solid rgba(217,179,82,0.6); }
+
+.guide-grid, .glossary-grid { flex: 1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 14px; align-content: start; margin-top: 10px; }
+.guide-card, .glossary-card { background: rgba(255,255,255,0.035); border: 1px solid rgba(217,179,82,0.22); border-radius: 12px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+.guide-preview { position: relative; height: 76px; display: flex; align-items: center; justify-content: center; }
+.guide-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.guide-sample { position: relative; z-index: 2; font-size: 10px; font-weight: 700; text-align: center; max-width: 66%; }
+.guide-name, .glossary-term { font-size: 14px; font-weight: 800; color: #fde68a; margin: 0; }
+.guide-desc, .glossary-exp { font-size: 11.5px; color: #cbd5e1; line-height: 1.65; margin: 0; }
+.glossary-card-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(217,179,82,0.14); padding-bottom: 5px; }
+.glossary-cat { font-size: 10px; font-weight: 700; color: #c7d2fe; background: rgba(99,102,241,0.16); border: 1px solid rgba(129,140,248,0.35); border-radius: 999px; padding: 2px 8px; }
 </style>

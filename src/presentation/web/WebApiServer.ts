@@ -69,21 +69,34 @@ async function readBody(req: http.IncomingMessage): Promise<any> {
   return raw ? JSON.parse(raw) : {};
 }
 
-function backupFile(filePath: string): void {
+function backupFile(filePath: string, minIntervalMs = 60_000): void {
   if (!fs.existsSync(filePath)) return;
   const dir = path.dirname(filePath);
   const base = path.basename(filePath);
   const backupsDir = path.join(dir, ".backups");
   fs.mkdirSync(backupsDir, { recursive: true });
-  const stamp = new Date().toISOString().replace(/[:.]/g, "-");
-  fs.copyFileSync(filePath, path.join(backupsDir, `${base}.${stamp}.bak`));
 
-  const matching = fs
+  const existing = fs
     .readdirSync(backupsDir)
     .filter((f) => f.startsWith(`${base}.`) && f.endsWith(".bak"))
     .sort()
     .reverse();
-  for (const old of matching.slice(15)) {
+
+  if (existing.length > 0 && minIntervalMs > 0) {
+    try {
+      const latestStat = fs.statSync(path.join(backupsDir, existing[0]));
+      if (Date.now() - latestStat.mtimeMs < minIntervalMs) {
+        return;
+      }
+    } catch {
+      // continue to create backup
+    }
+  }
+
+  const stamp = new Date().toISOString().replace(/[:.]/g, "-");
+  fs.copyFileSync(filePath, path.join(backupsDir, `${base}.${stamp}.bak`));
+
+  for (const old of existing.slice(14)) {
     fs.rmSync(path.join(backupsDir, old), { force: true });
   }
 }
@@ -215,6 +228,234 @@ export class WebApiServer {
     fs.createReadStream(targetPath).pipe(res);
   }
 
+  private syncElementsToCanonicalJson(
+    elements: Record<string, { html?: string; hidden?: boolean }>,
+    pageLayouts?: Record<string, unknown>,
+  ): { updatedFields: number; syncedFiles: string[] } {
+    const { outputDir, configPath } = this.deps.repo.getPaths();
+    const stripHtml = (raw: string) =>
+      String(raw)
+        .replace(/<br\s*\/?>/gi, " ")
+        .replace(/<[^>]+>/g, "")
+        .replace(/&nbsp;/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+
+    const syncedFiles: string[] = [];
+    let updatedFields = 0;
+
+    // 1. Sync MasterPlan fields (layouts, poems, narration, bubbles, sfx, glossary)
+    const plan = this.deps.repo.loadMasterPlan();
+    if (plan) {
+      let planUpdated = 0;
+      if (pageLayouts && typeof pageLayouts === "object") {
+        for (const page of plan.pages) {
+          const nextLayout = pageLayouts[String(page.pageNumber)];
+          if (typeof nextLayout === "string" && nextLayout && page.layoutType !== nextLayout) {
+            page.layoutType = nextLayout as any;
+            planUpdated++;
+          }
+        }
+      }
+      for (const page of plan.pages) {
+        const poemEntry = elements[`p${page.pageNumber}_poem`];
+        if (poemEntry?.html !== undefined) {
+          const cleanPoem = stripHtml(poemEntry.html);
+          const parts = cleanPoem.split("❖").map((s) => s.trim());
+          if (
+            parts.length >= 2 &&
+            parts[0] &&
+            parts[1] &&
+            (page.shahnamehPoem.hemistich1 !== parts[0] ||
+              page.shahnamehPoem.hemistich2 !== parts[1])
+          ) {
+            page.shahnamehPoem = { hemistich1: parts[0], hemistich2: parts[1] };
+            planUpdated++;
+          }
+        }
+        for (const panel of page.panels) {
+          const narEntry = elements[`p${page.pageNumber}_n${panel.panelIndex}`];
+          if (narEntry) {
+            if (narEntry.hidden && panel.narrationBox !== "") {
+              panel.narrationBox = "";
+              planUpdated++;
+            } else if (narEntry.html !== undefined) {
+              const nextNar = stripHtml(narEntry.html);
+              if (panel.narrationBox !== nextNar) {
+                panel.narrationBox = nextNar;
+                planUpdated++;
+              }
+            }
+          }
+          panel.speechBubbles.forEach((b, bIdx) => {
+            const bEntry = elements[`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`];
+            if (bEntry?.html !== undefined) {
+              const nextText = stripHtml(bEntry.html);
+              if (b.text !== nextText) {
+                b.text = nextText;
+                planUpdated++;
+              }
+            }
+          });
+          const sfxEntry = elements[`p${page.pageNumber}_sfx${panel.panelIndex}`];
+          if (sfxEntry) {
+            if (sfxEntry.hidden && panel.sfx !== "") {
+              panel.sfx = "";
+              planUpdated++;
+            } else if (sfxEntry.html !== undefined) {
+              const nextSfx = stripHtml(sfxEntry.html);
+              if (panel.sfx !== nextSfx) {
+                panel.sfx = nextSfx;
+                planUpdated++;
+              }
+            }
+          }
+        }
+      }
+      if (Array.isArray(plan.glossary)) {
+        plan.glossary.forEach((entry, idx) => {
+          const termEl = elements[`gloss_term_${idx}`];
+          const catEl = elements[`gloss_cat_${idx}`];
+          const expEl = elements[`gloss_exp_${idx}`];
+          if (termEl?.html !== undefined) {
+            const nextTerm = stripHtml(termEl.html);
+            if (entry.term !== nextTerm) {
+              entry.term = nextTerm;
+              planUpdated++;
+            }
+          }
+          if (catEl?.html !== undefined) {
+            const nextCat = stripHtml(catEl.html);
+            if (entry.category !== nextCat) {
+              entry.category = nextCat;
+              planUpdated++;
+            }
+          }
+          if (expEl?.html !== undefined) {
+            const nextExp = stripHtml(expEl.html);
+            if (entry.explanation !== nextExp) {
+              entry.explanation = nextExp;
+              planUpdated++;
+            }
+          }
+        });
+      }
+      if (planUpdated > 0) {
+        backupFile(path.join(outputDir, "master-plan.json"));
+        this.deps.repo.saveMasterPlan(plan);
+        this.deps.exportFlow.execute(plan);
+        syncedFiles.push("master-plan.json", "flow-bundle.json");
+        updatedFields += planUpdated;
+      }
+    }
+
+    // 2. Sync Foreword, Cover Masthead & Colophon fields to book.json & volume.json
+    const config = this.deps.repo.loadProjectConfig();
+    let bookUpdated = 0;
+    let volUpdated = 0;
+
+    if (config.foreword) {
+      const fwTitle = elements.fw_title?.html;
+      const fwSub = elements.fw_subtitle?.html;
+      const fwQuote = elements.fw_quote?.html;
+      const fwAuthor = elements.fw_author_name?.html;
+      if (fwTitle !== undefined && config.foreword.title !== stripHtml(fwTitle)) {
+        config.foreword.title = stripHtml(fwTitle);
+        bookUpdated++;
+      }
+      if (fwSub !== undefined && config.foreword.subtitle !== stripHtml(fwSub)) {
+        config.foreword.subtitle = stripHtml(fwSub);
+        bookUpdated++;
+      }
+      if (fwQuote !== undefined && config.foreword.quote !== stripHtml(fwQuote)) {
+        config.foreword.quote = stripHtml(fwQuote);
+        bookUpdated++;
+      }
+      if (fwAuthor !== undefined && config.foreword.authorName !== stripHtml(fwAuthor)) {
+        config.foreword.authorName = stripHtml(fwAuthor);
+        bookUpdated++;
+      }
+      config.foreword.paragraphs.forEach((p, idx) => {
+        const pHtml = elements[`fw_p_${idx}`]?.html;
+        if (pHtml !== undefined) {
+          const nextP = stripHtml(pHtml);
+          if (p !== nextP) {
+            config.foreword!.paragraphs[idx] = nextP;
+            bookUpdated++;
+          }
+        }
+      });
+    }
+
+    const colAuthor = elements.col_author?.html;
+    const colPub = elements.col_pub?.html;
+    const colIssue = elements.col_issue?.html;
+    const colIllus = elements.col_illus?.html;
+    const colEdition = elements.col_edition?.html;
+    const colRun = elements.col_run?.html;
+    const colNotice = elements.col_notice?.html;
+    const colIsbn = elements.col_isbn?.html;
+    const colFipa = elements.col_fipa?.html;
+
+    if (colAuthor !== undefined && config.author !== stripHtml(colAuthor)) {
+      config.author = stripHtml(colAuthor);
+      bookUpdated++;
+    }
+    if (colPub !== undefined && config.publisherBadge !== stripHtml(colPub)) {
+      config.publisherBadge = stripHtml(colPub);
+      bookUpdated++;
+    }
+    if (colIssue !== undefined && config.issueBadge !== stripHtml(colIssue)) {
+      config.issueBadge = stripHtml(colIssue);
+      volUpdated++;
+    }
+
+    if (
+      colIllus !== undefined ||
+      colEdition !== undefined ||
+      colRun !== undefined ||
+      colNotice !== undefined ||
+      colIsbn !== undefined ||
+      colFipa !== undefined
+    ) {
+      config.colophon = { ...(config.colophon || {}) };
+      if (colIllus !== undefined && config.colophon.illustrator !== stripHtml(colIllus)) {
+        config.colophon.illustrator = stripHtml(colIllus);
+        bookUpdated++;
+      }
+      if (colEdition !== undefined && config.colophon.edition !== stripHtml(colEdition)) {
+        config.colophon.edition = stripHtml(colEdition);
+        bookUpdated++;
+      }
+      if (colRun !== undefined && config.colophon.printRun !== stripHtml(colRun)) {
+        config.colophon.printRun = stripHtml(colRun);
+        bookUpdated++;
+      }
+      if (colNotice !== undefined && config.colophon.copyrightNotice !== stripHtml(colNotice)) {
+        config.colophon.copyrightNotice = stripHtml(colNotice);
+        bookUpdated++;
+      }
+      if (colIsbn !== undefined && config.colophon.isbn !== stripHtml(colIsbn)) {
+        config.colophon.isbn = stripHtml(colIsbn);
+        volUpdated++;
+      }
+      if (colFipa !== undefined && config.colophon.fipa !== stripHtml(colFipa)) {
+        config.colophon.fipa = stripHtml(colFipa);
+        volUpdated++;
+      }
+    }
+
+    if (bookUpdated > 0 || volUpdated > 0) {
+      if (bookUpdated > 0) backupFile(configPath);
+      this.deps.repo.saveProjectConfig(config);
+      if (bookUpdated > 0) syncedFiles.push("book.json");
+      if (volUpdated > 0) syncedFiles.push("volume.json");
+      updatedFields += bookUpdated + volUpdated;
+    }
+
+    return { updatedFields, syncedFiles };
+  }
+
   private async handleApi(
     method: string,
     pathname: string,
@@ -340,20 +581,19 @@ export class WebApiServer {
       backupFile(layoutPath);
       fs.writeFileSync(layoutPath, JSON.stringify(body, null, 2), "utf-8");
 
-      // Also persist page layout overrides if provided and rebuild HTML
-      if (body.pageLayouts && typeof body.pageLayouts === "object") {
-        const plan = this.deps.repo.loadMasterPlan();
-        if (plan) {
-          for (const page of plan.pages) {
-            const nextLayout = body.pageLayouts[page.pageNumber];
-            if (nextLayout) page.layoutType = nextLayout;
-          }
-          backupFile(path.join(outputDir, "master-plan.json"));
-          this.deps.repo.saveMasterPlan(plan);
-        }
+      const syncedFiles = ["comic-layout.json"];
+      let updatedFields = 0;
+
+      if (body.syncCanonical !== false) {
+        const elements: Record<string, { html?: string; hidden?: boolean }> =
+          body?.state?.elements || {};
+        const syncRes = this.syncElementsToCanonicalJson(elements, body?.pageLayouts);
+        updatedFields = syncRes.updatedFields;
+        syncedFiles.push(...syncRes.syncedFiles);
       }
+
       const htmlPath = this.deps.buildBook.execute();
-      sendJson(res, 200, { ok: true, layoutPath, htmlPath });
+      sendJson(res, 200, { ok: true, layoutPath, htmlPath, updatedFields, syncedFiles });
       return;
     }
 
@@ -407,80 +647,13 @@ export class WebApiServer {
         sendJson(res, 404, { error: "master-plan.json not found for active volume" });
         return;
       }
-      const stripHtml = (raw: string) =>
-        String(raw)
-          .replace(/<br\s*\/?>/gi, " ")
-          .replace(/<[^>]+>/g, "")
-          .replace(/&nbsp;/g, " ")
-          .replace(/\s+/g, " ")
-          .trim();
 
-      let updatedFields = 0;
-      for (const page of plan.pages) {
-        const poemEntry = elements[`p${page.pageNumber}_poem`];
-        if (poemEntry?.html !== undefined) {
-          const cleanPoem = stripHtml(poemEntry.html);
-          const parts = cleanPoem.split("❖").map((s) => s.trim());
-          if (parts.length >= 2 && parts[0] && parts[1]) {
-            page.shahnamehPoem = { hemistich1: parts[0], hemistich2: parts[1] };
-            updatedFields++;
-          }
-        }
-        for (const panel of page.panels) {
-          const narEntry = elements[`p${page.pageNumber}_n${panel.panelIndex}`];
-          if (narEntry) {
-            if (narEntry.hidden) {
-              panel.narrationBox = "";
-              updatedFields++;
-            } else if (narEntry.html !== undefined) {
-              panel.narrationBox = stripHtml(narEntry.html);
-              updatedFields++;
-            }
-          }
-          panel.speechBubbles.forEach((b, bIdx) => {
-            const bEntry = elements[`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`];
-            if (bEntry?.html !== undefined) {
-              b.text = stripHtml(bEntry.html);
-              updatedFields++;
-            }
-          });
-          const sfxEntry = elements[`p${page.pageNumber}_sfx${panel.panelIndex}`];
-          if (sfxEntry) {
-            if (sfxEntry.hidden) {
-              panel.sfx = "";
-              updatedFields++;
-            } else if (sfxEntry.html !== undefined) {
-              panel.sfx = stripHtml(sfxEntry.html);
-              updatedFields++;
-            }
-          }
-        }
-      }
-      if (Array.isArray(plan.glossary)) {
-        plan.glossary.forEach((entry, idx) => {
-          const termEl = elements[`gloss_term_${idx}`];
-          const catEl = elements[`gloss_cat_${idx}`];
-          const expEl = elements[`gloss_exp_${idx}`];
-          if (termEl?.html !== undefined) {
-            entry.term = stripHtml(termEl.html);
-            updatedFields++;
-          }
-          if (catEl?.html !== undefined) {
-            entry.category = stripHtml(catEl.html);
-            updatedFields++;
-          }
-          if (expEl?.html !== undefined) {
-            entry.explanation = stripHtml(expEl.html);
-            updatedFields++;
-          }
-        });
-      }
-
-      backupFile(path.join(outputDir, "master-plan.json"));
-      this.deps.repo.saveMasterPlan(plan);
-      this.deps.exportFlow.execute(plan);
-      const htmlPath = this.deps.buildBook.execute(plan);
-      sendJson(res, 200, { ok: true, updatedFields, htmlPath });
+      const { updatedFields, syncedFiles } = this.syncElementsToCanonicalJson(
+        elements,
+        body?.pageLayouts,
+      );
+      const htmlPath = this.deps.buildBook.execute();
+      sendJson(res, 200, { ok: true, updatedFields, syncedFiles, htmlPath });
       return;
     }
 

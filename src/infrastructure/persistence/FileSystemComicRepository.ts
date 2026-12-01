@@ -352,18 +352,14 @@ export class FileSystemComicRepository implements IComicRepository {
     fs.mkdirSync(path.dirname(configPath), { recursive: true });
     fs.mkdirSync(path.dirname(volPath), { recursive: true });
 
-    const bookMeta: BookMetadata = {
-      slug: this.activeBookSlug,
-      seriesTitle: config.seriesTitle,
-      publisherBadge: config.publisherBadge,
-      priceTag: config.priceTag,
-      ...(config.author ? { author: config.author } : {}),
-      ...(config.foreword ? { foreword: config.foreword } : {}),
-      masterStyle: config.masterStyle,
-      negativePrompt: config.negativePrompt,
-      qaRules: config.qaRules,
-    };
-    fs.writeFileSync(configPath, JSON.stringify(bookMeta, null, 2), "utf-8");
+    let existingBook: Partial<BookMetadata> = {};
+    if (fs.existsSync(configPath)) {
+      try {
+        existingBook = JSON.parse(fs.readFileSync(configPath, "utf-8"));
+      } catch {
+        // ignore
+      }
+    }
 
     let existingVol: Partial<VolumeMetadata> = {};
     if (fs.existsSync(volPath)) {
@@ -373,12 +369,58 @@ export class FileSystemComicRepository implements IComicRepository {
         // ignore
       }
     }
+
+    const bookColophon =
+      config.colophon || existingBook.colophon
+        ? {
+            ...(existingBook.colophon || {}),
+            ...(config.colophon?.edition !== undefined ? { edition: config.colophon.edition } : {}),
+            ...(config.colophon?.illustrator !== undefined
+              ? { illustrator: config.colophon.illustrator }
+              : {}),
+            ...(config.colophon?.printRun !== undefined
+              ? { printRun: config.colophon.printRun }
+              : {}),
+            ...(config.colophon?.copyrightNotice !== undefined
+              ? { copyrightNotice: config.colophon.copyrightNotice }
+              : {}),
+          }
+        : undefined;
+
+    const bookMeta: BookMetadata = {
+      ...existingBook,
+      slug: this.activeBookSlug,
+      seriesTitle: config.seriesTitle,
+      publisherBadge: config.publisherBadge,
+      priceTag: config.priceTag,
+      ...(config.author ? { author: config.author } : {}),
+      ...(config.foreword ? { foreword: config.foreword } : {}),
+      ...(bookColophon && Object.keys(bookColophon).length > 0 ? { colophon: bookColophon } : {}),
+      masterStyle: config.masterStyle,
+      negativePrompt: config.negativePrompt,
+      qaRules: config.qaRules,
+    };
+    fs.writeFileSync(configPath, JSON.stringify(bookMeta, null, 2), "utf-8");
+
+    const volColophon =
+      config.colophon?.isbn !== undefined ||
+      config.colophon?.fipa !== undefined ||
+      existingVol.colophon
+        ? {
+            ...(existingVol.colophon || {}),
+            ...(config.colophon?.isbn !== undefined ? { isbn: config.colophon.isbn } : {}),
+            ...(config.colophon?.fipa !== undefined ? { fipa: config.colophon.fipa } : {}),
+          }
+        : undefined;
+
     const volMeta: VolumeMetadata = {
+      ...existingVol,
       slug: this.activeVolumeSlug,
       issueBadge: config.issueBadge,
       volumeTitle: existingVol.volumeTitle || config.issueBadge,
       targetPages: config.targetPages,
       outputHtmlName: config.outputHtmlName,
+      ...(volColophon && Object.keys(volColophon).length > 0 ? { colophon: volColophon } : {}),
     };
     fs.writeFileSync(volPath, JSON.stringify(volMeta, null, 2), "utf-8");
   }
