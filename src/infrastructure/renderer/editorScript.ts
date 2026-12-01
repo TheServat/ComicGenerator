@@ -858,9 +858,70 @@ function applyPanelImageTransform(panelId) {
   const scale = cfg.scale || 1;
   const px = cfg.px || 0;
   const py = cfg.py || 0;
+  const ox = cfg.ox !== undefined ? cfg.ox : 50;
+  const oy = cfg.oy !== undefined ? cfg.oy : 18;
+  img.style.objectPosition = ox.toFixed(1) + '% ' + oy.toFixed(1) + '%';
   img.style.transform = 'translate(' + px + 'px, ' + py + 'px) scale(' + scale + ')';
   const fIdx = cfg.filterIdx || 0;
   img.style.filter = PANEL_FILTERS[fIdx]?.css || 'none';
+}
+
+function bindPanelMediaInteraction(slot) {
+  const panelId = slot.dataset.panelId;
+  const wrap = slot.querySelector('.panel-media-wrap');
+  if (!panelId || !wrap || wrap.dataset.panBound) return;
+  wrap.dataset.panBound = '1';
+
+  let panning = false, sx = 0, sy = 0, ipx = 0, ipy = 0, iox = 50, ioy = 18, moved = false, prePanSnap = '';
+  wrap.addEventListener('pointerdown', (e) => {
+    if (!document.body.classList.contains('editor-mode')) return;
+    if (e.button !== 0) return;
+    e.stopPropagation();
+    panning = true;
+    moved = false;
+    prePanSnap = JSON.stringify(state);
+    sx = e.clientX; sy = e.clientY;
+    const cfg = state.images[panelId] || {};
+    ipx = cfg.px || 0; ipy = cfg.py || 0;
+    iox = cfg.ox !== undefined ? cfg.ox : 50;
+    ioy = cfg.oy !== undefined ? cfg.oy : 18;
+    wrap.setPointerCapture(e.pointerId);
+  });
+  wrap.addEventListener('pointermove', (e) => {
+    if (!panning) return;
+    const dx = (e.clientX - sx) / zoomLevel;
+    const dy = (e.clientY - sy) / zoomLevel;
+    if (Math.abs(dx) > 2 || Math.abs(dy) > 2) moved = true;
+    const cur = state.images[panelId] || {};
+    const scale = cur.scale || 1;
+    if (scale <= 1.01) {
+      const rect = wrap.getBoundingClientRect();
+      const ox = Math.max(0, Math.min(100, iox - (dx / Math.max(120, rect.width / zoomLevel)) * 100));
+      const oy = Math.max(0, Math.min(100, ioy - (dy / Math.max(120, rect.height / zoomLevel)) * 100));
+      state.images[panelId] = { ...cur, ox, oy, px: 0, py: 0 };
+    } else {
+      state.images[panelId] = { ...cur, px: ipx + dx, py: ipy + dy };
+    }
+    applyPanelImageTransform(panelId);
+  });
+  wrap.addEventListener('pointerup', () => {
+    if (!panning) return;
+    panning = false;
+    if (moved) {
+      pushUndo(prePanSnap);
+      saveState();
+    }
+  });
+  wrap.addEventListener('wheel', (e) => {
+    if (!document.body.classList.contains('editor-mode') || !e.altKey) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const cur = state.images[panelId] || {};
+    const next = Math.max(1, Math.min(2.2, +((cur.scale || 1) + (e.deltaY < 0 ? 0.1 : -0.1)).toFixed(2)));
+    state.images[panelId] = { ...cur, scale: next, ...(next <= 1.01 ? { px: 0, py: 0 } : {}) };
+    applyPanelImageTransform(panelId);
+    saveState();
+  }, { passive: false });
 }
 
 function cyclePanelFilter(panelId) {
@@ -888,33 +949,7 @@ function togglePanelPan(panelId) {
   document.querySelectorAll('.panel-media-wrap.pan-active').forEach(w => w.classList.remove('pan-active'));
   if (!isNowActive) return;
   wrap.classList.add('pan-active');
-  if (wrap.dataset.panBound) return;
-  wrap.dataset.panBound = '1';
-
-  let panning = false, sx = 0, sy = 0, ipx = 0, ipy = 0, prePanSnap = '';
-  wrap.addEventListener('pointerdown', (e) => {
-    if (!wrap.classList.contains('pan-active')) return;
-    e.stopPropagation();
-    panning = true;
-    prePanSnap = JSON.stringify(state);
-    sx = e.clientX; sy = e.clientY;
-    const cfg = state.images[panelId] || {};
-    ipx = cfg.px || 0; ipy = cfg.py || 0;
-    wrap.setPointerCapture(e.pointerId);
-  });
-  wrap.addEventListener('pointermove', (e) => {
-    if (!panning) return;
-    const px = ipx + (e.clientX - sx) / zoomLevel;
-    const py = ipy + (e.clientY - sy) / zoomLevel;
-    state.images[panelId] = { ...(state.images[panelId] || {}), px, py };
-    applyPanelImageTransform(panelId);
-  });
-  wrap.addEventListener('pointerup', () => {
-    if (!panning) return;
-    panning = false;
-    pushUndo(prePanSnap);
-    saveState();
-  });
+  showToast('تصویر را داخل پنل بکشید (Alt+اسکرول برای زوم)');
 }
 
 function cyclePanelZoom(panelId) {
@@ -964,6 +999,7 @@ Object.entries(state.added).forEach(([panelId, items]) => {
   items.forEach((item) => createDynamicElement(panelId, item));
 });
 Object.keys(state.images).forEach((panelId) => applyPanelImageTransform(panelId));
+document.querySelectorAll('.panel-slot[data-panel-id]').forEach(bindPanelMediaInteraction);
 document.querySelectorAll('.draggable').forEach(bindDraggable);
 restorePageNumbering();
 

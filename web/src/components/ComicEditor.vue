@@ -79,6 +79,8 @@ interface ImageTransform {
   scale?: number;
   px?: number;
   py?: number;
+  ox?: number;
+  oy?: number;
   filterIdx?: number;
 }
 
@@ -527,22 +529,39 @@ function resetPanelImage(panelId: string) {
 }
 
 function startPanPanel(panelId: string, e: PointerEvent) {
-  if (panPanelId.value !== panelId) return;
+  if (mode.value !== "editor" || e.button !== 0) return;
   e.stopPropagation();
+  const wrap = e.currentTarget as HTMLElement | null;
   const sx = e.clientX;
   const sy = e.clientY;
-  const ipx = editorState.images[panelId]?.px || 0;
-  const ipy = editorState.images[panelId]?.py || 0;
+  const cur = editorState.images[panelId] || {};
+  const ipx = cur.px || 0;
+  const ipy = cur.py || 0;
+  const iox = cur.ox !== undefined ? cur.ox : 50;
+  const ioy = cur.oy !== undefined ? cur.oy : 18;
   const preSnap = snapshot();
   let moved = false;
 
   const onMove = (ev: PointerEvent) => {
-    moved = true;
-    editorState.images[panelId] = {
-      ...(editorState.images[panelId] || {}),
-      px: Math.round(ipx + (ev.clientX - sx) / zoom.value),
-      py: Math.round(ipy + (ev.clientY - sy) / zoom.value),
-    };
+    const dx = (ev.clientX - sx) / zoom.value;
+    const dy = (ev.clientY - sy) / zoom.value;
+    if (Math.abs(dx) > 2 || Math.abs(dy) > 2) moved = true;
+    const active = editorState.images[panelId] || {};
+    const scale = active.scale || 1;
+    if (scale <= 1.01) {
+      const rect = wrap?.getBoundingClientRect();
+      const w = Math.max(120, (rect?.width || 300) / zoom.value);
+      const h = Math.max(120, (rect?.height || 300) / zoom.value);
+      const ox = Math.max(0, Math.min(100, +(iox - (dx / w) * 100).toFixed(1)));
+      const oy = Math.max(0, Math.min(100, +(ioy - (dy / h) * 100).toFixed(1)));
+      editorState.images[panelId] = { ...active, ox, oy, px: 0, py: 0 };
+    } else {
+      editorState.images[panelId] = {
+        ...active,
+        px: Math.round(ipx + dx),
+        py: Math.round(ipy + dy),
+      };
+    }
   };
   const onUp = () => {
     window.removeEventListener("pointermove", onMove);
@@ -553,9 +572,25 @@ function startPanPanel(panelId: string, e: PointerEvent) {
   window.addEventListener("pointerup", onUp);
 }
 
+function wheelZoomPanel(panelId: string, e: WheelEvent) {
+  if (mode.value !== "editor" || !e.altKey) return;
+  e.preventDefault();
+  e.stopPropagation();
+  const cur = editorState.images[panelId] || {};
+  const next = Math.max(1, Math.min(2.2, +((cur.scale || 1) + (e.deltaY < 0 ? 0.1 : -0.1)).toFixed(2)));
+  editorState.images[panelId] = {
+    ...cur,
+    scale: next,
+    ...(next <= 1.01 ? { px: 0, py: 0 } : {}),
+  };
+}
+
 function getPanelImgStyle(panelId: string) {
   const cfg = editorState.images[panelId] || {};
+  const ox = cfg.ox !== undefined ? cfg.ox : 50;
+  const oy = cfg.oy !== undefined ? cfg.oy : 18;
   return {
+    objectPosition: `${ox}% ${oy}%`,
     transform: `translate(${cfg.px || 0}px, ${cfg.py || 0}px) scale(${cfg.scale || 1})`,
     filter: PANEL_FILTERS[cfg.filterIdx || 0]?.css || "none",
   };
@@ -908,6 +943,7 @@ onBeforeUnmount(() => {
                       class="panel-media-wrap"
                       :class="{ 'pan-active': panPanelId === `p${page.pageNumber}_${panel.panelIndex}` }"
                       @pointerdown="startPanPanel(`p${page.pageNumber}_${panel.panelIndex}`, $event)"
+                      @wheel="wheelZoomPanel(`p${page.pageNumber}_${panel.panelIndex}`, $event)"
                     >
                       <img
                         v-if="statusData.status.generatedPanels.includes(panel.fileName)"
@@ -1178,7 +1214,9 @@ onBeforeUnmount(() => {
     radial-gradient(ellipse at center, transparent 52%, rgba(7, 8, 13, 0.55) 100%);
 }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
-.panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; }
+.panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; z-index: 1; }
+.ve-canvas-wrap.edit-on .panel-media-wrap { cursor: grab; }
+.ve-canvas-wrap.edit-on .panel-media-wrap:active { cursor: grabbing; }
 .panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
 .panel-img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block; user-select: none; }
 .cover-art .panel-img { object-position: 50% 25%; }
@@ -1195,9 +1233,14 @@ onBeforeUnmount(() => {
 .inset-bg, .inset-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
 .inset-overlay { position: absolute; top: 43%; left: 26px; width: 240px; height: 240px; border: 3px solid #0e1015; border-radius: 6px; outline: 5px solid #faf8f4; box-shadow: 0 16px 36px rgba(0,0,0,0.68); z-index: 15; transform: rotate(-1.5deg); }
 .layout-diagonal-action { position: relative; width: 100%; height: 100%; background: #0e1015; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; }
-.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 39%; z-index: 3; }
-.diag-2 { position: absolute; top: 31%; left: 0; right: 0; height: 40%; z-index: 2; }
-.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 39%; z-index: 1; }
+.layout-diagonal-action .panel-slot { background: transparent; }
+.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 36%; }
+.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 98%); z-index: 3; }
+.diag-2 { position: absolute; top: 32%; left: 0; right: 0; height: 37%; }
+.diag-2 .panel-media-wrap { clip-path: polygon(0 10%, 100% 0, 100% 98%, 0 88%); z-index: 2; }
+.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 36%; }
+.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%); z-index: 1; }
+.diag-2 .pos-top-left, .diag-2 .pos-top-right, .diag-3 .pos-top-left, .diag-3 .pos-top-right { top: 28px; }
 .layout-asymmetric-story { width: 100%; height: 100%; display: grid; grid-template-columns: 44.5% 54%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
 .asym-tall { grid-row: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
 .asym-top, .asym-bottom { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10,12,18,0.14); }
@@ -1217,7 +1260,7 @@ onBeforeUnmount(() => {
 .volume-subtitle { display: inline-block; margin-top: 8px; background: rgba(10,12,18,0.84); color: #f8e7b5; border: 1px solid rgba(217,179,82,0.55); border-radius: 999px; padding: 7px 24px; font-weight: 700; font-size: 16.5px; backdrop-filter: blur(12px); }
 .cover-poem-ribbon { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); background: rgba(10,12,18,0.88); border: 1px solid rgba(217,179,82,0.58); border-radius: 999px; color: #fde68a; padding: 10px 28px; font-family: 'Amiri', serif; font-size: 20px; white-space: nowrap; backdrop-filter: blur(14px); box-shadow: 0 12px 32px rgba(0,0,0,0.78); z-index: 20; }
 
-.draggable { user-select: none; z-index: 30; }
+.draggable { user-select: none; z-index: 40; }
 .ve-canvas-wrap.edit-on .draggable { cursor: grab; }
 .ve-canvas-wrap.edit-on .draggable.selected { outline: 2px solid #6366f1; outline-offset: 3px; }
 .editable[contenteditable="true"] { outline: 2px solid #6366f1 !important; cursor: text !important; user-select: text !important; }

@@ -348,7 +348,9 @@ body.show-guides .comic-page::after {
 /* Inner Comic Canvas & Panels */
 .comic-canvas { position: relative; width: 100%; height: 100%; }
 .panel-slot { position: relative; overflow: visible; background: #18181b; }
-.panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; }
+.panel-media-wrap { width: 100%; height: 100%; overflow: hidden; position: relative; z-index: 1; }
+body.editor-mode .panel-media-wrap { cursor: grab; }
+body.editor-mode .panel-media-wrap:active { cursor: grabbing; }
 .panel-img {
   width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; display: block;
   user-select: none; -webkit-user-drag: none; transition: transform 0.1s ease;
@@ -397,12 +399,14 @@ body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
 .inset-overlay .panel-media-wrap { border-radius: 3px; }
 
 .layout-diagonal { position: relative; width: 100%; height: 100%; background: #0e1015; border: 2.5px solid #0e1015; border-radius: 4px; overflow: hidden; box-shadow: 0 6px 18px rgba(10, 12, 18, 0.16); }
-.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 36%; z-index: 3; }
-.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 98%); }
-.diag-2 { position: absolute; top: 32%; left: 0; right: 0; height: 37%; z-index: 2; }
-.diag-2 .panel-media-wrap { clip-path: polygon(0 10%, 100% 0, 100% 98%, 0 88%); }
-.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 36%; z-index: 1; }
-.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%); }
+.layout-diagonal .panel-slot { background: transparent; }
+.diag-1 { position: absolute; top: 0; left: 0; right: 0; height: 36%; }
+.diag-1 .panel-media-wrap { clip-path: polygon(0 0, 100% 0, 100% 88%, 0 98%); z-index: 3; }
+.diag-2 { position: absolute; top: 32%; left: 0; right: 0; height: 37%; }
+.diag-2 .panel-media-wrap { clip-path: polygon(0 10%, 100% 0, 100% 98%, 0 88%); z-index: 2; }
+.diag-3 { position: absolute; bottom: 0; left: 0; right: 0; height: 36%; }
+.diag-3 .panel-media-wrap { clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 100%); z-index: 1; }
+.diag-2 .pos-top-left, .diag-2 .pos-top-right, .diag-3 .pos-top-left, .diag-3 .pos-top-right { top: 28px; }
 
 .layout-asymmetric { width: 100%; height: 100%; display: grid; grid-template-columns: 44.5% 54%; grid-template-rows: 49.25% 49.25%; gap: 1.5%; }
 .asym-tall { grid-row: 1 / 3; border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
@@ -416,7 +420,7 @@ body.editor-mode .panel-slot:hover .panel-add-bar { display: flex; }
 .manga-cell { border: 2.5px solid #0e1015; border-radius: 4px; box-shadow: 0 6px 16px rgba(10, 12, 18, 0.14); }
 
 /* Draggable Elements */
-.draggable { user-select: none; z-index: 30; }
+.draggable { user-select: none; z-index: 40; }
 body.editor-mode .draggable { cursor: grab; }
 body.editor-mode .draggable:active { cursor: grabbing; }
 body.editor-mode .draggable:hover { outline: 1.5px dashed rgba(59, 130, 246, 0.75); outline-offset: 2px; }
