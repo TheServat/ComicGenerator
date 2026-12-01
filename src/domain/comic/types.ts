@@ -130,23 +130,34 @@ export interface FlowBundleTrailerClip {
   durationSeconds: number;
   aspectRatio: AspectRatio;
   title: string;
-  flowTransitionMode?: "initial" | "extend" | "jump_to";
+  flowTransitionMode?: "initial" | "extend" | "jump_to" | "frames_to_video";
   startFramePanelId?: string;
+  endFramePanelId?: string;
   continuesFrom?: string;
   locationId?: string;
   charactersToUse: string[];
   narrationVoiceover: string;
+  ambientSfxCue?: string;
   musicCue?: string;
   endFrameCue: string;
   endTitleCard?: string;
   videoPrompt: string;
 }
 
+export interface FlowBundleTrailerAudio {
+  strategy: string;
+  masterMusicPrompt: string;
+  masterVoiceoverScript: string;
+  ffmpegAssemblyTemplate: string;
+}
+
 export interface FlowBundleTrailer {
   title: string;
   totalDurationSeconds: number;
   aspectRatio: AspectRatio;
+  visualContinuityLock?: string;
   flowSceneBuilderGuide?: string;
+  audioProduction?: FlowBundleTrailerAudio;
   masterVideoPrompt?: string;
   clips: FlowBundleTrailerClip[];
 }

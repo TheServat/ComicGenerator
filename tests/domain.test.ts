@@ -215,8 +215,11 @@ describe("Comic Domain - Cinematography, Locations & 2x10s Trailer", () => {
     assert.equal(trailer.clips[7].continuesFrom, "trailer_part_7");
     assert.ok(trailer.masterVideoPrompt && trailer.masterVideoPrompt.includes("64-SECOND"));
     assert.ok(
-      trailer.flowSceneBuilderGuide && trailer.flowSceneBuilderGuide.includes("SceneBuilder"),
+      trailer.flowSceneBuilderGuide && trailer.flowSceneBuilderGuide.includes("Frames to Video"),
     );
+    assert.ok(trailer.visualContinuityLock && trailer.audioProduction?.masterMusicPrompt);
+    assert.ok(trailer.audioProduction?.masterVoiceoverScript.includes("[00:01–00:08]"));
+    assert.ok(trailer.clips.every((c) => c.videoPrompt.includes("STRICTLY NO background music")));
   });
 });
 
