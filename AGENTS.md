@@ -189,10 +189,10 @@ When asked to create a **new Shahnameh volume** (e.g. `vol-6`) or a **new book**
    - Run `npx tsx src/main.ts --book <bookSlug> --volume <volumeSlug> --build`.
 5. **Verify Everything (Strict Volume QA Gate)**:
    Every volume MUST pass 100% of these checks before being considered ready for Google Flow image generation:
-   - **52 Pages Exact**: Page 1 (`01-cover.md`) and Page 52 (`99-back-cover.md`) MUST both use `layoutType: "splash_cover"` (1 panel, `3:4`, empty `speechBubbles`, empty `narrationBox`, empty `sfx`).
-   - **52/52 Chronological Unique Couplets**: Every page carries a unique, authentic Ferdowsi couplet matching the exact story beat of that page in chronological order (0 duplicates).
-   - **100% Unique Visual Prompts**: Every single panel across the volume MUST have a genuinely unique `imagePrompt` describing a distinct moment (NEVER recycle templates with `"Visual beat X.Y"` suffixes!).
-   - **100% Unique Persian Texts**: Zero duplicate `narrationBox`es and zero duplicate `speechBubbles` across the entire volume; natural, energetic modern Persian for ages 10–16 with proper ZWNJ (`نیم‌فاصله`).
+   - **Minimum 52 Pages (`>= 52` pages)**: Page 1 (`01-cover.md`) and the final page (`99-back-cover.md`) MUST both use `layoutType: "splash_cover"` (1 panel, `3:4`, empty `speechBubbles`, empty `narrationBox`, empty `sfx`). A volume MUST have **at least 50 story pages** (52+ total pages) and MAY expand to 56–64+ pages whenever the story arc needs more breathing room.
+   - **100% Chronological Unique Couplets**: Every page carries a unique, authentic Ferdowsi couplet matching the exact story beat of that page in chronological order (0 duplicates).
+   - **100% Unique Visual Prompts (Zero Fallbacks)**: Every single panel across the volume MUST have a genuinely unique `imagePrompt` describing a distinct moment (NEVER recycle templates with `"Visual beat X.Y"` or `"Scene focus:"` suffixes!).
+   - **Rich Literary Persian & Multi-Turn Dialogue**: Zero duplicate `narrationBox`es and zero duplicate `speechBubbles`; use vivid, poetic-yet-accessible epic Persian for ages 10–16 (show, don't summarize like a textbook), proper ZWNJ (`نیم‌فاصله`), and real multi-panel character conversations (`>= 2` bubbles per story page on average).
    - **Zero Consecutive Identical Layouts**: Never place the same `layoutType` on two adjacent story pages.
    - **Zero Negative-Word Leakage**: Never write forbidden words (`blood`, `gore`, `gory`, `corpse`, `severed`, `decapitate`, `nude`, `nudity`) inside positive `imagePrompt`s — even with `"no"` or `"zero"` in front of them. Keep those strictly in `book.json` `negativePrompt`.
    - **Valid Character Tags**: Every name in `charactersToTag` MUST exist verbatim in `characterBible`.

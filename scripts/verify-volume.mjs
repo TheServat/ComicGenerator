@@ -36,17 +36,18 @@ function verifyVolume(bookSlug, volumeSlug) {
   let totalBub = 0;
   let consecutiveSameLayout = 0;
 
-  if (plan.pages.length !== 52) {
-    issues.push(`Expected 52 pages, got ${plan.pages.length}`);
+  if (plan.pages.length < 52) {
+    issues.push(`Expected at least 52 pages (50 story + cover + back-cover), got ${plan.pages.length}`);
   }
 
+  const lastPageNum = plan.pages.length;
   for (let i = 0; i < plan.pages.length; i++) {
     const pg = plan.pages[i];
     const expectedNum = i + 1;
     if (pg.pageNumber !== expectedNum) {
       issues.push(`Page index ${i} has pageNumber ${pg.pageNumber} (expected ${expectedNum})`);
     }
-    if ((expectedNum === 1 || expectedNum === 52) && pg.layoutType !== "splash_cover") {
+    if ((expectedNum === 1 || expectedNum === lastPageNum) && pg.layoutType !== "splash_cover") {
       issues.push(`Page ${expectedNum} must be splash_cover, got ${pg.layoutType}`);
     }
     if (i > 0 && pg.layoutType === plan.pages[i - 1].layoutType && pg.layoutType !== "splash_cover") {
@@ -73,13 +74,16 @@ function verifyVolume(bookSlug, volumeSlug) {
       if (spec && pan.aspectRatio !== spec[pIdx]) {
         issues.push(`Page ${expectedNum} panel ${pIdx + 1} ratio ${pan.aspectRatio} != ${spec[pIdx]}`);
       }
-      if ((expectedNum === 1 || expectedNum === 52) && (pan.narrationBox || pan.speechBubbles?.length || pan.sfx)) {
+      if ((expectedNum === 1 || expectedNum === lastPageNum) && (pan.narrationBox || pan.speechBubbles?.length || pan.sfx)) {
         issues.push(`Cover/Back-cover Page ${expectedNum} must have empty narration/bubbles/sfx`);
       }
 
       prompts.add(pan.imagePrompt);
       if (NEGATIVE_LEAK_RE.test(pan.imagePrompt)) {
         issues.push(`Negative-word leakage in ${pan.fileName}`);
+      }
+      if (/\b(Visual beat \d|Scene focus:)/i.test(pan.imagePrompt)) {
+        issues.push(`Generic template/fallback prompt in ${pan.fileName}`);
       }
 
       if (pan.narrationBox) {
