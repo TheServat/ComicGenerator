@@ -152,12 +152,39 @@ export function selectPanelCameraShot(
   aspectRatio: AspectRatio,
   previousShotId?: string,
   hasCharacters = true,
+  rawPrompt = "",
 ): CameraShotSpec {
   const candidates = CAMERA_SHOTS.filter((s) => hasCharacters || !s.requiresCharacters);
   const ratioMatched = candidates.filter(
     (s) => !s.preferredRatios || s.preferredRatios.includes(aspectRatio),
   );
-  const pool = ratioMatched.length > 0 ? ratioMatched : candidates;
+  const basePool = ratioMatched.length > 0 ? ratioMatched : candidates;
+
+  const isFrontFacing =
+    /(front-three-quarter|facing straight|facing forward|straight toward the viewer|front portrait|three-quarter)/i.test(
+      rawPrompt,
+    );
+  const isCloseUpOrPortrait = /(close-up|macro|portrait)/i.test(rawPrompt);
+  const isWideOrFullBody = /(wide|panorama|panoramic|vista|full-body)/i.test(rawPrompt);
+  const isLowAngle = /(low-angle|ground-level)/i.test(rawPrompt);
+  const isHighAngle = /(high-angle|aerial|looking down|facing downward)/i.test(rawPrompt);
+
+  const compatible = basePool.filter((s) => {
+    if (s.id === "profile_silhouette" && isFrontFacing) return false;
+    if (s.id === "over_shoulder_tension" && isCloseUpOrPortrait) return false;
+    if (s.id === "macro_eyes_closeup" && isWideOrFullBody) return false;
+    if (s.id === "high_angle_aerial" && isLowAngle) return false;
+    if ((s.id === "low_angle_hero" || s.id === "worms_eye_towering") && isHighAngle) return false;
+    return true;
+  });
+
+  const fallbackAll = candidates.filter((s) => {
+    if (s.id === "profile_silhouette" && isFrontFacing) return false;
+    if (s.id === "over_shoulder_tension" && isCloseUpOrPortrait) return false;
+    return true;
+  });
+
+  const pool = compatible.length > 0 ? compatible : fallbackAll.length > 0 ? fallbackAll : basePool;
   const seed = Math.abs(pageNumber * 7 + panelIndex * 3);
   let chosen = pool[seed % pool.length];
   if (previousShotId && chosen.id === previousShotId && pool.length > 1) {

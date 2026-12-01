@@ -17,8 +17,8 @@ export const LAYOUT_SPECS: Record<LayoutType, LayoutSpec> = {
   bleed_merge: {
     type: "bleed_merge",
     panelCount: 2,
-    aspectRatios: ["4:3", "4:3"],
-    description: "Two atmospheric scenes blending smoothly in the middle (2 panels: 4:3, 4:3).",
+    aspectRatios: ["16:9", "16:9"],
+    description: "Two atmospheric scenes blending smoothly in the middle (2 panels: 16:9, 16:9).",
   },
   cinematic_inset: {
     type: "cinematic_inset",
@@ -44,15 +44,15 @@ export const LAYOUT_SPECS: Record<LayoutType, LayoutSpec> = {
   grid_quad: {
     type: "grid_quad",
     panelCount: 4,
-    aspectRatios: ["4:3", "4:3", "4:3", "4:3"],
-    description: "Classic 2x2 comic book grid for balanced dialogue & pacing (4 panels: 4:3 each).",
+    aspectRatios: ["3:4", "3:4", "3:4", "3:4"],
+    description: "Classic 2x2 comic book grid for balanced dialogue & pacing (4 panels: 3:4 each).",
   },
   manga_five: {
     type: "manga_five",
     panelCount: 5,
-    aspectRatios: ["16:9", "3:4", "3:4", "4:3", "4:3"],
+    aspectRatios: ["16:9", "1:1", "1:1", "3:4", "3:4"],
     description:
-      "Dynamic 5-panel graphic novel page: top establishing banner, two middle vertical panels, two bottom panels.",
+      "Dynamic 5-panel graphic novel page: top establishing banner (16:9), two middle square panels (1:1), two bottom vertical panels (3:4).",
   },
 };
 

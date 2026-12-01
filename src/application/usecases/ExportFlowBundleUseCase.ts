@@ -32,6 +32,7 @@ export class ExportFlowBundleUseCase {
           panel.aspectRatio,
           previousShotId,
           hasCharacters,
+          panel.imagePrompt,
         );
         previousShotId = shot.id;
         const loc = matchPanelLocation(panel.imagePrompt, panel.continuityNote);
