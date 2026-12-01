@@ -297,6 +297,90 @@ body.editor-mode .panel-slot.panel-selected {
   -webkit-mask-image: radial-gradient(ellipse 84% 84% at 50% 50%, #000 62%, transparent 100%);
   mask-image: radial-gradient(ellipse 84% 84% at 50% 50%, #000 62%, transparent 100%);
 }
+body.editor-mode .panel-slot.panel-drop-over {
+  outline: 3px dashed #22c55e !important;
+  outline-offset: -3px;
+  filter: brightness(1.12);
+}
+
+/* Comic Visual Overlays on Panels */
+.panel-media-wrap::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 3; display: none;
+}
+.panel-slot.overlay-speed-lines .panel-media-wrap::after {
+  display: block;
+  background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,0.22) 0deg 2deg, transparent 2deg 9deg);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent 34%, #000 78%);
+  mask-image: radial-gradient(circle at 50% 50%, transparent 34%, #000 78%);
+}
+.panel-slot.overlay-golden-glow .panel-media-wrap::after {
+  display: block;
+  background: radial-gradient(circle at 50% 25%, rgba(251, 191, 36, 0.36) 0%, rgba(245, 158, 11, 0.1) 48%, transparent 78%);
+  mix-blend-mode: screen;
+}
+.panel-slot.overlay-halftone .panel-media-wrap::after {
+  display: block;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.24) 1.2px, transparent 1.2px);
+  background-size: 6px 6px;
+}
+.panel-slot.overlay-dark-vignette .panel-media-wrap::after {
+  display: block;
+  background: radial-gradient(ellipse at center, transparent 42%, rgba(7, 8, 13, 0.72) 100%);
+}
+.panel-slot.overlay-sparks .panel-media-wrap::after {
+  display: block;
+  background-image:
+    radial-gradient(circle at 18% 28%, rgba(253, 224, 71, 0.9) 0 2px, transparent 4px),
+    radial-gradient(circle at 76% 22%, rgba(251, 146, 60, 0.85) 0 2.5px, transparent 5px),
+    radial-gradient(circle at 64% 68%, rgba(254, 240, 138, 0.9) 0 1.8px, transparent 4px),
+    radial-gradient(circle at 28% 76%, rgba(249, 115, 22, 0.85) 0 2.2px, transparent 5px),
+    radial-gradient(circle at 86% 54%, rgba(253, 224, 71, 0.8) 0 2px, transparent 4px);
+}
+
+/* Smart Magnetic Snap Guides */
+.snap-guide { display: none; position: fixed; z-index: 10001; pointer-events: none; }
+.snap-guide.active { display: block; }
+.snap-guide-v { top: 0; bottom: 0; width: 1px; background: rgba(236, 72, 153, 0.85); box-shadow: 0 0 6px rgba(236, 72, 153, 0.65); }
+.snap-guide-h { left: 0; right: 0; height: 1px; background: rgba(236, 72, 153, 0.85); box-shadow: 0 0 6px rgba(236, 72, 153, 0.65); }
+
+/* Studio Modals (Find/Replace & Print Preflight) */
+.studio-modal-backdrop {
+  display: none; position: fixed; inset: 0; z-index: 10010;
+  background: rgba(5, 6, 10, 0.72); backdrop-filter: blur(6px);
+  align-items: center; justify-content: center; direction: rtl;
+}
+.studio-modal-backdrop.open { display: flex; }
+.studio-modal {
+  width: 420px; max-width: calc(100vw - 24px);
+  background: #11131c; border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.8); overflow: hidden;
+}
+.studio-modal-lg { width: 580px; }
+.studio-modal-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 13px; font-weight: 800; color: #f8fafc;
+}
+.studio-modal-body {
+  padding: 14px 16px; display: flex; flex-direction: column; gap: 10px;
+  max-height: 70vh; overflow-y: auto;
+}
+.studio-input {
+  width: 100%; background: #0a0c12; color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 8px;
+  padding: 8px 11px; font-family: inherit; font-size: 12.5px;
+}
+.studio-modal-hint { font-size: 11.5px; color: #94a3b8; }
+.preflight-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px; padding: 8px 10px; font-size: 11.5px; cursor: pointer;
+}
+.preflight-item:hover { border-color: #6366f1; background: rgba(99, 102, 241, 0.12); }
+.preflight-ok {
+  background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #86efac; border-radius: 10px; padding: 12px; font-size: 12.5px; font-weight: 700; text-align: center;
+}
 .panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
 .panel-media-wrap.pan-active .panel-img { pointer-events: none; }
 
@@ -782,7 +866,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     padding: 0 !important;
     min-height: auto !important;
   }
-  .studio-bar, .reader-nav, .inspector-rail, .toast, .floating-text-bar, .bubble-tools, .panel-add-bar, .tail-handle {
+  .studio-bar, .reader-nav, .inspector-rail, .toast, .floating-text-bar, .snap-guide, .studio-modal-backdrop, .bubble-tools, .panel-add-bar, .tail-handle {
     display: none !important;
   }
   .pages-stage {
@@ -879,6 +963,8 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
       <button class="btn btn-icon" onclick="undo()" title="بازگشت (Ctrl+Z)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg></button>
       <button class="btn btn-icon" onclick="redo()" title="تکرار (Ctrl+Y)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 7v6h-6"/><path d="M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7"/></svg></button>
       <button class="btn btn-icon" onclick="toggleGuides()" title="خطوط راهنمای چاپ"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></button>
+      <button class="btn" onclick="openFindReplace()" title="جستجو و جایگزینی در کل کتاب (Ctrl+H)">جستجو</button>
+      <button class="btn" onclick="runPrintPreflight()" title="بررسی پیش از چاپ (Preflight)">بررسی چاپ</button>
       <div class="dropdown" id="export-dropdown">
         <button class="btn primary" onclick="toggleExportMenu(event)"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg> خروجی و ذخیره ▾</button>
         <div class="dropdown-menu">
@@ -5746,7 +5832,55 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
         <option value="fade_top">محوِ بالا (ادغام نرم)</option>
         <option value="fade_vignette">محوِ چهارطرف (هاله‌ای)</option>
       </select>
+      <select class="ftb-select" id="fpb-overlay" onchange="setSelectedPanelOverlay(this.value)" title="لایه افکت بصری روی پنل">
+        <option value="none">لایه بصری: بدون افکت</option>
+        <option value="speed_lines">خطوط سرعت اکشن</option>
+        <option value="golden_glow">هالهٔ نور حماسی</option>
+        <option value="halftone">بافت کمیک Halftone</option>
+        <option value="dark_vignette">دود و سایهٔ تاریک</option>
+        <option value="sparks">بارش جرقهٔ طلایی</option>
+      </select>
+      <select class="ftb-select" id="fpb-page-layout" onchange="changeSelectedPanelPageLayout(this.value)" title="تغییر چیدمان کل این صفحه">
+        <option value="">چیدمان صفحه…</option>
+        <option value="asymmetric_story">نامتقارن (۳ پنل)</option>
+        <option value="cinematic_inset">قاب شناور (۳ پنل)</option>
+        <option value="diagonal_action">برش مورب (۳ پنل)</option>
+        <option value="bleed_merge">ادغام نرم (۲ پنل)</option>
+        <option value="grid_quad">چهارخانه (۴ پنل)</option>
+        <option value="manga_five">مانگا ۵ پنل</option>
+      </select>
       <button class="ftb-btn" type="button" onclick="replaceSelectedPanelImage()" title="بارگذاری تصویر جدید از سیستم">تغییر تصویر</button>
+    </div>
+  </div>
+
+  <div class="snap-guide snap-guide-v" id="snap-guide-v"></div>
+  <div class="snap-guide snap-guide-h" id="snap-guide-h"></div>
+
+  <div class="studio-modal-backdrop" id="find-replace-modal" onclick="if(event.target===this) closeStudioModals()">
+    <div class="studio-modal">
+      <div class="studio-modal-head">
+        <span>جستجو و جایگزینی در کل کتاب</span>
+        <button class="ftb-btn" type="button" onclick="closeStudioModals()">×</button>
+      </div>
+      <div class="studio-modal-body">
+        <input id="fr-find" class="studio-input" type="text" placeholder="عبارت مورد جستجو (مثلاً: البرز)" oninput="previewFindMatches()" />
+        <input id="fr-replace" class="studio-input" type="text" placeholder="عبارت جایگزین..." />
+        <div id="fr-status" class="studio-modal-hint">عبارتی وارد کنید تا تمام متون کتاب بررسی شوند.</div>
+        <div class="rail-row">
+          <button class="btn primary" style="flex:1" onclick="runReplaceAll()">جایگزینی در کل کتاب</button>
+          <button class="btn" onclick="closeStudioModals()">بستن</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="studio-modal-backdrop" id="preflight-modal" onclick="if(event.target===this) closeStudioModals()">
+    <div class="studio-modal studio-modal-lg">
+      <div class="studio-modal-head">
+        <span>گزارش بررسی پیش از چاپ (Print Preflight)</span>
+        <button class="ftb-btn" type="button" onclick="closeStudioModals()">×</button>
+      </div>
+      <div class="studio-modal-body" id="preflight-results"></div>
     </div>
   </div>
 
@@ -6676,15 +6810,49 @@ function bindDraggable(el) {
     const rawDy = e.clientY - startY;
     if (!moved && Math.hypot(rawDx, rawDy) < 4) return;
     moved = true;
-    const dx = initDx + rawDx / zoomLevel;
-    const dy = initDy + rawDy / zoomLevel;
+    let dx = initDx + rawDx / zoomLevel;
+    let dy = initDy + rawDy / zoomLevel;
     el.dataset.dx = dx; el.dataset.dy = dy;
     applyTransform(el);
+
+    // Smart magnetic center snap guides inside parent panel/page
+    const parent = el.offsetParent || el.parentElement;
+    const gv = document.getElementById('snap-guide-v');
+    const gh = document.getElementById('snap-guide-h');
+    if (parent && gv && gh) {
+      const pr = parent.getBoundingClientRect();
+      const er = el.getBoundingClientRect();
+      const pcx = pr.left + pr.width / 2;
+      const pcy = pr.top + pr.height / 2;
+      const ecx = er.left + er.width / 2;
+      const ecy = er.top + er.height / 2;
+      if (Math.abs(ecx - pcx) < 6) {
+        dx += (pcx - ecx) / zoomLevel;
+        el.dataset.dx = dx;
+        applyTransform(el);
+        gv.style.left = Math.round(pcx) + 'px';
+        gv.classList.add('active');
+      } else {
+        gv.classList.remove('active');
+      }
+      if (Math.abs(ecy - pcy) < 6) {
+        dy += (pcy - ecy) / zoomLevel;
+        el.dataset.dy = dy;
+        applyTransform(el);
+        gh.style.top = Math.round(pcy) + 'px';
+        gh.classList.add('active');
+      } else {
+        gh.classList.remove('active');
+      }
+    }
+    positionFloatingToolbar(el);
   });
 
   window.addEventListener('pointerup', () => {
     if (!dragging) return;
     dragging = false;
+    document.getElementById('snap-guide-v')?.classList.remove('active');
+    document.getElementById('snap-guide-h')?.classList.remove('active');
     if (moved) {
       pushUndo();
       state.elements[id] = { ...(state.elements[id] || {}), dx: parseFloat(el.dataset.dx || '0'), dy: parseFloat(el.dataset.dy || '0') };
@@ -6810,15 +6978,19 @@ const PANEL_FILTERS = [
 ];
 
 const PANEL_FRAME_CLASSES = ['frame-borderless', 'frame-gold', 'frame-rounded', 'frame-fade-bottom', 'frame-fade-top', 'frame-fade-vignette'];
+const PANEL_OVERLAY_CLASSES = ['overlay-speed-lines', 'overlay-golden-glow', 'overlay-halftone', 'overlay-dark-vignette', 'overlay-sparks'];
 
 function applyPanelImageTransform(panelId) {
   const slot = document.querySelector('[data-panel-id="' + panelId + '"]');
   if (!slot) return;
   const cfg = state.images[panelId] || {};
 
-  slot.classList.remove(...PANEL_FRAME_CLASSES);
+  slot.classList.remove(...PANEL_FRAME_CLASSES, ...PANEL_OVERLAY_CLASSES);
   if (cfg.frame && cfg.frame !== 'default') {
     slot.classList.add('frame-' + cfg.frame.replace(/_/g, '-'));
+  }
+  if (cfg.overlay && cfg.overlay !== 'none') {
+    slot.classList.add('overlay-' + cfg.overlay.replace(/_/g, '-'));
   }
 
   let img = slot.querySelector('.panel-img');
@@ -6873,6 +7045,10 @@ function positionFloatingPanelBar(panelId) {
   if (fSel) fSel.value = String(cfg.filterIdx || 0);
   const frSel = document.getElementById('fpb-frame');
   if (frSel) frSel.value = cfg.frame || 'default';
+  const ovSel = document.getElementById('fpb-overlay');
+  if (ovSel) ovSel.value = cfg.overlay || 'none';
+  const laySel = document.getElementById('fpb-page-layout');
+  if (laySel) laySel.value = '';
 
   const rect = slot.getBoundingClientRect();
   const bw = bar.offsetWidth || 480;
@@ -6957,6 +7133,42 @@ function setSelectedPanelFrame(frame) {
   applyPanelImageTransform(selectedPanelId);
   saveState();
   showToast('حالت قاب پنل تغییر یافت');
+}
+
+function setSelectedPanelOverlay(overlay) {
+  if (!selectedPanelId) return;
+  pushUndo();
+  const cur = state.images[selectedPanelId] || {};
+  state.images[selectedPanelId] = { ...cur, overlay: overlay === 'none' ? undefined : overlay };
+  applyPanelImageTransform(selectedPanelId);
+  saveState();
+  showToast('لایه افکت بصری اعمال شد');
+}
+
+function changeSelectedPanelPageLayout(layoutKey) {
+  if (!selectedPanelId || !layoutKey) return;
+  const slot = document.querySelector('[data-panel-id="' + selectedPanelId + '"]');
+  const canvas = slot?.closest('.comic-canvas');
+  const grid = canvas?.firstElementChild;
+  if (!grid) return;
+  pushUndo();
+  const classMap = {
+    bleed_merge: { grid: 'layout-bleed-merge', slots: ['bleed-top', 'bleed-bottom'] },
+    cinematic_inset: { grid: 'layout-cinematic-inset', slots: ['inset-bg', 'inset-overlay', 'inset-bottom'] },
+    diagonal_action: { grid: 'layout-diagonal', slots: ['diag-1', 'diag-2', 'diag-3'] },
+    asymmetric_story: { grid: 'layout-asymmetric', slots: ['asym-tall', 'asym-top', 'asym-bottom'] },
+    grid_quad: { grid: 'layout-grid-quad', slots: ['quad-cell', 'quad-cell', 'quad-cell', 'quad-cell'] },
+    manga_five: { grid: 'layout-manga-five', slots: ['manga-banner', 'manga-cell', 'manga-cell', 'manga-cell', 'manga-cell'] },
+  };
+  const cfg = classMap[layoutKey];
+  if (!cfg) return;
+  grid.className = cfg.grid;
+  const allSlotClasses = ['bleed-top','bleed-bottom','inset-bg','inset-overlay','inset-bottom','diag-1','diag-2','diag-3','asym-tall','asym-top','asym-bottom','quad-cell','manga-banner','manga-cell'];
+  Array.from(grid.children).forEach((child, idx) => {
+    child.classList.remove(...allSlotClasses);
+    child.classList.add(cfg.slots[idx] || cfg.slots[cfg.slots.length - 1]);
+  });
+  showToast('چیدمان صفحه تغییر کرد ✓');
 }
 
 function addToSelectedPanel(kind) {
@@ -7049,6 +7261,30 @@ function bindPanelMediaInteraction(slot) {
     applyPanelImageTransform(panelId);
     saveState();
   }, { passive: false });
+
+  // Direct Drag & Drop image file onto panel slot
+  slot.addEventListener('dragover', (e) => {
+    if (!document.body.classList.contains('editor-mode')) return;
+    e.preventDefault();
+    slot.classList.add('panel-drop-over');
+  });
+  slot.addEventListener('dragleave', () => slot.classList.remove('panel-drop-over'));
+  slot.addEventListener('drop', (e) => {
+    slot.classList.remove('panel-drop-over');
+    if (!document.body.classList.contains('editor-mode')) return;
+    const file = e.dataTransfer?.files?.[0];
+    if (!file || !file.type.startsWith('image/')) return;
+    e.preventDefault();
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      pushUndo();
+      state.images[panelId] = { ...(state.images[panelId] || {}), customSrc: ev.target.result };
+      applyPanelImageTransform(panelId);
+      saveState();
+      showToast('تصویر با کشیدن و رها کردن روی پنل نشست ✓');
+    };
+    reader.readAsDataURL(file);
+  });
 }
 
 function cyclePanelFilter(panelId) {
@@ -7189,6 +7425,101 @@ document.addEventListener('click', (e) => {
   }
 });
 
+function closeStudioModals() {
+  document.querySelectorAll('.studio-modal-backdrop.open').forEach(m => m.classList.remove('open'));
+}
+
+function openFindReplace() {
+  closeStudioModals();
+  const modal = document.getElementById('find-replace-modal');
+  if (modal) modal.classList.add('open');
+  setTimeout(() => document.getElementById('fr-find')?.focus(), 50);
+}
+
+function previewFindMatches() {
+  const q = document.getElementById('fr-find')?.value || '';
+  const status = document.getElementById('fr-status');
+  if (!status) return;
+  if (!q) { status.textContent = 'عبارتی وارد کنید تا تمام متون کتاب بررسی شوند.'; return; }
+  let count = 0;
+  document.querySelectorAll('.editable').forEach(ed => {
+    if ((ed.textContent || '').includes(q)) count++;
+  });
+  status.textContent = count > 0 ? count.toLocaleString('fa-IR') + ' مورد در کل کتاب پیدا شد.' : 'موردی پیدا نشد.';
+}
+
+function runReplaceAll() {
+  const q = document.getElementById('fr-find')?.value || '';
+  const rep = document.getElementById('fr-replace')?.value || '';
+  if (!q) return;
+  pushUndo();
+  let replaced = 0;
+  document.querySelectorAll('.editable').forEach(ed => {
+    if (!(ed.textContent || '').includes(q)) return;
+    ed.innerHTML = ed.innerHTML.split(q).join(rep);
+    const host = ed.closest('[data-id]');
+    if (host && host.dataset.id) {
+      state.elements[host.dataset.id] = { ...(state.elements[host.dataset.id] || {}), html: ed.innerHTML };
+      if (host.classList.contains('bubble')) renderBubbleTail(host);
+    }
+    replaced++;
+  });
+  saveState();
+  closeStudioModals();
+  showToast(replaced > 0 ? replaced.toLocaleString('fa-IR') + ' متن جایگزین شد ✓' : 'موردی برای جایگزینی یافت نشد');
+}
+
+function runPrintPreflight() {
+  closeStudioModals();
+  const box = document.getElementById('preflight-results');
+  const modal = document.getElementById('preflight-modal');
+  if (!box || !modal) return;
+  const pages = Array.from(document.querySelectorAll('.comic-page'));
+  const warnings = [];
+  let missingPanels = 0;
+
+  pages.forEach((pg, pageIdx) => {
+    const pRect = pg.getBoundingClientRect();
+    const placeholders = pg.querySelectorAll('.panel-placeholder');
+    missingPanels += placeholders.length;
+
+    pg.querySelectorAll('.bubble, .narration-box').forEach(el => {
+      if (el.style.display === 'none') return;
+      const txt = (el.textContent || '').trim();
+      if (!txt) {
+        warnings.push({ pageIdx, label: 'صفحه ' + (pageIdx + 1) + ': حباب یا راوی خالی است', el });
+        return;
+      }
+      const r = el.getBoundingClientRect();
+      if (r.width > 0 && (r.left < pRect.left + 8 || r.right > pRect.right - 8 || r.top < pRect.top + 8 || r.bottom > pRect.bottom - 8)) {
+        warnings.push({ pageIdx, label: 'صفحه ' + (pageIdx + 1) + ': المان به لبه برش (Bleed) بیش از حد نزدیک است', el });
+      }
+    });
+  });
+
+  const parts = [];
+  if (missingPanels > 0) {
+    parts.push('<div class="preflight-item" style="border-color:#f59e0b;color:#fde68a"><span>تصاویر پنلِ در انتظار تولید: ' + missingPanels.toLocaleString('fa-IR') + ' پنل</span><span>در جریان</span></div>');
+  }
+  if (warnings.length === 0) {
+    parts.push('<div class="preflight-ok">همه حباب‌ها و متون در محدوده امن چاپ (Safe Zone) قرار دارند ✓</div>');
+  } else {
+    warnings.slice(0, 30).forEach((w, idx) => {
+      parts.push('<div class="preflight-item" data-pf-idx="' + idx + '"><span>' + w.label + '</span><span style="color:#a5b4fc">پرش ↗</span></div>');
+    });
+  }
+  box.innerHTML = parts.join('');
+  box.querySelectorAll('[data-pf-idx]').forEach(row => {
+    row.addEventListener('click', () => {
+      const item = warnings[parseInt(row.dataset.pfIdx, 10)];
+      closeStudioModals();
+      jumpToPage(item.pageIdx);
+      setTimeout(() => selectElement(item.el), 220);
+    });
+  });
+  modal.classList.add('open');
+}
+
 // Keyboard shortcuts
 document.addEventListener('keydown', (e) => {
   const active = document.activeElement;
@@ -7197,7 +7528,8 @@ document.addEventListener('keydown', (e) => {
 
   if (e.ctrlKey && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); }
   if (e.ctrlKey && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); }
-  if (e.key === 'Escape') { selectElement(null); selectPanel(null); return; }
+  if (e.ctrlKey && e.key.toLowerCase() === 'h') { e.preventDefault(); openFindReplace(); }
+  if (e.key === 'Escape') { closeStudioModals(); selectElement(null); selectPanel(null); return; }
 
   if (currentMode === 'editor' && selectedEl) {
     if (e.key === 'Delete') { e.preventDefault(); deleteSelected(); return; }
@@ -7236,6 +7568,7 @@ function exportStandaloneHtml() {
   clone.querySelector('.toast')?.remove();
   clone.querySelector('.floating-text-bar')?.remove();
   clone.querySelector('.floating-panel-bar')?.remove();
+  clone.querySelectorAll('.snap-guide, .studio-modal-backdrop').forEach(el => el.remove());
   clone.querySelectorAll('.bubble-tools, .panel-add-bar, .tail-handle').forEach(el => el.remove());
   clone.querySelector('body')?.classList.remove('editor-mode');
   const blob = new Blob(['<!DOCTYPE html>\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });

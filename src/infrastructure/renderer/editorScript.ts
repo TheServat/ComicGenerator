@@ -937,15 +937,49 @@ function bindDraggable(el) {
     const rawDy = e.clientY - startY;
     if (!moved && Math.hypot(rawDx, rawDy) < 4) return;
     moved = true;
-    const dx = initDx + rawDx / zoomLevel;
-    const dy = initDy + rawDy / zoomLevel;
+    let dx = initDx + rawDx / zoomLevel;
+    let dy = initDy + rawDy / zoomLevel;
     el.dataset.dx = dx; el.dataset.dy = dy;
     applyTransform(el);
+
+    // Smart magnetic center snap guides inside parent panel/page
+    const parent = el.offsetParent || el.parentElement;
+    const gv = document.getElementById('snap-guide-v');
+    const gh = document.getElementById('snap-guide-h');
+    if (parent && gv && gh) {
+      const pr = parent.getBoundingClientRect();
+      const er = el.getBoundingClientRect();
+      const pcx = pr.left + pr.width / 2;
+      const pcy = pr.top + pr.height / 2;
+      const ecx = er.left + er.width / 2;
+      const ecy = er.top + er.height / 2;
+      if (Math.abs(ecx - pcx) < 6) {
+        dx += (pcx - ecx) / zoomLevel;
+        el.dataset.dx = dx;
+        applyTransform(el);
+        gv.style.left = Math.round(pcx) + 'px';
+        gv.classList.add('active');
+      } else {
+        gv.classList.remove('active');
+      }
+      if (Math.abs(ecy - pcy) < 6) {
+        dy += (pcy - ecy) / zoomLevel;
+        el.dataset.dy = dy;
+        applyTransform(el);
+        gh.style.top = Math.round(pcy) + 'px';
+        gh.classList.add('active');
+      } else {
+        gh.classList.remove('active');
+      }
+    }
+    positionFloatingToolbar(el);
   });
 
   window.addEventListener('pointerup', () => {
     if (!dragging) return;
     dragging = false;
+    document.getElementById('snap-guide-v')?.classList.remove('active');
+    document.getElementById('snap-guide-h')?.classList.remove('active');
     if (moved) {
       pushUndo();
       state.elements[id] = { ...(state.elements[id] || {}), dx: parseFloat(el.dataset.dx || '0'), dy: parseFloat(el.dataset.dy || '0') };
@@ -1071,15 +1105,19 @@ const PANEL_FILTERS = [
 ];
 
 const PANEL_FRAME_CLASSES = ['frame-borderless', 'frame-gold', 'frame-rounded', 'frame-fade-bottom', 'frame-fade-top', 'frame-fade-vignette'];
+const PANEL_OVERLAY_CLASSES = ['overlay-speed-lines', 'overlay-golden-glow', 'overlay-halftone', 'overlay-dark-vignette', 'overlay-sparks'];
 
 function applyPanelImageTransform(panelId) {
   const slot = document.querySelector('[data-panel-id="' + panelId + '"]');
   if (!slot) return;
   const cfg = state.images[panelId] || {};
 
-  slot.classList.remove(...PANEL_FRAME_CLASSES);
+  slot.classList.remove(...PANEL_FRAME_CLASSES, ...PANEL_OVERLAY_CLASSES);
   if (cfg.frame && cfg.frame !== 'default') {
     slot.classList.add('frame-' + cfg.frame.replace(/_/g, '-'));
+  }
+  if (cfg.overlay && cfg.overlay !== 'none') {
+    slot.classList.add('overlay-' + cfg.overlay.replace(/_/g, '-'));
   }
 
   let img = slot.querySelector('.panel-img');
@@ -1134,6 +1172,10 @@ function positionFloatingPanelBar(panelId) {
   if (fSel) fSel.value = String(cfg.filterIdx || 0);
   const frSel = document.getElementById('fpb-frame');
   if (frSel) frSel.value = cfg.frame || 'default';
+  const ovSel = document.getElementById('fpb-overlay');
+  if (ovSel) ovSel.value = cfg.overlay || 'none';
+  const laySel = document.getElementById('fpb-page-layout');
+  if (laySel) laySel.value = '';
 
   const rect = slot.getBoundingClientRect();
   const bw = bar.offsetWidth || 480;
@@ -1218,6 +1260,42 @@ function setSelectedPanelFrame(frame) {
   applyPanelImageTransform(selectedPanelId);
   saveState();
   showToast('حالت قاب پنل تغییر یافت');
+}
+
+function setSelectedPanelOverlay(overlay) {
+  if (!selectedPanelId) return;
+  pushUndo();
+  const cur = state.images[selectedPanelId] || {};
+  state.images[selectedPanelId] = { ...cur, overlay: overlay === 'none' ? undefined : overlay };
+  applyPanelImageTransform(selectedPanelId);
+  saveState();
+  showToast('لایه افکت بصری اعمال شد');
+}
+
+function changeSelectedPanelPageLayout(layoutKey) {
+  if (!selectedPanelId || !layoutKey) return;
+  const slot = document.querySelector('[data-panel-id="' + selectedPanelId + '"]');
+  const canvas = slot?.closest('.comic-canvas');
+  const grid = canvas?.firstElementChild;
+  if (!grid) return;
+  pushUndo();
+  const classMap = {
+    bleed_merge: { grid: 'layout-bleed-merge', slots: ['bleed-top', 'bleed-bottom'] },
+    cinematic_inset: { grid: 'layout-cinematic-inset', slots: ['inset-bg', 'inset-overlay', 'inset-bottom'] },
+    diagonal_action: { grid: 'layout-diagonal', slots: ['diag-1', 'diag-2', 'diag-3'] },
+    asymmetric_story: { grid: 'layout-asymmetric', slots: ['asym-tall', 'asym-top', 'asym-bottom'] },
+    grid_quad: { grid: 'layout-grid-quad', slots: ['quad-cell', 'quad-cell', 'quad-cell', 'quad-cell'] },
+    manga_five: { grid: 'layout-manga-five', slots: ['manga-banner', 'manga-cell', 'manga-cell', 'manga-cell', 'manga-cell'] },
+  };
+  const cfg = classMap[layoutKey];
+  if (!cfg) return;
+  grid.className = cfg.grid;
+  const allSlotClasses = ['bleed-top','bleed-bottom','inset-bg','inset-overlay','inset-bottom','diag-1','diag-2','diag-3','asym-tall','asym-top','asym-bottom','quad-cell','manga-banner','manga-cell'];
+  Array.from(grid.children).forEach((child, idx) => {
+    child.classList.remove(...allSlotClasses);
+    child.classList.add(cfg.slots[idx] || cfg.slots[cfg.slots.length - 1]);
+  });
+  showToast('چیدمان صفحه تغییر کرد ✓');
 }
 
 function addToSelectedPanel(kind) {
@@ -1310,6 +1388,30 @@ function bindPanelMediaInteraction(slot) {
     applyPanelImageTransform(panelId);
     saveState();
   }, { passive: false });
+
+  // Direct Drag & Drop image file onto panel slot
+  slot.addEventListener('dragover', (e) => {
+    if (!document.body.classList.contains('editor-mode')) return;
+    e.preventDefault();
+    slot.classList.add('panel-drop-over');
+  });
+  slot.addEventListener('dragleave', () => slot.classList.remove('panel-drop-over'));
+  slot.addEventListener('drop', (e) => {
+    slot.classList.remove('panel-drop-over');
+    if (!document.body.classList.contains('editor-mode')) return;
+    const file = e.dataTransfer?.files?.[0];
+    if (!file || !file.type.startsWith('image/')) return;
+    e.preventDefault();
+    const reader = new FileReader();
+    reader.onload = (ev) => {
+      pushUndo();
+      state.images[panelId] = { ...(state.images[panelId] || {}), customSrc: ev.target.result };
+      applyPanelImageTransform(panelId);
+      saveState();
+      showToast('تصویر با کشیدن و رها کردن روی پنل نشست ✓');
+    };
+    reader.readAsDataURL(file);
+  });
 }
 
 function cyclePanelFilter(panelId) {
@@ -1450,6 +1552,101 @@ document.addEventListener('click', (e) => {
   }
 });
 
+function closeStudioModals() {
+  document.querySelectorAll('.studio-modal-backdrop.open').forEach(m => m.classList.remove('open'));
+}
+
+function openFindReplace() {
+  closeStudioModals();
+  const modal = document.getElementById('find-replace-modal');
+  if (modal) modal.classList.add('open');
+  setTimeout(() => document.getElementById('fr-find')?.focus(), 50);
+}
+
+function previewFindMatches() {
+  const q = document.getElementById('fr-find')?.value || '';
+  const status = document.getElementById('fr-status');
+  if (!status) return;
+  if (!q) { status.textContent = 'عبارتی وارد کنید تا تمام متون کتاب بررسی شوند.'; return; }
+  let count = 0;
+  document.querySelectorAll('.editable').forEach(ed => {
+    if ((ed.textContent || '').includes(q)) count++;
+  });
+  status.textContent = count > 0 ? count.toLocaleString('fa-IR') + ' مورد در کل کتاب پیدا شد.' : 'موردی پیدا نشد.';
+}
+
+function runReplaceAll() {
+  const q = document.getElementById('fr-find')?.value || '';
+  const rep = document.getElementById('fr-replace')?.value || '';
+  if (!q) return;
+  pushUndo();
+  let replaced = 0;
+  document.querySelectorAll('.editable').forEach(ed => {
+    if (!(ed.textContent || '').includes(q)) return;
+    ed.innerHTML = ed.innerHTML.split(q).join(rep);
+    const host = ed.closest('[data-id]');
+    if (host && host.dataset.id) {
+      state.elements[host.dataset.id] = { ...(state.elements[host.dataset.id] || {}), html: ed.innerHTML };
+      if (host.classList.contains('bubble')) renderBubbleTail(host);
+    }
+    replaced++;
+  });
+  saveState();
+  closeStudioModals();
+  showToast(replaced > 0 ? replaced.toLocaleString('fa-IR') + ' متن جایگزین شد ✓' : 'موردی برای جایگزینی یافت نشد');
+}
+
+function runPrintPreflight() {
+  closeStudioModals();
+  const box = document.getElementById('preflight-results');
+  const modal = document.getElementById('preflight-modal');
+  if (!box || !modal) return;
+  const pages = Array.from(document.querySelectorAll('.comic-page'));
+  const warnings = [];
+  let missingPanels = 0;
+
+  pages.forEach((pg, pageIdx) => {
+    const pRect = pg.getBoundingClientRect();
+    const placeholders = pg.querySelectorAll('.panel-placeholder');
+    missingPanels += placeholders.length;
+
+    pg.querySelectorAll('.bubble, .narration-box').forEach(el => {
+      if (el.style.display === 'none') return;
+      const txt = (el.textContent || '').trim();
+      if (!txt) {
+        warnings.push({ pageIdx, label: 'صفحه ' + (pageIdx + 1) + ': حباب یا راوی خالی است', el });
+        return;
+      }
+      const r = el.getBoundingClientRect();
+      if (r.width > 0 && (r.left < pRect.left + 8 || r.right > pRect.right - 8 || r.top < pRect.top + 8 || r.bottom > pRect.bottom - 8)) {
+        warnings.push({ pageIdx, label: 'صفحه ' + (pageIdx + 1) + ': المان به لبه برش (Bleed) بیش از حد نزدیک است', el });
+      }
+    });
+  });
+
+  const parts = [];
+  if (missingPanels > 0) {
+    parts.push('<div class="preflight-item" style="border-color:#f59e0b;color:#fde68a"><span>تصاویر پنلِ در انتظار تولید: ' + missingPanels.toLocaleString('fa-IR') + ' پنل</span><span>در جریان</span></div>');
+  }
+  if (warnings.length === 0) {
+    parts.push('<div class="preflight-ok">همه حباب‌ها و متون در محدوده امن چاپ (Safe Zone) قرار دارند ✓</div>');
+  } else {
+    warnings.slice(0, 30).forEach((w, idx) => {
+      parts.push('<div class="preflight-item" data-pf-idx="' + idx + '"><span>' + w.label + '</span><span style="color:#a5b4fc">پرش ↗</span></div>');
+    });
+  }
+  box.innerHTML = parts.join('');
+  box.querySelectorAll('[data-pf-idx]').forEach(row => {
+    row.addEventListener('click', () => {
+      const item = warnings[parseInt(row.dataset.pfIdx, 10)];
+      closeStudioModals();
+      jumpToPage(item.pageIdx);
+      setTimeout(() => selectElement(item.el), 220);
+    });
+  });
+  modal.classList.add('open');
+}
+
 // Keyboard shortcuts
 document.addEventListener('keydown', (e) => {
   const active = document.activeElement;
@@ -1458,7 +1655,8 @@ document.addEventListener('keydown', (e) => {
 
   if (e.ctrlKey && e.key.toLowerCase() === 'z') { e.preventDefault(); undo(); }
   if (e.ctrlKey && e.key.toLowerCase() === 'y') { e.preventDefault(); redo(); }
-  if (e.key === 'Escape') { selectElement(null); selectPanel(null); return; }
+  if (e.ctrlKey && e.key.toLowerCase() === 'h') { e.preventDefault(); openFindReplace(); }
+  if (e.key === 'Escape') { closeStudioModals(); selectElement(null); selectPanel(null); return; }
 
   if (currentMode === 'editor' && selectedEl) {
     if (e.key === 'Delete') { e.preventDefault(); deleteSelected(); return; }
@@ -1497,6 +1695,7 @@ function exportStandaloneHtml() {
   clone.querySelector('.toast')?.remove();
   clone.querySelector('.floating-text-bar')?.remove();
   clone.querySelector('.floating-panel-bar')?.remove();
+  clone.querySelectorAll('.snap-guide, .studio-modal-backdrop').forEach(el => el.remove());
   clone.querySelectorAll('.bubble-tools, .panel-add-bar, .tail-handle').forEach(el => el.remove());
   clone.querySelector('body')?.classList.remove('editor-mode');
   const blob = new Blob(['<!DOCTYPE html>\\n' + clone.outerHTML], { type: 'text/html;charset=utf-8' });

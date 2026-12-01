@@ -293,6 +293,90 @@ body.editor-mode .panel-slot.panel-selected {
   -webkit-mask-image: radial-gradient(ellipse 84% 84% at 50% 50%, #000 62%, transparent 100%);
   mask-image: radial-gradient(ellipse 84% 84% at 50% 50%, #000 62%, transparent 100%);
 }
+body.editor-mode .panel-slot.panel-drop-over {
+  outline: 3px dashed #22c55e !important;
+  outline-offset: -3px;
+  filter: brightness(1.12);
+}
+
+/* Comic Visual Overlays on Panels */
+.panel-media-wrap::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 3; display: none;
+}
+.panel-slot.overlay-speed-lines .panel-media-wrap::after {
+  display: block;
+  background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,255,255,0.22) 0deg 2deg, transparent 2deg 9deg);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, transparent 34%, #000 78%);
+  mask-image: radial-gradient(circle at 50% 50%, transparent 34%, #000 78%);
+}
+.panel-slot.overlay-golden-glow .panel-media-wrap::after {
+  display: block;
+  background: radial-gradient(circle at 50% 25%, rgba(251, 191, 36, 0.36) 0%, rgba(245, 158, 11, 0.1) 48%, transparent 78%);
+  mix-blend-mode: screen;
+}
+.panel-slot.overlay-halftone .panel-media-wrap::after {
+  display: block;
+  background-image: radial-gradient(rgba(15, 23, 42, 0.24) 1.2px, transparent 1.2px);
+  background-size: 6px 6px;
+}
+.panel-slot.overlay-dark-vignette .panel-media-wrap::after {
+  display: block;
+  background: radial-gradient(ellipse at center, transparent 42%, rgba(7, 8, 13, 0.72) 100%);
+}
+.panel-slot.overlay-sparks .panel-media-wrap::after {
+  display: block;
+  background-image:
+    radial-gradient(circle at 18% 28%, rgba(253, 224, 71, 0.9) 0 2px, transparent 4px),
+    radial-gradient(circle at 76% 22%, rgba(251, 146, 60, 0.85) 0 2.5px, transparent 5px),
+    radial-gradient(circle at 64% 68%, rgba(254, 240, 138, 0.9) 0 1.8px, transparent 4px),
+    radial-gradient(circle at 28% 76%, rgba(249, 115, 22, 0.85) 0 2.2px, transparent 5px),
+    radial-gradient(circle at 86% 54%, rgba(253, 224, 71, 0.8) 0 2px, transparent 4px);
+}
+
+/* Smart Magnetic Snap Guides */
+.snap-guide { display: none; position: fixed; z-index: 10001; pointer-events: none; }
+.snap-guide.active { display: block; }
+.snap-guide-v { top: 0; bottom: 0; width: 1px; background: rgba(236, 72, 153, 0.85); box-shadow: 0 0 6px rgba(236, 72, 153, 0.65); }
+.snap-guide-h { left: 0; right: 0; height: 1px; background: rgba(236, 72, 153, 0.85); box-shadow: 0 0 6px rgba(236, 72, 153, 0.65); }
+
+/* Studio Modals (Find/Replace & Print Preflight) */
+.studio-modal-backdrop {
+  display: none; position: fixed; inset: 0; z-index: 10010;
+  background: rgba(5, 6, 10, 0.72); backdrop-filter: blur(6px);
+  align-items: center; justify-content: center; direction: rtl;
+}
+.studio-modal-backdrop.open { display: flex; }
+.studio-modal {
+  width: 420px; max-width: calc(100vw - 24px);
+  background: #11131c; border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 14px; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.8); overflow: hidden;
+}
+.studio-modal-lg { width: 580px; }
+.studio-modal-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 13px; font-weight: 800; color: #f8fafc;
+}
+.studio-modal-body {
+  padding: 14px 16px; display: flex; flex-direction: column; gap: 10px;
+  max-height: 70vh; overflow-y: auto;
+}
+.studio-input {
+  width: 100%; background: #0a0c12; color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.14); border-radius: 8px;
+  padding: 8px 11px; font-family: inherit; font-size: 12.5px;
+}
+.studio-modal-hint { font-size: 11.5px; color: #94a3b8; }
+.preflight-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px; padding: 8px 10px; font-size: 11.5px; cursor: pointer;
+}
+.preflight-item:hover { border-color: #6366f1; background: rgba(99, 102, 241, 0.12); }
+.preflight-ok {
+  background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.35);
+  color: #86efac; border-radius: 10px; padding: 12px; font-size: 12.5px; font-weight: 700; text-align: center;
+}
 .panel-media-wrap.pan-active { cursor: move; outline: 2px solid #22c55e; }
 .panel-media-wrap.pan-active .panel-img { pointer-events: none; }
 
@@ -759,7 +843,7 @@ ${generateSfxStylesCss()}
     padding: 0 !important;
     min-height: auto !important;
   }
-  .studio-bar, .reader-nav, .inspector-rail, .toast, .floating-text-bar, .bubble-tools, .panel-add-bar, .tail-handle {
+  .studio-bar, .reader-nav, .inspector-rail, .toast, .floating-text-bar, .snap-guide, .studio-modal-backdrop, .bubble-tools, .panel-add-bar, .tail-handle {
     display: none !important;
   }
   .pages-stage {

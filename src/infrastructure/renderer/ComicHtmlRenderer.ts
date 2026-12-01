@@ -125,6 +125,8 @@ export class ComicHtmlRenderer implements IBookRenderer {
       <button class="btn btn-icon" onclick="undo()" title="بازگشت (Ctrl+Z)">${ICONS.undo}</button>
       <button class="btn btn-icon" onclick="redo()" title="تکرار (Ctrl+Y)">${ICONS.redo}</button>
       <button class="btn btn-icon" onclick="toggleGuides()" title="خطوط راهنمای چاپ">${ICONS.grid}</button>
+      <button class="btn" onclick="openFindReplace()" title="جستجو و جایگزینی در کل کتاب (Ctrl+H)">جستجو</button>
+      <button class="btn" onclick="runPrintPreflight()" title="بررسی پیش از چاپ (Preflight)">بررسی چاپ</button>
       <div class="dropdown" id="export-dropdown">
         <button class="btn primary" onclick="toggleExportMenu(event)">${ICONS.download} خروجی و ذخیره ▾</button>
         <div class="dropdown-menu">
@@ -377,7 +379,55 @@ export class ComicHtmlRenderer implements IBookRenderer {
         <option value="fade_top">محوِ بالا (ادغام نرم)</option>
         <option value="fade_vignette">محوِ چهارطرف (هاله‌ای)</option>
       </select>
+      <select class="ftb-select" id="fpb-overlay" onchange="setSelectedPanelOverlay(this.value)" title="لایه افکت بصری روی پنل">
+        <option value="none">لایه بصری: بدون افکت</option>
+        <option value="speed_lines">خطوط سرعت اکشن</option>
+        <option value="golden_glow">هالهٔ نور حماسی</option>
+        <option value="halftone">بافت کمیک Halftone</option>
+        <option value="dark_vignette">دود و سایهٔ تاریک</option>
+        <option value="sparks">بارش جرقهٔ طلایی</option>
+      </select>
+      <select class="ftb-select" id="fpb-page-layout" onchange="changeSelectedPanelPageLayout(this.value)" title="تغییر چیدمان کل این صفحه">
+        <option value="">چیدمان صفحه…</option>
+        <option value="asymmetric_story">نامتقارن (۳ پنل)</option>
+        <option value="cinematic_inset">قاب شناور (۳ پنل)</option>
+        <option value="diagonal_action">برش مورب (۳ پنل)</option>
+        <option value="bleed_merge">ادغام نرم (۲ پنل)</option>
+        <option value="grid_quad">چهارخانه (۴ پنل)</option>
+        <option value="manga_five">مانگا ۵ پنل</option>
+      </select>
       <button class="ftb-btn" type="button" onclick="replaceSelectedPanelImage()" title="بارگذاری تصویر جدید از سیستم">تغییر تصویر</button>
+    </div>
+  </div>
+
+  <div class="snap-guide snap-guide-v" id="snap-guide-v"></div>
+  <div class="snap-guide snap-guide-h" id="snap-guide-h"></div>
+
+  <div class="studio-modal-backdrop" id="find-replace-modal" onclick="if(event.target===this) closeStudioModals()">
+    <div class="studio-modal">
+      <div class="studio-modal-head">
+        <span>جستجو و جایگزینی در کل کتاب</span>
+        <button class="ftb-btn" type="button" onclick="closeStudioModals()">×</button>
+      </div>
+      <div class="studio-modal-body">
+        <input id="fr-find" class="studio-input" type="text" placeholder="عبارت مورد جستجو (مثلاً: البرز)" oninput="previewFindMatches()" />
+        <input id="fr-replace" class="studio-input" type="text" placeholder="عبارت جایگزین..." />
+        <div id="fr-status" class="studio-modal-hint">عبارتی وارد کنید تا تمام متون کتاب بررسی شوند.</div>
+        <div class="rail-row">
+          <button class="btn primary" style="flex:1" onclick="runReplaceAll()">جایگزینی در کل کتاب</button>
+          <button class="btn" onclick="closeStudioModals()">بستن</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="studio-modal-backdrop" id="preflight-modal" onclick="if(event.target===this) closeStudioModals()">
+    <div class="studio-modal studio-modal-lg">
+      <div class="studio-modal-head">
+        <span>گزارش بررسی پیش از چاپ (Print Preflight)</span>
+        <button class="ftb-btn" type="button" onclick="closeStudioModals()">×</button>
+      </div>
+      <div class="studio-modal-body" id="preflight-results"></div>
     </div>
   </div>
 
