@@ -1,10 +1,10 @@
 {
   "volumeTitle": "جلد اول: سپیده‌دم پادشاهی و پیدایش آتش",
   "storyGapsFixed": [
-    "Expanded Gold-Master Edition (60 pages: Front Cover + 58 richly paced story pages + Collector's Back Cover).",
-    "Elevated literary epic Persian narration (zero textbook summary tone) paired with vivid multi-turn character dialogues tailored for ages 10-16.",
-    "60/60 chronological, 100% unique authentic Ferdowsi couplets from Ganjoor (Cat 34, 35, 36).",
-    "100% unique film-grade visual scene prompts per panel with zero fallbacks and zero negative-word leakage."
+    "62-Page Collector's Standard Edition: Front Cover + 2-Page Meet-the-Cast Spread (with rich first-person character introductions) + 58 deeply paced story pages + Collector's Back Cover.",
+    "Substantial, full-sentence literary Persian dialogues & narrations following books/shahnameh/PRODUCTION_STANDARD.md for ages 10-16.",
+    "62/62 unique chronologically aligned Ferdowsi couplets from Ganjoor (Cat 34, 35, 36).",
+    "100% unique, contradiction-free, character-aware & indoor/region-safe visual prompts."
   ],
   "characterBible": [
     {
@@ -61,7 +61,7 @@
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Alborz cover splash [Page 1/60, Panel 1]",
+          "continuityNote": "Alborz cover splash [Page 1/62, Panel 1]",
           "imagePrompt": "Masterpiece graphic novel cover illustration: King Keyumars standing heroically atop the snow-capped twin peaks of Mount Alborz at blazing golden sunrise, royal spotted leopard-skin cloak billowing in the wind, hammered gold-and-leaf crown gleaming, gnarled wooden staff raised toward the dawn sky while a golden lion, mountain eagles, and hopeful early humans gather below.",
           "chainPreviousPanel": false,
           "narrationBox": "",
@@ -71,8 +71,162 @@
       ]
     },
     {
-      "sourceFile": "02-creation-and-wisdom.md",
+      "sourceFile": "01b-meet-the-heroes.md",
       "pageNumber": 2,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "خداوندِ نام و خداوندِ جای",
+        "hemistich2": "خداوندِ روزی‌دِهِ رهنمای"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p02_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "King Keyumars"
+          ],
+          "continuityNote": "Meet King Keyumars character intro portrait",
+          "imagePrompt": "Heroic full-body storybook introduction portrait of King Keyumars standing warmly atop a sunlit Alborz stone ledge, royal spotted leopard-skin cloak, hammered gold-and-leaf crown, holding his gnarled wooden staff with a calm noble smile, snow-capped peaks glowing softly behind him.",
+          "chainPreviousPanel": false,
+          "narrationBox": "آشنایی با قهرمانانِ جلد اول — پیش از آغازِ ماجرا، با چهره‌های ماندگارِ سپیده‌دمِ شاهنامه آشنا شو:",
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "من «کیومرث» هستم، نخستین پادشاهِ جهان در شاهنامه. در روزگاری که آدمیان پراکنده و بی‌پناه در کوه‌ها می‌زیستند، جامهٔ پلنگینه بر تن کردم، بر قلهٔ البرز پناهگاه ساختم و راهِ دوستی، خرد و دادگری را به مردمان و حتی جانورانِ وحشی آموختم.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p02_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "Prince Siamak"
+          ],
+          "continuityNote": "Meet Prince Siamak character intro portrait",
+          "imagePrompt": "Heroic storybook introduction portrait of athletic Prince Siamak standing confidently in a sunny cedar clearing of Alborz, dark wavy hair, fitted leopard-skin warrior pelt, holding his bronze-tipped wooden spear with a warm brave smile.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "من «سیامک» هستم، فرزندِ دلیرِ کیومرث و پدرِ هوشنگ. همیشه شانه به شانهٔ پدرم از کوهسارِ البرز نگهبانی می‌کردم. وقتی فرشتهٔ سروش از توطئهٔ اهریمن خبر داد، بی‌زره و با دلی بی‌باک به جنگِ دیوِ سیاه رفتم تا سرزمینم را حفظ کنم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p02_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Hushang"
+          ],
+          "continuityNote": "Meet King Hushang character intro portrait",
+          "imagePrompt": "Heroic storybook introduction portrait of young King Hushang standing proudly beside a glowing campfire on a twilight Alborz ridge, golden circlet crown, bronze-trimmed tunic and leopard-skin mantle, gleaming bronze battle-axe at his side.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "من «هوشنگ» هستم، فرزندِ سیامک و نوهٔ کیومرث. با سپاهِ آدمیان، پریان و شیرانِ البرز، دیوِ سیاه را شکست دادم. من از برخوردِ دو سنگِ سرد، نخستین شعلهٔ آتش را کشف کردم، جشنِ سده را برپا داشتم و آهنگری و کشاورزی را به جهان آموختم.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "01b-meet-the-heroes.md",
+      "pageNumber": 3,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "کُنون اِی خِرَدمَند وَصفِ خِرَد",
+        "hemistich2": "بَدین جایگَه گفتن اَندر خُورَد"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p03_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Ahriman"
+          ],
+          "continuityNote": "Meet Ahriman character intro portrait",
+          "imagePrompt": "Dramatic mythic storybook introduction portrait of shadowy Ahriman rising inside a dark-basalt obsidian canyon, swirling violet-black smoke and glowing amber-crimson eyes staring intensely toward the distant light.",
+          "chainPreviousPanel": false,
+          "narrationBox": "و در سوی دیگر، سایه‌های حسد و تاریکی در کمینِ روشناییِ البرز نشسته‌اند… و قهرمانِ جلدِ آینده نیز در راه است:",
+          "speechBubbles": [
+            {
+              "speaker": "Ahriman",
+              "text": "من «اهریمن» هستم، روحِ تاریکی، حسد و بداندیشی در ژرفای دره‌های سیاه. هرگاه آدمیان در صلح و روشنایی زندگی کنند، تاب نمی‌آورم و سایه‌هایم را برای شکستنِ آرامشِ جهان به سوی کوهسارِ البرز می‌فرستم.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p03_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Black Demon (Div)"
+          ],
+          "continuityNote": "Meet Black Demon character intro portrait",
+          "imagePrompt": "Bold square storybook introduction portrait of the towering Black Demon (Div) with curved obsidian ram horns, charcoal-black muscular shoulders, and glowing amber eyes framed by swirling canyon embers.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "من «دیوِ سیاه» هستم، فرزندِ غول‌پیکر و جنگجوی اهریمن. با سپاهِ سایه‌ها به دستورِ پدرم به البرز تاختم تا تاجِ کیومرث را در هم بکوبم، اما سرانجام در برابرِ اتحادِ هوشنگ و جانوران شکست خوردم.",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p03_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "King Tahmuras"
+          ],
+          "continuityNote": "Meet King Tahmuras character intro portrait",
+          "imagePrompt": "Heroic wide storybook introduction portrait of resolute young King Tahmuras on a sunlit Persian stone terrace overlooking mountain valleys, bronze scale armor, crimson cloak, holding his coiled shimmering golden lasso.",
+          "chainPreviousPanel": false,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "King Tahmuras",
+              "text": "من «طهمورث» هستم، فرزندِ هوشنگ که در پایانِ این جلد در کنارِ پدرم رازِ آتش و آهن را می‌آموزم. در جلدِ دوم، با کمندِ طلایی‌ام به جنگِ اهریمن می‌روم تا نامِ «دیوبند» را در تاریخِ ایران جاودان کنم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "02-creation-and-wisdom.md",
+      "pageNumber": 4,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "خداوندِ کیوان و گَردان‌سپهر",
@@ -81,10 +235,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p02_1.png",
+          "fileName": "p04_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [],
-          "continuityNote": "Cosmic dawn over primordial universe [Page 2/60, Panel 1]",
+          "continuityNote": "Cosmic dawn over primordial universe [Page 4/62, Panel 1]",
           "imagePrompt": "Awe-inspiring cosmic expanse where swirling rivers of golden starlight, crescent moon, Venus, and the newborn sun awaken across a deep sapphire sky.",
           "chainPreviousPanel": false,
           "narrationBox": "پیش از آن‌که تاجی بر سرِ شاهی بدرخشد و نامی بر سنگ‌ها بماند، نوری از بی‌کرانِ هستی تاریکیِ خاموش را شکافت.",
@@ -93,10 +247,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p02_2.png",
+          "fileName": "p04_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [],
-          "continuityNote": "First sunrise on Alborz [Page 2/60, Panel 2]",
+          "continuityNote": "First sunrise on Alborz [Page 4/62, Panel 2]",
           "imagePrompt": "The first amber sunrise kissing the towering snow-crowned twin peaks of Mount Alborz, mist lifting from untouched emerald cedar valleys and silver waterfalls.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -107,7 +261,7 @@
     },
     {
       "sourceFile": "02-creation-and-wisdom.md",
-      "pageNumber": 3,
+      "pageNumber": 5,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "توانا بُوَد هر که دانا بُوَد",
@@ -116,12 +270,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p03_1.png",
+          "fileName": "p05_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars contemplating sunrise on Alborz cliff [Page 3/60, Panel 1]",
+          "continuityNote": "Keyumars contemplating sunrise on Alborz cliff [Page 5/62, Panel 1]",
           "imagePrompt": "Tall majestic silhouette of King Keyumars standing upon a sunlit mossy granite ledge of Alborz, watching golden clouds drift beneath his feet.",
           "chainPreviousPanel": false,
           "narrationBox": "نخستین گوهرِ هستی «خرد» بود؛ فروغی که بازویِ انسان را توانا و دلِ پیر را همواره جوان نگه می‌داشت.",
@@ -130,19 +284,19 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p03_2.png",
+          "fileName": "p05_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars bright wise eyes [Page 3/60, Panel 2]",
+          "continuityNote": "Keyumars bright wise eyes [Page 5/62, Panel 2]",
           "imagePrompt": "Expressive close-up of King Keyumars's noble weathered face and calm luminous eyes reflecting the golden dawn, breeze lifting strands of his long white beard.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "چقدر این جهانِ تازه شگفت‌انگیز است…",
+              "text": "چقدر این جهانِ تازه و گسترده شگفت‌انگیز است… هر کوه و چشمه و ستاره در برابرِ چشمانم مانندِ نشانه‌ای از خرد و زیبایی می‌درخشد.",
               "type": "thought",
               "position": "top-right",
               "tailDirection": "left"
@@ -152,19 +306,19 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p03_3.png",
+          "fileName": "p05_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars looking down toward valley [Page 3/60, Panel 3]",
+          "continuityNote": "Keyumars looking down toward valley [Page 5/62, Panel 3]",
           "imagePrompt": "King Keyumars stepping toward the cliff rim, spotting tiny distant figures seeking shelter among misty valley boulders far below.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "تواناییِ واقعی از دانایی و همراهی می‌آید، نه از تنهایی!",
+              "text": "تواناییِ واقعی هرگز از تنهایی و زور به دست نمی‌آید؛ بلکه از دانایی، خردِ روشن و همراهیِ انسان‌ها در کنارِ یکدیگر زاده می‌شود!",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -176,7 +330,7 @@
     },
     {
       "sourceFile": "02-creation-and-wisdom.md",
-      "pageNumber": 4,
+      "pageNumber": 6,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "خِرَد بِهتر از هَر چه ایزَد بِداد",
@@ -185,17 +339,17 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p04_1.png",
+          "fileName": "p06_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [],
-          "continuityNote": "Early humans sheltering under Alborz cliff [Page 4/60, Panel 1]",
+          "continuityNote": "Early humans sheltering under Alborz cliff [Page 6/62, Panel 1]",
           "imagePrompt": "Small families of early humans huddled beneath a damp rocky overhang in a cool blue twilight valley of Alborz as chilly mountain mist curls around them.",
           "chainPreviousPanel": false,
           "narrationBox": "آدمیانِ آغازین، پراکنده و بی‌پناه در پناهِ صخره‌ها می‌لرزیدند؛ نه سقفِ استواری داشتند و نه جامه‌ای برای زمستان.",
           "speechBubbles": [
             {
               "speaker": "Villager",
-              "text": "بادِ کوهستان امشب استخوان را می‌سوزاند… کاش پناهی گرم‌تر داشتیم!",
+              "text": "بادِ سردِ کوهستان امشب تا مغزِ استخوان را می‌سوزاند… بچه‌ها از سرما می‌لرزند، کاش در این دره پناهگاهی گرم‌تر و امن‌تر داشتیم!",
               "type": "whisper",
               "position": "top-right",
               "tailDirection": "left"
@@ -205,12 +359,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p04_2.png",
+          "fileName": "p06_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars staff striking stone [Page 4/60, Panel 2]",
+          "continuityNote": "Keyumars staff striking stone [Page 6/62, Panel 2]",
           "imagePrompt": "Crisp square close-up of King Keyumars's gnarled wooden staff planting firmly on a sunlit mossy rock.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -219,19 +373,19 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p04_3.png",
+          "fileName": "p06_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars approaching families with warmth [Page 4/60, Panel 3]",
+          "continuityNote": "Keyumars approaching families with warmth [Page 6/62, Panel 3]",
           "imagePrompt": "King Keyumars striding down the mountain trail bathed in warm golden light, smiling reassuringly toward the startled families.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "نترسید ای فرزندانِ زمین! آمده‌ام راهِ زیستن در آرامش را با هم بسازیم.",
+              "text": "نترسید ای فرزندانِ زمین و از تاریکیِ شب نهراسید! من کیومرث هستم و آمده‌ام تا با هم در بلندایِ این کوهسار، خانه‌ای امن و راهِ زیستن در آرامش را بسازیم.",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -243,7 +397,7 @@
     },
     {
       "sourceFile": "02-creation-and-wisdom.md",
-      "pageNumber": 5,
+      "pageNumber": 7,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
         "hemistich1": "خِرَد رَهنمای وُ خِرَد دِلگشای",
@@ -252,19 +406,19 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p05_1.png",
+          "fileName": "p07_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Child stepping toward Keyumars [Page 5/60, Panel 1]",
+          "continuityNote": "Child stepping toward Keyumars [Page 7/62, Panel 1]",
           "imagePrompt": "A curious young mountain boy stepping bravely forward from behind his parents, looking up in wonder at King Keyumars's kind eyes.",
           "chainPreviousPanel": false,
           "narrationBox": "خرد چون دستی مهربان، آدمیان را از هراسِ شب بیرون کشید و به سوی دامنهٔ آفتابیِ البرز فراخواند.",
           "speechBubbles": [
             {
               "speaker": "Child",
-              "text": "راستی جایی هست که از سرما و تاریکی در امان باشیم؟",
+              "text": "راستی ای مردِ مهربان، آیا آن بالای کوه جایی هست که خانواده‌های ما در زمستان از سرما، توفان و تاریکیِ شب در امان بمانند؟",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -274,19 +428,19 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p05_2.png",
+          "fileName": "p07_2.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars kneeling to child's eye level [Page 5/60, Panel 2]",
+          "continuityNote": "Keyumars kneeling to child's eye level [Page 7/62, Panel 2]",
           "imagePrompt": "King Keyumars kneeling warmly to the boy's eye level, pointing upward toward a sunlit cedar-rimmed plateau on Mount Alborz.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "آری پسرم! آن بالا روی دامنهٔ آفتابی، خانه‌ای برای همه می‌سازیم.",
+              "text": "آری پسرِ شجاعم! آن بالا روی دامنهٔ آفتابی و سرسبزِ البرز، با سنگ و چوبِ سرو خانه‌هایی گرم می‌سازیم که برای همهٔ ما جا و آرامش داشته باشد.",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -296,12 +450,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p05_3.png",
+          "fileName": "p07_3.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Families rising with hope [Page 5/60, Panel 3]",
+          "continuityNote": "Families rising with hope [Page 7/62, Panel 3]",
           "imagePrompt": "Parents exchanging hopeful smiles and gathering their woven reed bundles as morning clouds open into bright blue sky.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -310,12 +464,12 @@
         },
         {
           "panelIndex": 4,
-          "fileName": "p05_4.png",
+          "fileName": "p07_4.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Climbing the Alborz path together [Page 5/60, Panel 4]",
+          "continuityNote": "Climbing the Alborz path together [Page 7/62, Panel 4]",
           "imagePrompt": "A joyful winding line of families climbing the sunlit stone path of Alborz behind tall King Keyumars.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -326,7 +480,7 @@
     },
     {
       "sourceFile": "02-creation-and-wisdom.md",
-      "pageNumber": 6,
+      "pageNumber": 8,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "سخن‌گوی دهقان چه گوید نخست",
@@ -335,19 +489,19 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p06_1.png",
+          "fileName": "p08_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Reaching the grand sunlit Alborz plateau [Page 6/60, Panel 1]",
+          "continuityNote": "Reaching the grand sunlit Alborz plateau [Page 8/62, Panel 1]",
           "imagePrompt": "Sweeping panoramic arrival atop the broad sunlit emerald plateau of Mount Alborz overlooking winding turquoise rivers and endless mountain horizons.",
           "chainPreviousPanel": false,
           "narrationBox": "و چنین است که سخن‌گویِ دهقان، دفترِ کهنِ ایران را می‌گشاید و داستانِ نخستین شهریارِ جهان را آغاز می‌کند…",
           "speechBubbles": [
             {
               "speaker": "Villager",
-              "text": "نگاه کنید! از اینجا تمامِ جهان زیرِ نورِ خورشید می‌درخشد!",
+              "text": "نگاه کنید ای همسفران! از این بلندی تمامِ دشت‌ها، رودها و جنگل‌های جهان زیرِ نورِ طلاییِ خورشید می‌درخشد؛ اینجا واقعاً شبیه بهشت است!",
               "type": "shout",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -357,19 +511,19 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p06_2.png",
+          "fileName": "p08_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars raising arms in welcome [Page 6/60, Panel 2]",
+          "continuityNote": "Keyumars raising arms in welcome [Page 8/62, Panel 2]",
           "imagePrompt": "King Keyumars opening his arms wide before the smiling crowd as golden mountain eagles wheel gracefully across the clear sky.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "اینجا سپیده‌دمِ روزگارِ ماست… اینجا سرزمینِ داد و خرد خواهد بود!",
+              "text": "اینجا سپیده‌دمِ روزگارِ تازهٔ ماست! از امروز پیمان می‌بندیم که این کوهسارِ بلند، سرزمینِ داد، مهربانی، دوستی و خردِ روشن باشد!",
               "type": "shout",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -381,7 +535,7 @@
     },
     {
       "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 7,
+      "pageNumber": 9,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "چنین گفت کآیین تخت و کلاه",
@@ -390,12 +544,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p07_1.png",
+          "fileName": "p09_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars coronation on Alborz stone dais [Page 7/60, Panel 1]",
+          "continuityNote": "Keyumars coronation on Alborz stone dais [Page 9/62, Panel 1]",
           "imagePrompt": "Heroic full-body vertical portrait of King Keyumars standing on a carved natural granite dais atop Alborz, wearing his hammered gold-and-green-leaf crown and royal spotted leopard-skin cloak.",
           "chainPreviousPanel": false,
           "narrationBox": "نخستین کسی که آیینِ تاج و تخت را نه بر پایهٔ زور، که بر بنیادِ داد و پناه دادن بنا نهاد، کیومرث بود.",
@@ -404,17 +558,17 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p07_2.png",
+          "fileName": "p09_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [],
-          "continuityNote": "Crowd cheering with cedar boughs [Page 7/60, Panel 2]",
+          "continuityNote": "Crowd cheering with cedar boughs [Page 9/62, Panel 2]",
           "imagePrompt": "Jubilant early mountain folk lifting green cedar branches and garlands of wild mountain tulips into the sunlit breeze.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Elder",
-              "text": "درود بر کیومرث! نخستین شاه و نگهبانِ کوهسار!",
+              "text": "درود بر کیومرثِ دادگر! تو نخستین شاه، راهنما و نگهبانِ مهربانِ همهٔ مردمانِ کوهسارِ البرز هستی!",
               "type": "shout",
               "position": "top-right",
               "tailDirection": "left"
@@ -424,19 +578,19 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p07_3.png",
+          "fileName": "p09_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars vow of justice [Page 7/60, Panel 3]",
+          "continuityNote": "Keyumars vow of justice [Page 9/62, Panel 3]",
           "imagePrompt": "King Keyumars placing his hand over his heart with humble dignity before the cheering people.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "پیمان می‌بندم تا نفس دارم، پناهِ بی‌پناهان و یاورِ راستی باشم!",
+              "text": "در برابرِ آسمان و همهٔ شما پیمان می‌بندم که این تاج را برای برتری‌جویی نخواهم؛ بلکه تا نفس دارم پناهِ بی‌پناهان و یاورِ راستی و آرامش باشم!",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -448,7 +602,7 @@
     },
     {
       "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 8,
+      "pageNumber": 10,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "چو آمد به برج حَمَل آفتاب",
@@ -457,10 +611,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p08_1.png",
+          "fileName": "p10_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [],
-          "continuityNote": "Alborz spring bloom panorama [Page 8/60, Panel 1]",
+          "continuityNote": "Alborz spring bloom panorama [Page 10/62, Panel 1]",
           "imagePrompt": "Breathtaking spring panorama of Alborz valleys exploding with crimson wild tulips, white almond blossoms, and sparkling turquoise streams.",
           "chainPreviousPanel": false,
           "narrationBox": "خورشید به برجِ بره آمد؛ برف‌ها در چشمه‌های زلال جاری شدند و زمین جامهٔ سبزِ جوانی بر تن کرد.",
@@ -469,10 +623,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p08_2.png",
+          "fileName": "p10_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [],
-          "continuityNote": "Macro dewdrops on spring petal [Page 8/60, Panel 2]",
+          "continuityNote": "Macro dewdrops on spring petal [Page 10/62, Panel 2]",
           "imagePrompt": "Luminous square close-up of crystal morning dewdrops glistening on a blooming mountain tulip against sunlit snow peaks.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -481,19 +635,19 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p08_3.png",
+          "fileName": "p10_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars teaching harvest of fruits [Page 8/60, Panel 3]",
+          "continuityNote": "Keyumars teaching harvest of fruits [Page 10/62, Panel 3]",
           "imagePrompt": "King Keyumars showing smiling youths how to gather ripe mountain figs, walnuts, and sweet wild berries without harming the trees.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "زمین چون مادری بخشنده است؛ اگر حرمتش را نگه داریم، هرگز گرسنه نمی‌مانیم.",
+              "text": "ببینید فرزندانم! زمین چون مادری بخشنده و مهربان است؛ اگر حرمتِ درختان و چشمه‌هایش را نگه داریم، میوه و برکتش را بی‌دریغ به ما می‌بخشد.",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -505,7 +659,7 @@
     },
     {
       "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 9,
+      "pageNumber": 11,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
         "hemistich1": "سر بخت و تختش بر آمد به کوه",
@@ -514,19 +668,19 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p09_1.png",
+          "fileName": "p11_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Stacking flat stones for hillside homes [Page 9/60, Panel 1]",
+          "continuityNote": "Stacking flat stones for hillside homes [Page 11/62, Panel 1]",
           "imagePrompt": "Men and women working cheerfully together to fit flat granite stones and aromatic cedar beams into sturdy cliffside dwellings.",
           "chainPreviousPanel": false,
           "narrationBox": "کیومرث از سنگ و سرو، نخستین خانه‌های گرم را در دامنهٔ کوه ساخت و دوختنِ جامهٔ پلنگینه را به مردم آموخت.",
           "speechBubbles": [
             {
               "speaker": "Builder",
-              "text": "با این دیوارهای سنگی، دیگر بادِ شب راهی به درون ندارد!",
+              "text": "چه ابتکارِ فوق‌العاده‌ای! با این دیوارهای سنگیِ استوار و سقف‌های چوبی، دیگر هیچ باد و برفِ شبانه‌ای راهی به درونِ خانه‌هایمان پیدا نمی‌کند!",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -536,19 +690,19 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p09_2.png",
+          "fileName": "p11_2.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars teaching leopard-skin cloaks [Page 9/60, Panel 2]",
+          "continuityNote": "Keyumars teaching leopard-skin cloaks [Page 11/62, Panel 2]",
           "imagePrompt": "King Keyumars showing tailors how to fasten warm spotted leopard-skin pelts neatly with braided leather thongs.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "این جامه‌های نرم، سپرِ فرزندان‌تان در برابرِ برفِ زمستان است.",
+              "text": "این جامه‌های گرم و نرمِ پلنگینه را به یاد بسپارید؛ با دوختنِ آن‌ها، فرزندان‌تان در سردترین روزهای برفیِ زمستان هم در گرما و تندرستی می‌مانند.",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -558,10 +712,10 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p09_3.png",
+          "fileName": "p11_3.png",
           "aspectRatio": "3:4",
           "charactersToTag": [],
-          "continuityNote": "Children trying on warm cloaks [Page 9/60, Panel 3]",
+          "continuityNote": "Children trying on warm cloaks [Page 11/62, Panel 3]",
           "imagePrompt": "Laughing children twirling happily in their cozy new fur-trimmed mountain tunics on a sunny stone terrace.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -570,12 +724,12 @@
         },
         {
           "panelIndex": 4,
-          "fileName": "p09_4.png",
+          "fileName": "p11_4.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Sunset glow over first mountain village [Page 9/60, Panel 4]",
+          "continuityNote": "Sunset glow over first mountain village [Page 11/62, Panel 4]",
           "imagePrompt": "Warm golden dusk bathing the first peaceful stone-and-timber village nestled beneath the towering Alborz ridge.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -586,7 +740,7 @@
     },
     {
       "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 10,
+      "pageNumber": 12,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "به گیتی درون سال سی شاه بود",
@@ -595,19 +749,19 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p10_1.png",
+          "fileName": "p12_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars radiant with golden Farr [Page 10/60, Panel 1]",
+          "continuityNote": "Keyumars radiant with golden Farr [Page 12/62, Panel 1]",
           "imagePrompt": "Majestic wide shot of King Keyumars seated on his open-air stone throne on Alborz, a soft luminous golden halo of royal grace (Farr) shimmering gently in the sunbeams behind him.",
           "chainPreviousPanel": false,
           "narrationBox": "سی سالِ پرشکوه، کیومرث چون خورشید بر فرازِ البرز درخشید و هالهٔ فرّ ایزدی بر شانه‌هایش می‌تابید.",
           "speechBubbles": [
             {
               "speaker": "Villager",
-              "text": "ببینید چگونه نورِ آرامش از چهرهٔ شاه می‌تابد!",
+              "text": "ببینید چگونه هالهٔ طلاییِ فرّ ایزدی و نورِ آرامش از چهرهٔ کیومرث می‌تابد! سی سال است که در سایهٔ دادِ او هیچ غمی ندیده‌ایم.",
               "type": "whisper",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -617,19 +771,19 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p10_2.png",
+          "fileName": "p12_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Community feast under woven banners [Page 10/60, Panel 2]",
+          "continuityNote": "Community feast under woven banners [Page 12/62, Panel 2]",
           "imagePrompt": "Joyful mountain community sharing fresh fruit, honeycombs, and spring water on sunlit stone steps draped with colorful woven cloth.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "شکوهِ یک شاه در قصرِ زرین نیست؛ در دل‌های آرامِ مردمانش است.",
+              "text": "شکوهِ واقعیِ یک پادشاه در کاخ‌های زرین و گنج‌های پنهان نیست؛ بلکه در لبخندِ کودکان و دل‌های آرام و آسودهٔ مردمانِ سرزمینش است.",
               "type": "thought",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -641,7 +795,7 @@
     },
     {
       "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 11,
+      "pageNumber": 13,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "دد و دام و هر جانور کش بدید",
@@ -650,19 +804,19 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p11_1.png",
+          "fileName": "p13_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Lion and leopard stepping calmly out of forest [Page 11/60, Panel 1]",
+          "continuityNote": "Lion and leopard stepping calmly out of forest [Page 13/62, Panel 1]",
           "imagePrompt": "Dramatic vertical scene: a massive golden-maned Persian lion and a sleek spotted leopard stepping gracefully from the cedar woods onto the sunlit stone terrace.",
           "chainPreviousPanel": false,
           "narrationBox": "روزگارِ کیومرث شگفتیِ دیگری هم داشت: شیران، پلنگان و آهوانِ وحشی از مهرِ او رام شدند و به پیشگاهش آمدند!",
           "speechBubbles": [
             {
               "speaker": "Villager",
-              "text": "مواظب باشید! شیر و پلنگ به دهکده نزدیک می‌شوند!",
+              "text": "وای مواظب باشید! یک شیرِ غول‌پیکر و یک پلنگِ چابک از دلِ جنگل بیرون آمده‌اند و مستقیم به سوی میدانِ دهکده نزدیک می‌شوند!",
               "type": "shout",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -672,19 +826,19 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p11_2.png",
+          "fileName": "p13_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars calming crowd and petting lion [Page 11/60, Panel 2]",
+          "continuityNote": "Keyumars calming crowd and petting lion [Page 13/62, Panel 2]",
           "imagePrompt": "Calm King Keyumars raising a reassuring hand to the villagers while kneeling to gently stroke the golden lion's forehead.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "آرام باشید! ببینید… آنان برای دوستی آمده‌اند، نه آسیب!",
+              "text": "آرام باشید و نترسید ای مردمان! به چشم‌هایشان نگاه کنید… آنان با خشم نیامده‌اند، بلکه زبانِ مهر و داد را شنیده‌اند و برای دوستی به پیشگاهِ ما آمده‌اند!",
               "type": "speech",
               "position": "top-right",
               "tailDirection": "left"
@@ -694,10 +848,10 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p11_3.png",
+          "fileName": "p13_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [],
-          "continuityNote": "Lion purring beside deer and children [Page 11/60, Panel 3]",
+          "continuityNote": "Lion purring beside deer and children [Page 13/62, Panel 3]",
           "imagePrompt": "The golden lion settling peacefully on the warm stone steps while curious mountain deer and smiling children step closer in awe.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -708,7 +862,7 @@
     },
     {
       "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 12,
+      "pageNumber": 14,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "دوتا می‌شدندی بر تخت او",
@@ -717,12 +871,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p12_1.png",
+          "fileName": "p14_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Grand council of humans and beasts [Page 12/60, Panel 1]",
+          "continuityNote": "Grand council of humans and beasts [Page 14/62, Panel 1]",
           "imagePrompt": "Sweeping sunlit panorama of King Keyumars's Alborz court where mountain people sit harmoniously alongside lions, wolves, deer, and perched golden eagles.",
           "chainPreviousPanel": false,
           "narrationBox": "در پیشگاهِ کیومرث، جانورانِ درنده و آهوانِ رمنده در کنارِ آدمیان می‌نشستند و پیمانِ صلح می‌بستند.",
@@ -731,10 +885,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p12_2.png",
+          "fileName": "p14_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [],
-          "continuityNote": "Fawn nuzzling child's hand [Page 12/60, Panel 2]",
+          "continuityNote": "Fawn nuzzling child's hand [Page 14/62, Panel 2]",
           "imagePrompt": "Heartwarming square close-up of a little girl offering sweet mountain berries to a gentle spotted fawn.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -743,145 +897,21 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p12_3.png",
+          "fileName": "p14_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Eagles soaring over twin Alborz peaks [Page 12/60, Panel 3]",
+          "continuityNote": "Eagles soaring over twin Alborz peaks [Page 14/62, Panel 3]",
           "imagePrompt": "Wide skyward view of majestic golden eagles gliding over the snow-capped Alborz ridge beneath bright white clouds.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "وقتی ستم از دل‌ها برود، حتی کوه و جنگل هم نگهبانِ ما می‌شوند!",
+              "text": "امروز رازِ بزرگی را دیدیم: وقتی ترس و ستم از دل‌ها برود، حتی شیران و عقاب‌های کوهستان نیز هم‌پیمان و نگهبانِ صلحِ ما می‌شوند!",
               "type": "speech",
               "position": "bottom-right",
-              "tailDirection": "left"
-            }
-          ],
-          "sfx": ""
-        }
-      ]
-    },
-    {
-      "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 13,
-      "layoutType": "bleed_merge",
-      "shahnamehPoem": {
-        "hemistich1": "از او اندر آمد همی پرورش",
-        "hemistich2": "که پوشیدنی نو بُد و نو خورش"
-      },
-      "panels": [
-        {
-          "panelIndex": 1,
-          "fileName": "p13_1.png",
-          "aspectRatio": "16:9",
-          "charactersToTag": [
-            "King Keyumars"
-          ],
-          "continuityNote": "Mountain craftspeople weaving and carving [Page 13/60, Panel 1]",
-          "imagePrompt": "Bustling sunlit terrace workshop where villagers carve smooth cedar bowls, weave reed baskets, and sort fragrant mountain herbs.",
-          "chainPreviousPanel": false,
-          "narrationBox": "هر فصل هنری تازه در کوهسار می‌شکفت؛ از بافتنِ سبدهای نی تا شناختنِ گیاهانِ شفابخش و رازِ ستارگان.",
-          "speechBubbles": [
-            {
-              "speaker": "Artisan",
-              "text": "ای شاه، ببینید چگونه از چوبِ سرو ظرف‌های سبک و استوار ساخته‌ایم!",
-              "type": "speech",
-              "position": "top-left",
-              "tailDirection": "right"
-            }
-          ],
-          "sfx": ""
-        },
-        {
-          "panelIndex": 2,
-          "fileName": "p13_2.png",
-          "aspectRatio": "16:9",
-          "charactersToTag": [
-            "King Keyumars"
-          ],
-          "continuityNote": "Keyumars stargazing with children [Page 13/60, Panel 2]",
-          "imagePrompt": "Twilight circle on flat mountain stones where King Keyumars points out shimmering constellations to wide-eyed children.",
-          "chainPreviousPanel": true,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "هر ستاره نشانه‌ای از نظم است؛ همیشه با چشمِ پرسشگر به جهان بنگرید!",
-              "type": "speech",
-              "position": "bottom-right",
-              "tailDirection": "left"
-            }
-          ],
-          "sfx": ""
-        }
-      ]
-    },
-    {
-      "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 14,
-      "layoutType": "asymmetric_story",
-      "shahnamehPoem": {
-        "hemistich1": "به رسم نماز آمدندیش پیش",
-        "hemistich2": "و ز او برگرفتند آیین خویش"
-      },
-      "panels": [
-        {
-          "panelIndex": 1,
-          "fileName": "p14_1.png",
-          "aspectRatio": "9:16",
-          "charactersToTag": [
-            "King Keyumars"
-          ],
-          "continuityNote": "Keyumars welcoming travelers at mountain pass [Page 14/60, Panel 1]",
-          "imagePrompt": "Tall warm shot of King Keyumars standing at the cedar-arched entrance of the Alborz pass greeting arriving families with open arms.",
-          "chainPreviousPanel": false,
-          "narrationBox": "آوازهٔ آرامشِ البرز از دره‌ای به درهٔ دیگر پیچید و کاروان‌های تازه از سرزمین‌های دور به پناهِ کیومرث شتافتند.",
-          "speechBubbles": [],
-          "sfx": ""
-        },
-        {
-          "panelIndex": 2,
-          "fileName": "p14_2.png",
-          "aspectRatio": "4:3",
-          "charactersToTag": [
-            "King Keyumars"
-          ],
-          "continuityNote": "Offering fresh spring water to traveler [Page 14/60, Panel 2]",
-          "imagePrompt": "King Keyumars handing a carved wooden cup of crystal mountain spring water to a grateful dusty traveler.",
-          "chainPreviousPanel": true,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "Traveler",
-              "text": "شنیده بودیم اینجا بهشتِ زمین است… اما از آنچه می‌گفتند زیباتر است!",
-              "type": "speech",
-              "position": "bottom-left",
-              "tailDirection": "right"
-            }
-          ],
-          "sfx": ""
-        },
-        {
-          "panelIndex": 3,
-          "fileName": "p14_3.png",
-          "aspectRatio": "4:3",
-          "charactersToTag": [
-            "King Keyumars"
-          ],
-          "continuityNote": "Keyumars welcoming everyone [Page 14/60, Panel 3]",
-          "imagePrompt": "King Keyumars smiling warmly as villagers guide the newcomers toward fresh stone shelters.",
-          "chainPreviousPanel": true,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "خوش آمدید! در البرز هر تازه‌واردی هم‌خانوادهٔ ماست.",
-              "type": "speech",
-              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -892,63 +922,49 @@
     {
       "sourceFile": "03-keyumars-reign.md",
       "pageNumber": 15,
-      "layoutType": "cinematic_inset",
+      "layoutType": "bleed_merge",
       "shahnamehPoem": {
-        "hemistich1": "پسر بد مر او را یکی خوب‌روی",
-        "hemistich2": "هنرمند و همچون پدر نامجوی"
+        "hemistich1": "از او اندر آمد همی پرورش",
+        "hemistich2": "که پوشیدنی نو بُد و نو خورش"
       },
       "panels": [
         {
           "panelIndex": 1,
           "fileName": "p15_1.png",
-          "aspectRatio": "3:4",
+          "aspectRatio": "16:9",
           "charactersToTag": [
-            "Prince Siamak"
+            "King Keyumars"
           ],
-          "continuityNote": "Heroic introduction of Prince Siamak [Page 15/60, Panel 1]",
-          "imagePrompt": "Dynamic hero reveal of Prince Siamak vaulting effortlessly across sunlit mossy boulders of Alborz, long dark wavy hair streaming behind him, fitted leopard-skin warrior tunic and leather wraps, clutching a bronze-tipped wooden spear.",
+          "continuityNote": "Mountain craftspeople weaving and carving [Page 15/62, Panel 1]",
+          "imagePrompt": "Bustling sunlit terrace workshop where villagers carve smooth cedar bowls, weave reed baskets, and sort fragrant mountain herbs.",
           "chainPreviousPanel": false,
-          "narrationBox": "در دامانِ کیومرث، پسری خوش‌چهره، تیزچنگ و پاک‌دل می‌بالید که همه او را امیدِ فردای البرز می‌دانستند: «سیامک»!",
-          "speechBubbles": [],
-          "sfx": "جهش!"
+          "narrationBox": "هر فصل هنری تازه در کوهسار می‌شکفت؛ از بافتنِ سبدهای نی تا شناختنِ گیاهانِ شفابخش و رازِ ستارگان.",
+          "speechBubbles": [
+            {
+              "speaker": "Artisan",
+              "text": "ای شاه کیومرث، ببینید چگونه به راهنماییِ شما از چوبِ سرو کاسه‌های سبک و سبدهای بافته ساخته‌ایم تا میوه‌های کوهی را برای زمستان نگه داریم!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
         },
         {
           "panelIndex": 2,
           "fileName": "p15_2.png",
-          "aspectRatio": "1:1",
-          "charactersToTag": [
-            "Prince Siamak"
-          ],
-          "continuityNote": "Close-up of Siamak warm fearless smile [Page 15/60, Panel 2]",
-          "imagePrompt": "Crisp square portrait of Prince Siamak landing cleanly with a bright charismatic smile and sharp dark eyes.",
-          "chainPreviousPanel": true,
-          "narrationBox": "",
-          "speechBubbles": [],
-          "sfx": ""
-        },
-        {
-          "panelIndex": 3,
-          "fileName": "p15_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
-            "Prince Siamak",
             "King Keyumars"
           ],
-          "continuityNote": "Siamak greeting his father with leopard [Page 15/60, Panel 3]",
-          "imagePrompt": "Prince Siamak striding joyfully up to King Keyumars on the sunny ridge while a friendly spotted leopard trots beside his heels.",
+          "continuityNote": "Keyumars stargazing with children [Page 15/62, Panel 2]",
+          "imagePrompt": "Twilight circle on flat mountain stones where King Keyumars points out shimmering constellations to wide-eyed children.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "Prince Siamak",
-              "text": "بامداد بخیر پدر! همهٔ گردنه‌های شمال را گشتم؛ کوهسار در آرامشِ کامل است!",
-              "type": "speech",
-              "position": "top-left",
-              "tailDirection": "right"
-            },
-            {
               "speaker": "King Keyumars",
-              "text": "آفرین بر چابکی‌ات پسرم! تو چشمِ بیدارِ این سرزمینی.",
+              "text": "بچه‌ها، هر ستاره‌ای که در این آسمانِ پرشکوه می‌بینید نشانه‌ای از نظمِ آفرینش است؛ همیشه با چشمِ پرسشگر و دلِ جوینده به رازهای جهان بنگرید!",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -961,6 +977,144 @@
     {
       "sourceFile": "03-keyumars-reign.md",
       "pageNumber": 16,
+      "layoutType": "asymmetric_story",
+      "shahnamehPoem": {
+        "hemistich1": "به رسم نماز آمدندیش پیش",
+        "hemistich2": "و ز او برگرفتند آیین خویش"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p16_1.png",
+          "aspectRatio": "9:16",
+          "charactersToTag": [
+            "King Keyumars"
+          ],
+          "continuityNote": "Keyumars welcoming travelers at mountain pass [Page 16/62, Panel 1]",
+          "imagePrompt": "Tall warm shot of King Keyumars standing at the cedar-arched entrance of the Alborz pass greeting arriving families with open arms.",
+          "chainPreviousPanel": false,
+          "narrationBox": "آوازهٔ آرامشِ البرز از دره‌ای به درهٔ دیگر پیچید و کاروان‌های تازه از سرزمین‌های دور به پناهِ کیومرث شتافتند.",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p16_2.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Keyumars"
+          ],
+          "continuityNote": "Offering fresh spring water to traveler [Page 16/62, Panel 2]",
+          "imagePrompt": "King Keyumars handing a carved wooden cup of crystal mountain spring water to a grateful dusty traveler.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Traveler",
+              "text": "از دره‌های دوردست آوازهٔ مهربانیِ شما را شنیده بودیم و می‌گفتند البرز بهشتِ زمین است… اما اکنون می‌بینیم از هر چه می‌گفتند بسیار زیباتر است!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p16_3.png",
+          "aspectRatio": "4:3",
+          "charactersToTag": [
+            "King Keyumars"
+          ],
+          "continuityNote": "Keyumars welcoming everyone [Page 16/62, Panel 3]",
+          "imagePrompt": "King Keyumars smiling warmly as villagers guide the newcomers toward fresh stone shelters.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "خوش آمدید ای مسافرانِ گرامی! اینجا در دامنهٔ البرز هیچ میهمانی بیگانه نیست؛ از همین لحظه شما نیز بخشی از خانوادهٔ بزرگ و هم‌دلِ ما هستید.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-keyumars-reign.md",
+      "pageNumber": 17,
+      "layoutType": "cinematic_inset",
+      "shahnamehPoem": {
+        "hemistich1": "پسر بد مر او را یکی خوب‌روی",
+        "hemistich2": "هنرمند و همچون پدر نامجوی"
+      },
+      "panels": [
+        {
+          "panelIndex": 1,
+          "fileName": "p17_1.png",
+          "aspectRatio": "3:4",
+          "charactersToTag": [
+            "Prince Siamak"
+          ],
+          "continuityNote": "Heroic introduction of Prince Siamak [Page 17/62, Panel 1]",
+          "imagePrompt": "Dynamic hero reveal of Prince Siamak vaulting effortlessly across sunlit mossy boulders of Alborz, long dark wavy hair streaming behind him, fitted leopard-skin warrior tunic and leather wraps, clutching a bronze-tipped wooden spear.",
+          "chainPreviousPanel": false,
+          "narrationBox": "در دامانِ کیومرث، پسری خوش‌چهره، تیزچنگ و پاک‌دل می‌بالید که همه او را امیدِ فردای البرز می‌دانستند: «سیامک»!",
+          "speechBubbles": [],
+          "sfx": "جهش!"
+        },
+        {
+          "panelIndex": 2,
+          "fileName": "p17_2.png",
+          "aspectRatio": "1:1",
+          "charactersToTag": [
+            "Prince Siamak"
+          ],
+          "continuityNote": "Close-up of Siamak warm fearless smile [Page 17/62, Panel 2]",
+          "imagePrompt": "Crisp square portrait of Prince Siamak landing cleanly with a bright charismatic smile and sharp dark eyes.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [],
+          "sfx": ""
+        },
+        {
+          "panelIndex": 3,
+          "fileName": "p17_3.png",
+          "aspectRatio": "16:9",
+          "charactersToTag": [
+            "Prince Siamak",
+            "King Keyumars"
+          ],
+          "continuityNote": "Siamak greeting his father with leopard [Page 17/62, Panel 3]",
+          "imagePrompt": "Prince Siamak striding joyfully up to King Keyumars on the sunny ridge while a friendly spotted leopard trots beside his heels.",
+          "chainPreviousPanel": true,
+          "narrationBox": "",
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "بامداد بخیر پدرِ گرامی! از سپیده‌دم تمامِ گردنه‌ها و چشمه‌های شمالِ البرز را گشتم؛ هیچ خطری در راه نیست و کوهسار در آرامشِ کامل به سر می‌برد!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            },
+            {
+              "speaker": "King Keyumars",
+              "text": "آفرین بر چابکی و غیرتت سیامکِ من! تو نه تنها امیدِ دلِ پدرت، بلکه چشمِ بیدار و سپرِ مهربانِ همهٔ مردمانِ این سرزمینی.",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
+        }
+      ]
+    },
+    {
+      "sourceFile": "03-keyumars-reign.md",
+      "pageNumber": 18,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
         "hemistich1": "سیامک بُدش نام و فرخنده بود",
@@ -969,12 +1123,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p16_1.png",
+          "fileName": "p18_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak demonstrating spear agility to youths [Page 16/60, Panel 1]",
+          "continuityNote": "Siamak demonstrating spear agility to youths [Page 18/62, Panel 1]",
           "imagePrompt": "Prince Siamak spinning his bronze-tipped spear in crisp athletic arcs on a flat clearing as admiring mountain youths watch eagerly.",
           "chainPreviousPanel": false,
           "narrationBox": "دلِ کیومرث به دیدارِ سیامک زنده بود؛ هر بامداد پدر و پسر از رازِ پهلوانی و نگهبانی از مردمان گفتگو می‌کردند.",
@@ -983,20 +1137,20 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p16_2.png",
+          "fileName": "p18_2.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars",
             "Prince Siamak"
           ],
-          "continuityNote": "Father and son walking under giant cedars [Page 16/60, Panel 2]",
+          "continuityNote": "Father and son walking under giant cedars [Page 18/62, Panel 2]",
           "imagePrompt": "King Keyumars walking with a fond arm around Prince Siamak's broad shoulder beneath towering sunlit Alborz cedars.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Prince Siamak",
-              "text": "پدر، روزی که سایه‌ای به این کوه‌ها نزدیک شود، نخست باید از من بگذرد!",
+              "text": "پدر، هر روز بیشتر تمرین می‌کنم تا چابک‌تر و نیرومندتر شوم؛ اگر روزی دشمنی چشم به این کوه‌ها بدوزد، نخست باید از سدِ من بگذرد!",
               "type": "speech",
               "position": "top-left",
               "tailDirection": "right"
@@ -1006,20 +1160,20 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p16_3.png",
+          "fileName": "p18_3.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars",
             "Prince Siamak"
           ],
-          "continuityNote": "Keyumars advising Siamak on wisdom [Page 16/60, Panel 3]",
+          "continuityNote": "Keyumars advising Siamak on wisdom [Page 18/62, Panel 3]",
           "imagePrompt": "King Keyumars pausing solemnly to look into his son's bright eyes with tender fatherly wisdom.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "دلیری ستودنی است سیامک… اما پهلوانِ راستین پیش از شتاب، با خرد می‌سنجد.",
+              "text": "دلیری و غیرتت مایهٔ افتخارِ من است سیامکِ عزیزم… اما همیشه به یاد داشته باش که پهلوانِ راستین پیش از شتاب در میدان، همهٔ کارها را با خرد می‌سنجد.",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -1029,19 +1183,19 @@
         },
         {
           "panelIndex": 4,
-          "fileName": "p16_4.png",
+          "fileName": "p18_4.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak clasping his heart [Page 16/60, Panel 4]",
+          "continuityNote": "Siamak clasping his heart [Page 18/62, Panel 4]",
           "imagePrompt": "Prince Siamak nodding respectfully with his hand over his heart, determination shining in his eyes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Prince Siamak",
-              "text": "سخنت را چون گوهر در دل نگه می‌دارم، پدر!",
+              "text": "پندِ گوهربارت را برای همیشه در دل نگه می‌دارم، پدر؛ قول می‌دهم همواره در کنارِ شجاعت، راهِ خرد و تدبیر تو را دنبال کنم!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -1053,7 +1207,7 @@
     },
     {
       "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 17,
+      "pageNumber": 19,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "به جانش بر از مهر گریان بدی",
@@ -1062,13 +1216,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p17_1.png",
+          "fileName": "p19_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars",
             "Prince Siamak"
           ],
-          "continuityNote": "Golden sunset silhouette of father and son [Page 17/60, Panel 1]",
+          "continuityNote": "Golden sunset silhouette of father and son [Page 19/62, Panel 1]",
           "imagePrompt": "Poetic golden-hour wide shot of elder King Keyumars and young Prince Siamak sitting side by side on a cliff overlooking glowing amber clouds and the infant boy Hushang playing nearby.",
           "chainPreviousPanel": false,
           "narrationBox": "مهرِ کیومرث به سیامک آن‌چنان ژرف بود که حتی اندیشهٔ یک دم جدایی، لرزه‌ای پنهان بر دلِ پدر می‌انداخت.",
@@ -1085,12 +1239,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p17_2.png",
+          "fileName": "p19_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars spotting dark northern streak [Page 17/60, Panel 2]",
+          "continuityNote": "Keyumars spotting dark northern streak [Page 19/62, Panel 2]",
           "imagePrompt": "Close-up of King Keyumars's expression turning quietly grave as he notices an unnatural streak of dark violet storm clouds gathering far beyond the northern peaks.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1109,7 +1263,7 @@
     },
     {
       "sourceFile": "03-keyumars-reign.md",
-      "pageNumber": 18,
+      "pageNumber": 20,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "بر آمد بر این کار یک روزگار",
@@ -1118,12 +1272,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p18_1.png",
+          "fileName": "p20_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Glowing sunlit Alborz village from afar [Page 18/60, Panel 1]",
+          "continuityNote": "Glowing sunlit Alborz village from afar [Page 20/62, Panel 1]",
           "imagePrompt": "Tall atmospheric contrast shot: sunlit golden Alborz village sparkling brightly on the upper slopes while far below in a shadowy northern ravine, dark mist begins to coil.",
           "chainPreviousPanel": false,
           "narrationBox": "روزگارِ کیومرث در اوجِ روشنایی بود… و درست همین روشنایی، خشمِ دشمنی دیرینه را در ژرفای تاریکی بیدار کرد!",
@@ -1132,10 +1286,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p18_2.png",
+          "fileName": "p20_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [],
-          "continuityNote": "Cold wind rattling dry leaves in canyon [Page 18/60, Panel 2]",
+          "continuityNote": "Cold wind rattling dry leaves in canyon [Page 20/62, Panel 2]",
           "imagePrompt": "Sudden cold dark gust sweeping through dead canyon brambles, scattering startled crows into the twilight sky.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1144,12 +1298,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p18_3.png",
+          "fileName": "p20_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "Ahriman"
           ],
-          "continuityNote": "Two glowing crimson eyes opening in darkness [Page 18/60, Panel 3]",
+          "continuityNote": "Two glowing crimson eyes opening in darkness [Page 20/62, Panel 3]",
           "imagePrompt": "Dramatic close-up inside a dark obsidian fissure: two fierce glowing crimson-amber eyes snapping open amid swirling black smoke.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1168,7 +1322,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 19,
+      "pageNumber": 21,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "به گیتی نبودش کسی دشمنا",
@@ -1177,12 +1331,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p19_1.png",
+          "fileName": "p21_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Ahriman"
           ],
-          "continuityNote": "Ahriman towering in Shadow Chasm [Page 19/60, Panel 1]",
+          "continuityNote": "Ahriman towering in Shadow Chasm [Page 21/62, Panel 1]",
           "imagePrompt": "Towering reveal of Ahriman rising inside the jagged dark-basalt Shadow Chasm, swirling purple-black smoke and cracked obsidian plates forming his shadowy frame, glowing amber-crimson eyes fixed skyward.",
           "chainPreviousPanel": false,
           "narrationBox": "کیومرث را در همهٔ گیتی دشمنی نبود… جز اهریمنِ بداندیش که از دیدنِ شادیِ آدمیان به رشک می‌سوخت!",
@@ -1191,12 +1345,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p19_2.png",
+          "fileName": "p21_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "Ahriman"
           ],
-          "continuityNote": "Ahriman glaring at reflection of Alborz [Page 19/60, Panel 2]",
+          "continuityNote": "Ahriman glaring at reflection of Alborz [Page 21/62, Panel 2]",
           "imagePrompt": "Square shot of a dark mirror-like volcanic pool reflecting the bright sunlit peaks of Alborz and smiling mountain folk.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1205,12 +1359,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p19_3.png",
+          "fileName": "p21_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Ahriman"
           ],
-          "continuityNote": "Ahriman shattering the reflection [Page 19/60, Panel 3]",
+          "continuityNote": "Ahriman shattering the reflection [Page 21/62, Panel 3]",
           "imagePrompt": "Ahriman slashing his smoky clawed hand across the dark pool, sending glowing crimson ripples exploding across the water.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1229,7 +1383,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 20,
+      "pageNumber": 22,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
         "hemistich1": "به رشک اندر آهرمن بدسگال",
@@ -1238,12 +1392,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p20_1.png",
+          "fileName": "p22_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Ahriman"
           ],
-          "continuityNote": "Ahriman spreading smoky wings in chasm [Page 20/60, Panel 1]",
+          "continuityNote": "Ahriman spreading smoky wings in chasm [Page 22/62, Panel 1]",
           "imagePrompt": "Ahriman unfurling enormous billowing wings of dark ash and glowing volcanic embers across the jagged obsidian cavern.",
           "chainPreviousPanel": false,
           "narrationBox": "اهریمنِ بدسگال در تاریکیِ دره بالِ توطئه گشود و سپاهی از سایه‌های سرکش را به نبرد فراخواند.",
@@ -1252,12 +1406,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p20_2.png",
+          "fileName": "p22_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Ahriman"
           ],
-          "continuityNote": "Shadow warriors rising from canyon mist [Page 20/60, Panel 2]",
+          "continuityNote": "Shadow warriors rising from canyon mist [Page 22/62, Panel 2]",
           "imagePrompt": "Dozens of dark-armored shadow spirits emerging from swirling violet canyon fog, raising jagged obsidian spears.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1266,12 +1420,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p20_3.png",
+          "fileName": "p22_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Ahriman"
           ],
-          "continuityNote": "Ahriman summoning his giant son [Page 20/60, Panel 3]",
+          "continuityNote": "Ahriman summoning his giant son [Page 22/62, Panel 3]",
           "imagePrompt": "Ahriman pointing imperiously toward a towering basalt archway where heavy echoing footsteps shake the cavern floor.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1290,7 +1444,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 21,
+      "pageNumber": 23,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "یکی بچه بودش چو گرگ سترگ",
@@ -1299,12 +1453,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p21_1.png",
+          "fileName": "p23_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Black Demon stepping out of obsidian gate [Page 21/60, Panel 1]",
+          "continuityNote": "Black Demon stepping out of obsidian gate [Page 23/62, Panel 1]",
           "imagePrompt": "Colossal reveal of the Black Demon (Div) striding out of swirling purple-black smoke, charcoal-black muscular frame, curved obsidian ram horns, glowing amber eyes, cracking stone tiles beneath heavy steps.",
           "chainPreviousPanel": false,
           "narrationBox": "فرزندِ اهریمن، «دیوِ سیاه»، غولی گرگ‌صفت و کوه‌پیکر بود که با سپاهی انبوه از دلِ دود بیرون آمد!",
@@ -1313,12 +1467,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p21_2.png",
+          "fileName": "p23_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Black Demon fierce horned close-up [Page 21/60, Panel 2]",
+          "continuityNote": "Black Demon fierce horned close-up [Page 23/62, Panel 2]",
           "imagePrompt": "Intense square close-up of the Black Demon's horned face roaring boldly in clean mythic-adventure graphic novel style.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1327,13 +1481,13 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p21_3.png",
+          "fileName": "p23_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Ahriman",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Ahriman and Black Demon plotting [Page 21/60, Panel 3]",
+          "continuityNote": "Ahriman and Black Demon plotting [Page 23/62, Panel 3]",
           "imagePrompt": "The Black Demon bowing briefly before hovering Ahriman as the shadow legion stands in dark ranks behind them.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1359,7 +1513,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 22,
+      "pageNumber": 24,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "جهان شد بر آن دیو بچّه سیاه",
@@ -1368,13 +1522,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p22_1.png",
+          "fileName": "p24_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Black Demon (Div)",
             "Ahriman"
           ],
-          "continuityNote": "Black Demon looking north toward Alborz [Page 22/60, Panel 1]",
+          "continuityNote": "Black Demon looking north toward Alborz [Page 24/62, Panel 1]",
           "imagePrompt": "Wide shot from an obsidian ridge showing the Black Demon glaring across miles of jagged rock toward the distant sunlit snow peaks of Alborz.",
           "chainPreviousPanel": false,
           "narrationBox": "از بختِ بلند و محبوبیتِ سیامک، جهان به چشمِ دیوِ سیاه تیره شده بود و آتشِ کین در سینه‌اش زبانه می‌کشید.",
@@ -1391,12 +1545,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p22_2.png",
+          "fileName": "p24_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Black Demon lifting colossal basalt club [Page 22/60, Panel 2]",
+          "continuityNote": "Black Demon lifting colossal basalt club [Page 24/62, Panel 2]",
           "imagePrompt": "The Black Demon hoisting a massive carved basalt war-club high against crackling crimson-violet storm clouds.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1415,7 +1569,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 23,
+      "pageNumber": 25,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
         "hemistich1": "سپه کرد و نزدیک او راه جست",
@@ -1424,12 +1578,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p23_1.png",
+          "fileName": "p25_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Shadow army surging through northern gorge [Page 23/60, Panel 1]",
+          "continuityNote": "Shadow army surging through northern gorge [Page 25/62, Panel 1]",
           "imagePrompt": "Kinetic diagonal view of the Black Demon leading his shadowy warriors rapidly through winding basalt canyons, dark dust billowing skyward.",
           "chainPreviousPanel": false,
           "narrationBox": "لشکرِ تاریکی به راه افتاد؛ گردی سیاه در گذرگاه‌های شمال پیچید و آسمانِ آبی رنگِ خاکستر گرفت.",
@@ -1438,10 +1592,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p23_2.png",
+          "fileName": "p25_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [],
-          "continuityNote": "Mountain birds fleeing sudden dark mist [Page 23/60, Panel 2]",
+          "continuityNote": "Mountain birds fleeing sudden dark mist [Page 25/62, Panel 2]",
           "imagePrompt": "Flocks of bright mountain songbirds and eagles wheeling away in alarm as a wall of dark purple storm mist rolls over the lower pine slopes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1450,12 +1604,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p23_3.png",
+          "fileName": "p25_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Black Demon reaching Alborz rocky pass [Page 23/60, Panel 3]",
+          "continuityNote": "Black Demon reaching Alborz rocky pass [Page 25/62, Panel 3]",
           "imagePrompt": "The Black Demon halting at the mouth of the steep rocky pass leading up to Keyumars's peaceful Alborz terraces.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1474,7 +1628,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 24,
+      "pageNumber": 26,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "کیومرث زین خود کی آگاه بود",
@@ -1483,12 +1637,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p24_1.png",
+          "fileName": "p26_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Peaceful twilight at Keyumars's stone court [Page 24/60, Panel 1]",
+          "continuityNote": "Peaceful twilight at Keyumars's stone court [Page 26/62, Panel 1]",
           "imagePrompt": "Tranquil vertical shot of elder King Keyumars resting peacefully beneath starlit cedar boughs as quiet village lanterns glow warmly.",
           "chainPreviousPanel": false,
           "narrationBox": "در بلندایِ کوهسار، کیومرث هنوز از نزدیک‌شدنِ دشمنِ پنهان بی‌خبر بود… اما دلِ سیامک ناآرامیِ طبیعت را حس کرد!",
@@ -1497,12 +1651,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p24_2.png",
+          "fileName": "p26_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak noticing restless lions and deer [Page 24/60, Panel 2]",
+          "continuityNote": "Siamak noticing restless lions and deer [Page 26/62, Panel 2]",
           "imagePrompt": "Prince Siamak stepping swiftly out onto a moonlit stone ledge, watching his loyal lion and spotted leopard pacing anxiously toward the north.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1519,12 +1673,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p24_3.png",
+          "fileName": "p26_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Silver celestial beam parting night clouds [Page 24/60, Panel 3]",
+          "continuityNote": "Silver celestial beam parting night clouds [Page 26/62, Panel 3]",
           "imagePrompt": "Suddenly a dazzling pillar of silver-and-gold celestial light parts the stormy night clouds right above Prince Siamak's cliff!",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1543,7 +1697,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 25,
+      "pageNumber": 27,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "یکایک بیامد خجسته سروش",
@@ -1552,12 +1706,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p25_1.png",
+          "fileName": "p27_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Soroush descending before Prince Siamak [Page 25/60, Panel 1]",
+          "continuityNote": "Soroush descending before Prince Siamak [Page 27/62, Panel 1]",
           "imagePrompt": "Awe-inspiring scene: radiant winged messenger Soroush draped in luminous white silk and leopard-skin mantle alighting gracefully onto the moonlit Alborz rock before amazed Prince Siamak.",
           "chainPreviousPanel": false,
           "narrationBox": "ناگهان فرشتهٔ خجسته «سروش» در جامه‌ای سپید و پلنگینه، چون پریِ روشنایی در برابرِ سیامک فرود آمد!",
@@ -1566,12 +1720,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p25_2.png",
+          "fileName": "p27_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak eyes reflecting celestial light [Page 25/60, Panel 2]",
+          "continuityNote": "Siamak eyes reflecting celestial light [Page 27/62, Panel 2]",
           "imagePrompt": "Crisp square close-up of Prince Siamak's face bathed in warm silver-gold glow, awe and alertness shining in his eyes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1580,19 +1734,19 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p25_3.png",
+          "fileName": "p27_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Soroush greeting Siamak urgently [Page 25/60, Panel 3]",
+          "continuityNote": "Soroush greeting Siamak urgently [Page 27/62, Panel 3]",
           "imagePrompt": "Radiant Soroush gesturing urgently toward the darkened northern canyon while Prince Siamak steps forward intently.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "Prince Siamak",
-              "text": "ای پیکِ روشنایی! چه خطری سرزمینِ ما را تهدید می‌کند؟",
+              "text": "ای پیکِ روشنایی! چه خطری سرزمینِ ما را تهدید می‌کند؟ هیچ سایه‌ای را یارایِ شکستنِ آرامشِ البرز نیست!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -1611,7 +1765,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 26,
+      "pageNumber": 28,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "بگفتش ورا زین سخن در به در",
@@ -1620,13 +1774,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p26_1.png",
+          "fileName": "p28_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Prince Siamak",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Celestial light vision of Black Demon army [Page 26/60, Panel 1]",
+          "continuityNote": "Celestial light vision of Black Demon army [Page 28/62, Panel 1]",
           "imagePrompt": "A shimmering ribbon of golden starlight hovering between Soroush and Siamak, revealing a clear vision of the Black Demon's shadowy army marching up the northern Alborz pass.",
           "chainPreviousPanel": false,
           "narrationBox": "سروش تمامِ توطئهٔ اهریمن و تاختنِ دیوِ سیاه به سوی تختِ کیومرث را یک‌به‌یک برای شاهزاده فاش کرد.",
@@ -1643,12 +1797,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p26_2.png",
+          "fileName": "p28_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak resolute vow as Soroush ascends [Page 26/60, Panel 2]",
+          "continuityNote": "Siamak resolute vow as Soroush ascends [Page 28/62, Panel 2]",
           "imagePrompt": "Prince Siamak clenching his fist with fearless resolve as glowing Soroush rises back into the starry sky in a swirl of golden motes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1667,7 +1821,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 27,
+      "pageNumber": 29,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
         "hemistich1": "دل شاه بچّه بر آمد به جوش",
@@ -1676,12 +1830,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p27_1.png",
+          "fileName": "p29_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak blowing curved ibex horn [Page 27/60, Panel 1]",
+          "continuityNote": "Siamak blowing curved ibex horn [Page 29/62, Panel 1]",
           "imagePrompt": "Prince Siamak sounding a carved curved mountain ibex horn atop a moonlit granite crag, echoing rings rippling across the valley.",
           "chainPreviousPanel": false,
           "narrationBox": "خونِ غیرت در رگ‌های شاهزادهٔ جوان به جوش آمد؛ بی‌درنگ شاخِ کوهی را دمید و یارانِ دلیرش را گرد آورد.",
@@ -1690,12 +1844,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p27_2.png",
+          "fileName": "p29_2.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Mountain defenders rushing to Siamak [Page 27/60, Panel 2]",
+          "continuityNote": "Mountain defenders rushing to Siamak [Page 29/62, Panel 2]",
           "imagePrompt": "Brave young mountain warriors hurrying out of stone homes with wooden spears, slings, and determined expressions to rally around Siamak.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1712,12 +1866,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p27_3.png",
+          "fileName": "p29_3.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak lacing leather wrist wraps [Page 27/60, Panel 3]",
+          "continuityNote": "Siamak lacing leather wrist wraps [Page 29/62, Panel 3]",
           "imagePrompt": "Tight shot of Prince Siamak firmly strapping his braided leather forearm wraps and gripping his bronze-tipped spear.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1734,12 +1888,12 @@
         },
         {
           "panelIndex": 4,
-          "fileName": "p27_4.png",
+          "fileName": "p29_4.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak leading defenders toward northern pass [Page 27/60, Panel 4]",
+          "continuityNote": "Siamak leading defenders toward northern pass [Page 29/62, Panel 4]",
           "imagePrompt": "Prince Siamak racing swiftly ahead of his small band of mountain defenders down the misty rocky canyon at first gray dawn.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1750,7 +1904,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 28,
+      "pageNumber": 30,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "بپوشید تن را به چرم پلنگ",
@@ -1759,12 +1913,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p28_1.png",
+          "fileName": "p30_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak standing firm in narrow rocky pass [Page 28/60, Panel 1]",
+          "continuityNote": "Siamak standing firm in narrow rocky pass [Page 30/62, Panel 1]",
           "imagePrompt": "Heroic vertical shot of Prince Siamak planted resolutely at the mouth of the steep Alborz canyon, wearing only his spotted leopard-skin pelt, wind tossing his dark wavy hair as dark storm fog rolls toward him.",
           "chainPreviousPanel": false,
           "narrationBox": "در آن روزگارِ آغازین، هنوز نه زرهی از آهن ساخته شده بود و نه سپری؛ سیامک تنها با جامهٔ پلنگینه به پیشوازِ دیو رفت!",
@@ -1773,12 +1927,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p28_2.png",
+          "fileName": "p30_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Black Demon emerging from canyon fog [Page 28/60, Panel 2]",
+          "continuityNote": "Black Demon emerging from canyon fog [Page 30/62, Panel 2]",
           "imagePrompt": "The gigantic Black Demon stepping out of swirling canyon mist, dwarfing the boulders beside him with his curved horns and glowing eyes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1795,12 +1949,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p28_3.png",
+          "fileName": "p30_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak leveling spear fearlessly [Page 28/60, Panel 3]",
+          "continuityNote": "Siamak leveling spear fearlessly [Page 30/62, Panel 3]",
           "imagePrompt": "Prince Siamak aiming his spear squarely at the towering demon, completely unshaken and radiant with courage.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1819,7 +1973,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 29,
+      "pageNumber": 31,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
         "hemistich1": "پذیره شدش دیو را جنگجوی",
@@ -1828,13 +1982,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p29_1.png",
+          "fileName": "p31_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Prince Siamak",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Siamak vaulting off rock ledge into duel [Page 29/60, Panel 1]",
+          "continuityNote": "Siamak vaulting off rock ledge into duel [Page 31/62, Panel 1]",
           "imagePrompt": "High-energy diagonal action shot: Prince Siamak springing off a granite boulder in mid-air straight toward the Black Demon, speed lines and golden dust bursting behind him.",
           "chainPreviousPanel": false,
           "narrationBox": "دو صف در تنگهٔ سنگی به هم رسیدند و سیامک بی‌هراس، چون پلنگِ البرز به سوی دیوِ سیاه جهید!",
@@ -1843,13 +1997,13 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p29_2.png",
+          "fileName": "p31_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Prince Siamak",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Spear colliding with demon forearm [Page 29/60, Panel 2]",
+          "continuityNote": "Spear colliding with demon forearm [Page 31/62, Panel 2]",
           "imagePrompt": "Brilliant shower of orange-gold sparks exploding as Prince Siamak's bronze-tipped spear strikes the Black Demon's heavy obsidian gauntlet.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1866,13 +2020,13 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p29_3.png",
+          "fileName": "p31_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Prince Siamak",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Siamak rolling past shattering boulder [Page 29/60, Panel 3]",
+          "continuityNote": "Siamak rolling past shattering boulder [Page 31/62, Panel 3]",
           "imagePrompt": "Agile Prince Siamak diving cleanly beneath a sweeping shockwave blow from the Black Demon that cracks a nearby rock face into flying dust.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1891,7 +2045,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 30,
+      "pageNumber": 32,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "سیامک بیامد برهنه تنا",
@@ -1900,13 +2054,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p30_1.png",
+          "fileName": "p32_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Prince Siamak",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Siamak grappling boldly with towering demon [Page 30/60, Panel 1]",
+          "continuityNote": "Siamak grappling boldly with towering demon [Page 32/62, Panel 1]",
           "imagePrompt": "Dramatic close-quarters clash inside the narrow rocky gorge: fearless Prince Siamak locking arms against the towering Black Demon's shadowy strength while storm wind howls.",
           "chainPreviousPanel": false,
           "narrationBox": "نبردی نابرابر بود میانِ پهلوانی بی‌زره و غولی جادویی؛ اما سیامک حتی یک گام به عقب ننشست!",
@@ -1915,12 +2069,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p30_2.png",
+          "fileName": "p32_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "Ahriman"
           ],
-          "continuityNote": "Ahriman watching coldly from distant crag [Page 30/60, Panel 2]",
+          "continuityNote": "Ahriman watching coldly from distant crag [Page 32/62, Panel 2]",
           "imagePrompt": "Square shot of shadowy Ahriman watching from a high misty peak, sending a dark gust of purple shadow magic down into the canyon.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1937,13 +2091,13 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p30_3.png",
+          "fileName": "p32_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Prince Siamak",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Shadow wave shattering Siamak's spear [Page 30/60, Panel 3]",
+          "continuityNote": "Shadow wave shattering Siamak's spear [Page 32/62, Panel 3]",
           "imagePrompt": "A colossal wave of dark violet shadow energy erupts from the Black Demon across the pass, snapping Siamak's wooden spear into glowing golden splinters in clean mythic-adventure style.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -1954,7 +2108,7 @@
     },
     {
       "sourceFile": "04-ahriman-and-siamak.md",
-      "pageNumber": 31,
+      "pageNumber": 33,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "سیامک به دست خروزان دیو",
@@ -1963,19 +2117,19 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p31_1.png",
+          "fileName": "p33_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Prince Siamak"
           ],
-          "continuityNote": "Siamak resting peacefully in breaking golden sunbeam [Page 31/60, Panel 1]",
+          "continuityNote": "Siamak resting peacefully in breaking golden sunbeam [Page 33/62, Panel 1]",
           "imagePrompt": "Poetic, dignified wide shot in clean mythic-adventure style: heroic Prince Siamak resting peacefully upon the Alborz stones as a warm shaft of golden sunlight pierces the storm clouds above him, his broken spear lying beside his hand.",
           "chainPreviousPanel": false,
           "narrationBox": "سرانجام شاهزادهٔ دلیر در دفاع از پدر و سرزمینش بر خاکِ البرز افتاد؛ نامش اما چون ستاره‌ای جاودان در دلِ کوهستان ماند.",
           "speechBubbles": [
             {
               "speaker": "Prince Siamak",
-              "text": "پدر… هوشنگِ کوچک را… با امیدِ روشنایی بزرگ کن…",
+              "text": "پدر… هوشنگِ کوچک را… با امیدِ روشنایی بزرگ کن… هیچ سایه‌ای را یارایِ شکستنِ آرامشِ البرز نیست!",
               "type": "whisper",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -1985,12 +2139,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p31_2.png",
+          "fileName": "p33_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Black Demon retreating into mist as mountain horn echoes [Page 31/60, Panel 2]",
+          "continuityNote": "Black Demon retreating into mist as mountain horn echoes [Page 33/62, Panel 2]",
           "imagePrompt": "The Black Demon glancing up warily as echoing mountain horns sound from the upper peaks, pulling his shadow horde back into the northern gorge.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2009,7 +2163,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 32,
+      "pageNumber": 34,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "چو آگه شد از مرگ فرزند شاه",
@@ -2018,12 +2172,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p32_1.png",
+          "fileName": "p34_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Scout bringing Siamak's broken spear to Keyumars [Page 32/60, Panel 1]",
+          "continuityNote": "Scout bringing Siamak's broken spear to Keyumars [Page 34/62, Panel 1]",
           "imagePrompt": "Moving twilight scene on the Alborz terrace: a breathless young defender kneeling before King Keyumars holding Siamak's broken bronze-tipped spear as deep indigo clouds sweep behind the peaks.",
           "chainPreviousPanel": false,
           "narrationBox": "چون خبرِ جان‌باختنِ سیامک به گوشِ کیومرث رسید، گویی خورشیدِ البرز خاموش شد و جهان در چشمِ پدر سیاه گشت.",
@@ -2040,12 +2194,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p32_2.png",
+          "fileName": "p34_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars tearful weathered close-up [Page 32/60, Panel 2]",
+          "continuityNote": "Keyumars tearful weathered close-up [Page 34/62, Panel 2]",
           "imagePrompt": "Touching square close-up of elder King Keyumars bowing his head in silent grief, a single bright tear glistening in the pale dusk light.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2054,12 +2208,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p32_3.png",
+          "fileName": "p34_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars stepping down from stone throne [Page 32/60, Panel 3]",
+          "continuityNote": "Keyumars stepping down from stone throne [Page 34/62, Panel 3]",
           "imagePrompt": "King Keyumars stepping slowly down from his carved stone throne, setting his gold-and-leaf crown gently upon the cold rock.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2078,7 +2232,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 33,
+      "pageNumber": 35,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "همه جامه‌ها کرده پیروزه رنگ",
@@ -2087,12 +2241,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p33_1.png",
+          "fileName": "p35_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Villagers in turquoise mourning robes [Page 33/60, Panel 1]",
+          "continuityNote": "Villagers in turquoise mourning robes [Page 35/62, Panel 1]",
           "imagePrompt": "Solemn wide vista of hundreds of mountain folk dressed in muted turquoise-blue cloaks standing quietly in mist-shrouded rows before King Keyumars's court.",
           "chainPreviousPanel": false,
           "narrationBox": "مردمانِ البرز همه جامه‌های فیروزه‌ایِ سوگواری بر تن کردند و در سکوتی پرشکوه بر درگاهِ شهریار صف کشیدند.",
@@ -2109,12 +2263,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p33_2.png",
+          "fileName": "p35_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars comforting his people in gentle rain [Page 33/60, Panel 2]",
+          "continuityNote": "Keyumars comforting his people in gentle rain [Page 35/62, Panel 2]",
           "imagePrompt": "Elder King Keyumars walking slowly among his grieving people, placing comforting hands on their shoulders beneath a soft silver mountain rain.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2133,7 +2287,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 34,
+      "pageNumber": 36,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "دد و مرغ و نخچیر گشته گروه",
@@ -2142,10 +2296,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p34_1.png",
+          "fileName": "p36_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [],
-          "continuityNote": "Lions, leopard, and deer mourning on snowy Alborz cliff [Page 34/60, Panel 1]",
+          "continuityNote": "Lions, leopard, and deer mourning on snowy Alborz cliff [Page 36/62, Panel 1]",
           "imagePrompt": "Poetic vertical shot of the golden Persian lion, spotted leopard, and mountain deer standing silently with lowered heads on a mist-draped Alborz cliff as gentle snowflakes drift down.",
           "chainPreviousPanel": false,
           "narrationBox": "حتی شیران، پلنگان، آهوان و عقاب‌های کوهستان نیز گروه‌گروه به سوگِ شاهزادهٔ مهربان سر فرود آوردند.",
@@ -2154,10 +2308,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p34_2.png",
+          "fileName": "p36_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [],
-          "continuityNote": "Golden eagles perched silently on snowy cedars [Page 34/60, Panel 2]",
+          "continuityNote": "Golden eagles perched silently on snowy cedars [Page 36/62, Panel 2]",
           "imagePrompt": "Golden eagles resting quietly with folded wings atop snow-dusted cedar branches overlooking the hushed valley.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2166,12 +2320,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p34_3.png",
+          "fileName": "p36_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars holding Siamak's spear by hearth [Page 34/60, Panel 3]",
+          "continuityNote": "Keyumars holding Siamak's spear by hearth [Page 36/62, Panel 3]",
           "imagePrompt": "King Keyumars sitting quietly inside his stone shelter holding his son's wooden spear across his knees while winter wind sighs outside.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2182,7 +2336,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 35,
+      "pageNumber": 37,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "نشستند سالی چنین سوگوار",
@@ -2191,10 +2345,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p35_1.png",
+          "fileName": "p37_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [],
-          "continuityNote": "Winter snow melting into spring brooks on Alborz [Page 35/60, Panel 1]",
+          "continuityNote": "Winter snow melting into spring brooks on Alborz [Page 37/62, Panel 1]",
           "imagePrompt": "Time-passage panoramic vista of Alborz winter snows thawing under warm golden sunbeams as fresh green shoots push through the mossy ground.",
           "chainPreviousPanel": false,
           "narrationBox": "یک سالِ تمام کوهستان در سوگ و سکوت گذشت… تا آن‌که با نخستین نسیمِ بهار، دوباره نوری از آسمان فرود آمد!",
@@ -2203,12 +2357,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p35_2.png",
+          "fileName": "p37_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Golden celestial light returning to Keyumars [Page 35/60, Panel 2]",
+          "continuityNote": "Golden celestial light returning to Keyumars [Page 37/62, Panel 2]",
           "imagePrompt": "A dazzling warm golden pillar of light descending onto the sunlit Alborz terrace before King Keyumars as winged Soroush appears once more.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2219,7 +2373,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 36,
+      "pageNumber": 38,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "درود آوریدش خجسته سروش",
@@ -2228,12 +2382,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p36_1.png",
+          "fileName": "p38_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Soroush inspiring Keyumars to rise [Page 36/60, Panel 1]",
+          "continuityNote": "Soroush inspiring Keyumars to rise [Page 38/62, Panel 1]",
           "imagePrompt": "Radiant winged Soroush standing tall in golden light before King Keyumars, gesturing upward toward the brightening azure sky.",
           "chainPreviousPanel": false,
           "narrationBox": "سروشِ خجسته درود فرستاد و گفت: «دیگر بس است اندوه! هوش بازآور، سپاه بساز و زمین را از ستمِ دیو پاک کن!»",
@@ -2250,12 +2404,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p36_2.png",
+          "fileName": "p38_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars wiping eyes with renewed fire [Page 36/60, Panel 2]",
+          "continuityNote": "Keyumars wiping eyes with renewed fire [Page 38/62, Panel 2]",
           "imagePrompt": "Crisp square close-up of King Keyumars wiping his eyes as a fierce noble resolve ignites in his gaze.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2264,12 +2418,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p36_3.png",
+          "fileName": "p38_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars reclaiming crown and staff [Page 36/60, Panel 3]",
+          "continuityNote": "Keyumars reclaiming crown and staff [Page 38/62, Panel 3]",
           "imagePrompt": "King Keyumars standing tall again atop the sunlit Alborz cliff, placing his gold-and-leaf crown firmly back on his brow.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2288,7 +2442,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 37,
+      "pageNumber": 39,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "گرانمایه را نام هوشنگ بود",
@@ -2297,12 +2451,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p37_1.png",
+          "fileName": "p39_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Heroic reveal of young Hushang on Alborz crag [Page 37/60, Panel 1]",
+          "continuityNote": "Heroic reveal of young Hushang on Alborz crag [Page 39/62, Panel 1]",
           "imagePrompt": "Heroic vertical reveal of young King Hushang standing boldly atop a wind-swept Alborz crag, dark shoulder-length hair, golden circlet, spotted leopard-skin mantle over bronze-trimmed leather tunic, gripping his gleaming bronze battle-axe.",
           "chainPreviousPanel": false,
           "narrationBox": "یادگارِ سیامک، پسری تیزهوش، فرهیخته و دلیر بود که در آغوشِ کیومرث بالیده بود؛ نامش «هوشنگ» بود!",
@@ -2311,19 +2465,19 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p37_2.png",
+          "fileName": "p39_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang sharp intelligent eyes [Page 37/60, Panel 2]",
+          "continuityNote": "Hushang sharp intelligent eyes [Page 39/62, Panel 2]",
           "imagePrompt": "Expressive close-up of young Hushang's bright keen eyes reflecting the golden sun over the mountain ridge.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "پدربزرگ مرا فراخوانده… سرانجام روزِ آزمونِ من فرا رسید!",
+              "text": "پدربزرگ مرا فراخوانده… سرانجام روزِ آزمونِ من فرا رسید! این تازه آغازِ روزگاری نو برای همهٔ مردمانِ ایران‌زمین است.",
               "type": "thought",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -2333,13 +2487,13 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p37_3.png",
+          "fileName": "p39_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Keyumars",
             "King Hushang"
           ],
-          "continuityNote": "Keyumars greeting Hushang warmly [Page 37/60, Panel 3]",
+          "continuityNote": "Keyumars greeting Hushang warmly [Page 39/62, Panel 3]",
           "imagePrompt": "King Keyumars welcoming young Hushang with both hands resting proudly on his grandson's shoulders in the sunlit stone court.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2365,7 +2519,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 38,
+      "pageNumber": 40,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "همه گفتنی‌ها بدو بازگفت",
@@ -2374,13 +2528,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p38_1.png",
+          "fileName": "p40_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars",
             "King Hushang"
           ],
-          "continuityNote": "Studying mountain passes on carved stone map [Page 38/60, Panel 1]",
+          "continuityNote": "Studying mountain passes on carved stone map [Page 40/62, Panel 1]",
           "imagePrompt": "King Keyumars and young Hushang leaning over a flat sandstone table where they have sketched the winding canyons of Alborz with charcoal.",
           "chainPreviousPanel": false,
           "narrationBox": "کیومرث تمامِ رازها و نقشهٔ نبردِ بزرگ را برای هوشنگِ جوان گشود تا با خرد و همدلی بر تاریکی چیره شوند.",
@@ -2397,12 +2551,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p38_2.png",
+          "fileName": "p40_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang pointing decisively to canyon pincer [Page 38/60, Panel 2]",
+          "continuityNote": "Hushang pointing decisively to canyon pincer [Page 40/62, Panel 2]",
           "imagePrompt": "Sharp-eyed Hushang pointing cleanly at the northern canyon mouth on the stone map with brilliant strategic confidence.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2421,7 +2575,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 39,
+      "pageNumber": 41,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "تو را بود باید همی پیشرو",
@@ -2430,13 +2584,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p39_1.png",
+          "fileName": "p41_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars",
             "King Hushang"
           ],
-          "continuityNote": "Keyumars naming Hushang commander before crowd [Page 39/60, Panel 1]",
+          "continuityNote": "Keyumars naming Hushang commander before crowd [Page 41/62, Panel 1]",
           "imagePrompt": "Grand sunlit ceremony on the Alborz plateau: elder King Keyumars raising young Hushang's hand aloft before hundreds of cheering mountain warriors and beasts.",
           "chainPreviousPanel": false,
           "narrationBox": "کیومرث در برابرِ همهٔ مردمان دستِ هوشنگ را بالا برد و گفت: «من رفتنی‌ام و تو سالارِ نو و پیشروِ سپاهِ نوری!»",
@@ -2453,12 +2607,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p39_2.png",
+          "fileName": "p41_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang lifting bronze battle-axe into sunburst [Page 39/60, Panel 2]",
+          "continuityNote": "Hushang lifting bronze battle-axe into sunburst [Page 41/62, Panel 2]",
           "imagePrompt": "Square close-up of Hushang's gleaming bronze battle-axe raised skyward, catching a dazzling burst of golden sunlight.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2467,12 +2621,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p39_3.png",
+          "fileName": "p41_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang rallying the united alliance [Page 39/60, Panel 3]",
+          "continuityNote": "Hushang rallying the united alliance [Page 41/62, Panel 3]",
           "imagePrompt": "Young Hushang standing fearlessly at the cliff edge addressing the cheering crowd and roaring lions below.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2491,7 +2645,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 40,
+      "pageNumber": 42,
       "layoutType": "manga_five",
       "shahnamehPoem": {
         "hemistich1": "پری و پلنگ انجمن کرد و شیر",
@@ -2500,12 +2654,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p40_1.png",
+          "fileName": "p42_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Grand alliance assembling across Alborz ridges [Page 40/60, Panel 1]",
+          "continuityNote": "Grand alliance assembling across Alborz ridges [Page 42/62, Panel 1]",
           "imagePrompt": "Breathtaking panoramic spread of the vast united army marching across sunlit emerald Alborz ridges: mountain warriors, luminous winged Peris (light spirits), lions, tigers, wolves, and soaring golden eagles.",
           "chainPreviousPanel": false,
           "narrationBox": "شگفت‌انگیزترین سپاهِ تاریخ بر دامنه‌های البرز گرد آمد: آدمیان، پریانِ نورانی، شیران، ببرها، گرگ‌ها و عقاب‌ها!",
@@ -2514,10 +2668,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p40_2.png",
+          "fileName": "p42_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [],
-          "continuityNote": "Golden lion roaring heroically [Page 40/60, Panel 2]",
+          "continuityNote": "Golden lion roaring heroically [Page 42/62, Panel 2]",
           "imagePrompt": "Square close-up of the mighty golden Persian lion roaring boldly, mane blowing in the crisp wind.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2526,10 +2680,10 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p40_3.png",
+          "fileName": "p42_3.png",
           "aspectRatio": "1:1",
           "charactersToTag": [],
-          "continuityNote": "Luminous winged Peris soaring overhead [Page 40/60, Panel 3]",
+          "continuityNote": "Luminous winged Peris soaring overhead [Page 42/62, Panel 3]",
           "imagePrompt": "Square sky shot of radiant winged Peris shimmering in azure and golden light gliding above the snow-capped peaks.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2538,19 +2692,19 @@
         },
         {
           "panelIndex": 4,
-          "fileName": "p40_4.png",
+          "fileName": "p42_4.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Keyumars"
           ],
-          "continuityNote": "Keyumars commanding the rear line [Page 40/60, Panel 4]",
+          "continuityNote": "Keyumars commanding the rear line [Page 42/62, Panel 4]",
           "imagePrompt": "Tall dignified shot of wise King Keyumars standing firm at the rear ridge raising his carved staff to guide the advancing wings.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "هوشنگ پیشروست و من پشتیبانِ لشکر! دل‌ها استوار باشد!",
+              "text": "هوشنگ پیشروست و من پشتیبانِ لشکر! دل‌ها استوار باشد! باید با همدلی و خرد از این سرزمینِ روشن پاسداری کنیم.",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -2560,12 +2714,12 @@
         },
         {
           "panelIndex": 5,
-          "fileName": "p40_5.png",
+          "fileName": "p42_5.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang leading vanguard downhill charge [Page 40/60, Panel 5]",
+          "continuityNote": "Hushang leading vanguard downhill charge [Page 42/62, Panel 5]",
           "imagePrompt": "Tall kinetic shot of King Hushang charging downhill at the head of the united army with lions and leopards sprinting alongside him.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2584,7 +2738,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 41,
+      "pageNumber": 43,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
         "hemistich1": "بیامد سیه دیو با ترس و باک",
@@ -2593,12 +2747,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p41_1.png",
+          "fileName": "p43_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Black Demon stunned at canyon mouth [Page 41/60, Panel 1]",
+          "continuityNote": "Black Demon stunned at canyon mouth [Page 43/62, Panel 1]",
           "imagePrompt": "The Black Demon stumbling back in shock at the rocky canyon mouth as golden sunlight, roaring lions, and luminous Peris pour down the slopes toward his dark horde.",
           "chainPreviousPanel": false,
           "narrationBox": "دیوِ سیاه با ترس و هراس از دیدنِ این سپاهِ باشکوه به میدان آمد و گردِ نبرد تا آسمان بالا رفت!",
@@ -2615,13 +2769,13 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p41_2.png",
+          "fileName": "p43_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Clash of golden alliance and dark ranks [Page 41/60, Panel 2]",
+          "continuityNote": "Clash of golden alliance and dark ranks [Page 43/62, Panel 2]",
           "imagePrompt": "Sweeping kinetic battle collision in the wide mountain valley: radiant golden wave of Hushang's alliance crashing into the shadowy demon ranks, bright sparks and dust swirling skyward in clean heroic-adventure style.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2630,12 +2784,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p41_3.png",
+          "fileName": "p43_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Peris and eagles scattering dark storm clouds [Page 41/60, Panel 3]",
+          "continuityNote": "Peris and eagles scattering dark storm clouds [Page 43/62, Panel 3]",
           "imagePrompt": "Soaring golden eagles and glowing Peris swooping down from above, shredding the Black Demon's dark storm clouds with brilliant shafts of sunlight.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2646,7 +2800,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 42,
+      "pageNumber": 44,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
         "hemistich1": "ز هرّای درّندگان چنگ دیو",
@@ -2655,10 +2809,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p42_1.png",
+          "fileName": "p44_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [],
-          "continuityNote": "Lions and tigers scattering shadow warriors [Page 42/60, Panel 1]",
+          "continuityNote": "Lions and tigers scattering shadow warriors [Page 44/62, Panel 1]",
           "imagePrompt": "Mighty lions and agile tigers leaping across granite boulders, sending shadowy demon warriors fleeing back toward the dark chasm.",
           "chainPreviousPanel": false,
           "narrationBox": "از خروشِ شیران و یورشِ جانورانِ دلیر، صفِ دیوان از هم پاشید و راهِ رویاروییِ هوشنگ و دیوِ سیاه گشوده شد!",
@@ -2667,13 +2821,13 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p42_2.png",
+          "fileName": "p44_2.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Hushang confronting Black Demon face to face [Page 42/60, Panel 2]",
+          "continuityNote": "Hushang confronting Black Demon face to face [Page 44/62, Panel 2]",
           "imagePrompt": "Young Hushang landing squarely atop a sunlit flat rock directly in front of the towering Black Demon, bronze axe gleaming.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2690,12 +2844,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p42_3.png",
+          "fileName": "p44_3.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "Black Demon (Div)"
           ],
-          "continuityNote": "Black Demon swinging basalt club furiously [Page 42/60, Panel 3]",
+          "continuityNote": "Black Demon swinging basalt club furiously [Page 44/62, Panel 3]",
           "imagePrompt": "The Black Demon roaring wildly and swinging his massive basalt club in a wide arc that Hushang vaults clean over with blinding agility.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2712,13 +2866,13 @@
         },
         {
           "panelIndex": 4,
-          "fileName": "p42_4.png",
+          "fileName": "p44_4.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Hushang deflecting dark shockwave [Page 42/60, Panel 4]",
+          "continuityNote": "Hushang deflecting dark shockwave [Page 44/62, Panel 4]",
           "imagePrompt": "Hushang spinning mid-air with dazzling grace, deflecting the demon's dark energy wave with a crisp flash of golden bronze light.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2729,7 +2883,7 @@
     },
     {
       "sourceFile": "05-grief-and-hushang.md",
-      "pageNumber": 43,
+      "pageNumber": 45,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "بیازید هوشنگ چون شیر چنگ",
@@ -2738,13 +2892,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p43_1.png",
+          "fileName": "p45_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang",
             "Black Demon (Div)"
           ],
-          "continuityNote": "Hushang final golden strike dissolving shadow [Page 43/60, Panel 1]",
+          "continuityNote": "Hushang final golden strike dissolving shadow [Page 45/62, Panel 1]",
           "imagePrompt": "Climactic mythic-adventure victory in clean graphic novel style: King Hushang unleashes a blazing golden-lit downward arc of his bronze battle-axe, shattering the Black Demon's obsidian armor and dissolving his shadowy form into harmless swirling mist and vanishing sparks.",
           "chainPreviousPanel": false,
           "narrationBox": "هوشنگ چون شیر چنگ انداخت و جهان را بر دیوِ نستوه تنگ کرد؛ با ضربه‌ای درخشان، سایهٔ اهریمنی در هم شکست!",
@@ -2761,12 +2915,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p43_2.png",
+          "fileName": "p45_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang catching breath in bright sunlight [Page 43/60, Panel 2]",
+          "continuityNote": "Hushang catching breath in bright sunlight [Page 45/62, Panel 2]",
           "imagePrompt": "Crisp square close-up of triumphant young Hushang catching his breath as warm golden sunshine floods across his face.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2775,13 +2929,13 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p43_3.png",
+          "fileName": "p45_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "King Keyumars"
           ],
-          "continuityNote": "Grand celebration as sky clears [Page 43/60, Panel 3]",
+          "continuityNote": "Grand celebration as sky clears [Page 45/62, Panel 3]",
           "imagePrompt": "Panoramic valley celebration: every dark cloud gone, warriors cheering and lions roaring joyfully as elder King Keyumars embraces victorious Hushang tightly.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2795,7 +2949,7 @@
             },
             {
               "speaker": "King Keyumars",
-              "text": "آفرین بر تو فرزندم… اکنون دلِ پیرم آرام گرفت!",
+              "text": "آفرین بر تو فرزندم… اکنون دلِ پیرم آرام گرفت! باید با همدلی و خرد از این سرزمینِ روشن پاسداری کنیم.",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -2807,7 +2961,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 44,
+      "pageNumber": 46,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "چو آمد مر آن کینه را خواستار",
@@ -2816,13 +2970,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p44_1.png",
+          "fileName": "p46_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars",
             "King Hushang"
           ],
-          "continuityNote": "Keyumars placing crown on kneeling Hushang [Page 44/60, Panel 1]",
+          "continuityNote": "Keyumars placing crown on kneeling Hushang [Page 46/62, Panel 1]",
           "imagePrompt": "Tender, dignified golden sunset ceremony atop the Alborz terrace: elder King Keyumars lifting his hammered gold-and-leaf crown and setting it gently upon kneeling Hushang's brow.",
           "chainPreviousPanel": false,
           "narrationBox": "چون دادِ سیامک ستانده شد و آرامش به کوهسار بازگشت، روزگارِ کیومرثِ پیر با افتخار به پایان رسید.",
@@ -2846,13 +3000,13 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p44_2.png",
+          "fileName": "p46_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Keyumars",
             "King Hushang"
           ],
-          "continuityNote": "Sunset rays enveloping Alborz summit [Page 44/60, Panel 2]",
+          "continuityNote": "Sunset rays enveloping Alborz summit [Page 46/62, Panel 2]",
           "imagePrompt": "Poetic wide silhouette of golden sunset rays warming the mountain peaks as Hushang and the people bow respectfully to the timeless legacy of Iran's first king.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2863,7 +3017,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 45,
+      "pageNumber": 47,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "جهاندار هوشنگ با رای و داد",
@@ -2872,12 +3026,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p45_1.png",
+          "fileName": "p47_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "King Hushang enthroned on sunlit Alborz court [Page 45/60, Panel 1]",
+          "continuityNote": "King Hushang enthroned on sunlit Alborz court [Page 47/62, Panel 1]",
           "imagePrompt": "Majestic vertical portrait of King Hushang seated proudly upon a newly carved limestone royal terrace overlooking Alborz, crimson-and-gold silk banners snapping in clear mountain air.",
           "chainPreviousPanel": false,
           "narrationBox": "جهاندار هوشنگِ باهوش و دادگر به جای نیا تاج بر سر نهاد و چهل سالِ شگفت‌انگیزِ کشف و سازندگی آغاز شد!",
@@ -2886,12 +3040,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p45_2.png",
+          "fileName": "p47_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang speaking to builders and scouts [Page 45/60, Panel 2]",
+          "continuityNote": "Hushang speaking to builders and scouts [Page 47/62, Panel 2]",
           "imagePrompt": "King Hushang speaking energetically with curious craftspeople, scouts, and young learners gathered around his sunlit terrace.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2908,20 +3062,20 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p45_3.png",
+          "fileName": "p47_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Young Prince Tahmuras admiring his father [Page 45/60, Panel 3]",
+          "continuityNote": "Young Prince Tahmuras admiring his father [Page 47/62, Panel 3]",
           "imagePrompt": "Young Prince Tahmuras standing beside the terrace columns, watching his father King Hushang with sparkling admiration.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Tahmuras",
-              "text": "پدر، من هم می‌خواهم در کشفِ رازهای کوهستان همراهت بیایم!",
+              "text": "پدر، من هم می‌خواهم در کشفِ رازهای کوهستان همراهت بیایم! هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -2933,7 +3087,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 46,
+      "pageNumber": 48,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "و زان پس جهان یک‌سر آباد کرد",
@@ -2942,13 +3096,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p46_1.png",
+          "fileName": "p48_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Inspecting dark metallic iron-rich stones [Page 46/60, Panel 1]",
+          "continuityNote": "Inspecting dark metallic iron-rich stones [Page 48/62, Panel 1]",
           "imagePrompt": "King Hushang crouching beside a rocky Alborz cliff face, examining heavy dark-gray metallic stones gleaming faintly in the afternoon sunlight alongside curious young Tahmuras.",
           "chainPreviousPanel": false,
           "narrationBox": "هوشنگ تنها بر تخت نمی‌نشست؛ او با فرزندش طهمورث و یارانش به دلِ کوه و دره می‌رفت تا رازهای پنهانِ طبیعت را بیابد.",
@@ -2962,7 +3116,7 @@
             },
             {
               "speaker": "King Tahmuras",
-              "text": "یعنی روزی می‌توانیم این سنگِ سخت را نرم کنیم، پدر؟",
+              "text": "یعنی روزی می‌توانیم این سنگِ سخت را نرم کنیم، پدر؟ هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -2972,13 +3126,13 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p46_2.png",
+          "fileName": "p48_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Hiking deeper into sunlit granite gorge [Page 46/60, Panel 2]",
+          "continuityNote": "Hiking deeper into sunlit granite gorge [Page 48/62, Panel 2]",
           "imagePrompt": "Adventurous wide shot of King Hushang, young Tahmuras, and several mountain companions trekking deeper into a dramatic sunlit granite gorge at late afternoon.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -2989,7 +3143,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 47,
+      "pageNumber": 49,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "یکی روز شاه جهان سوی کوه",
@@ -2998,13 +3152,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p47_1.png",
+          "fileName": "p49_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Expedition halting in shadowed rocky ravine [Page 47/60, Panel 1]",
+          "continuityNote": "Expedition halting in shadowed rocky ravine [Page 49/62, Panel 1]",
           "imagePrompt": "King Hushang lifting an urgent hand to halt young Tahmuras and his scouts inside a dramatic boulder-strewn Alborz ravine as twilight shadows stretch across the stone floor.",
           "chainPreviousPanel": false,
           "narrationBox": "یک روز که شاهِ جهان با گروهی از همراهان به سوی کوه می‌گذشت، ناگهان سکوتی سنگین بر دره نشست…",
@@ -3013,12 +3167,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p47_2.png",
+          "fileName": "p49_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang keen alert eyes [Page 47/60, Panel 2]",
+          "continuityNote": "Hushang keen alert eyes [Page 49/62, Panel 2]",
           "imagePrompt": "Tense square close-up of King Hushang's sharp eyes catching sudden movement behind towering dark rocks ahead.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3027,20 +3181,20 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p47_3.png",
+          "fileName": "p49_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Pebbles tumbling and dark mist curling from rocks [Page 47/60, Panel 3]",
+          "continuityNote": "Pebbles tumbling and dark mist curling from rocks [Page 49/62, Panel 3]",
           "imagePrompt": "Suspenseful wide view of loose pebbles clattering down a dark rocky crevice as a faint wisp of gray mist curls out.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Tahmuras",
-              "text": "پدر… صدایی از میانِ آن تخته‌سنگ‌ها می‌آید!",
+              "text": "پدر… صدایی از میانِ آن تخته‌سنگ‌ها می‌آید! هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
               "type": "whisper",
               "position": "top-left",
               "tailDirection": "right"
@@ -3059,7 +3213,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 48,
+      "pageNumber": 50,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "پدید آمد از دور چیزی دراز",
@@ -3068,10 +3222,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p48_1.png",
+          "fileName": "p50_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [],
-          "continuityNote": "Giant mythic black serpent coiling between boulders [Page 48/60, Panel 1]",
+          "continuityNote": "Giant mythic black serpent coiling between boulders [Page 50/62, Panel 1]",
           "imagePrompt": "Dramatic vertical reveal of a colossal sleek charcoal-black mythic mountain serpent coiling swiftly between towering granite boulders, two glowing ruby-amber eyes and a dramatic puff of dark smoke rising from its jaws in exciting graphic-novel adventure style.",
           "chainPreviousPanel": false,
           "narrationBox": "از دور پیکری دراز، سیاه‌رنگ و تیزتاز پدیدار شد؛ دو چشمِ سرخش در سایه می‌درخشید و از دهانش دود برمی‌خاست!",
@@ -3080,12 +3234,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p48_2.png",
+          "fileName": "p50_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Tahmuras"
           ],
-          "continuityNote": "Tahmuras and scouts stepping back in awe [Page 48/60, Panel 2]",
+          "continuityNote": "Tahmuras and scouts stepping back in awe [Page 50/62, Panel 2]",
           "imagePrompt": "Young Tahmuras and the mountain scouts stepping quickly behind a stone ledge in stunned amazement.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3102,12 +3256,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p48_3.png",
+          "fileName": "p50_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang stepping forward calmly to grab stone [Page 48/60, Panel 3]",
+          "continuityNote": "Hushang stepping forward calmly to grab stone [Page 50/62, Panel 3]",
           "imagePrompt": "Fearless King Hushang stepping directly between his companions and the giant serpent, eyeing a heavy jagged flint stone at his feet.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3126,7 +3280,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 49,
+      "pageNumber": 51,
       "layoutType": "diagonal_action",
       "shahnamehPoem": {
         "hemistich1": "نگه کرد هوشنگ باهوش و سنگ",
@@ -3135,12 +3289,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p49_1.png",
+          "fileName": "p51_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang hoisting heavy jagged flint rock [Page 49/60, Panel 1]",
+          "continuityNote": "Hushang hoisting heavy jagged flint rock [Page 51/62, Panel 1]",
           "imagePrompt": "Dynamic diagonal shot of King Hushang lifting a heavy dark flint rock effortlessly with powerful athletic grace.",
           "chainPreviousPanel": false,
           "narrationBox": "هوشنگِ تیزچنگ سنگِ گرانی برگرفت و با زورِ کیانی به سوی مارِ سیاه رها کرد!",
@@ -3149,12 +3303,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p49_2.png",
+          "fileName": "p51_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang hurling flint with kinetic force [Page 49/60, Panel 2]",
+          "continuityNote": "Hushang hurling flint with kinetic force [Page 51/62, Panel 2]",
           "imagePrompt": "Explosive mid-throw pose of King Hushang hurling the flint stone through the twilight gorge with sweeping motion trails.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3163,10 +3317,10 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p49_3.png",
+          "fileName": "p51_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [],
-          "continuityNote": "Serpent darting sideways as stone hurtles toward boulder [Page 49/60, Panel 3]",
+          "continuityNote": "Serpent darting sideways as stone hurtles toward boulder [Page 51/62, Panel 3]",
           "imagePrompt": "The swift black serpent slipping sideways into a narrow crevice just as the flying flint rock rockets straight toward a massive dark boulder behind it!",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3185,7 +3339,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 50,
+      "pageNumber": 52,
       "layoutType": "manga_five",
       "shahnamehPoem": {
         "hemistich1": "فروغی پدید آمد از هر دو سنگ",
@@ -3194,10 +3348,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p50_1.png",
+          "fileName": "p52_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [],
-          "continuityNote": "Flint hitting boulder unleashing blinding golden sparks [Page 50/60, Panel 1]",
+          "continuityNote": "Flint hitting boulder unleashing blinding golden sparks [Page 52/62, Panel 1]",
           "imagePrompt": "Iconic panoramic impact panel: the hurled flint slams into the dark granite boulder — CRACK! — unleashing a dazzling fountain of bright golden-orange sparks across the twilight gorge!",
           "chainPreviousPanel": false,
           "narrationBox": "سنگِ خرد بر سنگِ گران کوبیده شد… و ناگهان از دلِ سنگِ سرد، نخستین فروغِ آتش در تاریخِ بشر زبانه کشید!",
@@ -3206,10 +3360,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p50_2.png",
+          "fileName": "p52_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [],
-          "continuityNote": "Sparks igniting dry mountain twigs into first flame [Page 50/60, Panel 2]",
+          "continuityNote": "Sparks igniting dry mountain twigs into first flame [Page 52/62, Panel 2]",
           "imagePrompt": "Macro square close-up of glowing golden sparks landing on dry golden mountain brush and blossoming into a bright dancing flame.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3218,12 +3372,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p50_3.png",
+          "fileName": "p52_3.png",
           "aspectRatio": "1:1",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang face lit by warm firelight for first time [Page 50/60, Panel 3]",
+          "continuityNote": "Hushang face lit by warm firelight for first time [Page 52/62, Panel 3]",
           "imagePrompt": "Square close-up of King Hushang's amazed face illuminated by flickering warm orange-gold firelight for the very first time in human history.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3232,12 +3386,12 @@
         },
         {
           "panelIndex": 4,
-          "fileName": "p50_4.png",
+          "fileName": "p52_4.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Tahmuras"
           ],
-          "continuityNote": "Tahmuras feeling magical warmth of flame [Page 50/60, Panel 4]",
+          "continuityNote": "Tahmuras feeling magical warmth of flame [Page 52/62, Panel 4]",
           "imagePrompt": "Tall shot of young Tahmuras and companions stepping closer in breathless wonder, holding out their palms toward the comforting golden glow.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3254,12 +3408,12 @@
         },
         {
           "panelIndex": 5,
-          "fileName": "p50_5.png",
+          "fileName": "p52_5.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang bowing in gratitude before sacred fire [Page 50/60, Panel 5]",
+          "continuityNote": "Hushang bowing in gratitude before sacred fire [Page 52/62, Panel 5]",
           "imagePrompt": "Reverent tall shot of King Hushang bowing gracefully beside the crackling golden flame, lifting his gaze in gratitude toward the starry sky.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3278,7 +3432,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 51,
+      "pageNumber": 53,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "که او را فروغی چنین هدیه داد",
@@ -3287,13 +3441,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p51_1.png",
+          "fileName": "p53_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Carrying first glowing torch back to Alborz village [Page 51/60, Panel 1]",
+          "continuityNote": "Carrying first glowing torch back to Alborz village [Page 53/62, Panel 1]",
           "imagePrompt": "Heroic twilight procession: King Hushang carrying the very first blazing pine torch high up the Alborz trail toward the waiting village, warm amber light reflecting off surprised faces.",
           "chainPreviousPanel": false,
           "narrationBox": "هوشنگ در برابرِ آفریدگار نیایش کرد و آن نورِ پاک را هدیه‌ای آسمانی خواند که شب و زمستان را شکست می‌داد.",
@@ -3310,12 +3464,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p51_2.png",
+          "fileName": "p53_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hushang sharing flame with amazed crowd [Page 51/60, Panel 2]",
+          "continuityNote": "Hushang sharing flame with amazed crowd [Page 53/62, Panel 2]",
           "imagePrompt": "King Hushang lighting dry cedar logs in the center of the Alborz terrace as children gasp in delighted wonder.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3334,7 +3488,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 52,
+      "pageNumber": 54,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "شب آمد بر افروخت آتش چو کوه",
@@ -3343,13 +3497,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p52_1.png",
+          "fileName": "p54_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "First Festival of Sadeh towering bonfire [Page 52/60, Panel 1]",
+          "continuityNote": "First Festival of Sadeh towering bonfire [Page 54/62, Panel 1]",
           "imagePrompt": "Spectacular wide night panorama on the Alborz plateau: a colossal golden bonfire blazing brightly against the starry indigo sky, glowing embers floating upward like fireflies while hundreds of smiling people gather in celebration.",
           "chainPreviousPanel": false,
           "narrationBox": "آن شب هوشنگ آتشی به بلندیِ کوه برافروخت و نخستین «جشنِ سده» را با شادی، سرود و امید برپا کرد!",
@@ -3358,10 +3512,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p52_2.png",
+          "fileName": "p54_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [],
-          "continuityNote": "Children laughing around warm golden glow [Page 52/60, Panel 2]",
+          "continuityNote": "Children laughing around warm golden glow [Page 54/62, Panel 2]",
           "imagePrompt": "Warm square close-up of laughing children clapping in rhythm as golden firelight dances across their faces.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3370,13 +3524,13 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p52_3.png",
+          "fileName": "p54_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Hushang naming the Festival of Sadeh [Page 52/60, Panel 3]",
+          "continuityNote": "Hushang naming the Festival of Sadeh [Page 54/62, Panel 3]",
           "imagePrompt": "King Hushang raising his arms joyfully beside beaming Prince Tahmuras before the towering Sadeh flames.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3390,7 +3544,7 @@
             },
             {
               "speaker": "King Tahmuras",
-              "text": "زیباترین شبِ تمامِ عمرم است، پدر!",
+              "text": "زیباترین شبِ تمامِ عمرم است، پدر! هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -3402,7 +3556,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 53,
+      "pageNumber": 55,
       "layoutType": "grid_quad",
       "shahnamehPoem": {
         "hemistich1": "نخستین یکی گوهر آمد به چنگ",
@@ -3411,12 +3565,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p53_1.png",
+          "fileName": "p55_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Building first stone furnace in Alborz [Page 53/60, Panel 1]",
+          "continuityNote": "Building first stone furnace in Alborz [Page 55/62, Panel 1]",
           "imagePrompt": "King Hushang and eager mountain smiths tending the very first glowing stone furnace, pumping leather bellows to turn the coals bright white-gold.",
           "chainPreviousPanel": false,
           "narrationBox": "به یاریِ آتش، رازِ سنگ‌های تیره گشوده شد! هوشنگ نخستین کوره را ساخت و آهنِ آبگون را از دلِ سنگِ خارا بیرون کشید.",
@@ -3433,12 +3587,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p53_2.png",
+          "fileName": "p55_2.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Molten iron pouring into stone mold [Page 53/60, Panel 2]",
+          "continuityNote": "Molten iron pouring into stone mold [Page 55/62, Panel 2]",
           "imagePrompt": "Glowing orange-gold molten iron streaming smoothly from a clay crucible into a carved sandstone tool mold.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3447,12 +3601,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p53_3.png",
+          "fileName": "p55_3.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Hammering glowing iron bar on anvil [Page 53/60, Panel 3]",
+          "continuityNote": "Hammering glowing iron bar on anvil [Page 55/62, Panel 3]",
           "imagePrompt": "Dynamic shot of King Hushang striking a glowing bar of iron on a flat granite anvil, sending bright sparks arcing through the sunlit workshop.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3461,12 +3615,12 @@
         },
         {
           "panelIndex": 4,
-          "fileName": "p53_4.png",
+          "fileName": "p55_4.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Tahmuras"
           ],
-          "continuityNote": "Tahmuras admiring gleaming iron ingot [Page 53/60, Panel 4]",
+          "continuityNote": "Tahmuras admiring gleaming iron ingot [Page 55/62, Panel 4]",
           "imagePrompt": "Young Tahmuras holding up a cooled, shimmering steel-gray iron blade with wide amazed eyes.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3485,7 +3639,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 54,
+      "pageNumber": 56,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "چو بشناخت آهنگری پیشه کرد",
@@ -3494,13 +3648,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p54_1.png",
+          "fileName": "p56_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Craftspeople using first saws and chisels [Page 54/60, Panel 1]",
+          "continuityNote": "Craftspeople using first saws and chisels [Page 56/62, Panel 1]",
           "imagePrompt": "Bustling sunlit timber yard where joyful carpenters saw smooth cedar planks and carve graceful wooden arches using Hushang's newly forged iron saws and chisels.",
           "chainPreviousPanel": false,
           "narrationBox": "چون آهنگری پدید آمد، اره، تبر و تیشه ساخته شد و نجاران و بنایان شهرهای استوار و زیبا بنا کردند!",
@@ -3517,12 +3671,12 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p54_2.png",
+          "fileName": "p56_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Rise of first sunlit stone-and-timber town [Page 54/60, Panel 2]",
+          "continuityNote": "Rise of first sunlit stone-and-timber town [Page 56/62, Panel 2]",
           "imagePrompt": "Wide sunlit view of a thriving, beautifully crafted Persian mountain town with warm tiled roofs, stone archways, and welcoming plazas below Alborz.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3541,7 +3695,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 55,
+      "pageNumber": 57,
       "layoutType": "cinematic_inset",
       "shahnamehPoem": {
         "hemistich1": "به جوی و به رود آب‌ها راه کرد",
@@ -3550,12 +3704,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p55_1.png",
+          "fileName": "p57_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Opening stone sluice gate into irrigation canals [Page 55/60, Panel 1]",
+          "continuityNote": "Opening stone sluice gate into irrigation canals [Page 57/62, Panel 1]",
           "imagePrompt": "Sweeping sunlit panorama of King Hushang and cheerful villagers lifting a heavy cedar sluice gate, sending sparkling blue mountain river water rushing down newly dug canals across golden valleys.",
           "chainPreviousPanel": false,
           "narrationBox": "سپس هوشنگ چارهٔ آب ساخت؛ از رودهای خروشان جوی‌ها و نهرها کشید تا دشت‌های تشنه جان بگیرند!",
@@ -3564,10 +3718,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p55_2.png",
+          "fileName": "p57_2.png",
           "aspectRatio": "1:1",
           "charactersToTag": [],
-          "continuityNote": "Water glistening across thirsty soil [Page 55/60, Panel 2]",
+          "continuityNote": "Water glistening across thirsty soil [Page 57/62, Panel 2]",
           "imagePrompt": "Bright square close-up of clear sparkling mountain water flowing smoothly into terraced furrows beneath bright morning light.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3576,12 +3730,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p55_3.png",
+          "fileName": "p57_3.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Farmers celebrating flowing canals [Page 55/60, Panel 3]",
+          "continuityNote": "Farmers celebrating flowing canals [Page 57/62, Panel 3]",
           "imagePrompt": "Smiling farmers splashing cool canal water joyfully as green meadows begin to stretch across the wide plain.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3600,7 +3754,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 56,
+      "pageNumber": 58,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "چراگاه مردم بدان برفزود",
@@ -3609,10 +3763,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p56_1.png",
+          "fileName": "p58_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [],
-          "continuityNote": "Golden wheat harvest below Alborz peaks [Page 56/60, Panel 1]",
+          "continuityNote": "Golden wheat harvest below Alborz peaks [Page 58/62, Panel 1]",
           "imagePrompt": "Tall radiant golden-hour shot of swaying amber wheat fields stretching all the way to the towering snow-capped twin peaks of Mount Alborz.",
           "chainPreviousPanel": false,
           "narrationBox": "دانه در خاکِ سیراب افشانده شد؛ گندمزارهای طلایی سر برآوردند و گله‌های گاو و گوسفند در چراگاه‌های سبز رمیدند.",
@@ -3621,10 +3775,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p56_2.png",
+          "fileName": "p58_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [],
-          "continuityNote": "Baking first warm bread over hearth [Page 56/60, Panel 2]",
+          "continuityNote": "Baking first warm bread over hearth [Page 58/62, Panel 2]",
           "imagePrompt": "Warm welcoming scene of villagers baking fragrant golden flatbreads over a glowing clay hearth, smiling together.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3641,13 +3795,13 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p56_3.png",
+          "fileName": "p58_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Hushang and Tahmuras watching grazing herds [Page 56/60, Panel 3]",
+          "continuityNote": "Hushang and Tahmuras watching grazing herds [Page 58/62, Panel 3]",
           "imagePrompt": "King Hushang and grown Prince Tahmuras riding gently past peaceful herds of sheep and cattle grazing beside blossoming orchards.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3666,7 +3820,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 57,
+      "pageNumber": 59,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "کز آباد کردن جهان شاد کرد",
@@ -3675,12 +3829,12 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p57_1.png",
+          "fileName": "p59_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang"
           ],
-          "continuityNote": "Silver-streaked King Hushang overlooking thriving kingdom [Page 57/60, Panel 1]",
+          "continuityNote": "Silver-streaked King Hushang overlooking thriving kingdom [Page 59/62, Panel 1]",
           "imagePrompt": "Dignified panoramic sunset shot of older, silver-streaked King Hushang standing at the limestone balustrade of his hilltop court, looking over glowing village hearths and green terraced valleys.",
           "chainPreviousPanel": false,
           "narrationBox": "چهل سالِ پرشکوه با هوش، تلاش و دادگری گذشت و جهانی به نیکی و سپاس از شاه هوشنگ یاد می‌کرد.",
@@ -3697,20 +3851,20 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p57_2.png",
+          "fileName": "p59_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Grown Prince Tahmuras joining his father [Page 57/60, Panel 2]",
+          "continuityNote": "Grown Prince Tahmuras joining his father [Page 59/62, Panel 2]",
           "imagePrompt": "Broad-shouldered grown Prince Tahmuras in bronze scale armor and crimson cloak stepping respectfully beside his father as evening stars appear.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Tahmuras",
-              "text": "پدر، کارِ تو جهان را برای همیشه دگرگون کرد.",
+              "text": "پدر، کارِ تو جهان را برای همیشه دگرگون کرد. هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
               "type": "speech",
               "position": "bottom-right",
               "tailDirection": "left"
@@ -3722,7 +3876,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 58,
+      "pageNumber": 60,
       "layoutType": "asymmetric_story",
       "shahnamehPoem": {
         "hemistich1": "برنجید و گسترد و خورد و سپرد",
@@ -3731,13 +3885,13 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p58_1.png",
+          "fileName": "p60_1.png",
           "aspectRatio": "9:16",
           "charactersToTag": [
             "King Hushang",
             "King Tahmuras"
           ],
-          "continuityNote": "Hushang passing royal golden clasp to Tahmuras [Page 58/60, Panel 1]",
+          "continuityNote": "Hushang passing royal golden clasp to Tahmuras [Page 60/62, Panel 1]",
           "imagePrompt": "Emotional vertical golden-hour scene: King Hushang fastening a gleaming golden royal clasp onto Tahmuras's crimson cloak while twin Alborz peaks glow amber behind them.",
           "chainPreviousPanel": false,
           "narrationBox": "هوشنگِ بزرگ رنج برد، ساخت، بخشید و جز نامِ نیک از خود بر جای نگذاشت؛ اکنون مشعلِ ایران به دستِ نسلِ تازه رسید…",
@@ -3754,19 +3908,19 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p58_2.png",
+          "fileName": "p60_2.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Tahmuras"
           ],
-          "continuityNote": "Tahmuras coiling glowing golden lasso [Page 58/60, Panel 2]",
+          "continuityNote": "Tahmuras coiling glowing golden lasso [Page 60/62, Panel 2]",
           "imagePrompt": "Close-up of resolute King Tahmuras gripping his coiled, shimmering golden lasso with fearless royal determination.",
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [
             {
               "speaker": "King Tahmuras",
-              "text": "سوگند می‌خورم از این نور و مردمانش پاسداری کنم، پدر!",
+              "text": "سوگند می‌خورم از این نور و مردمانش پاسداری کنم، پدر! هر روز در کنارِ تو رازِ تازه‌ای از شکوهِ این جهان می‌آموزم!",
               "type": "speech",
               "position": "bottom-left",
               "tailDirection": "right"
@@ -3776,12 +3930,12 @@
         },
         {
           "panelIndex": 3,
-          "fileName": "p58_3.png",
+          "fileName": "p60_3.png",
           "aspectRatio": "4:3",
           "charactersToTag": [
             "King Tahmuras"
           ],
-          "continuityNote": "Dramatic teaser for Volume 2 Tahmuras the Demon-Binder [Page 58/60, Panel 3]",
+          "continuityNote": "Dramatic teaser for Volume 2 Tahmuras the Demon-Binder [Page 60/62, Panel 3]",
           "imagePrompt": "Epic closing teaser shot: King Tahmuras standing heroically against distant storm clouds flickering above the northern canyon — setting up Volume 2: Tahmuras the Demon-Binder!",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3800,7 +3954,7 @@
     },
     {
       "sourceFile": "06-hushang-and-fire.md",
-      "pageNumber": 59,
+      "pageNumber": 61,
       "layoutType": "bleed_merge",
       "shahnamehPoem": {
         "hemistich1": "بسی رنج برد اندر آن روزگار",
@@ -3809,10 +3963,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p59_1.png",
+          "fileName": "p61_1.png",
           "aspectRatio": "16:9",
           "charactersToTag": [],
-          "continuityNote": "Eternal Sadeh fire glowing on Alborz ridge at night [Page 59/60, Panel 1]",
+          "continuityNote": "Eternal Sadeh fire glowing on Alborz ridge at night [Page 61/62, Panel 1]",
           "imagePrompt": "Serene, majestic wide night panorama of a warm golden Sadeh beacon burning brightly atop the Alborz ridge, illuminating peaceful mountain homes far below.",
           "chainPreviousPanel": false,
           "narrationBox": "و چنین پایان یافت دفترِ نخست: از سپیده‌دمِ خرد و تاجِ کیومرث، تا شجاعتِ سیامک و شعلهٔ جاودانِ آتشِ هوشنگ.",
@@ -3821,10 +3975,10 @@
         },
         {
           "panelIndex": 2,
-          "fileName": "p59_2.png",
+          "fileName": "p61_2.png",
           "aspectRatio": "16:9",
           "charactersToTag": [],
-          "continuityNote": "Starry Persian sky promising Volume 2 [Page 59/60, Panel 2]",
+          "continuityNote": "Starry Persian sky promising Volume 2 [Page 61/62, Panel 2]",
           "imagePrompt": "A luminous golden shooting star arcing cleanly across the deep sapphire Persian night sky above the snow-capped twin peaks of Mount Alborz.",
           "chainPreviousPanel": true,
           "narrationBox": "",
@@ -3835,7 +3989,7 @@
     },
     {
       "sourceFile": "99-back-cover.md",
-      "pageNumber": 60,
+      "pageNumber": 62,
       "layoutType": "splash_cover",
       "shahnamehPoem": {
         "hemistich1": "ز هوشنگ ماند این سده یادگار",
@@ -3844,10 +3998,10 @@
       "panels": [
         {
           "panelIndex": 1,
-          "fileName": "p60_1.png",
+          "fileName": "p62_1.png",
           "aspectRatio": "3:4",
           "charactersToTag": [],
-          "continuityNote": "Alborz collector back cover [Page 60/60, Panel 1]",
+          "continuityNote": "Alborz collector back cover [Page 62/62, Panel 1]",
           "imagePrompt": "Atmospheric collector's edition back cover artwork (no text, no characters): twilight view of the iconic twin snow-capped peaks of Mount Alborz glowing warmly from the distant Festival of Sadeh firelight below, drifting golden embers rising into a starry deep-indigo Persian sky.",
           "chainPreviousPanel": false,
           "narrationBox": "",

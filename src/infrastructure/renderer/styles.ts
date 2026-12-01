@@ -496,32 +496,32 @@ body.editor-mode .draggable.selected { outline: 2px solid #3b82f6; outline-offse
 
 /* Editorial Narration Box */
 .narration-box {
-  position: absolute; top: 14px; right: 14px; max-width: 265px;
+  position: absolute; top: 14px; right: 14px; max-width: 315px;
   background: linear-gradient(180deg, rgba(255, 253, 248, 0.97) 0%, rgba(246, 239, 224, 0.97) 100%);
   border: 1.5px solid #18181b;
   border-right: 4px solid #d97706;
   border-radius: 6px;
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.34);
-  padding: 8px 13px;
-  font-size: 12.8px; line-height: 1.7; font-weight: 700; color: #18181b;
+  padding: 9px 14px;
+  font-size: 12.6px; line-height: 1.72; font-weight: 700; color: #18181b;
 }
 
 /* Speech Bubbles & Unified 2-Pass SVG Bubble+Tail */
 .bubble {
-  position: absolute; max-width: 230px; min-width: 105px;
+  position: absolute; max-width: 295px; min-width: 120px;
   background: transparent !important; color: #111; border: none !important;
-  padding: 13px 18px; text-align: center;
-  font-size: 13px; line-height: 1.55; font-weight: 700;
+  padding: 14px 20px; text-align: center;
+  font-size: 12.6px; line-height: 1.62; font-weight: 700;
   box-shadow: none !important;
 }
 .bubble .editable { position: relative; z-index: 4; }
 .bubble-tail-svg {
   position: absolute; top: 0; left: 0; width: 100%; height: 100%;
   overflow: visible; pointer-events: none; z-index: 1;
-  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.34));
+  filter: drop-shadow(0 6px 16px rgba(15, 23, 42, 0.24));
 }
 .bubble-shout .bubble-tail-svg {
-  filter: drop-shadow(2px 3px 0 rgba(220, 38, 38, 0.72));
+  filter: drop-shadow(0 5px 14px rgba(185, 28, 28, 0.32));
 }
 .bubble.tail-none .tail-handle { display: none !important; }
 

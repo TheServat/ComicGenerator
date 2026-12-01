@@ -404,9 +404,8 @@ function renderBubbleTail(el) {
   const isWhisper = el.classList.contains('bubble-whisper');
   const hasTail = !el.classList.contains('tail-none') && ![bx, by, tx, ty].some(v => Number.isNaN(v));
 
-  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : (isShout ? 3.5 : isWhisper ? 2 : 3);
-  const strokeColor = isWhisper ? '#475569' : '#111111';
-  const shadowColor = isShout ? '#dc2626' : 'rgba(0,0,0,0.85)';
+  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : (isShout ? 1.8 : 1.1);
+  const strokeColor = isShout ? '#dc2626' : isWhisper ? 'rgba(71,85,105,0.45)' : 'rgba(15,23,42,0.22)';
   const dashAttr = isWhisper ? ' stroke-dasharray="5 4"' : '';
 
   // Shape helper for unified 2-pass SVG bubble body (soft drop-shadow via CSS filter — zero extra line under stretched tails!)
@@ -445,12 +444,22 @@ function renderBubbleTail(el) {
       const px = (-dy / len) * halfWidth;
       const py = (dx / len) * halfWidth;
 
-      // Anchor base inside the bubble center-to-base line so it merges seamlessly at ANY angle
+      // Anchor base inside the bubble center-to-base line with a smooth organic curved Bézier tail
       const abx = cx + (bx - cx) * 0.65;
       const aby = cy + (by - cy) * 0.65;
-      const pts = (abx + px).toFixed(1) + ',' + (aby + py).toFixed(1) + ' ' + tx.toFixed(1) + ',' + ty.toFixed(1) + ' ' + (abx - px).toFixed(1) + ',' + (aby - py).toFixed(1);
-      tailStroke = '<polygon points="' + pts + '" fill="' + strokeColor + '" stroke="' + strokeColor + '" stroke-width="' + (borderW * 2) + '"' + dashAttr + ' stroke-linejoin="round" />';
-      tailFill = '<polygon points="' + pts + '" fill="' + fill + '" stroke="none" />';
+      const midX = (abx + tx) / 2;
+      const midY = (aby + ty) / 2;
+      const curveSign = dx >= 0 ? -7 : 7;
+      const qx = midX + (-dy / len) * curveSign;
+      const qy = midY + (dx / len) * curveSign;
+      const tailPath =
+        'M ' + (abx + px).toFixed(1) + ',' + (aby + py).toFixed(1) +
+        ' Q ' + (qx + px * 0.4).toFixed(1) + ',' + (qy + py * 0.4).toFixed(1) +
+        ' ' + tx.toFixed(1) + ',' + ty.toFixed(1) +
+        ' Q ' + (qx - px * 0.3).toFixed(1) + ',' + (qy - py * 0.3).toFixed(1) +
+        ' ' + (abx - px).toFixed(1) + ',' + (aby - py).toFixed(1) + ' Z';
+      tailStroke = '<path d="' + tailPath + '" fill="' + strokeColor + '" stroke="' + strokeColor + '" stroke-width="' + (borderW * 2) + '"' + dashAttr + ' stroke-linejoin="round" />';
+      tailFill = '<path d="' + tailPath + '" fill="' + fill + '" stroke="none" />';
     }
   }
 

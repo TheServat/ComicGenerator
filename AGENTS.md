@@ -134,6 +134,8 @@ Every page's `panels.length` and each panel's `aspectRatio` **must strictly matc
 
 ## 3. Editorial & Audience Standards (Ages 10–16)
 
+> **Canonical Shahnameh Standard:** Always read [books/shahnameh/PRODUCTION_STANDARD.md](books/shahnameh/PRODUCTION_STANDARD.md) before writing or revising any Shahnameh volume (defines the opening "Meet the Cast" spread, 14–32 word full-sentence Persian dialogue & narration targets, ZWNJ rules, and zero-defect prompt hygiene).
+
 For the **Shahnameh** series (and any young-reader graphic novel):
 
 1. **Target Audience (Ages 10–16)**:

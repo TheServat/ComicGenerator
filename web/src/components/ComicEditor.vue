@@ -403,13 +403,23 @@ function getBubbleSvgParts(id: string, defaultType: string, defaultTailDir: stri
 
   const fill =
     (st.theme && THEME_PRESETS[st.theme]?.bg) ||
-    (bType === "shout" ? "#fef08a" : bType === "thought" ? "#f8fafc" : bType === "whisper" ? "#f1f5f9" : "#ffffff");
+    (bType === "shout"
+      ? "#fffbeb"
+      : bType === "thought"
+        ? "rgba(248,250,252,0.95)"
+        : bType === "whisper"
+          ? "rgba(241,245,249,0.93)"
+          : "rgba(255,255,255,0.95)");
   const isThought = bType === "thought";
   const isShout = bType === "shout";
   const isWhisper = bType === "whisper";
-  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : isShout ? 3.5 : isWhisper ? 2 : 3;
-  const strokeColor = isWhisper ? "#475569" : "#111111";
-  const shadowColor = isShout ? "#dc2626" : "rgba(0,0,0,0.85)";
+  const borderW = st.borderWidth ? parseFloat(st.borderWidth) : isShout ? 1.8 : 1.1;
+  const strokeColor = isShout
+    ? "#dc2626"
+    : isWhisper
+      ? "rgba(71,85,105,0.45)"
+      : "rgba(15,23,42,0.22)";
+  const shadowColor = isShout ? "rgba(185,28,28,0.32)" : "rgba(15,23,42,0.24)";
 
   let bx = st.tailBaseX;
   let by = st.tailBaseY;
@@ -1265,11 +1275,11 @@ onBeforeUnmount(() => {
 .ve-canvas-wrap.edit-on .draggable.selected { outline: 2px solid #6366f1; outline-offset: 3px; }
 .editable[contenteditable="true"] { outline: 2px solid #6366f1 !important; cursor: text !important; user-select: text !important; }
 
-.narration-box { position: absolute; top: 14px; right: 14px; max-width: 265px; background: linear-gradient(180deg, rgba(255,253,248,0.97), rgba(246,239,224,0.97)); border: 1.5px solid #18181b; border-right: 4px solid #d97706; border-radius: 6px; box-shadow: 0 8px 22px rgba(0,0,0,0.34); padding: 8px 13px; font-size: 12.8px; line-height: 1.7; font-weight: 700; color: #18181b; }
-.bubble { position: absolute; max-width: 230px; min-width: 105px; padding: 13px 18px; text-align: center; font-size: 13px; line-height: 1.55; font-weight: 700; color: #111; }
+.narration-box { position: absolute; top: 14px; right: 14px; max-width: 315px; background: linear-gradient(180deg, rgba(255,253,248,0.97), rgba(246,239,224,0.97)); border: 1.5px solid #18181b; border-right: 4px solid #d97706; border-radius: 6px; box-shadow: 0 8px 22px rgba(0,0,0,0.34); padding: 9px 14px; font-size: 12.6px; line-height: 1.72; font-weight: 700; color: #18181b; }
+.bubble { position: absolute; max-width: 295px; min-width: 120px; padding: 14px 20px; text-align: center; font-size: 12.6px; line-height: 1.62; font-weight: 700; color: #111; }
 .bubble .editable { position: relative; z-index: 4; }
-.bubble-tail-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.34)); }
-.bubble-shout .bubble-tail-svg { filter: drop-shadow(2px 3px 0 rgba(220,38,38,0.72)); }
+.bubble-tail-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; filter: drop-shadow(0 6px 16px rgba(15,23,42,0.24)); }
+.bubble-shout .bubble-tail-svg { filter: drop-shadow(0 5px 14px rgba(185,28,28,0.32)); }
 .tail-handle { display: none; position: absolute; width: 13px; height: 13px; border-radius: 50%; border: 2px solid #fff; z-index: 70; transform: translate(-50%, -50%); cursor: crosshair; box-shadow: 0 2px 6px rgba(0,0,0,0.7); }
 .tail-handle-base { background: #6366f1; }
 .tail-handle-tip { background: #f59e0b; }
