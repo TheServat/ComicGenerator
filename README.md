@@ -6,7 +6,7 @@ A Domain-Driven Design (DDD) platform for creating modern, collector-grade comic
 
 ## Google Flow Tool
 
-> **[Universal Comic Studio on Google Flow](https://flow.google.com/shared/tool/4d3ea837-1f36-4aa8-97e6-bafbafca75b5)**
+> **[Universal Comic Studio on Google Flow](https://flow.google.com/shared/tool/4b768f02-0650-427e-9c28-9f67086bd311)**
 
 ![Flow Tool Preview](flow/tool-preview.png)
 
@@ -33,7 +33,7 @@ cd web && npm install && npm run build && cd ..
 npm run build
 ```
 
-1. Open **[Universal Comic Studio on Google Flow](https://flow.google.com/shared/tool/4d3ea837-1f36-4aa8-97e6-bafbafca75b5)** and upload `books/<bookSlug>/volumes/<volumeSlug>/output/flow-bundle.json`.
+1. Open **[Universal Comic Studio on Google Flow](https://flow.google.com/shared/tool/4b768f02-0650-427e-9c28-9f67086bd311)** and upload `books/<bookSlug>/volumes/<volumeSlug>/output/flow-bundle.json`.
 2. Download generated panel images into `books/<bookSlug>/volumes/<volumeSlug>/output/panels/` and character sheets into `books/<bookSlug>/characters/`.
 3. Launch `npm run web` to fine-tune speech bubbles, layouts, and typography, then export print-ready PDFs.
 
@@ -161,7 +161,7 @@ VS Code auto-formatting and ESLint fix-on-save are configured in `.vscode/settin
 
 ## ابزار Google Flow
 
-> **[Universal Comic Studio در Google Flow](https://flow.google.com/shared/tool/4d3ea837-1f36-4aa8-97e6-bafbafca75b5)**
+> **[Universal Comic Studio در Google Flow](https://flow.google.com/shared/tool/4b768f02-0650-427e-9c28-9f67086bd311)**
 
 ![پیش‌نمایش ابزار Flow](flow/tool-preview.png)
 
@@ -187,7 +187,7 @@ cd web && npm install && npm run build && cd ..
 npm run build
 ```
 
-1. ابزار **[Universal Comic Studio](https://flow.google.com/shared/tool/4d3ea837-1f36-4aa8-97e6-bafbafca75b5)** را در Google Flow باز کنید و `books/<bookSlug>/volumes/<volumeSlug>/output/flow-bundle.json` را آپلود کنید.
+1. ابزار **[Universal Comic Studio](https://flow.google.com/shared/tool/4b768f02-0650-427e-9c28-9f67086bd311)** را در Google Flow باز کنید و `books/<bookSlug>/volumes/<volumeSlug>/output/flow-bundle.json` را آپلود کنید.
 2. پس از دانلود تصاویر تولیدشده از Flow، پنل‌ها را در `output/panels/` و کاراکترها را در `books/<bookSlug>/characters/` قرار دهید.
 3. با دستور `npm run web` ویرایشگر را باز کنید، حباب‌ها و چیدمان را نهایی کنید و خروجی PDF بگیرید.
 
