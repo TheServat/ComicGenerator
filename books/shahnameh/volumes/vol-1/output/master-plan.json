@@ -88,7 +88,7 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 1/50, Panel 1]: Cosmic dawn over Alborz",
           "imagePrompt": "Wide establishing comic shot. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 1.1: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
+          "narrationBox": "در سپیده‌دمِ آفرینش، پیش از هر تاج و تختی، نورِ خرد جهان را روشن کرد.",
           "speechBubbles": [],
           "sfx": ""
         },
@@ -106,9 +106,9 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
+              "text": "به نام خداوندِ جان و خرد… سفری بزرگ آغاز می‌شود!",
               "type": "speech",
-              "position": "top-left",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -126,7 +126,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "درخشش!"
         }
       ]
     },
@@ -149,16 +149,8 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 2/50, Panel 1]: Keyumars emerges as first king",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. King Keyumars standing in leopard-skin robes upon a sunlit cliff overlooking green valleys. Visual beat 2.1: emphasize royal majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "در آغاز آفرینش، خرد نخستین گوهر جهان بود.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "از دلِ کوهسارِ البرز، نخستین فرمانروای جهان قدم به روشنایی گذاشت.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -172,7 +164,15 @@
           "imagePrompt": "Tight emotional close-up. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 2.2: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "این کوه‌های سر به فلک، خانه‌ی امنِ فرزندانِ زمین خواهند بود.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -210,7 +210,7 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 3/50, Panel 1]: Cosmic dawn over Alborz",
           "imagePrompt": "Tight emotional close-up. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 3.1: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
+          "narrationBox": "خورشیدِ بهاری بر قله‌های برفی تابید و نخستین روزگارِ آدمیان کلید خورد.",
           "speechBubbles": [],
           "sfx": ""
         },
@@ -228,9 +228,9 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
+              "text": "بنگرید! جهان تازه چشم به روشنایی گشوده است.",
               "type": "speech",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
@@ -247,7 +247,15 @@
           "imagePrompt": "Dynamic diagonal action shot. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 3.3: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "باید از این زمینِ جوان پاسداری کنیم.",
+              "type": "thought",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -285,16 +293,8 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 4/50, Panel 1]: Keyumars emerges as first king",
           "imagePrompt": "Low-angle heroic composition. King Keyumars standing in leopard-skin robes upon a sunlit cliff overlooking green valleys. Visual beat 4.1: emphasize royal majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "در آغاز آفرینش، خرد نخستین گوهر جهان بود.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "کیومرث با پوششِ پلنگینه و دلی روشن، بر فرازِ صخره‌ای بلند ایستاد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -308,7 +308,15 @@
           "imagePrompt": "Dynamic diagonal action shot. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 4.2: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "پادشاهی یعنی پناه‌دادن به بی‌پناهان، نه زورگویی!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -323,7 +331,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "وزش!"
         }
       ]
     },
@@ -346,7 +354,7 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 5/50, Panel 1]: Cosmic dawn over Alborz",
           "imagePrompt": "Dynamic diagonal action shot. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 5.1: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
+          "narrationBox": "در آغاز، مردم نه خانه داشتند و نه جامه؛ کیومرث راهِ زیستن را به آنان آموخت.",
           "speechBubbles": [],
           "sfx": ""
         },
@@ -364,9 +372,9 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
+              "text": "بیایید گرد هم آییم تا از سرما و تاریکی نترسیم.",
               "type": "speech",
-              "position": "top-left",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -393,16 +401,8 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 6/50, Panel 1]: Keyumars emerges as first king",
           "imagePrompt": "Wide establishing comic shot. King Keyumars standing in leopard-skin robes upon a sunlit cliff overlooking green valleys. Visual beat 6.1: emphasize royal majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "در آغاز آفرینش، خرد نخستین گوهر جهان بود.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "فرّ ایزدی چون هاله‌ای طلایی بر شانه‌های نخستین شاهِ ایران می‌درخشید.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -416,7 +416,15 @@
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 6.2: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "هر کس در پیِ دانش باشد، راهِ روشنایی را می‌یابد.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -430,7 +438,15 @@
           "imagePrompt": "Tight emotional close-up. King Keyumars standing in leopard-skin robes upon a sunlit cliff overlooking green valleys. Visual beat 6.3: emphasize royal majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "خرد، نیرومندترین سپرِ انسان است.",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -482,7 +498,7 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 7/50, Panel 1]: Cosmic dawn over Alborz",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 7.1: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
+          "narrationBox": "بادِ کوهستان نامِ کیومرث را در دشت‌ها و دره‌های سرسبز پیچاند.",
           "speechBubbles": [],
           "sfx": ""
         },
@@ -500,9 +516,9 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
+              "text": "از امروز، داد و مهربانی قانونِ این سرزمین است.",
               "type": "speech",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
@@ -543,16 +559,8 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 8/50, Panel 1]: Keyumars emerges as first king",
           "imagePrompt": "Tight emotional close-up. King Keyumars standing in leopard-skin robes upon a sunlit cliff overlooking green valleys. Visual beat 8.1: emphasize royal majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "در آغاز آفرینش، خرد نخستین گوهر جهان بود.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "آدمیان از غارهای دورافتاده بیرون آمدند و به سوی نورِ دامنهٔ البرز شتافتند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -566,7 +574,15 @@
           "imagePrompt": "Low-angle heroic composition. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 8.2: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "خوش آمدید! در این دره برای همه جا و آرامش هست.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -604,7 +620,7 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 9/50, Panel 1]: Cosmic dawn over Alborz",
           "imagePrompt": "Low-angle heroic composition. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 9.1: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
+          "narrationBox": "سی سالِ پربرکت، زمین در صلح و سرسبزی نفس کشید.",
           "speechBubbles": [],
           "sfx": ""
         },
@@ -622,9 +638,9 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
-              "type": "speech",
-              "position": "top-left",
+              "text": "چه شگفت‌انگیز است وقتی ترس جایش را به امید می‌دهد.",
+              "type": "thought",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -641,7 +657,15 @@
           "imagePrompt": "Wide establishing comic shot. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 9.3: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "اما آیا این آرامش همیشگی خواهد ماند؟",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -679,16 +703,8 @@
           "continuityNote": "آغاز کتاب و ستایش خرد [Story Page 10/50, Panel 1]: Keyumars emerges as first king",
           "imagePrompt": "Dynamic diagonal action shot. King Keyumars standing in leopard-skin robes upon a sunlit cliff overlooking green valleys. Visual beat 10.1: emphasize royal majesty. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "در آغاز آفرینش، خرد نخستین گوهر جهان بود.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "ای مردمان، خرد و داد چراغِ راهِ ماست.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "تختِ کیومرث نه از زر، که از مهرِ مردمان و شکوهِ کوهسار ساخته شده بود.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -702,7 +718,15 @@
           "imagePrompt": "Wide establishing comic shot. Radiant golden sunrise breaking over primordial Persian mountain peaks and swirling nebulae. Visual beat 10.2: emphasize grand cosmic light. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "تا خرد چراغِ ماست، هیچ طوفانی خاموشش نمی‌کند.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -740,16 +764,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 11/50, Panel 1]: Morning court outside mountain cave",
           "imagePrompt": "Wide establishing comic shot. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 11.1: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "با مهر و داد، این کوهسار پناه همه است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "شیران، پلنگان و آهوان نیز از مهرِ کیومرث رام شدند و در کنارِ مردمان نشستند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -767,10 +783,17 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
+              "text": "ببین سیامک! حتی جانورانِ کوهستان زبانِ مهربانی را می‌فهمند.",
               "type": "speech",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
+            },
+            {
+              "speaker": "Prince Siamak",
+              "text": "پدر، همه‌چیز در سایه‌ی تو رنگِ آرامش گرفته است!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
             }
           ],
           "sfx": ""
@@ -797,16 +820,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 12/50, Panel 1]: Keyumars counsels young Siamak",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 12.1: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "جانورانِ وحشی و آدمیان در سایهٔ دادِ کیومرث گرد آمدند.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سیامک، پسرِ برومند و دلیرِ کیومرث، امیدِ فردای سرزمین بود.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -820,7 +835,15 @@
           "imagePrompt": "Tight emotional close-up. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 12.2: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "می‌خواهم روزی مثلِ تو نگهبانِ این کوه‌ها باشم، پدر.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -835,7 +858,15 @@
           "imagePrompt": "Low-angle heroic composition. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 12.3: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "دلِ شجاع خوب است پسرم، اما شجاعت بی‌خرد خطرناک است.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -888,16 +919,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 13/50, Panel 1]: Morning court outside mountain cave",
           "imagePrompt": "Tight emotional close-up. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 13.1: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "با مهر و داد، این کوهسار پناه همه است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "بامدادان در پیشگاهِ غارِ سنگی، انجمنِ صلحِ آدمیان و جانوران برپا می‌شد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -915,9 +938,9 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
+              "text": "امروز راه‌های تازه به سوی چشمه‌های کوه می‌گشاییم.",
               "type": "speech",
-              "position": "top-left",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -934,7 +957,15 @@
           "imagePrompt": "Dynamic diagonal action shot. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 13.3: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "من و یارانم پیش‌قراولِ مسیر خواهیم بود!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         }
       ]
@@ -959,16 +990,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 14/50, Panel 1]: Keyumars counsels young Siamak",
           "imagePrompt": "Low-angle heroic composition. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 14.1: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "جانورانِ وحشی و آدمیان در سایهٔ دادِ کیومرث گرد آمدند.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "پدر و پسر شانه‌به‌شانه از دامنه‌های سبز می‌گذشتند و به مردم دلگرمی می‌دادند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -982,7 +1005,15 @@
           "imagePrompt": "Dynamic diagonal action shot. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 14.2: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "پدر، چرا گاهی با نگرانی به افقِ شمال خیره می‌شوی؟",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -997,7 +1028,15 @@
           "imagePrompt": "Wide establishing comic shot. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 14.3: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "هر جا نوری بلند شود، سایه‌ای هم در کمینش می‌نشیند.",
+              "type": "whisper",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         }
       ]
@@ -1021,16 +1060,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 15/50, Panel 1]: Morning court outside mountain cave",
           "imagePrompt": "Dynamic diagonal action shot. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 15.1: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "با مهر و داد، این کوهسار پناه همه است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سیامک هر روز با نیزه‌ی چوبی و چابکیِ پلنگ، تن و روانش را می‌آزمود.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1047,10 +1078,10 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
-              "type": "speech",
-              "position": "top-left",
+              "speaker": "Prince Siamak",
+              "text": "اگر خطری به البرز نزدیک شود، نخست باید از من بگذرد!",
+              "type": "shout",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
@@ -1083,7 +1114,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "هوووش!"
         }
       ]
     },
@@ -1107,16 +1138,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 16/50, Panel 1]: Keyumars counsels young Siamak",
           "imagePrompt": "Wide establishing comic shot. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 16.1: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "جانورانِ وحشی و آدمیان در سایهٔ دادِ کیومرث گرد آمدند.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "کیومرث با لبخندی پرمهر اما دلی نگران، بالیدنِ فرزندش را تماشا می‌کرد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1130,7 +1153,15 @@
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 16.2: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "چقدر زود بزرگ شدی سیامک… چشم و چراغِ منی.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1145,7 +1176,15 @@
           "imagePrompt": "Tight emotional close-up. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 16.3: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "نگران نباش پدر، تا زنده‌ام نمی‌گذارم غمی به چهره‌ات بنشیند.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         }
       ]
@@ -1169,16 +1208,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 17/50, Panel 1]: Morning court outside mountain cave",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 17.1: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "با مهر و داد، این کوهسار پناه همه است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "در آن روزگار، دوستی و همکاری بزرگ‌ترین گنجِ مردمانِ البرز بود.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1196,9 +1227,9 @@
           "speechBubbles": [
             {
               "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
+              "text": "هیچ دشمنی بر مردمی که پشت هم بایستند پیروز نمی‌شود.",
               "type": "speech",
-              "position": "top-left",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -1226,16 +1257,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 18/50, Panel 1]: Keyumars counsels young Siamak",
           "imagePrompt": "Tight emotional close-up. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 18.1: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "جانورانِ وحشی و آدمیان در سایهٔ دادِ کیومرث گرد آمدند.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "غروبِ طلایی بر دره‌ها نشست و پرندگان بر شاخسارها آوازِ آرامش سر دادند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1249,7 +1272,15 @@
           "imagePrompt": "Low-angle heroic composition. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 18.2: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "بهترین شب‌های زندگی همین آرامشِ کنارِ مردمان است.",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1264,7 +1295,15 @@
           "imagePrompt": "Dynamic diagonal action shot. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 18.3: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "قدرِ این آرامش را بدان پسرم؛ روزهای آزمون در راهند.",
+              "type": "thought",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1317,16 +1356,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 19/50, Panel 1]: Morning court outside mountain cave",
           "imagePrompt": "Low-angle heroic composition. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 19.1: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "با مهر و داد، این کوهسار پناه همه است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "در دوردستِ افق، ابرهای خاکستری بی‌صدا بر فرازِ قله‌ها حلقه زدند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1343,10 +1374,10 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
+              "speaker": "Prince Siamak",
+              "text": "هوا ناگهان سرد شد… این بادِ معمولی نیست!",
               "type": "speech",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
@@ -1364,7 +1395,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "غرّشِ دور!"
         }
       ]
     },
@@ -1388,16 +1419,8 @@
           "continuityNote": "پادشاهی کیومرث بر کوهسار [Story Page 20/50, Panel 1]: Keyumars counsels young Siamak",
           "imagePrompt": "Dynamic diagonal action shot. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 20.1: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "جانورانِ وحشی و آدمیان در سایهٔ دادِ کیومرث گرد آمدند.",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدر، تا تو بر تختی، جهان آرام است.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "آخرین شبِ آرامش پیش از طوفان؛ کیومرث دستِ دعای خود را به سوی آسمان برد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1411,7 +1434,15 @@
           "imagePrompt": "Wide establishing comic shot. Sunlit terrace outside Keyumars's mountain cave; early humans sit listening while lions and deer rest calmly. Visual beat 20.2: emphasize peaceful harmony. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "ای آفریدگار، فرزندم و این سرزمین را در پناهِ خودت بدار.",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1426,7 +1457,15 @@
           "imagePrompt": "Medium dramatic over-the-shoulder shot. King Keyumars walks beside tall Prince Siamak along a mountain ridge overlooking the valley. Visual beat 20.3: emphasize father and son bond. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "فردا هر چه پیش آید، آماده خواهیم بود!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         }
       ]
@@ -1451,16 +1490,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 21/50, Panel 1]: Ahriman summons Black Demon",
           "imagePrompt": "Wide establishing comic shot. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 21.1: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "Ahriman",
-              "text": "تخت کیومرث را در هم بکوب، فرزندم!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "اما در ژرفای دره‌های تاریک، اهریمن تابِ دیدنِ شکوه و شادیِ کیومرث را نداشت.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1477,10 +1508,10 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
+              "speaker": "Ahriman",
+              "text": "همه در نور و شادی‌اند؟ این آرامش را به خاکستر تبدیل می‌کنم!",
               "type": "shout",
-              "position": "top-left",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -1514,7 +1545,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "غرررش!"
         }
       ]
     },
@@ -1538,16 +1569,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 22/50, Panel 1]: Siamak clashes with Black Demon",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. Visual beat 22.1: emphasize kinetic battle impact. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "اما در ژرفای تاریکی، اهریمن چشم به تاج کیومرث دوخته بود.",
-          "speechBubbles": [
-            {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "اهریمن فرزندِ غول‌پیکرش، دیوِ سیاه را از دلِ دود و آتشفشان فراخواند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1562,7 +1585,15 @@
           "imagePrompt": "Tight emotional close-up. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 22.2: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Ahriman",
+              "text": "برخیز فرزندم! سپاهی از سایه‌ها بساز و به سوی البرز بتاز!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1577,8 +1608,16 @@
           "imagePrompt": "Low-angle heroic composition. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. Visual beat 22.3: emphasize kinetic battle impact. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
-          "sfx": "رَعد!"
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "فرمانبردارم پدر! تاجِ کیومرث را زیرِ پا له خواهم کرد!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": "توفان!"
         }
       ]
     },
@@ -1602,16 +1641,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 23/50, Panel 1]: Ahriman summons Black Demon",
           "imagePrompt": "Tight emotional close-up. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 23.1: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "Ahriman",
-              "text": "تخت کیومرث را در هم بکوب، فرزندم!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سایه‌ای سنگین از شمال برخاست و آسمانِ آبی را در مهِ سیاه فرو برد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1628,14 +1659,14 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
+              "speaker": "Black Demon (Div)",
+              "text": "آدمیانِ ناتوان! وقتِ پایانِ پادشاهی‌تان رسیده است!",
               "type": "shout",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
-          "sfx": ""
+          "sfx": "لرزش!"
         }
       ]
     },
@@ -1659,16 +1690,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 24/50, Panel 1]: Siamak clashes with Black Demon",
           "imagePrompt": "Low-angle heroic composition. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. Visual beat 24.1: emphasize kinetic battle impact. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "اما در ژرفای تاریکی، اهریمن چشم به تاج کیومرث دوخته بود.",
-          "speechBubbles": [
-            {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سروشِ خجسته در جامه‌ای سپید فرود آمد و رازِ توطئهٔ اهریمن را به سیامک رساند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1683,7 +1706,15 @@
           "imagePrompt": "Dynamic diagonal action shot. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 24.2: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "پس دشمنِ پنهان آشکار شد! نباید بگذارم به پدرم برسند!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1698,7 +1729,15 @@
           "imagePrompt": "Wide establishing comic shot. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. Visual beat 24.3: emphasize kinetic battle impact. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "سلاحم را می‌آورم؛ جلوی این تاریکی می‌ایستم!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1753,16 +1792,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 25/50, Panel 1]: Ahriman summons Black Demon",
           "imagePrompt": "Dynamic diagonal action shot. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 25.1: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "Ahriman",
-              "text": "تخت کیومرث را در هم بکوب، فرزندم!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "اهریمن از دور با نیشخندی سرد، حرکتِ سپاهِ سیاه را زیرِ نظر داشت.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1779,10 +1810,10 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
-              "type": "shout",
-              "position": "top-left",
+              "speaker": "Ahriman",
+              "text": "عالی است! سیامکِ جوان خودش به دامِ ما می‌آید.",
+              "type": "whisper",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -1801,7 +1832,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "رَعد!"
+          "sfx": ""
         }
       ]
     },
@@ -1825,16 +1856,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 26/50, Panel 1]: Siamak clashes with Black Demon",
           "imagePrompt": "Wide establishing comic shot. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. Visual beat 26.1: emphasize kinetic battle impact. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "اما در ژرفای تاریکی، اهریمن چشم به تاج کیومرث دوخته بود.",
-          "speechBubbles": [
-            {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سیامک با پوششِ پلنگینه و دلی بی‌باک، تک‌وتنها در برابرِ دیوِ سیاه ایستاد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1849,7 +1872,15 @@
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 26.2: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "ای دیوِ تاریکی! تا نفس در سینه‌ام هست، پا به البرز نمی‌گذاری!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1864,8 +1895,16 @@
           "imagePrompt": "Tight emotional close-up. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. Visual beat 26.3: emphasize kinetic battle impact. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
-          "sfx": ""
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "هاهاها! با نیزه‌ای چوبی به جنگِ کوهِ سیاه آمده‌ای؟",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": "چکاچک!"
         }
       ]
     },
@@ -1889,16 +1928,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 27/50, Panel 1]: Ahriman summons Black Demon",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 27.1: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "Ahriman",
-              "text": "تخت کیومرث را در هم بکوب، فرزندم!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "نبردی نابرابر میانِ پهلوانِ جوان و غولِ اهریمنی در تنگهٔ سنگی درگرفت.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -1916,9 +1947,9 @@
           "speechBubbles": [
             {
               "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
+              "text": "نیروی من از زره نیست، از عشقِ به سرزمینم است!",
               "type": "shout",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
@@ -1936,7 +1967,15 @@
           "imagePrompt": "Low-angle heroic composition. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 27.3: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "این همه جسارت از کجا آورده‌ای، شاهزاده؟",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -1952,7 +1991,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "بوم!"
         }
       ]
     },
@@ -1976,16 +2015,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 28/50, Panel 1]: Siamak clashes with Black Demon",
           "imagePrompt": "Tight emotional close-up. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. Visual beat 28.1: emphasize kinetic battle impact. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "اما در ژرفای تاریکی، اهریمن چشم به تاج کیومرث دوخته بود.",
-          "speechBubbles": [
-            {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "صخره‌ها زیرِ گام‌های سنگینِ دیوِ سیاه می‌شکافت، اما سیامک عقب ننشست.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2000,7 +2031,15 @@
           "imagePrompt": "Low-angle heroic composition. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 28.2: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "مردم را نجات دهید! من اینجا نگهش می‌دارم!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2016,7 +2055,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "رَعد!"
+          "sfx": "شرررخ!"
         }
       ]
     },
@@ -2040,16 +2079,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 29/50, Panel 1]: Ahriman summons Black Demon",
           "imagePrompt": "Low-angle heroic composition. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 29.1: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "Ahriman",
-              "text": "تخت کیومرث را در هم بکوب، فرزندم!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "اهریمن نیرویی تاریک به میدان فرستاد و غبارِ نبرد همه‌جا را پوشاند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2066,14 +2097,21 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
+              "speaker": "Ahriman",
+              "text": "کارش را تمام کن! بگذار کیومرث طعمِ اندوه را بچشد!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            },
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "دیگر راهِ گریزی نداری، سیامک!",
               "type": "shout",
               "position": "top-left",
-              "tailDirection": "left"
+              "tailDirection": "right"
             }
           ],
-          "sfx": ""
+          "sfx": "غرشِ رعد!"
         }
       ]
     },
@@ -2097,16 +2135,8 @@
           "continuityNote": "رشک اهریمن و نبرد سیامک [Story Page 30/50, Panel 1]: Siamak clashes with Black Demon",
           "imagePrompt": "Dynamic diagonal action shot. Stormy valley under crimson lightning; Prince Siamak thrusts his bronze-tipped spear against the Black Demon's massive claws. Visual beat 30.1: emphasize kinetic battle impact. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "اما در ژرفای تاریکی، اهریمن چشم به تاج کیومرث دوخته بود.",
-          "speechBubbles": [
-            {
-              "speaker": "Prince Siamak",
-              "text": "تا جان در بدن دارم، پای به کوه نخواهی گذاشت!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سیامک دلیرانه جنگید و سرانجام در راهِ دفاع از میهن بر خاکِ البرز افتاد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2121,7 +2151,15 @@
           "imagePrompt": "Wide establishing comic shot. Volcanic subterranean cavern lit by crimson embers; shadowy Ahriman commands the hulking horned Black Demon. Visual beat 30.2: emphasize hellish rim lighting. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Prince Siamak",
+              "text": "پدر… هوشنگِ کوچک را… به امیدِ نور بزرگ کن…",
+              "type": "whisper",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2167,7 +2205,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "سکوت…"
         }
       ]
     },
@@ -2191,16 +2229,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 31/50, Panel 1]: Keyumars blesses Hushang for battle",
           "imagePrompt": "Wide establishing comic shot. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 31.1: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدرم رفت، اما خونش بی‌کین نخواهد ماند.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "با خبرِ شهادتِ سیامک، البرز در سوگی سنگین فرو رفت؛ حتی شیران و آهوان گریستند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2217,10 +2247,10 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
-              "type": "shout",
-              "position": "top-left",
+              "speaker": "King Keyumars",
+              "text": "آه سیامک… جهانِ من بی‌تو چه سرد و خاموش شد!",
+              "type": "speech",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
@@ -2238,8 +2268,16 @@
           "imagePrompt": "Tight emotional close-up. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 31.3: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
-          "sfx": "غُرّش!"
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "پدربزرگ، اشک‌هایت را پاک کن؛ یادِ پدرم هرگز نمی‌میرد!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
         }
       ]
     },
@@ -2263,16 +2301,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 32/50, Panel 1]: Hushang strikes down the Black Demon",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 32.1: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "هوشنگ جوان با سپاهِ آدمیان و جانوران به کین‌خواهی پدر برخاست.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سالی در سوگ گذشت تا دوباره پیامِ سروش آمد: «زمانِ برخاستن و دادخواهی است!»",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2287,7 +2317,15 @@
           "imagePrompt": "Tight emotional close-up. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 32.2: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "راست است! اگر در غم بمانیم، تاریکی بر جهان چیره می‌شود.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2302,7 +2340,15 @@
           "imagePrompt": "Low-angle heroic composition. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 32.3: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "من آماده‌ام پدربزرگ! راهِ پدرم را تمام خواهم کرد!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         }
       ]
@@ -2327,16 +2373,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 33/50, Panel 1]: Keyumars blesses Hushang for battle",
           "imagePrompt": "Tight emotional close-up. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 33.1: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدرم رفت، اما خونش بی‌کین نخواهد ماند.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "هوشنگ، فرزندِ تیزهوش و پهلوانِ سیامک، اکنون جوانی استوار و آمادهٔ نبرد بود.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2353,10 +2391,10 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
-              "type": "shout",
-              "position": "top-left",
+              "speaker": "King Keyumars",
+              "text": "هوشنگِ من، فرماندهیِ سپاهِ نور را به دستانِ تو می‌سپارم.",
+              "type": "speech",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -2374,7 +2412,15 @@
           "imagePrompt": "Dynamic diagonal action shot. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 33.3: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "با نامِ یزدان و یادِ پدرم، دیوِ سیاه را از این کوه می‌رانم!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2414,16 +2460,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 34/50, Panel 1]: Hushang strikes down the Black Demon",
           "imagePrompt": "Low-angle heroic composition. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 34.1: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "هوشنگ جوان با سپاهِ آدمیان و جانوران به کین‌خواهی پدر برخاست.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سپاهی شگفت‌انگیز گرد آمد: آدمیان، پریان، شیران، ببرها و عقاب‌های البرز!",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2438,7 +2476,15 @@
           "imagePrompt": "Dynamic diagonal action shot. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 34.2: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "امروز همه برای آزادیِ زمین یکی شده‌ایم! به پیش!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2454,7 +2500,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "غُرّش!"
+          "sfx": "غرّشِ سپاه!"
         }
       ]
     },
@@ -2478,16 +2524,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 35/50, Panel 1]: Keyumars blesses Hushang for battle",
           "imagePrompt": "Dynamic diagonal action shot. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 35.1: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدرم رفت، اما خونش بی‌کین نخواهد ماند.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "کیومرث در قلبِ لشکر و هوشنگ در پیشاپیشِ همه به سوی تنگهٔ دیوِ سیاه تاختند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2504,14 +2542,21 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
+              "speaker": "King Keyumars",
+              "text": "بنگر ای دشمن! نور هرگز شکست نمی‌خورد!",
               "type": "shout",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
+            },
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "چه هیاهویی است؟ آن پسرکِ گستاخ کیست که پیش می‌آید؟",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
             }
           ],
-          "sfx": ""
+          "sfx": "کوبش!"
         }
       ]
     },
@@ -2535,16 +2580,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 36/50, Panel 1]: Hushang strikes down the Black Demon",
           "imagePrompt": "Wide establishing comic shot. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 36.1: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "هوشنگ جوان با سپاهِ آدمیان و جانوران به کین‌خواهی پدر برخاست.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "برخوردِ دو سپاه چون تلاقیِ خورشید و شب، کوهستان را به لرزه انداخت.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2559,7 +2596,15 @@
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 36.2: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "من هوشنگم، پسرِ سیامک! آمده‌ام پاسخِ ستمت را بدهم!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2574,7 +2619,15 @@
           "imagePrompt": "Tight emotional close-up. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 36.3: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "پس تو هم به سرنوشتِ پدرت دچار می‌شوی!",
+              "type": "shout",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2605,7 +2658,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "انفجار!"
         }
       ]
     },
@@ -2629,16 +2682,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 37/50, Panel 1]: Keyumars blesses Hushang for battle",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 37.1: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدرم رفت، اما خونش بی‌کین نخواهد ماند.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "جانورانِ وفادارِ البرز صفِ دیوان را در هم شکستند و راه را برای هوشنگ گشودند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2656,9 +2701,9 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
+              "text": "سپاس ای یارانِ دلیر! اکنون نبردِ نهایی میانِ من و اوست!",
               "type": "shout",
-              "position": "top-left",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -2677,7 +2722,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "غُرّش!"
+          "sfx": "خروش!"
         }
       ]
     },
@@ -2701,16 +2746,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 38/50, Panel 1]: Hushang strikes down the Black Demon",
           "imagePrompt": "Tight emotional close-up. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 38.1: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "هوشنگ جوان با سپاهِ آدمیان و جانوران به کین‌خواهی پدر برخاست.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "هوشنگ با چابکی از ضربهٔ سنگینِ دیو گریخت و با تبرِ برنزی‌اش پاسخ داد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2725,7 +2762,15 @@
           "imagePrompt": "Low-angle heroic composition. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 38.2: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "Black Demon (Div)",
+              "text": "چگونه این‌همه سریع حرکت می‌کنی؟!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2740,8 +2785,16 @@
           "imagePrompt": "Dynamic diagonal action shot. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 38.3: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
-          "sfx": ""
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "این ضربه برایِ پدرم سیامک و همهٔ مردمانِ البرز است!",
+              "type": "shout",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": "ضربه!"
         }
       ]
     },
@@ -2765,16 +2818,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 39/50, Panel 1]: Keyumars blesses Hushang for battle",
           "imagePrompt": "Low-angle heroic composition. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 39.1: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Keyumars",
-              "text": "پدرم رفت، اما خونش بی‌کین نخواهد ماند.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "تاریکی در هم شکست و دیوِ سیاه در برابرِ ارادهٔ هوشنگ به زانو درآمد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2792,9 +2837,9 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
+              "text": "پیروز شدیم! سایهٔ دیوِ سیاه برای همیشه از این کوه رفت!",
               "type": "shout",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
@@ -2812,7 +2857,15 @@
           "imagePrompt": "Wide establishing comic shot. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 39.3: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "آفرین بر تو فرزندم… اکنون دلم آرام گرفت.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2828,7 +2881,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "فریادِ شادی!"
         }
       ]
     },
@@ -2852,16 +2905,8 @@
           "continuityNote": "سوگ کیومرث و کین‌خواهی هوشنگ [Story Page 40/50, Panel 1]: Hushang strikes down the Black Demon",
           "imagePrompt": "Dynamic diagonal action shot. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 40.1: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "هوشنگ جوان با سپاهِ آدمیان و جانوران به کین‌خواهی پدر برخاست.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "این ضربه، پاسخِ خونِ سیامک است!",
-              "type": "shout",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "کیومرثِ پیر با دلی آسوده تاجِ پادشاهی را بر سرِ هوشنگِ دادگر نهاد و بدرود گفت.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2876,7 +2921,15 @@
           "imagePrompt": "Wide establishing comic shot. Grieving Keyumars places his hand upon young Hushang's shoulder inside the torchlit cave. Visual beat 40.2: emphasize solemn resolve. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Keyumars",
+              "text": "جهان را با خرد و آبادانی بساز، ای شاهِ جوانِ ایران…",
+              "type": "whisper",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -2891,8 +2944,16 @@
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Volcanic pass at dawn: Hushang leaps forward with his bronze battle-axe, striking down the towering Black Demon. Visual beat 40.3: emphasize decisive strike. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
-          "sfx": "غُرّش!"
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "عهد می‌بندم راهِ تو را روشن‌تر از همیشه ادامه دهم.",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": ""
         }
       ]
     },
@@ -2915,16 +2976,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 41/50, Panel 1]: Flint sparks ignite the first flame",
           "imagePrompt": "Wide establishing comic shot. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 41.1: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "فروغی از دلِ سنگ! این هدیه‌ی یزدان است!",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "روزگارِ هوشنگ، عصرِ کشف و شگفتی بود؛ یک غروب در کوهستان حادثه‌ای تاریخ‌ساز رخ داد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2942,13 +2995,13 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
-              "type": "speech",
-              "position": "top-left",
+              "text": "ایست! آنجا میانِ صخره‌ها دو چشمِ سرخ می‌درخشد!",
+              "type": "shout",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
-          "sfx": ""
+          "sfx": "فشـشـش!"
         }
       ]
     },
@@ -2972,16 +3025,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 42/50, Panel 1]: Forging iron and passing crown to Tahmuras",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. Visual beat 42.1: emphasize forged steel and torchlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "از برخورد سنگ بر سنگ، نخستین فروغِ آتش زاده شد و شب شکست خورد.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "ماری سیاه و غول‌پیکر از میانِ سنگ‌ها سر برآورد؛ هوشنگ سنگِ سختی برگرفت.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -2995,7 +3040,15 @@
           "imagePrompt": "Tight emotional close-up. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 42.2: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "بایستید! نگذارید به مردمان نزدیک شود!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3010,7 +3063,15 @@
           "imagePrompt": "Low-angle heroic composition. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. Visual beat 42.3: emphasize forged steel and torchlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Tahmuras",
+              "text": "مراقب باش پدر، خیلی سریع می‌خزد!",
+              "type": "speech",
+              "position": "bottom-right",
+              "tailDirection": "left"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3040,7 +3101,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "ویـیـژ!"
         }
       ]
     },
@@ -3063,16 +3124,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 43/50, Panel 1]: Flint sparks ignite the first flame",
           "imagePrompt": "Tight emotional close-up. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 43.1: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "فروغی از دلِ سنگ! این هدیه‌ی یزدان است!",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "سنگِ پرتاب‌شده از مار گذشت و با شتاب به تخته‌سنگِ سیاهِ روبه‌رو کوبیده شد!",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -3090,9 +3143,9 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
-              "type": "speech",
-              "position": "top-left",
+              "text": "وای… آن درخششِ طلایی میانِ دو سنگ چه بود؟!",
+              "type": "shout",
+              "position": "bottom-right",
               "tailDirection": "left"
             }
           ],
@@ -3110,7 +3163,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "جِرِق!"
+          "sfx": "جرقه!"
         }
       ]
     },
@@ -3134,16 +3187,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 44/50, Panel 1]: Forging iron and passing crown to Tahmuras",
           "imagePrompt": "Low-angle heroic composition. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. Visual beat 44.1: emphasize forged steel and torchlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "از برخورد سنگ بر سنگ، نخستین فروغِ آتش زاده شد و شب شکست خورد.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "از برخوردِ سنگ بر سنگ، نخستین شعلهٔ آتش در تاریخِ بشر زبانه کشید و شب را شکافت!",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -3157,7 +3202,15 @@
           "imagePrompt": "Dynamic diagonal action shot. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 44.2: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "نوری از دلِ سنگِ سرد! این فروغِ ایزدی است!",
+              "type": "shout",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3172,8 +3225,16 @@
           "imagePrompt": "Wide establishing comic shot. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. Visual beat 44.3: emphasize forged steel and torchlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
-          "sfx": ""
+          "speechBubbles": [
+            {
+              "speaker": "King Tahmuras",
+              "text": "چه گرما و روشناییِ شگفت‌انگیزی دارد!",
+              "type": "speech",
+              "position": "top-right",
+              "tailDirection": "left"
+            }
+          ],
+          "sfx": "شعله!"
         }
       ]
     },
@@ -3196,16 +3257,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 45/50, Panel 1]: Flint sparks ignite the first flame",
           "imagePrompt": "Dynamic diagonal action shot. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 45.1: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "فروغی از دلِ سنگ! این هدیه‌ی یزدان است!",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "آن شب، هوشنگ و مردمان گردِ آتشِ بزرگ جشن گرفتند و نامش را «جشنِ سده» نهادند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -3223,9 +3276,9 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
-              "type": "speech",
-              "position": "top-left",
+              "text": "از امشب دیگر هیچ زمستانی بر ما پیروز نخواهد شد!",
+              "type": "shout",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -3242,7 +3295,15 @@
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 45.3: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Tahmuras",
+              "text": "ببین پدر، چهرهٔ همه از شادی می‌درخشد!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3258,7 +3319,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "هلهله!"
         }
       ]
     },
@@ -3282,16 +3343,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 46/50, Panel 1]: Forging iron and passing crown to Tahmuras",
           "imagePrompt": "Wide establishing comic shot. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. Visual beat 46.1: emphasize forged steel and torchlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "از برخورد سنگ بر سنگ، نخستین فروغِ آتش زاده شد و شب شکست خورد.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "به یاریِ آتش، هوشنگ رازِ گداختنِ سنگِ آهن را کشف کرد و نخستین کوره را ساخت.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -3305,7 +3358,15 @@
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 46.2: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "آهن در آتش نرم می‌شود؛ حالا می‌توانیم ابزارِ آبادانی بسازیم!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3321,7 +3382,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": "دَنگ!"
+          "sfx": "تنگ! تنگ!"
         }
       ]
     },
@@ -3344,16 +3405,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 47/50, Panel 1]: Flint sparks ignite the first flame",
           "imagePrompt": "Medium dramatic over-the-shoulder shot. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 47.1: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "فروغی از دلِ سنگ! این هدیه‌ی یزدان است!",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "تبر، اره و تیشه از دلِ کوره بیرون آمدند و هنرِ آهنگری در جهان زاده شد.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -3370,11 +3423,18 @@
           "narrationBox": "",
           "speechBubbles": [
             {
-              "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
+              "speaker": "King Tahmuras",
+              "text": "با این ابزارها می‌توانیم شهرها و خانه‌های استوار بنا کنیم!",
               "type": "speech",
-              "position": "top-left",
+              "position": "bottom-right",
               "tailDirection": "left"
+            },
+            {
+              "speaker": "King Hushang",
+              "text": "آری پسرم؛ دانش وقتی ارزشمند است که زندگی را بهتر کند.",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
             }
           ],
           "sfx": ""
@@ -3401,16 +3461,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 48/50, Panel 1]: Forging iron and passing crown to Tahmuras",
           "imagePrompt": "Tight emotional close-up. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. Visual beat 48.1: emphasize forged steel and torchlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "از برخورد سنگ بر سنگ، نخستین فروغِ آتش زاده شد و شب شکست خورد.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "هوشنگ آبِ رودها را به دشت‌های تشنه رساند و کشاورزی و باغ‌ها جان گرفتند.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -3424,7 +3476,15 @@
           "imagePrompt": "Low-angle heroic composition. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 48.2: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Hushang",
+              "text": "ببینید چگونه آب و کارِ دست، بیابان را به بهشت بدل می‌کند!",
+              "type": "speech",
+              "position": "bottom-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3469,7 +3529,7 @@
           "chainPreviousPanel": true,
           "narrationBox": "",
           "speechBubbles": [],
-          "sfx": ""
+          "sfx": "شرشرِ آب!"
         }
       ]
     },
@@ -3492,16 +3552,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 49/50, Panel 1]: Flint sparks ignite the first flame",
           "imagePrompt": "Low-angle heroic composition. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 49.1: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "فروغی از دلِ سنگ! این هدیه‌ی یزدان است!",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "چهل سالِ پرشکوه گذشت؛ هوشنگ جهان را آباد کرد و اکنون نوبتِ نسلِ تازه بود.",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -3519,9 +3571,9 @@
           "speechBubbles": [
             {
               "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
+              "text": "طهمورث، فرزندِ دلاورم… اکنون زمانِ توست که مشعلِ دانش را ببری.",
               "type": "speech",
-              "position": "top-left",
+              "position": "top-right",
               "tailDirection": "left"
             }
           ],
@@ -3538,8 +3590,16 @@
           "imagePrompt": "Wide establishing comic shot. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 49.3: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
-          "sfx": "جِرِق!"
+          "speechBubbles": [
+            {
+              "speaker": "King Tahmuras",
+              "text": "سوگند می‌خورم از این نور و مردمانش پاسداری کنم، پدر!",
+              "type": "speech",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
+          "sfx": ""
         }
       ]
     },
@@ -3563,16 +3623,8 @@
           "continuityNote": "پیدایش آتش، جشن سده و آهنگری [Story Page 50/50, Panel 1]: Forging iron and passing crown to Tahmuras",
           "imagePrompt": "Dynamic diagonal action shot. Glowing stone forge where Hushang teaches ironworking, later passing the crown to resolute young Tahmuras. Visual beat 50.1: emphasize forged steel and torchlight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": false,
-          "narrationBox": "از برخورد سنگ بر سنگ، نخستین فروغِ آتش زاده شد و شب شکست خورد.",
-          "speechBubbles": [
-            {
-              "speaker": "King Hushang",
-              "text": "با آتش و آهن، جهان را آباد می‌کنیم.",
-              "type": "speech",
-              "position": "top-right",
-              "tailDirection": "right"
-            }
-          ],
+          "narrationBox": "شعلهٔ آتش در دلِ البرز فروزان ماند و داستانِ ایران واردِ فصلی نو شد…",
+          "speechBubbles": [],
           "sfx": ""
         },
         {
@@ -3586,7 +3638,15 @@
           "imagePrompt": "Wide establishing comic shot. Rocky highland at twilight; flint stone strikes a boulder unleashing golden-orange sparks that ignite dry brushwood. Visual beat 50.2: emphasize glowing firelight. Full-bleed comic panel artwork, no text, no speech bubbles, no borders.",
           "chainPreviousPanel": true,
           "narrationBox": "",
-          "speechBubbles": [],
+          "speechBubbles": [
+            {
+              "speaker": "King Tahmuras",
+              "text": "ای دیوانِ تاریکی آماده باشید… نوبتِ دیوبند فرا رسیده است!",
+              "type": "shout",
+              "position": "top-left",
+              "tailDirection": "right"
+            }
+          ],
           "sfx": ""
         },
         {
@@ -3625,7 +3685,7 @@
           "continuityNote": "Back cover for سپیده‌دم پادشاهی و پیدایش آتش",
           "imagePrompt": "Atmospheric comic book back-cover art fading into twilight: Epic comic book cover: King Keyumars atop snow-capped Alborz peaks at sunset, golden sun and Simurgh silhouette behind him, loyal lion, leopard, and early humans below.",
           "chainPreviousPanel": false,
-          "narrationBox": "پایان جلد اول — سپیده‌دم پادشاهی و پیدایش آتش",
+          "narrationBox": "",
           "speechBubbles": [],
           "sfx": ""
         },
@@ -3637,7 +3697,7 @@
           "continuityNote": "Series emblem.",
           "imagePrompt": "Epic Persian mythic emblem of Simurgh wings and golden sun over dark Alborz peaks, minimalist back-cover art, strictly no text.",
           "chainPreviousPanel": false,
-          "narrationBox": "ادامه در جلد بعدی...",
+          "narrationBox": "",
           "speechBubbles": [],
           "sfx": ""
         }
