@@ -224,6 +224,7 @@ body.editor-mode .inspector-rail { transform: translateX(0); opacity: 1; pointer
   border-radius: 6px; background: transparent; padding: 1px; cursor: pointer;
 }
 .ftb-sep { width: 1px; height: 16px; background: rgba(255, 255, 255, 0.12); margin: 0 2px; }
+.fpb-range { width: 78px; accent-color: #6366f1; cursor: pointer; height: 16px; }
 
 /* Pages Stage & View Modes */
 .pages-stage {

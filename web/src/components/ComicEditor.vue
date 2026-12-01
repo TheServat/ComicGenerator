@@ -31,6 +31,7 @@ import {
   Type,
   Undo2,
   ZoomIn,
+  ZoomOut,
 } from "lucide-vue-next";
 import { api } from "../api";
 import type { StatusResponse } from "../types";
@@ -103,6 +104,7 @@ interface ImageTransform {
   ox?: number;
   oy?: number;
   filterIdx?: number;
+  fitMode?: "cover" | "contain";
 }
 
 const editorState = reactive<{
@@ -584,11 +586,20 @@ function deleteSelected() {
   selectedId.value = null;
 }
 
-function cyclePanelZoom(panelId: string) {
+function adjustPanelZoom(panelId: string, delta: number) {
   pushUndo();
   const cur = editorState.images[panelId]?.scale || 1;
-  const next = cur >= 1.6 ? 1 : +(cur + 0.15).toFixed(2);
+  const next = Math.max(0.4, Math.min(3.0, +(cur + delta).toFixed(2)));
   editorState.images[panelId] = { ...(editorState.images[panelId] || {}), scale: next };
+}
+
+function togglePanelFit(panelId: string) {
+  pushUndo();
+  const cur = editorState.images[panelId] || {};
+  editorState.images[panelId] = {
+    ...cur,
+    fitMode: cur.fitMode === "contain" ? "cover" : "contain",
+  };
 }
 
 function cyclePanelFilter(panelId: string) {
@@ -607,14 +618,11 @@ function resetPanelImage(panelId: string) {
 function startPanPanel(panelId: string, e: PointerEvent) {
   if (mode.value !== "editor" || e.button !== 0) return;
   e.stopPropagation();
-  const wrap = e.currentTarget as HTMLElement | null;
   const sx = e.clientX;
   const sy = e.clientY;
   const cur = editorState.images[panelId] || {};
   const ipx = cur.px || 0;
   const ipy = cur.py || 0;
-  const iox = cur.ox !== undefined ? cur.ox : 50;
-  const ioy = cur.oy !== undefined ? cur.oy : 18;
   const preSnap = snapshot();
   let moved = false;
 
@@ -623,21 +631,11 @@ function startPanPanel(panelId: string, e: PointerEvent) {
     const dy = (ev.clientY - sy) / zoom.value;
     if (Math.abs(dx) > 2 || Math.abs(dy) > 2) moved = true;
     const active = editorState.images[panelId] || {};
-    const scale = active.scale || 1;
-    if (scale <= 1.01) {
-      const rect = wrap?.getBoundingClientRect();
-      const w = Math.max(120, (rect?.width || 300) / zoom.value);
-      const h = Math.max(120, (rect?.height || 300) / zoom.value);
-      const ox = Math.max(0, Math.min(100, +(iox - (dx / w) * 100).toFixed(1)));
-      const oy = Math.max(0, Math.min(100, +(ioy - (dy / h) * 100).toFixed(1)));
-      editorState.images[panelId] = { ...active, ox, oy, px: 0, py: 0 };
-    } else {
-      editorState.images[panelId] = {
-        ...active,
-        px: Math.round(ipx + dx),
-        py: Math.round(ipy + dy),
-      };
-    }
+    editorState.images[panelId] = {
+      ...active,
+      px: Math.round(ipx + dx),
+      py: Math.round(ipy + dy),
+    };
   };
   const onUp = () => {
     window.removeEventListener("pointermove", onMove);
@@ -649,23 +647,24 @@ function startPanPanel(panelId: string, e: PointerEvent) {
 }
 
 function wheelZoomPanel(panelId: string, e: WheelEvent) {
-  if (mode.value !== "editor" || !e.altKey) return;
+  if (mode.value !== "editor" || (!e.altKey && !e.ctrlKey)) return;
   e.preventDefault();
   e.stopPropagation();
   const cur = editorState.images[panelId] || {};
-  const next = Math.max(1, Math.min(2.2, +((cur.scale || 1) + (e.deltaY < 0 ? 0.1 : -0.1)).toFixed(2)));
+  const next = Math.max(0.4, Math.min(3.0, +((cur.scale || 1) + (e.deltaY < 0 ? 0.08 : -0.08)).toFixed(2)));
   editorState.images[panelId] = {
     ...cur,
     scale: next,
-    ...(next <= 1.01 ? { px: 0, py: 0 } : {}),
   };
 }
 
 function getPanelImgStyle(panelId: string) {
   const cfg = editorState.images[panelId] || {};
+  const fitMode: "cover" | "contain" = cfg.fitMode === "contain" ? "contain" : "cover";
   const ox = cfg.ox !== undefined ? cfg.ox : 50;
-  const oy = cfg.oy !== undefined ? cfg.oy : 18;
+  const oy = cfg.oy !== undefined ? cfg.oy : fitMode === "contain" ? 50 : 18;
   return {
+    objectFit: fitMode,
     objectPosition: `${ox}% ${oy}%`,
     transform: `translate(${cfg.px || 0}px, ${cfg.py || 0}px) scale(${cfg.scale || 1})`,
     filter: PANEL_FILTERS[cfg.filterIdx || 0]?.css || "none",
@@ -1090,7 +1089,9 @@ onBeforeUnmount(() => {
                       <button class="mini-btn" @click="addElementToPanel(`p${page.pageNumber}_${panel.panelIndex}`, 'narration')"><Plus :size="11" /> راوی</button>
                       <button class="mini-btn" @click="addElementToPanel(`p${page.pageNumber}_${panel.panelIndex}`, 'sfx')"><Plus :size="11" /> افکت</button>
                       <button class="mini-btn" :class="{ active: panPanelId === `p${page.pageNumber}_${panel.panelIndex}` }" @click="panPanelId = panPanelId === `p${page.pageNumber}_${panel.panelIndex}` ? null : `p${page.pageNumber}_${panel.panelIndex}`"><Crop :size="11" /></button>
-                      <button class="mini-btn" @click="cyclePanelZoom(`p${page.pageNumber}_${panel.panelIndex}`)"><ZoomIn :size="11" /></button>
+                      <button class="mini-btn" title="کوچک‌نمایی" @click="adjustPanelZoom(`p${page.pageNumber}_${panel.panelIndex}`, -0.1)"><ZoomOut :size="11" /></button>
+                      <button class="mini-btn" title="بزرگ‌نمایی" @click="adjustPanelZoom(`p${page.pageNumber}_${panel.panelIndex}`, 0.1)"><ZoomIn :size="11" /></button>
+                      <button class="mini-btn" :class="{ active: editorState.images[`p${page.pageNumber}_${panel.panelIndex}`]?.fitMode === 'contain' }" title="نمایش کل تصویر / پرکردن کادر" @click="togglePanelFit(`p${page.pageNumber}_${panel.panelIndex}`)">کادر</button>
                       <button class="mini-btn" @click="cyclePanelFilter(`p${page.pageNumber}_${panel.panelIndex}`)"><Sparkles :size="11" /></button>
                       <button class="mini-btn" @click="resetPanelImage(`p${page.pageNumber}_${panel.panelIndex}`)"><RotateCcw :size="11" /></button>
                     </div>

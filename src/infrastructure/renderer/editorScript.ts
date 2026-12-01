@@ -1152,8 +1152,10 @@ function applyPanelImageTransform(panelId) {
   const rot = cfg.rot || 0;
   const px = cfg.px || 0;
   const py = cfg.py || 0;
+  const fitMode = cfg.fitMode === 'contain' ? 'contain' : 'cover';
   const ox = cfg.ox !== undefined ? cfg.ox : 50;
-  const oy = cfg.oy !== undefined ? cfg.oy : 18;
+  const oy = cfg.oy !== undefined ? cfg.oy : (fitMode === 'contain' ? 50 : 18);
+  img.style.objectFit = fitMode;
   img.style.objectPosition = ox.toFixed(1) + '% ' + oy.toFixed(1) + '%';
   img.style.transform = 'translate(' + px + 'px, ' + py + 'px) rotate(' + rot + 'deg) scale(' + sx + ', ' + sy + ')';
 
@@ -1180,6 +1182,9 @@ function positionFloatingPanelBar(panelId) {
   const cfg = state.images[panelId] || {};
   const zLbl = document.getElementById('fpb-zoom-lbl');
   if (zLbl) zLbl.textContent = Math.round((cfg.scale || 1) * 100).toLocaleString('fa-IR') + '٪';
+  const zSlider = document.getElementById('fpb-zoom-slider');
+  if (zSlider) zSlider.value = String(cfg.scale || 1);
+  document.getElementById('fpb-fit-mode')?.classList.toggle('active', cfg.fitMode === 'contain');
   document.getElementById('fpb-flip-x')?.classList.toggle('active', Boolean(cfg.flipX));
   document.getElementById('fpb-flip-y')?.classList.toggle('active', Boolean(cfg.flipY));
   const fSel = document.getElementById('fpb-filter');
@@ -1208,15 +1213,51 @@ function selectPanel(panelId) {
   }
 }
 
+function setSelectedPanelZoom(rawVal) {
+  if (!selectedPanelId) return;
+  const next = Math.max(0.4, Math.min(3.0, +(parseFloat(rawVal) || 1).toFixed(2)));
+  const cur = state.images[selectedPanelId] || {};
+  state.images[selectedPanelId] = { ...cur, scale: next };
+  applyPanelImageTransform(selectedPanelId);
+  const zLbl = document.getElementById('fpb-zoom-lbl');
+  if (zLbl) zLbl.textContent = Math.round(next * 100).toLocaleString('fa-IR') + '٪';
+  saveState();
+}
+
 function adjustSelectedPanelZoom(delta) {
   if (!selectedPanelId) return;
   pushUndo();
   const cur = state.images[selectedPanelId] || {};
-  const next = Math.max(0.85, Math.min(2.4, +((cur.scale || 1) + delta).toFixed(2)));
-  state.images[selectedPanelId] = { ...cur, scale: next, ...(next <= 1.01 ? { px: 0, py: 0 } : {}) };
+  const next = Math.max(0.4, Math.min(3.0, +((cur.scale || 1) + delta).toFixed(2)));
+  state.images[selectedPanelId] = { ...cur, scale: next };
   applyPanelImageTransform(selectedPanelId);
   positionFloatingPanelBar(selectedPanelId);
   saveState();
+}
+
+function nudgeSelectedPanelImage(dx, dy) {
+  if (!selectedPanelId) return;
+  pushUndo();
+  const cur = state.images[selectedPanelId] || {};
+  state.images[selectedPanelId] = {
+    ...cur,
+    px: Math.round((cur.px || 0) + dx),
+    py: Math.round((cur.py || 0) + dy),
+  };
+  applyPanelImageTransform(selectedPanelId);
+  saveState();
+}
+
+function toggleSelectedPanelFit() {
+  if (!selectedPanelId) return;
+  pushUndo();
+  const cur = state.images[selectedPanelId] || {};
+  const next = cur.fitMode === 'contain' ? undefined : 'contain';
+  state.images[selectedPanelId] = { ...cur, fitMode: next };
+  applyPanelImageTransform(selectedPanelId);
+  positionFloatingPanelBar(selectedPanelId);
+  saveState();
+  showToast(next === 'contain' ? 'نمایش کامل تصویر داخل کادر ✓' : 'حالت پرکردن کادر (Cover) ✓');
 }
 
 function toggleSelectedPanelFlip(axis) {
@@ -1366,15 +1407,11 @@ function bindPanelMediaInteraction(slot) {
     const dy = (e.clientY - sy) / zoomLevel;
     if (Math.abs(dx) > 2 || Math.abs(dy) > 2) moved = true;
     const cur = state.images[panelId] || {};
-    const scale = cur.scale || 1;
-    if (scale <= 1.01) {
-      const rect = wrap.getBoundingClientRect();
-      const ox = Math.max(0, Math.min(100, iox - (dx / Math.max(120, rect.width / zoomLevel)) * 100));
-      const oy = Math.max(0, Math.min(100, ioy - (dy / Math.max(120, rect.height / zoomLevel)) * 100));
-      state.images[panelId] = { ...cur, ox, oy, px: 0, py: 0 };
-    } else {
-      state.images[panelId] = { ...cur, px: ipx + dx, py: ipy + dy };
-    }
+    state.images[panelId] = {
+      ...cur,
+      px: Math.round(ipx + dx),
+      py: Math.round(ipy + dy),
+    };
     applyPanelImageTransform(panelId);
   });
   wrap.addEventListener('pointerup', () => {
@@ -1386,13 +1423,14 @@ function bindPanelMediaInteraction(slot) {
     }
   });
   wrap.addEventListener('wheel', (e) => {
-    if (!document.body.classList.contains('editor-mode') || !e.altKey) return;
+    if (!document.body.classList.contains('editor-mode') || (!e.altKey && !e.ctrlKey)) return;
     e.preventDefault();
     e.stopPropagation();
     const cur = state.images[panelId] || {};
-    const next = Math.max(1, Math.min(2.2, +((cur.scale || 1) + (e.deltaY < 0 ? 0.1 : -0.1)).toFixed(2)));
-    state.images[panelId] = { ...cur, scale: next, ...(next <= 1.01 ? { px: 0, py: 0 } : {}) };
+    const next = Math.max(0.4, Math.min(3.0, +((cur.scale || 1) + (e.deltaY < 0 ? 0.08 : -0.08)).toFixed(2)));
+    state.images[panelId] = { ...cur, scale: next };
     applyPanelImageTransform(panelId);
+    if (selectedPanelId === panelId) positionFloatingPanelBar(panelId);
     saveState();
   }, { passive: false });
 
@@ -1686,6 +1724,16 @@ document.addEventListener('keydown', (e) => {
       saveState();
       return;
     }
+  }
+
+  if (currentMode === 'editor' && selectedPanelId && !selectedEl) {
+    const pstep = e.shiftKey ? 16 : 4;
+    if (e.key === 'ArrowRight') { e.preventDefault(); nudgeSelectedPanelImage(pstep, 0); return; }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); nudgeSelectedPanelImage(-pstep, 0); return; }
+    if (e.key === 'ArrowDown') { e.preventDefault(); nudgeSelectedPanelImage(0, pstep); return; }
+    if (e.key === 'ArrowUp') { e.preventDefault(); nudgeSelectedPanelImage(0, -pstep); return; }
+    if (e.key === '+' || e.key === '=') { e.preventDefault(); adjustSelectedPanelZoom(0.1); return; }
+    if (e.key === '-' || e.key === '_') { e.preventDefault(); adjustSelectedPanelZoom(-0.1); return; }
   }
 
   if (viewLayout === 'single') {

@@ -340,9 +340,16 @@ export class ComicHtmlRenderer implements IBookRenderer {
 
   <div class="floating-text-bar floating-panel-bar" id="floating-panel-bar" onpointerdown="event.stopPropagation()">
     <div class="ftb-row">
-      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelZoom(-0.1)" title="کوچک‌نمایی تصویر">${ICONS.zoomIn}−</button>
-      <button class="ftb-btn" type="button" id="fpb-zoom-lbl" onclick="resetSelectedPanelImage()" title="بازنشانی زوم">۱۰۰٪</button>
-      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelZoom(0.1)" title="بزرگ‌نمایی تصویر">+</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelZoom(-0.1)" title="کوچک‌نمایی تصویر (Zoom Out)">−</button>
+      <input type="range" class="fpb-range" id="fpb-zoom-slider" min="0.4" max="3" step="0.05" value="1" oninput="setSelectedPanelZoom(this.value)" title="بزرگ‌نمایی و کوچک‌نمایی تصویر (۴۰٪ تا ۳۰۰٪)" />
+      <button class="ftb-btn" type="button" id="fpb-zoom-lbl" onclick="setSelectedPanelZoom(1)" title="بازنشانی زوم به ۱۰۰٪">۱۰۰٪</button>
+      <button class="ftb-btn" type="button" onclick="adjustSelectedPanelZoom(0.1)" title="بزرگ‌نمایی تصویر (Zoom In)">+</button>
+      <span class="ftb-sep"></span>
+      <button class="ftb-btn" type="button" onclick="nudgeSelectedPanelImage(10, 0)" title="جابه‌جایی تصویر به راست">▶</button>
+      <button class="ftb-btn" type="button" onclick="nudgeSelectedPanelImage(-10, 0)" title="جابه‌جایی تصویر به چپ">◀</button>
+      <button class="ftb-btn" type="button" onclick="nudgeSelectedPanelImage(0, -10)" title="جابه‌جایی تصویر به بالا">▲</button>
+      <button class="ftb-btn" type="button" onclick="nudgeSelectedPanelImage(0, 10)" title="جابه‌جایی تصویر به پایین">▼</button>
+      <button class="ftb-btn" type="button" id="fpb-fit-mode" onclick="toggleSelectedPanelFit()" title="نمایش کل تصویر بدون برش / پرکردن کادر">کادر کامل</button>
       <span class="ftb-sep"></span>
       <button class="ftb-btn" type="button" id="fpb-flip-x" onclick="toggleSelectedPanelFlip('x')" title="قرینه افقی تصویر">⇄</button>
       <button class="ftb-btn" type="button" id="fpb-flip-y" onclick="toggleSelectedPanelFlip('y')" title="قرینه عمودی تصویر">⇅</button>
