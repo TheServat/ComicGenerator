@@ -457,6 +457,15 @@ body.show-guides .comic-page::after {
   text-align: center; max-width: 66%; padding: 0 10px; line-height: 1.45;
   transform: translateY(-3px);
 }
+body.editor-mode .inline-editable {
+  cursor: pointer; border-radius: 4px; transition: outline-color 0.15s ease;
+}
+body.editor-mode .inline-editable:hover {
+  outline: 1px dashed rgba(99, 102, 241, 0.55); outline-offset: 3px;
+}
+body.editor-mode .inline-editable.selected {
+  outline: 2px solid #6366f1; outline-offset: 3px;
+}
 .guide-name { font-size: 12.5px; font-weight: 800; color: #fde68a; }
 .guide-desc { font-size: 11px; color: #cbd5e1; line-height: 1.5; }
 
@@ -714,7 +723,7 @@ ${generateSfxStylesCss()}
     break-after: auto !important;
   }
   .comic-page::after { display: none !important; }
-  .draggable { outline: none !important; }
+  .draggable, .inline-editable { outline: none !important; }
 
   /* RTL Persian Book Binding Gutter (حاشیه عطف برای صحافی) */
   .story-page.story-page-odd { padding: 20px 28px 20px 18px !important; }

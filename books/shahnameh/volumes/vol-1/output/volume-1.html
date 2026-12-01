@@ -461,6 +461,15 @@ body.show-guides .comic-page::after {
   text-align: center; max-width: 66%; padding: 0 10px; line-height: 1.45;
   transform: translateY(-3px);
 }
+body.editor-mode .inline-editable {
+  cursor: pointer; border-radius: 4px; transition: outline-color 0.15s ease;
+}
+body.editor-mode .inline-editable:hover {
+  outline: 1px dashed rgba(99, 102, 241, 0.55); outline-offset: 3px;
+}
+body.editor-mode .inline-editable.selected {
+  outline: 2px solid #6366f1; outline-offset: 3px;
+}
 .guide-name { font-size: 12.5px; font-weight: 800; color: #fde68a; }
 .guide-desc { font-size: 11px; color: #cbd5e1; line-height: 1.5; }
 
@@ -737,7 +746,7 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
     break-after: auto !important;
   }
   .comic-page::after { display: none !important; }
-  .draggable { outline: none !important; }
+  .draggable, .inline-editable { outline: none !important; }
 
   /* RTL Persian Book Binding Gutter (حاشیه عطف برای صحافی) */
   .story-page.story-page-odd { padding: 20px 28px 20px 18px !important; }
@@ -1053,23 +1062,23 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page foreword-page">
     <div class="foreword-frame">
       <div class="foreword-header">
-        <div class="foreword-kicker">شاهنامه • جلد اول</div>
-        <h2 class="foreword-title">سرآغاز</h2>
-        <div class="foreword-subtitle">سفری به سپیده‌دمِ افسانه‌های ایران‌زمین</div>
+        <div class="foreword-kicker inline-editable editable" data-id="fw_kicker" contenteditable="false">شاهنامه • جلد اول</div>
+        <h2 class="foreword-title inline-editable editable" data-id="fw_title" contenteditable="false">سرآغاز</h2>
+        <div class="foreword-subtitle inline-editable editable" data-id="fw_subtitle" contenteditable="false">سفری به سپیده‌دمِ افسانه‌های ایران‌زمین</div>
         <div class="foreword-divider"><span>❖</span></div>
       </div>
-      <blockquote class="foreword-quote">توانا بُوَد هر که دانا بُوَد ❖ ز دانش، دلِ پیر، بُرنا بُوَد</blockquote>
+      <blockquote class="foreword-quote inline-editable editable" data-id="fw_quote" contenteditable="false">توانا بُوَد هر که دانا بُوَد ❖ ز دانش، دلِ پیر، بُرنا بُوَد</blockquote>
       <div class="foreword-body">
-        <p class="foreword-p foreword-salutation">دوستِ جوان و همراهِ گرامی!</p>
-        <p class="foreword-p">بیش از هزار سال پیش، شاعری بزرگ به نام «ابوالقاسم فردوسی» سی سال از عمرِ خود را گذاشت تا شگفت‌انگیزترین داستان‌های ایرانِ باستان را در کتابی جاودان به نام «شاهنامه» زنده نگه دارد؛ داستان‌هایی از قله‌های برفیِ البرز، پادشاهانِ دادگر، پهلوانانِ بی‌باک، پرنده‌های افسانه‌ای و نبردِ همیشگیِ روشنایی با تاریکی.</p>
-        <p class="foreword-p">شاهنامه تنها کتابِ جنگ و تاج و تخت نیست؛ کتابِ «خرد»، «دوستی»، «شجاعت» و «امید» است. در این صفحات خواهی دید که چطور نخستین انسان‌ها یاد گرفتند در کنارِ هم بمانند، چطور از برخوردِ دو سنگِ سرد نخستین شعلهٔ آتش متولد شد و چطور یک جوانِ تیزهوش یا یک آهنگرِ ساده می‌تواند سرنوشتِ یک سرزمین را تغییر دهد.</p>
-        <p class="foreword-p">در این مجموعهٔ مصور، کوشیده‌ایم روحِ اصیلِ شعرِ فردوسی را در پایینِ هر صفحه دست‌نخورده نگه داریم و هم‌زمان داستان را با زبانی زنده، امروزی و تصویرهایی پرانرژی برای تو روایت کنیم — طوری که با ورق زدنِ هر صفحه، خودت را میانِ بادهای کوهستانِ البرز، در کنارِ سیمرغ و همراهِ قهرمانانِ ایران حس کنی.</p>
-        <p class="foreword-p">بیا صفحه را ورق بزنیم… آتشی که هزاران سال پیش در دلِ این کوه‌ها روشن شد، هنوز هم برای ما می‌درخشد!</p>
+        <p class="foreword-p foreword-salutation inline-editable editable" data-id="fw_p_0" contenteditable="false">دوستِ جوان و همراهِ گرامی!</p>
+        <p class="foreword-p inline-editable editable" data-id="fw_p_1" contenteditable="false">بیش از هزار سال پیش، شاعری بزرگ به نام «ابوالقاسم فردوسی» سی سال از عمرِ خود را گذاشت تا شگفت‌انگیزترین داستان‌های ایرانِ باستان را در کتابی جاودان به نام «شاهنامه» زنده نگه دارد؛ داستان‌هایی از قله‌های برفیِ البرز، پادشاهانِ دادگر، پهلوانانِ بی‌باک، پرنده‌های افسانه‌ای و نبردِ همیشگیِ روشنایی با تاریکی.</p>
+        <p class="foreword-p inline-editable editable" data-id="fw_p_2" contenteditable="false">شاهنامه تنها کتابِ جنگ و تاج و تخت نیست؛ کتابِ «خرد»، «دوستی»، «شجاعت» و «امید» است. در این صفحات خواهی دید که چطور نخستین انسان‌ها یاد گرفتند در کنارِ هم بمانند، چطور از برخوردِ دو سنگِ سرد نخستین شعلهٔ آتش متولد شد و چطور یک جوانِ تیزهوش یا یک آهنگرِ ساده می‌تواند سرنوشتِ یک سرزمین را تغییر دهد.</p>
+        <p class="foreword-p inline-editable editable" data-id="fw_p_3" contenteditable="false">در این مجموعهٔ مصور، کوشیده‌ایم روحِ اصیلِ شعرِ فردوسی را در پایینِ هر صفحه دست‌نخورده نگه داریم و هم‌زمان داستان را با زبانی زنده، امروزی و تصویرهایی پرانرژی برای تو روایت کنیم — طوری که با ورق زدنِ هر صفحه، خودت را میانِ بادهای کوهستانِ البرز، در کنارِ سیمرغ و همراهِ قهرمانانِ ایران حس کنی.</p>
+        <p class="foreword-p inline-editable editable" data-id="fw_p_4" contenteditable="false">بیا صفحه را ورق بزنیم… آتشی که هزاران سال پیش در دلِ این کوه‌ها روشن شد، هنوز هم برای ما می‌درخشد!</p>
       </div>
       <div class="foreword-signature">
-        <div class="foreword-author-label">با مهر و آرزوی روزهای روشن</div>
-        <div class="foreword-author-name">سجاد ثروت‌جو</div>
-        <div class="foreword-meta">جلد اول: سپیده‌دم پادشاهی و پیدایش آتش — نشر اسطوره</div>
+        <div class="foreword-author-label inline-editable editable" data-id="fw_author_label" contenteditable="false">با مهر و آرزوی روزهای روشن</div>
+        <div class="foreword-author-name inline-editable editable" data-id="fw_author_name" contenteditable="false">سجاد ثروت‌جو</div>
+        <div class="foreword-meta inline-editable editable" data-id="fw_meta" contenteditable="false">جلد اول: سپیده‌دم پادشاهی و پیدایش آتش — نشر اسطوره</div>
       </div>
     </div>
   </section>
@@ -1077,9 +1086,9 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
   <section class="comic-page guide-page">
     <div class="guide-frame">
       <div class="guide-header">
-        <div class="foreword-kicker">شاهنامه • راهنمای مطالعه</div>
-        <h2 class="guide-title">راهنمای حباب‌ها و لحنِ گفتگوها</h2>
-        <p class="guide-sub">در این کتاب هر شکل و رنگِ حباب، احساس و لحنِ گوینده را نشان می‌دهد تا داستان را زنده‌تر حس کنی:</p>
+        <div class="foreword-kicker inline-editable editable" data-id="guide_kicker" contenteditable="false">شاهنامه • راهنمای مطالعه</div>
+        <h2 class="guide-title inline-editable editable" data-id="guide_title" contenteditable="false">راهنمای حباب‌ها و لحنِ گفتگوها</h2>
+        <p class="guide-sub inline-editable editable" data-id="guide_sub" contenteditable="false">در این کتاب هر شکل و رنگِ حباب، احساس و لحنِ گوینده را نشان می‌دهد تا داستان را زنده‌تر حس کنی:</p>
       </div>
       <div class="guide-grid">
         
@@ -1089,11 +1098,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 274.0,24.0 L 273.3,32.5 L 271.2,36.6 L 267.6,39.9 L 262.6,42.6 L 256.2,44.9 L 248.2,46.8 L 238.6,48.4 L 227.1,49.7 L 213.6,50.7 L 197.2,51.4 L 176.3,51.9 L 134.0,52.0 L 91.7,51.9 L 70.8,51.4 L 54.4,50.7 L 40.9,49.7 L 29.4,48.4 L 19.8,46.8 L 11.8,44.9 L 5.4,42.6 L 0.4,39.9 L -3.2,36.6 L -5.3,32.5 L -6.0,24.0 L -5.3,15.5 L -3.2,11.4 L 0.4,8.1 L 5.4,5.4 L 11.8,3.1 L 19.8,1.2 L 29.4,-0.4 L 40.9,-1.7 L 54.4,-2.7 L 70.8,-3.4 L 91.7,-3.9 L 134.0,-4.0 L 176.3,-3.9 L 197.2,-3.4 L 213.6,-2.7 L 227.1,-1.7 L 238.6,-0.4 L 248.2,1.2 L 256.2,3.1 L 262.6,5.4 L 267.6,8.1 L 271.2,11.4 L 273.3,15.5 Z" fill="#ffffff" stroke="#334155" stroke-width="1.3" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#111827">بیایید با هم راهِ روشنایی را بسازیم!</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_speech" contenteditable="false" style="color:#111827">بیایید با هم راهِ روشنایی را بسازیم!</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">گفتار (دیالوگ عادی)</div>
-          <div class="guide-desc">سخنِ روزمره و گفتگوی آرام میان شخصیت‌ها در جریان داستان.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_speech" contenteditable="false">گفتار (دیالوگ عادی)</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_speech" contenteditable="false">سخنِ روزمره و گفتگوی آرام میان شخصیت‌ها در جریان داستان.</div>
         </div>
       </div>
 
@@ -1103,11 +1112,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 296.4,24.0 L 264.2,34.9 L 286.7,43.9 L 248.3,44.0 L 257.0,52.1 L 214.9,48.9 L 201.1,56.0 L 134.0,50.4 L 66.9,56.0 L 53.1,48.9 L 11.0,52.1 L 19.7,44.0 L -18.7,43.9 L 3.8,34.9 L -28.4,24.0 L 3.8,13.1 L -18.7,4.1 L 19.7,4.0 L 11.0,-4.1 L 53.1,-0.9 L 66.9,-8.0 L 134.0,-2.4 L 201.1,-8.0 L 214.9,-0.9 L 257.0,-4.1 L 248.3,4.0 L 286.7,4.1 L 264.2,13.1 Z" fill="#fffbeb" stroke="#dc2626" stroke-width="2" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#7f1d1d">ای دیوِ تاریکی، یک گام جلوتر نخواهی آمد!</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_shout" contenteditable="false" style="color:#7f1d1d">ای دیوِ تاریکی، یک گام جلوتر نخواهی آمد!</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">فریاد و نبرد</div>
-          <div class="guide-desc">فریادهای حماسی، هشدارهای فوری و لحظه‌های اوجِ نبرد.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_shout" contenteditable="false">فریاد و نبرد</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_shout" contenteditable="false">فریادهای حماسی، هشدارهای فوری و لحظه‌های اوجِ نبرد.</div>
         </div>
       </div>
 
@@ -1117,11 +1126,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 274.0,24.0 L 281.3,30.4 L 285.9,34.3 L 286.1,37.4 L 281.5,39.7 L 272.9,41.2 L 262.0,42.2 L 264.4,44.9 L 263.8,47.3 L 259.1,49.0 L 250.3,50.0 L 238.4,50.1 L 224.8,49.6 L 220.2,51.8 L 212.4,53.5 L 200.8,54.4 L 185.3,54.4 L 166.1,53.5 L 134.0,52.0 L 101.9,53.5 L 82.7,54.4 L 67.2,54.4 L 55.6,53.5 L 47.8,51.8 L 43.2,49.6 L 29.6,50.1 L 17.7,50.0 L 8.9,49.0 L 4.2,47.3 L 3.6,44.9 L 6.0,42.2 L -4.9,41.2 L -13.5,39.7 L -18.1,37.4 L -17.9,34.3 L -13.3,30.4 L -6.0,24.0 L -13.3,17.6 L -17.9,13.7 L -18.1,10.6 L -13.5,8.3 L -4.9,6.8 L 6.0,5.8 L 3.6,3.1 L 4.2,0.7 L 8.9,-1.0 L 17.7,-2.0 L 29.6,-2.1 L 43.2,-1.6 L 47.8,-3.8 L 55.6,-5.5 L 67.2,-6.4 L 82.7,-6.4 L 101.9,-5.5 L 134.0,-4.0 L 166.1,-5.5 L 185.3,-6.4 L 200.8,-6.4 L 212.4,-5.5 L 220.2,-3.8 L 224.8,-1.6 L 238.4,-2.1 L 250.3,-2.0 L 259.1,-1.0 L 263.8,0.7 L 264.4,3.1 L 262.0,5.8 L 272.9,6.8 L 281.5,8.3 L 286.1,10.6 L 285.9,13.7 L 281.3,17.6 Z" fill="#f8fafc" stroke="#64748b" stroke-width="1.35" stroke-linejoin="round" />
             <circle cx="222" cy="64" r="4.5" fill="#f8fafc" stroke="#64748b" stroke-width="1.3" /><circle cx="234" cy="72" r="3" fill="#f8fafc" stroke="#64748b" stroke-width="1.2" />
           </svg>
-          <span class="guide-sample" style="color:#1e293b">آیا این آرامش برای همیشه پایدار خواهد ماند؟</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_thought" contenteditable="false" style="color:#1e293b">آیا این آرامش برای همیشه پایدار خواهد ماند؟</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">اندیشه و فکر</div>
-          <div class="guide-desc">گفتگوی درونیِ شخصیت با خودش که دیگران آن را نمی‌شنوند.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_thought" contenteditable="false">اندیشه و فکر</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_thought" contenteditable="false">گفتگوی درونیِ شخصیت با خودش که دیگران آن را نمی‌شنوند.</div>
         </div>
       </div>
 
@@ -1131,11 +1140,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 22,-4 L 246,-4 Q 274,-4 274,24 L 274,24 Q 274,52 246,52 L 22,52 Q -6,52 -6,24 L -6,24 Q -6,-4 22,-4 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-dasharray="5 4" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#334155">آرام‌تر… سایه‌ای در تنگهٔ شمال کمین کرده است…</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_whisper" contenteditable="false" style="color:#334155">آرام‌تر… سایه‌ای در تنگهٔ شمال کمین کرده است…</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">نجوا و راز</div>
-          <div class="guide-desc">سخنِ آهسته، پچ‌پچِ محرمانه یا آخرین کلماتِ آرام و احساسی.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_whisper" contenteditable="false">نجوا و راز</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_whisper" contenteditable="false">سخنِ آهسته، پچ‌پچِ محرمانه یا آخرین کلماتِ آرام و احساسی.</div>
         </div>
       </div>
 
@@ -1145,11 +1154,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 14,-4 L 254,-4 Q 274,10 280,24 Q 274,38 254,52 L 14,52 Q -6,38 -12,24 Q -6,10 14,-4 Z" fill="#fffbeb" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#451a03">از امروز داد و مهربانی قانونِ این سرزمین است!</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_royal" contenteditable="false" style="color:#451a03">از امروز داد و مهربانی قانونِ این سرزمین است!</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">فرمانِ شاهانه و پندِ خرد</div>
-          <div class="guide-desc">سخنانِ رسمی پادشاهان، پیمان‌های بزرگ و پندهای ماندگارِ خرد.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_royal" contenteditable="false">فرمانِ شاهانه و پندِ خرد</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_royal" contenteditable="false">سخنانِ رسمی پادشاهان، پیمان‌های بزرگ و پندهای ماندگارِ خرد.</div>
         </div>
       </div>
 
@@ -1159,11 +1168,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 274.0,24.0 L 278.0,29.8 L 280.5,32.9 L 280.7,35.3 L 278.3,37.3 L 273.6,38.8 L 267.6,39.9 L 269.3,41.8 L 269.3,43.6 L 267.1,45.0 L 262.5,46.0 L 255.9,46.6 L 248.2,46.8 L 246.9,48.4 L 244.0,49.7 L 239.0,50.6 L 232.0,51.1 L 223.2,51.1 L 213.6,50.7 L 208.0,51.9 L 200.5,52.9 L 190.7,53.3 L 178.5,53.3 L 163.0,52.8 L 134.0,52.0 L 105.0,52.8 L 89.5,53.3 L 77.3,53.3 L 67.5,52.9 L 60.0,51.9 L 54.4,50.7 L 44.8,51.1 L 36.0,51.1 L 29.0,50.6 L 24.0,49.7 L 21.1,48.4 L 19.8,46.8 L 12.1,46.6 L 5.5,46.0 L 0.9,45.0 L -1.3,43.6 L -1.3,41.8 L 0.4,39.9 L -5.6,38.8 L -10.3,37.3 L -12.7,35.3 L -12.5,32.9 L -10.0,29.8 L -6.0,24.0 L -10.0,18.2 L -12.5,15.1 L -12.7,12.7 L -10.3,10.7 L -5.6,9.2 L 0.4,8.1 L -1.3,6.2 L -1.3,4.4 L 0.9,3.0 L 5.5,2.0 L 12.1,1.4 L 19.8,1.2 L 21.1,-0.4 L 24.0,-1.7 L 29.0,-2.6 L 36.0,-3.1 L 44.8,-3.1 L 54.4,-2.7 L 60.0,-3.9 L 67.5,-4.9 L 77.3,-5.3 L 89.5,-5.3 L 105.0,-4.8 L 134.0,-4.0 L 163.0,-4.8 L 178.5,-5.3 L 190.7,-5.3 L 200.5,-4.9 L 208.0,-3.9 L 213.6,-2.7 L 223.2,-3.1 L 232.0,-3.1 L 239.0,-2.6 L 244.0,-1.7 L 246.9,-0.4 L 248.2,1.2 L 255.9,1.4 L 262.5,2.0 L 267.1,3.0 L 269.3,4.4 L 269.3,6.2 L 267.6,8.1 L 273.6,9.2 L 278.3,10.7 L 280.7,12.7 L 280.5,15.1 L 278.0,18.2 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#1e3a8a">برخیز ای شاه! نورِ یزدان پشتیبانِ توست!</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_magic" contenteditable="false" style="color:#1e3a8a">برخیز ای شاه! نورِ یزدان پشتیبانِ توست!</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">پیامِ سروش و جادوی نور</div>
-          <div class="guide-desc">سخنِ فرشته سروش، سیمرغ و الهام‌های آسمانی و شگفت‌انگیز.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_magic" contenteditable="false">پیامِ سروش و جادوی نور</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_magic" contenteditable="false">سخنِ فرشته سروش، سیمرغ و الهام‌های آسمانی و شگفت‌انگیز.</div>
         </div>
       </div>
 
@@ -1173,11 +1182,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 293.6,24.0 L 266.0,33.8 L 288.0,41.3 L 256.6,41.9 L 271.1,48.8 L 237.4,46.9 L 241.4,53.4 L 206.1,49.7 L 192.7,55.6 L 134.0,50.6 L 75.3,55.6 L 61.9,49.7 L 26.6,53.4 L 30.6,46.9 L -3.1,48.8 L 11.4,41.9 L -20.0,41.3 L 2.0,33.8 L -25.6,24.0 L 2.0,14.2 L -20.0,6.7 L 11.4,6.1 L -3.1,-0.8 L 30.6,1.1 L 26.6,-5.4 L 61.9,-1.7 L 75.3,-7.6 L 134.0,-2.6 L 192.7,-7.6 L 206.1,-1.7 L 241.4,-5.4 L 237.4,1.1 L 271.1,-0.8 L 256.6,6.1 L 288.0,6.7 L 266.0,14.2 Z" fill="#181224" stroke="#a855f7" stroke-width="1.8" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#f3e8ff">این آرامش و نور را به خاکستر تبدیل خواهم کرد!</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_villain" contenteditable="false" style="color:#f3e8ff">این آرامش و نور را به خاکستر تبدیل خواهم کرد!</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">سخنِ اهریمن و تاریکی</div>
-          <div class="guide-desc">توطئه، تهدید و خروشِ اهریمن، دیوِ سیاه و ضحاک.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_villain" contenteditable="false">سخنِ اهریمن و تاریکی</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_villain" contenteditable="false">توطئه، تهدید و خروشِ اهریمن، دیوِ سیاه و ضحاک.</div>
         </div>
       </div>
 
@@ -1187,11 +1196,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 274.0,24.0 L 278.1,29.3 L 280.9,32.0 L 281.6,34.0 L 279.8,35.7 L 275.9,36.9 L 270.8,37.9 L 273.7,39.5 L 275.3,41.0 L 274.8,42.2 L 271.9,43.1 L 267.1,43.6 L 261.2,43.9 L 262.7,45.3 L 262.8,46.5 L 261.0,47.5 L 257.1,48.0 L 251.3,48.1 L 244.7,48.0 L 244.4,49.2 L 242.8,50.3 L 239.5,51.0 L 234.2,51.2 L 227.5,51.0 L 219.9,50.6 L 217.2,51.7 L 213.2,52.5 L 207.4,53.0 L 200.0,53.0 L 191.2,52.5 L 181.4,51.8 L 173.0,52.8 L 161.1,53.4 L 134.0,53.7 L 106.9,53.4 L 95.0,52.8 L 86.6,51.8 L 76.8,52.5 L 68.0,53.0 L 60.6,53.0 L 54.8,52.5 L 50.8,51.7 L 48.1,50.6 L 40.5,51.0 L 33.8,51.2 L 28.5,51.0 L 25.2,50.3 L 23.6,49.2 L 23.3,48.0 L 16.7,48.1 L 10.9,48.0 L 7.0,47.5 L 5.2,46.5 L 5.3,45.3 L 6.8,43.9 L 0.9,43.6 L -3.9,43.1 L -6.8,42.2 L -7.3,41.0 L -5.7,39.5 L -2.8,37.9 L -7.9,36.9 L -11.8,35.7 L -13.6,34.0 L -12.9,32.0 L -10.1,29.3 L -6.0,24.0 L -10.1,18.7 L -12.9,16.0 L -13.6,14.0 L -11.8,12.3 L -7.9,11.1 L -2.8,10.1 L -5.7,8.5 L -7.3,7.0 L -6.8,5.8 L -3.9,4.9 L 0.9,4.4 L 6.8,4.1 L 5.3,2.7 L 5.2,1.5 L 7.0,0.5 L 10.9,0.0 L 16.7,-0.1 L 23.3,0.0 L 23.6,-1.2 L 25.2,-2.3 L 28.5,-3.0 L 33.8,-3.2 L 40.5,-3.0 L 48.1,-2.6 L 50.8,-3.7 L 54.8,-4.5 L 60.6,-5.0 L 68.0,-5.0 L 76.8,-4.5 L 86.6,-3.8 L 95.0,-4.8 L 106.9,-5.4 L 134.0,-5.7 L 161.1,-5.4 L 173.0,-4.8 L 181.4,-3.8 L 191.2,-4.5 L 200.0,-5.0 L 207.4,-5.0 L 213.2,-4.5 L 217.2,-3.7 L 219.9,-2.6 L 227.5,-3.0 L 234.2,-3.2 L 239.5,-3.0 L 242.8,-2.3 L 244.4,-1.2 L 244.7,0.0 L 251.3,-0.1 L 257.1,0.0 L 261.0,0.5 L 262.8,1.5 L 262.7,2.7 L 261.2,4.1 L 267.1,4.4 L 271.9,4.9 L 274.8,5.8 L 275.3,7.0 L 273.7,8.5 L 270.8,10.1 L 275.9,11.1 L 279.8,12.3 L 281.6,14.0 L 280.9,16.0 L 278.1,18.7 Z" fill="#ecfeff" stroke="#0891b2" stroke-width="1.6" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#164e63">وای… آن دو چشمِ سرخ میانِ صخره‌ها چیست؟!</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_fear" contenteditable="false" style="color:#164e63">وای… آن دو چشمِ سرخ میانِ صخره‌ها چیست؟!</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">هراس و شگفتی</div>
-          <div class="guide-desc">لحظه‌های ترس، غافلگیری ناگهانی و بهتِ شخصیت‌ها.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_fear" contenteditable="false">هراس و شگفتی</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_fear" contenteditable="false">لحظه‌های ترس، غافلگیری ناگهانی و بهتِ شخصیت‌ها.</div>
         </div>
       </div>
 
@@ -1201,11 +1210,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 12,-4 L 256,-4 Q 274,-4 274,14 L 274,34 Q 274,52 256,52 L 12,52 Q -6,52 -6,34 L -6,14 Q -6,-4 12,-4 Z" fill="#f5f3ff" stroke="#6d28d9" stroke-width="1.5" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#3b0764">ای فرزندِ البرز… سرنوشت تو را فرا می‌خواند…</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_telepathy" contenteditable="false" style="color:#3b0764">ای فرزندِ البرز… سرنوشت تو را فرا می‌خواند…</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">پژواک و ندای دوردست</div>
-          <div class="guide-desc">صدایی که از دوردست، کوهستان یا درونِ خواب به گوش می‌رسد.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_telepathy" contenteditable="false">پژواک و ندای دوردست</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_telepathy" contenteditable="false">صدایی که از دوردست، کوهستان یا درونِ خواب به گوش می‌رسد.</div>
         </div>
       </div>
 
@@ -1215,11 +1224,11 @@ body.editor-mode .draggable.selected .bubble-tools { display: flex; }
             <path d="M 6,-4 L 262,-4 Q 262,8 274,8 L 274,40 Q 262,40 262,52 L 6,52 Q 6,40 -6,40 L -6,8 Q 6,8 6,-4 Z" fill="#fffdf8" stroke="#d97706" stroke-width="1.6" stroke-linejoin="round" />
             
           </svg>
-          <span class="guide-sample" style="color:#18181b">در سپیده‌دمِ آفرینش، نورِ خرد جهان را روشن کرد.</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_narration" contenteditable="false" style="color:#18181b">در سپیده‌دمِ آفرینش، نورِ خرد جهان را روشن کرد.</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">راوی و معرفی شخصیت</div>
-          <div class="guide-desc">توضیحِ راوی برای پیوند صحنه‌ها و معرفی کاملِ قهرمانانِ داستان.</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_narration" contenteditable="false">راوی و معرفی شخصیت</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_narration" contenteditable="false">توضیحِ راوی برای پیوند صحنه‌ها و معرفی کاملِ قهرمانانِ داستان.</div>
         </div>
       </div>
       </div>
@@ -6597,6 +6606,45 @@ function importProjectJson() {
   input.click();
 }
 
+function bindInlineEditable(el) {
+  const id = el.dataset.id;
+  if (!id) return;
+  const st = state.elements[id];
+  if (st) {
+    if (st.hidden) el.style.display = 'none';
+    if (st.fontSize) el.style.fontSize = st.fontSize + 'px';
+    if (st.fontFamily) el.style.fontFamily = st.fontFamily;
+    if (st.textAlign) el.style.textAlign = st.textAlign;
+    if (st.fontWeight) el.style.fontWeight = st.fontWeight;
+    if (st.fontStyle) el.style.fontStyle = st.fontStyle;
+    if (st.lineHeight) el.style.lineHeight = String(st.lineHeight);
+    if (st.opacity) el.style.opacity = st.opacity;
+    if (st.html !== undefined) el.innerHTML = st.html;
+  }
+
+  el.addEventListener('click', (e) => {
+    if (currentMode !== 'editor') return;
+    e.stopPropagation();
+    selectElement(el);
+  });
+
+  el.addEventListener('dblclick', (e) => {
+    if (currentMode !== 'editor') return;
+    e.stopPropagation();
+    selectElement(el);
+    startEditingNode(el);
+  });
+
+  el.addEventListener('blur', () => {
+    if (el.getAttribute('contenteditable') !== 'true') return;
+    el.setAttribute('contenteditable', 'false');
+    pushUndo();
+    state.elements[id] = { ...(state.elements[id] || {}), html: el.innerHTML };
+    saveState();
+    showToast('متن ذخیره شد ✓');
+  });
+}
+
 // Restore added elements & image transforms
 Object.entries(state.added).forEach(([panelId, items]) => {
   items.forEach((item) => createDynamicElement(panelId, item));
@@ -6604,6 +6652,7 @@ Object.entries(state.added).forEach(([panelId, items]) => {
 Object.keys(state.images).forEach((panelId) => applyPanelImageTransform(panelId));
 document.querySelectorAll('.panel-slot[data-panel-id]').forEach(bindPanelMediaInteraction);
 document.querySelectorAll('.draggable').forEach(bindDraggable);
+document.querySelectorAll('.inline-editable').forEach(bindInlineEditable);
 restorePageNumbering();
 
 // Keyboard shortcuts

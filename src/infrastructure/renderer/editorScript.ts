@@ -1128,6 +1128,45 @@ function importProjectJson() {
   input.click();
 }
 
+function bindInlineEditable(el) {
+  const id = el.dataset.id;
+  if (!id) return;
+  const st = state.elements[id];
+  if (st) {
+    if (st.hidden) el.style.display = 'none';
+    if (st.fontSize) el.style.fontSize = st.fontSize + 'px';
+    if (st.fontFamily) el.style.fontFamily = st.fontFamily;
+    if (st.textAlign) el.style.textAlign = st.textAlign;
+    if (st.fontWeight) el.style.fontWeight = st.fontWeight;
+    if (st.fontStyle) el.style.fontStyle = st.fontStyle;
+    if (st.lineHeight) el.style.lineHeight = String(st.lineHeight);
+    if (st.opacity) el.style.opacity = st.opacity;
+    if (st.html !== undefined) el.innerHTML = st.html;
+  }
+
+  el.addEventListener('click', (e) => {
+    if (currentMode !== 'editor') return;
+    e.stopPropagation();
+    selectElement(el);
+  });
+
+  el.addEventListener('dblclick', (e) => {
+    if (currentMode !== 'editor') return;
+    e.stopPropagation();
+    selectElement(el);
+    startEditingNode(el);
+  });
+
+  el.addEventListener('blur', () => {
+    if (el.getAttribute('contenteditable') !== 'true') return;
+    el.setAttribute('contenteditable', 'false');
+    pushUndo();
+    state.elements[id] = { ...(state.elements[id] || {}), html: el.innerHTML };
+    saveState();
+    showToast('متن ذخیره شد ✓');
+  });
+}
+
 // Restore added elements & image transforms
 Object.entries(state.added).forEach(([panelId, items]) => {
   items.forEach((item) => createDynamicElement(panelId, item));
@@ -1135,6 +1174,7 @@ Object.entries(state.added).forEach(([panelId, items]) => {
 Object.keys(state.images).forEach((panelId) => applyPanelImageTransform(panelId));
 document.querySelectorAll('.panel-slot[data-panel-id]').forEach(bindPanelMediaInteraction);
 document.querySelectorAll('.draggable').forEach(bindDraggable);
+document.querySelectorAll('.inline-editable').forEach(bindInlineEditable);
 restorePageNumbering();
 
 // Keyboard shortcuts

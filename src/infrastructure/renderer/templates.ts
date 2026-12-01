@@ -88,26 +88,29 @@ export function renderForewordPageHtml(config: ProjectConfig, volumeTitle: strin
   const fw = config.foreword;
   if (!fw) return "";
   const paragraphsHtml = fw.paragraphs
-    .map((p, i) => `<p class="foreword-p${i === 0 ? " foreword-salutation" : ""}">${p}</p>`)
+    .map(
+      (p, i) =>
+        `<p class="foreword-p${i === 0 ? " foreword-salutation" : ""} inline-editable editable" data-id="fw_p_${i}" contenteditable="false">${p}</p>`,
+    )
     .join("\n        ");
 
   return `
   <section class="comic-page foreword-page">
     <div class="foreword-frame">
       <div class="foreword-header">
-        <div class="foreword-kicker">${config.seriesTitle} • ${config.issueBadge}</div>
-        <h2 class="foreword-title">${fw.title}</h2>
-        ${fw.subtitle ? `<div class="foreword-subtitle">${fw.subtitle}</div>` : ""}
+        <div class="foreword-kicker inline-editable editable" data-id="fw_kicker" contenteditable="false">${config.seriesTitle} • ${config.issueBadge}</div>
+        <h2 class="foreword-title inline-editable editable" data-id="fw_title" contenteditable="false">${fw.title}</h2>
+        ${fw.subtitle ? `<div class="foreword-subtitle inline-editable editable" data-id="fw_subtitle" contenteditable="false">${fw.subtitle}</div>` : ""}
         <div class="foreword-divider"><span>❖</span></div>
       </div>
-      ${fw.quote ? `<blockquote class="foreword-quote">${fw.quote}</blockquote>` : ""}
+      ${fw.quote ? `<blockquote class="foreword-quote inline-editable editable" data-id="fw_quote" contenteditable="false">${fw.quote}</blockquote>` : ""}
       <div class="foreword-body">
         ${paragraphsHtml}
       </div>
       <div class="foreword-signature">
-        <div class="foreword-author-label">با مهر و آرزوی روزهای روشن</div>
-        <div class="foreword-author-name">${fw.authorName}</div>
-        <div class="foreword-meta">${volumeTitle} — ${config.publisherBadge}</div>
+        <div class="foreword-author-label inline-editable editable" data-id="fw_author_label" contenteditable="false">با مهر و آرزوی روزهای روشن</div>
+        <div class="foreword-author-name inline-editable editable" data-id="fw_author_name" contenteditable="false">${fw.authorName}</div>
+        <div class="foreword-meta inline-editable editable" data-id="fw_meta" contenteditable="false">${volumeTitle} — ${config.publisherBadge}</div>
       </div>
     </div>
   </section>`;
@@ -127,11 +130,11 @@ export function renderBubbleGuidePageHtml(config: ProjectConfig): string {
             <path d="${pathD}" fill="${item.fill}" stroke="${item.stroke}" stroke-width="${item.borderWidth}"${dash} stroke-linejoin="round" />
             ${dots}
           </svg>
-          <span class="guide-sample" style="color:${item.textColor}">${item.sampleTextFa}</span>
+          <span class="guide-sample inline-editable editable" data-id="guide_sample_${item.type}" contenteditable="false" style="color:${item.textColor}">${item.sampleTextFa}</span>
         </div>
         <div class="guide-info">
-          <div class="guide-name">${item.labelFa}</div>
-          <div class="guide-desc">${item.descriptionFa}</div>
+          <div class="guide-name inline-editable editable" data-id="guide_name_${item.type}" contenteditable="false">${item.labelFa}</div>
+          <div class="guide-desc inline-editable editable" data-id="guide_desc_${item.type}" contenteditable="false">${item.descriptionFa}</div>
         </div>
       </div>`;
   }).join("\n");
@@ -140,9 +143,9 @@ export function renderBubbleGuidePageHtml(config: ProjectConfig): string {
   <section class="comic-page guide-page">
     <div class="guide-frame">
       <div class="guide-header">
-        <div class="foreword-kicker">${config.seriesTitle} • راهنمای مطالعه</div>
-        <h2 class="guide-title">راهنمای حباب‌ها و لحنِ گفتگوها</h2>
-        <p class="guide-sub">در این کتاب هر شکل و رنگِ حباب، احساس و لحنِ گوینده را نشان می‌دهد تا داستان را زنده‌تر حس کنی:</p>
+        <div class="foreword-kicker inline-editable editable" data-id="guide_kicker" contenteditable="false">${config.seriesTitle} • راهنمای مطالعه</div>
+        <h2 class="guide-title inline-editable editable" data-id="guide_title" contenteditable="false">راهنمای حباب‌ها و لحنِ گفتگوها</h2>
+        <p class="guide-sub inline-editable editable" data-id="guide_sub" contenteditable="false">در این کتاب هر شکل و رنگِ حباب، احساس و لحنِ گوینده را نشان می‌دهد تا داستان را زنده‌تر حس کنی:</p>
       </div>
       <div class="guide-grid">
         ${cardsHtml}
