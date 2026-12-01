@@ -450,6 +450,10 @@ body.editor-mode .draggable.selected { outline: 2px solid #3b82f6; outline-offse
 .bubble-tail-svg {
   position: absolute; top: 0; left: 0; width: 100%; height: 100%;
   overflow: visible; pointer-events: none; z-index: 1;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.34));
+}
+.bubble-shout .bubble-tail-svg {
+  filter: drop-shadow(2px 3px 0 rgba(220, 38, 38, 0.72));
 }
 .bubble.tail-none .tail-handle { display: none !important; }
 

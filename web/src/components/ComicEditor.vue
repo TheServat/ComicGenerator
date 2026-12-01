@@ -967,10 +967,6 @@ onBeforeUnmount(() => {
                     >
                       <svg class="bubble-tail-svg" aria-hidden="true">
                         <template v-for="svgInfo in [getBubbleSvgParts(`p${page.pageNumber}_b${panel.panelIndex}_${bIdx}`, b.type, b.tailDirection)]" :key="1">
-                          <rect v-if="svgInfo.isShout" x="4" y="5" width="100%" height="100%" rx="10" :fill="svgInfo.shadowColor" />
-                          <ellipse v-else cx="50%" cy="50%" rx="50%" ry="50%" transform="translate(4, 5)" :fill="svgInfo.shadowColor" />
-                          <polygon v-if="svgInfo.hasTail && !svgInfo.isThought" :points="svgInfo.shadowPts" :fill="svgInfo.shadowColor" />
-
                           <rect v-if="svgInfo.isShout" x="0" y="0" width="100%" height="100%" rx="10" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" />
                           <ellipse v-else cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" :stroke-dasharray="svgInfo.isWhisper ? '5 4' : undefined" />
                           <polygon v-if="svgInfo.hasTail && !svgInfo.isThought" :points="svgInfo.tailPts" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" stroke-linejoin="round" />
@@ -1027,8 +1023,6 @@ onBeforeUnmount(() => {
                     >
                       <svg v-if="item.kind === 'bubble'" class="bubble-tail-svg" aria-hidden="true">
                         <template v-for="svgInfo in [getBubbleSvgParts(item.id, 'speech', 'right')]" :key="1">
-                          <ellipse cx="50%" cy="50%" rx="50%" ry="50%" transform="translate(4,5)" :fill="svgInfo.shadowColor" />
-                          <polygon v-if="svgInfo.hasTail" :points="svgInfo.shadowPts" :fill="svgInfo.shadowColor" />
                           <ellipse cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" />
                           <polygon v-if="svgInfo.hasTail" :points="svgInfo.tailPts" :fill="svgInfo.strokeColor" :stroke="svgInfo.strokeColor" :stroke-width="svgInfo.borderW * 2" stroke-linejoin="round" />
                           <ellipse cx="50%" cy="50%" rx="50%" ry="50%" :fill="svgInfo.fill" />
@@ -1231,7 +1225,8 @@ onBeforeUnmount(() => {
 .narration-box { position: absolute; top: 14px; right: 14px; max-width: 265px; background: linear-gradient(180deg, rgba(255,253,248,0.97), rgba(246,239,224,0.97)); border: 1.5px solid #18181b; border-right: 4px solid #d97706; border-radius: 6px; box-shadow: 0 8px 22px rgba(0,0,0,0.34); padding: 8px 13px; font-size: 12.8px; line-height: 1.7; font-weight: 700; color: #18181b; }
 .bubble { position: absolute; max-width: 230px; min-width: 105px; padding: 13px 18px; text-align: center; font-size: 13px; line-height: 1.55; font-weight: 700; color: #111; }
 .bubble .editable { position: relative; z-index: 4; }
-.bubble-tail-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; }
+.bubble-tail-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 1; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.34)); }
+.bubble-shout .bubble-tail-svg { filter: drop-shadow(2px 3px 0 rgba(220,38,38,0.72)); }
 .tail-handle { display: none; position: absolute; width: 13px; height: 13px; border-radius: 50%; border: 2px solid #fff; z-index: 70; transform: translate(-50%, -50%); cursor: crosshair; box-shadow: 0 2px 6px rgba(0,0,0,0.7); }
 .tail-handle-base { background: #6366f1; }
 .tail-handle-tip { background: #f59e0b; }

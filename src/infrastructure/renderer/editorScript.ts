@@ -409,20 +409,17 @@ function renderBubbleTail(el) {
   const shadowColor = isShout ? '#dc2626' : 'rgba(0,0,0,0.85)';
   const dashAttr = isWhisper ? ' stroke-dasharray="5 4"' : '';
 
-  // Shape helper for unified 2-pass SVG bubble body
+  // Shape helper for unified 2-pass SVG bubble body (soft drop-shadow via CSS filter — zero extra line under stretched tails!)
   const shapeTag = (mode) => {
     const sw = mode === 'stroke' ? borderW * 2 : 0;
     const sc = mode === 'stroke' ? strokeColor : 'none';
-    const fl = mode === 'fill' ? fill : (mode === 'shadow' ? shadowColor : strokeColor);
-    const ox = mode === 'shadow' ? 4 : 0;
-    const oy = mode === 'shadow' ? 5 : 0;
+    const fl = mode === 'fill' ? fill : strokeColor;
     if (isShout) {
-      return '<rect x="' + ox + '" y="' + oy + '" width="' + w + '" height="' + h + '" rx="10" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" />';
+      return '<rect x="0" y="0" width="' + w + '" height="' + h + '" rx="10" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '" />';
     }
-    return '<ellipse cx="' + (cx + ox) + '" cy="' + (cy + oy) + '" rx="' + cx + '" ry="' + cy + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '"' + (mode === 'stroke' ? dashAttr : '') + ' />';
+    return '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + cx + '" ry="' + cy + '" fill="' + fl + '" stroke="' + sc + '" stroke-width="' + sw + '"' + (mode === 'stroke' ? dashAttr : '') + ' />';
   };
 
-  let tailShadow = '';
   let tailStroke = '';
   let tailFill = '';
 
@@ -452,17 +449,13 @@ function renderBubbleTail(el) {
       const abx = cx + (bx - cx) * 0.65;
       const aby = cy + (by - cy) * 0.65;
       const pts = (abx + px).toFixed(1) + ',' + (aby + py).toFixed(1) + ' ' + tx.toFixed(1) + ',' + ty.toFixed(1) + ' ' + (abx - px).toFixed(1) + ',' + (aby - py).toFixed(1);
-      const sPts = (abx + px + 4).toFixed(1) + ',' + (aby + py + 5).toFixed(1) + ' ' + (tx + 4).toFixed(1) + ',' + (ty + 5).toFixed(1) + ' ' + (abx - px + 4).toFixed(1) + ',' + (aby - py + 5).toFixed(1);
-
-      tailShadow = '<polygon points="' + sPts + '" fill="' + shadowColor + '" />';
       tailStroke = '<polygon points="' + pts + '" fill="' + strokeColor + '" stroke="' + strokeColor + '" stroke-width="' + (borderW * 2) + '"' + dashAttr + ' stroke-linejoin="round" />';
       tailFill = '<polygon points="' + pts + '" fill="' + fill + '" stroke="none" />';
     }
   }
 
-  // Unified 3-pass render: 1) drop shadow, 2) unified black outline, 3) unified seamless fill!
+  // Unified 2-pass render: 1) unified black outline, 2) unified seamless fill (shadow via CSS filter on SVG)
   svg.innerHTML =
-    shapeTag('shadow') + tailShadow +
     shapeTag('stroke') + tailStroke +
     shapeTag('fill') + (isThought ? '' : tailFill) +
     (isThought ? tailFill : '');
